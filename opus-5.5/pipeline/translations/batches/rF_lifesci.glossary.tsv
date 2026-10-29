@@ -1,0 +1,80 @@
+en	zh	keep_en	category	rationale
+adaptive thinking	自适应思考	first	ml-technical	Anthropic feature
+ADME	ADME	yes	bio/chem	write ADME（吸收、分布、代谢、排泄）once; candidate omitted 排泄
+allow-list	允许列表	no	ml-technical	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+API	API	yes	other	only candidate; checked against usage
+attempt	尝试	no	stats	single rendering
+Axiom Bio	Axiom Bio	yes	org	only candidate; checked against usage
+baseline	基线	no	ml-technical	only candidate; checked against usage
+bash tool	bash 工具	no	ml-technical	only candidate; checked against usage
+basic research	基础研究	no	bio/chem	only candidate; checked against usage
+Benchling	Benchling	yes	org	only candidate; checked against usage
+benchmark	基准测试	no	benchmark	基准 in compounds; evaluation=评估 kept distinct
+binder design	结合剂设计	no	bio/chem	only candidate; checked against usage
+binding pose	结合构象	no	bio/chem	only candidate; checked against usage
+bioinformatics	生物信息学	no	bio/chem	only candidate; checked against usage
+biomedical image analysis	生物医学图像分析	no	bio/chem	only candidate; checked against usage
+BioMysteryBench	BioMysteryBench	yes	benchmark	only candidate; checked against usage
+Cas9	Cas9	yes	bio/chem	only candidate; checked against usage
+CB	CB	yes	bio/chem	CHANGED: keep CB (as in CB-1/CB-2/CB 阈值); expand once as 化学与生物（CB）
+cell-based assay	基于细胞的检测	no	bio/chem	CHANGED: assay=检测 as in in-vitro assay
+chance-normalized average precision	机会归一化平均精度	no	stats	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+code execution	代码执行	no	cyber	only candidate; checked against usage
+constraint satisfaction	约束满足度	no	bio/chem	only candidate; checked against usage
+de novo protein binder design	从头蛋白质结合剂设计	no	bio/chem	only candidate; checked against usage
+design library	设计文库	no	bio/chem	only candidate; checked against usage
+domain	领域	no	other	only candidate; checked against usage
+drug development	药物研发	no	bio/chem	only candidate; checked against usage
+effort	推理强度	first	ml-technical	CHANGED: one core for effort/reasoning effort/thinking effort; mainstream zh for 'reasoning effort'; 努力程度 sounds anthropomorphic
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+globularity	球状性	no	bio/chem	only candidate; checked against usage
+GPU	GPU	yes	other	only candidate; checked against usage
+grader	评分者	no	ml-technical	covers both human expert graders and model graders; 评分器 wrong for 'four expert graders'
+ground-truth	真值	no	ml-technical	standard
+held-out	留出的	no	ml-technical	matches held-out set=留出集
+held-out set	留出集	no	ml-technical	only candidate; checked against usage
+in-vitro assay	体外检测	no	bio/chem	only candidate; checked against usage
+interface confidence	界面置信度	no	bio/chem	only candidate; checked against usage
+knocked-out gene	被敲除的基因	no	bio/chem	only candidate; checked against usage
+knot topology	纽结拓扑	no	bio/chem	only candidate; checked against usage
+LatchBio	LatchBio	yes	org	only candidate; checked against usage
+LatchBio Bioinformatics	LatchBio Bioinformatics	yes	benchmark	CHANGED: benchmark name stays English
+Library Ranking task	文库排序任务	first	benchmark	descriptive subtask name
+life sciences	生命科学	no	bio/chem	only candidate; checked against usage
+MASK	MASK	yes	benchmark	only candidate; checked against usage
+medicinal chemistry	药物化学	no	bio/chem	only candidate; checked against usage
+misuse	滥用	no	safety-concept	only candidate; checked against usage
+morphology-to-molecule matching	形态–分子匹配	no	bio/chem	only candidate; checked against usage
+multi-channel cell imaging	多通道细胞成像	no	bio/chem	only candidate; checked against usage
+OpenAI	OpenAI	yes	org	only candidate; checked against usage
+OpenAI API	OpenAI API	yes	model/product	only candidate; checked against usage
+protein engineering campaign	蛋白质工程项目	no	bio/chem	only candidate; checked against usage
+protein family	蛋白质家族	no	bio/chem	only candidate; checked against usage
+protein folding confidence	蛋白质折叠置信度	no	bio/chem	only candidate; checked against usage
+protein science and design	蛋白质科学与设计	no	bio/chem	only candidate; checked against usage
+protein sequence	蛋白质序列	no	bio/chem	only candidate; checked against usage
+Protocols	Protocols	yes	benchmark	only candidate; checked against usage
+protocols.io	protocols.io	yes	model/product	only candidate; checked against usage
+reasoning effort	推理强度	first	ml-technical	core
+repository	代码仓库	no	cyber	仓库 in compounds
+rubric	评分细则	no	ml-technical	most natural; rubric item=评分细则条目
+run	运行	no	stats	single rendering
+sandbox	沙箱	no	ml-technical	only candidate; checked against usage
+segmentation mask	分割掩码	no	ml-technical	only candidate; checked against usage
+Sequence Generation task	序列生成任务	first	benchmark	descriptive subtask name
+sequence novelty	序列新颖性	no	bio/chem	only candidate; checked against usage
+single-cell RNA sequencing	单细胞 RNA 测序	no	bio/chem	only candidate; checked against usage
+spatial transcriptomics	空间转录组学	no	bio/chem	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+transcriptomic data	转录组数据	no	bio/chem	only candidate; checked against usage
+Troubleshooting variant	故障排查变体	first	benchmark	descriptive variant name
+Understanding (V2) variant	理解（V2）变体	first	benchmark	CHANGED: descriptive variant name
+wall-clock time	实际耗时	no	stats	drop parenthetical gloss
+web search	网络搜索	no	ml-technical	only candidate; checked against usage

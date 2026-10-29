@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01146	high	omission	这些变化可能导致……存在细微差异	……存在细微差异，这些变化可能是原因之一	"may have contributed to" is partial causation; draft states the changes caused the differences
+u01162	medium	terminology	表现出明显的滥用漏洞	明显容易被滥用	"vulnerability to misuse" means susceptibility; 漏洞 (security bug) misrenders it
+u01152	medium	terminology	产品界面 / 这些界面	产品端 / 这些产品端	glossary: product surface=产品端
+u01109	low	terminology	由 Claude Opus 4.8 处理	由 Claude Opus 4.8 响应	align with glossary fallback-served=由回退模型响应的

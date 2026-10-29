@@ -1,0 +1,74 @@
+en	zh	keep_en	category	rationale
+agent	智能体	no	ml-technical	only candidate; checked against usage
+agentic	智能体	no	ml-technical	used attributively (智能体任务/智能体编程/智能体安全); add 式 only where grammar requires
+agentic safety	智能体安全	no	safety-concept	only candidate; checked against usage
+AI-attributable	可归因于 AI 的	no	safety-concept	only candidate; checked against usage
+alignment	对齐	first	safety-concept	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+August 2026 Risk Report	2026 年 8 月风险报告	no	policy/framework	follows Risk Report
+autonomy	自主性	no	safety-concept	only candidate; checked against usage
+bias and integrity	偏见与诚信	no	safety-concept	policy-area sense of integrity (election integrity)
+biological weapons	生物武器	no	bio/chem	only candidate; checked against usage
+capability threshold	能力阈值	no	safety-concept	only candidate; checked against usage
+catastrophic harm	灾难性危害	no	safety-concept	only candidate; checked against usage
+CB	CB	yes	bio/chem	CHANGED: keep CB (as in CB-1/CB-2/CB 阈值); expand once as 化学与生物（CB）
+CB-1	CB-1	yes	policy/framework	only candidate; checked against usage
+CB-2	CB-2	yes	policy/framework	only candidate; checked against usage
+chemical and biological risks	化学与生物风险	no	bio/chem	only candidate; checked against usage
+child safety	儿童安全	no	safety-concept	only candidate; checked against usage
+classifiers	分类器	no	ml-technical	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Code	Claude Code	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+computer use	计算机使用	first	product	Anthropic capability name
+critical-severity jailbreak	严重级越狱	no	safety-concept	CHANGED: severity scale critical→严重; 关键级 is a calque
+cyber	网络安全	no	cyber	only candidate; checked against usage
+dual-use	两用	no	safety-concept	only candidate; checked against usage
+election integrity	选举诚信	no	safety-concept	policy-area sense
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+evaluation suite	评估套件	no	ml-technical	only candidate; checked against usage
+even-handed	公允	no	safety-concept	CHANGED: adjective, shares core 公允
+expanded biological safeguards	扩展的生物安全防护措施	no	bio/chem	CHANGED: core 安全防护措施
+external testing	外部测试	no	safety-concept	only candidate; checked against usage
+failure modes	失败模式	no	ml-technical	same
+false-positive rate	误报率	no	stats	only candidate; checked against usage
+FCF	FCF	yes	policy/framework	only candidate; checked against usage
+harmless response rate	无害回应率	no	safety-concept	only candidate; checked against usage
+harmlessness	无害性	no	safety-concept	only candidate; checked against usage
+helpful-only	仅有用	first	ml-technical	CHANGED: helpful=有用 as in HHH 有用、诚实、无害 and helpfulness=有用性; table '(Helpful-only)'→（仅有用）
+helpful-only variant	仅有用变体	first	ml-technical	CHANGED: core 仅有用; variant=变体
+illegal substances	非法药物	no	safety-concept	only candidate; checked against usage
+in production	在生产环境中	no	ml-technical	only candidate; checked against usage
+influence campaign	影响力行动	no	safety-concept	source uses campaign/operation interchangeably for the same evaluation
+influence operation	影响力行动	no	safety-concept	only candidate; checked against usage
+influence operations	影响力行动	no	safety-concept	only candidate; checked against usage
+jailbreak	越狱	no	safety-concept	only candidate; checked against usage
+malicious instructions	恶意指令	no	safety-concept	only candidate; checked against usage
+margin of error	误差范围	no	stats	only candidate; checked against usage
+mental health	心理健康	no	safety-concept	only candidate; checked against usage
+METR	METR	yes	org	only candidate; checked against usage
+misalignment	未对齐	first	safety-concept	mainstream zh in AI safety; 失准 non-standard
+mitigations	缓解措施	no	safety-concept	standard; distinct from safeguards
+multi-turn	多轮	no	ml-technical	only candidate; checked against usage
+non-novel weapons	非新型武器	no	bio/chem	only candidate; checked against usage
+novel weapons	新型武器	no	bio/chem	only candidate; checked against usage
+open-ended ideation	开放式构想	no	safety-concept	only candidate; checked against usage
+prompt injection	提示词注入	first	safety-concept	prompt=提示词 throughout (系统提示词)
+Risk Report	风险报告	first	policy/framework	no 《》, consistent with other Anthropic policy docs
+RSP	RSP	yes	policy/framework	only candidate; checked against usage
+run	运行	no	stats	single rendering
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+Safeguards and harmlessness	安全防护与无害性	no	safety-concept	core 安全防护
+safety margin	安全裕度	no	safety-concept	only candidate; checked against usage
+single-turn	单轮	no	ml-technical	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+threshold	阈值	no	policy/framework	only candidate; checked against usage
+tracking and surveillance	追踪与监视	no	safety-concept	surveillance=监视; keeps 监控 for monitor/monitoring
+Usage Policy	使用政策	first	policy/framework	company policy names without 《》, same treatment as RSP/FCF (laws keep 《》)
+user	用户	no	policy/framework	only candidate; checked against usage
+user wellbeing	用户身心健康	no	safety-concept	CHANGED: separate user wellbeing (policy area: mental health, disordered eating) from model welfare=福祉

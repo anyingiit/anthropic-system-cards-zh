@@ -1,0 +1,14 @@
+id	type	what
+u00370	gloss-removed	repeat gloss in heading (first at u00238)
+u00376	gloss-removed	repeat System Card gloss (first at u00238)
+u00383	gloss-removed	repeat alignment gloss (first at u00249)
+u00390	gloss-removed	repeat Risk Report gloss
+u00453	gloss-removed	repeat alignment gloss
+u00494	gloss-removed	repeat misalignment gloss (first at u00249)
+u00495	gloss-added	first occurrence of chain-of-thought controllability
+u00462	gloss-moved	gloss moved out of link text
+u00403	consistency	bootstrap=自助法
+u00441	consistency	bootstrap=自助法
+u00444	consistency	bootstrap=自助法
+u00444	consistency	bootstrap=自助法
+u00372	consistency	space between Chinese and link text starting with digits

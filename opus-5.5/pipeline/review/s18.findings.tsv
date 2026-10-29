@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01846	low	readability	一个主智能体和 N−1 个辅助智能体携带完整任务同时启动	一个主智能体和 N−1 个辅助智能体同时启动，均获得完整任务	'start together with the full task' rendered as 携带…, unidiomatic
+u01847	low	readability	任命了十二个左右的子主智能体	任命了十二个子主智能体	'a dozen' rendered with added hedge 左右; caption confirms 12
+u01849	low	readability	每个辅助智能体都显示为“向”给它发送消息最多的主智能体或子主智能体“汇报”	每个辅助智能体都显示为“汇报给”向它发送消息最多的主智能体或子主智能体	split quotation marks around 向/汇报 garble the phrase
+u01851	medium	terminology	由同类智能体组成的固定团队	由对等智能体组成的固定团队	'peer agents/peers' = equal-status agents; full glossary peer agent=对等智能体 (同类 is the welfare-context sense)
+u01851	medium	terminology	各智能体是收到相同提示词的同类	各智能体彼此对等，收到相同的提示词	'peer agents/peers' = equal-status agents; full glossary peer agent=对等智能体 (同类 is the welfare-context sense)
+u01851	medium	terminology	通过让同类智能体并行工作	通过让对等智能体并行工作	'peer agents/peers' = equal-status agents; full glossary peer agent=对等智能体 (同类 is the welfare-context sense)

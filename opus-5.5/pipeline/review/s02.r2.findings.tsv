@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u00446	low	readability	沿用经由 Claude Opus 4.6 拟合的趋势	沿用拟合至 Claude Opus 4.6 的趋势	"fitted through Claude Opus 4.6" = trend fitted up to Opus 4.6; 经由 read as "via"
+u00446	medium	consistency	+5.9 的一次性跳升	+5.9 的一次性跃升	one-time jump: unify to 跃升 (u00448, u00474)
+u00446	medium	consistency	有 99 次一次性跳升模型	有 99 次一次性跃升模型	one-time jump: unify to 跃升
+u00446	low	readability	虚线则在拟合于 2025 年 9 月的断点处发生斜率变化	虚线则在拟合得到的断点（2025 年 9 月）处发生斜率变化	breakpoint is fitted and located at Sept 2025; matches u00448 wording 拟合断点位于 2025 年 9 月
+u00376	low	gloss	系统卡（System Card）	(unchanged)	already glossed in ch.2 at u00238
+u00390	low	gloss	风险报告（Risk Report）	(unchanged)	already glossed in ch.2 at u00238 and u00370
+u00446	low	source	图 2.3.5.3.B	(unchanged)	source caption says Figure 2.3.5.3.B while u00401/u00442 cite Figure 2.3.5.3.A; translation follows source, flag for final pass

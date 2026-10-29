@@ -1,0 +1,13 @@
+id	type	what
+u00599	gloss-moved	Usage Policy gloss moved out of link text
+u00600	gloss-moved	System Card gloss moved out of link text
+u00609	consistency	table row label unified to 不使用系统提示词
+u00630	consistency	table row label unified to 不使用系统提示词
+u00659	gloss-removed	repeated system prompt gloss removed from table cell; label unified
+u00691	gloss-removed	repeated system prompt gloss removed from table cell
+u00682	gloss-removed	repeated Usage Policy gloss removed
+u00703	gloss-removed	repeated over-refusal gloss removed
+u00620	consistency	caption boilerplate unified with other tables/figures
+u00640	consistency	caption boilerplate unified with other tables/figures
+u00645	consistency	caption boilerplate unified with other tables/figures
+u00850	error	truncated model name restored to Claude Opus 5 (comparison stated earlier in sentence); closing period added

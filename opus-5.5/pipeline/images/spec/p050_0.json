@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "ids": [
+    1
+   ],
+   "zh": "AutoNudge 平均值",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "AutoNudge 捕获率",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "完整 ACE",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "ids": [
+    35
+   ],
+   "zh": "平均能力得分（0–16）",
+   "size": 28,
+   "rot": 90
+  },
+  {
+   "ids": [
+    36
+   ],
+   "zh": "Cap% — 捕获的能力标志（%）",
+   "size": 28,
+   "rot": 90
+  },
+  {
+   "ids": [
+    37
+   ],
+   "zh": "完整 ACE（运行次数）",
+   "size": 28,
+   "rot": 90
+  }
+ ]
+}

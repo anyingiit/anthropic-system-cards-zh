@@ -1,0 +1,13 @@
+u01517	gloss-moved	removed gloss from h1; first running-text occurrence u01608 carries it
+u01612	gloss-removed	repeat gloss of moral patient (first at u01521)
+u01600	gloss-removed	repeat gloss of affect (first at u01522)
+u01629	consistency	gloss uses glossary English form
+u01583	gloss-added	LLM judge -> glossary LLM 评判模型 with first-use gloss
+u01646	consistency	LLM judge -> LLM 评判模型 per glossary
+u01643	gloss-added	first occurrence of red-teaming; red teaming exercise=红队演练
+u01643	consistency	policy-level=策略层面 as in u01636/u01639/u01641
+u01643	consistency	helpful baseline: helpful=有用 (beneficial=有益)
+u01533	consistency	cluster noun=类簇 as elsewhere in chapter
+u01576	consistency	prompt=提示词
+u01549	consistency	grader -> 评分者/评分模型 per glossary
+u01553	consistency	grader -> 评分者/评分模型 per glossary

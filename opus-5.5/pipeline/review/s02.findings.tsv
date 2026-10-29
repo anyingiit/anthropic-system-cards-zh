@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00400	medium	terminology	构成 AECI 的基准测试组合	构成 AECI 的基准组合	glossary: benchmark basket=基准组合; same term rendered two ways in unit
+u00378	low	readability	与我们此前的前沿在噪声范围内	与我们此前的前沿模型相比在噪声范围内	incomplete comparison (score vs frontier)
+u00386	low	hedge	它倾向于遵从已发表的文献	它遵从已发表的文献	'deferred to' has no hedge; 倾向于 softens
+u00385	low	readability	尝试性的解读	初步的解读	'tentative reading' more natural as 初步
+u00446	low	readability	我们对这一指标的版本——Anthropic ECI（AECI）——由	我们自己的这一指标版本，即 Anthropic ECI（AECI），由	translationese

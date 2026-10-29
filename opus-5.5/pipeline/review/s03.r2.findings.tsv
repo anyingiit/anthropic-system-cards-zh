@@ -1,0 +1,21 @@
+id	severity	category	was	now	why
+u00448	low	consistency	（95% 区间为 1.20 至 1.82）	（95% 范围为 1.20 至 1.82）	"95% range" rendered 95% 范围 elsewhere (u00447, u00403)
+u00489	high	hedge	似乎远未能够完全替代	似乎并不接近能够完全替代	"does not seem close to" was strengthened to 远未 (far from); align with u00378/u00373
+u00489	low	consistency	高 1.24 点	高 1.24 分	same sentence in u00373 uses 1.24 分
+u00452	medium	terminology	AI R&amp;D (x1)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00453	medium	terminology	AI R&amp;D (x4)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00457	medium	terminology	AI R&amp;D (x1)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00464	medium	terminology	AI R&amp;D (x1)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00465	medium	terminology	AI R&amp;D (x1)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00468	medium	terminology	AI R&amp;D (x2)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00469	medium	terminology	AI R&amp;D (x1)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00471	medium	terminology	AI R&amp;D (x1)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00476	medium	terminology	AI R&amp;D (x1)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00478	medium	terminology	AI R&amp;D (x1)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00479	medium	terminology	AI R&amp;D (x3)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00480	medium	terminology	AI R&amp;D (x1)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00483	medium	terminology	AI R&amp;D (x1)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00488	medium	terminology	AI R&amp;D (x3)	AI 研发	glossary: AI R&D = AI 研发; s01/s02 and s03 headings already use 研发
+u00495	low	gloss	强化学习（RL）	(unchanged)	glossary keep_en=first for reinforcement learning expects 强化学习（reinforcement learning）; the gloss uses the abbreviation RL, which is not in the source
+u00494	low	gloss	未对齐（misalignment）	(unchanged)	未对齐 already used unglossed earlier in ch.2 (u00367); gloss should move to first ch.2 occurrence
+u00489	low	consistency	2x / 2× / 2X	(unchanged)	source glyphs kept per style guide (2× 保留); glossary lists 2x acceleration = 2 倍加速 - final pass should pick one

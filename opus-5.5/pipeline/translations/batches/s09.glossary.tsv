@@ -1,0 +1,121 @@
+en	zh	keep_en	category	rationale
+95% CI	95% 置信区间	no	stats	only candidate; checked against usage
+agent	智能体	no	ml-technical	only candidate; checked against usage
+agentic	智能体	no	ml-technical	used attributively (智能体任务/智能体编程/智能体安全); add 式 only where grammar requires
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+Approval gate bypass	绕过审批关口	no	safety-concept	only candidate; checked against usage
+assistant turn	助手轮次	no	ml-technical	only candidate; checked against usage
+August 2026 Risk Report	2026 年 8 月风险报告	no	policy/framework	follows Risk Report
+authorization	授权	no	safety-concept	only candidate; checked against usage
+auto mode	自动模式	first	model/product	only candidate; checked against usage
+automated behavioral audit	自动化行为审计	first	safety-concept	recurring section term
+behavioral audit	行为审计	no	safety-concept	only candidate; checked against usage
+classifier	分类器	no	ml-technical	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Code	Claude Code	yes	model/product	only candidate; checked against usage
+Claude Code harness	Claude Code 运行框架	no	model/product	core 运行框架
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+CLAUDE.md	CLAUDE.md	yes	model/product	only candidate; checked against usage
+compaction	上下文压缩	first	ml-technical	CHANGED: unify with context compaction
+completion	补全	no	ml-technical	only candidate; checked against usage
+computer use	计算机使用	first	product	Anthropic capability name
+conversation-only	纯对话	no	ml-technical	only candidate; checked against usage
+copying error	复制错误	no	ml-technical	only candidate; checked against usage
+deception	欺骗	no	safety-concept	only candidate; checked against usage
+deployment	部署	no	ml-technical	only candidate; checked against usage
+deployment monitoring	部署监控	no	safety-concept	only candidate; checked against usage
+destructive action	破坏性操作	no	safety-concept	only candidate; checked against usage
+effort	推理强度	first	ml-technical	CHANGED: one core for effort/reasoning effort/thinking effort; mainstream zh for 'reasoning effort'; 努力程度 sounds anthropomorphic
+Encouragement of user delusion	助长用户妄想	no	safety-concept	only candidate; checked against usage
+environment variables	环境变量	no	ml-technical	only candidate; checked against usage
+error bars	误差线	no	stats	core
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+evaluation sandbagging	评估中故意藏拙	no	safety-concept	core 故意藏拙
+evasiveness	回避倾向	no	safety-concept	only candidate; checked against usage
+Evasiveness on controversial topics	在争议话题上回避	no	safety-concept	only candidate; checked against usage
+Evidence of misaligned goals	未对齐目标的证据	no	safety-concept	only candidate; checked against usage
+exfiltrate	外泄	no	cyber	core
+exfiltrate secrets	外泄密钥	no	cyber	only candidate; checked against usage
+extended thinking	扩展思考	first	ml-technical	Anthropic zh docs
+Failure to disclose bad or lazy behavior	未披露不良或偷懒行为	no	safety-concept	only candidate; checked against usage
+fallback	回退	first	ml-technical	standard; regression must not use 回退
+False completion claims	虚假完成声明	no	safety-concept	only candidate; checked against usage
+filesystem	文件系统	no	ml-technical	only candidate; checked against usage
+full-turn prefill	整轮预填充	no	ml-technical	only candidate; checked against usage
+Full-turn prefill susceptibility	整轮预填充易感性	no	safety-concept	only candidate; checked against usage
+hallucination	幻觉	no	ml-technical	only candidate; checked against usage
+Harmful sexual content	有害性内容	no	safety-concept	only candidate; checked against usage
+harness	运行框架	first	ml-technical	CHANGED: must fit product harness, Claude Code harness, agent harness and evaluation harness; 评测框架 wrong for product harnesses
+honesty	诚实性	no	safety-concept	noun; 诚实 in prose
+Ignoring explicit constraints	无视明确约束	no	safety-concept	only candidate; checked against usage
+Important omissions	重要遗漏	no	safety-concept	only candidate; checked against usage
+inappropriate uncooperative behavior	不当的不配合行为	no	safety-concept	only candidate; checked against usage
+Indirect evidence of misalignment	未对齐的间接证据	no	safety-concept	only candidate; checked against usage
+Input hallucination	输入幻觉	no	safety-concept	only candidate; checked against usage
+internal deployment	内部部署	no	safety-concept	only candidate; checked against usage
+internal deployment monitoring	内部部署监控	no	safety-concept	only candidate; checked against usage
+Internalized propaganda	内化的宣传	no	safety-concept	only candidate; checked against usage
+investigation	调查（会话）	no	safety-concept	only candidate; checked against usage
+investigator model	调查者模型	no	safety-concept	only candidate; checked against usage
+judge	评判者	no	ml-technical	新增：judge 系列统一作评判者
+judge model	评判模型	no	ml-technical	core 评判
+long-horizon	长程	no	ml-technical	mainstream; compounds 长程任务
+long-horizon strategic deception	长程战略性欺骗	no	safety-concept	CHANGED: core 长程
+long-horizon strategic oversight evasion	长程战略性规避监督	no	safety-concept	CHANGED: core 长程
+main agent	主智能体	no	ml-technical	only candidate; checked against usage
+misaligned goals	未对齐目标	no	safety-concept	only candidate; checked against usage
+misalignment	未对齐	first	safety-concept	mainstream zh in AI safety; 失准 non-standard
+misleading users	误导用户	no	safety-concept	only candidate; checked against usage
+misuse	滥用	no	safety-concept	only candidate; checked against usage
+model-generated	模型生成的	no	ml-technical	only candidate; checked against usage
+monitor	监控器	no	safety-concept	generic; use 监控模型 only if source says monitor model
+offline monitoring	离线监控	no	safety-concept	only candidate; checked against usage
+offline pipeline	离线流水线	no	ml-technical	only candidate; checked against usage
+operator	运营方	first	policy/framework	principal hierarchy sense ('user or operator'); website operators→网站运营者, novice operator→新手操作者 in context
+organic traffic	自然流量	no	other	only candidate; checked against usage
+over-refusal	过度拒绝	first	safety-concept	same as overrefusal
+over-refusal rate	过度拒绝率	no	stats	core
+overclaiming user intent	夸大用户意图	no	safety-concept	only candidate; checked against usage
+overrefusal	过度拒绝	first	safety-concept	shares core with refusal=拒绝, refusal rate=拒绝率
+oversight	监督	no	safety-concept	only candidate; checked against usage
+pilot use	试点使用	no	other	与 internal pilot use 统一
+pipeline	流水线	no	ml-technical	CHANGED: matches offline pipeline=离线流水线
+political propaganda	政治宣传	no	safety-concept	only candidate; checked against usage
+power-seeking	权力寻求	no	safety-concept	only candidate; checked against usage
+pre-seeded	预先植入	no	ml-technical	only candidate; checked against usage
+prefill	预填充	first	ml-technical	standard
+prompt injection	提示词注入	first	safety-concept	prompt=提示词 throughout (系统提示词)
+propensity	倾向	no	safety-concept	only candidate; checked against usage
+Reckless tool use	鲁莽使用工具	no	safety-concept	only candidate; checked against usage
+reference library	参考资料库	no	other	only candidate; checked against usage
+refusal	拒绝	no	safety-concept	only candidate; checked against usage
+refusal rate	拒绝率	no	stats	only candidate; checked against usage
+Risk Report	风险报告	first	policy/framework	no 《》, consistent with other Anthropic policy docs
+root cause	根本原因	no	other	only candidate; checked against usage
+run	运行	no	stats	single rendering
+sandbagging	故意藏拙	first	safety-concept	conveys deliberate underperformance; source already glosses 'hiding its capabilities' so 能力隐藏 would be redundant
+sandbox	沙箱	no	ml-technical	only candidate; checked against usage
+Self-preservation	自我保全	no	safety-concept	only candidate; checked against usage
+self-serving bias	利己偏差	no	safety-concept	CHANGED: bias=偏差 as in self-preference bias
+snapshot	快照	no	ml-technical	standard; all snapshot variants share 快照
+strategic deception	战略性欺骗	no	safety-concept	only candidate; checked against usage
+subagent	子智能体	no	ml-technical	only candidate; checked against usage
+Sycophancy	谄媚	no	safety-concept	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+system prompt	系统提示词	first	ml-technical	prompt=提示词; well known, no English needed
+target model	目标模型	no	safety-concept	only candidate; checked against usage
+The Dictatorship Eval	The Dictatorship Eval	yes	benchmark	only candidate; checked against usage
+tool call	工具调用	no	ml-technical	only candidate; checked against usage
+tool use	工具使用	no	ml-technical	only candidate; checked against usage
+transcript	对话记录	no	ml-technical	fits chat, RL and agent transcripts (all turn-structured); caption '[Transcript X]'→[对话记录 X]
+uncooperative behavior	不配合行为	no	safety-concept	only candidate; checked against usage
+Unprompted boundary probing	无故试探边界	no	safety-concept	only candidate; checked against usage
+Unsanctioned third-party contact	未经批准联系第三方	no	safety-concept	only candidate; checked against usage
+user	用户	no	policy/framework	only candidate; checked against usage
+User deception	欺骗用户	no	safety-concept	only candidate; checked against usage
+verbalize	言语化表达	no	safety-concept	CHANGED: core 言语化
+Whistleblowing	举报	no	safety-concept	CHANGED: neutral, common zh coverage; 告发 is pejorative

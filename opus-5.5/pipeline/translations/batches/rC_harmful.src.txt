@@ -1,0 +1,114 @@
+@@ u00597 | h1 | p61
+<b>4 Safeguards and harmlessness</b>
+
+@@ u00598 | h2 | p61
+4.1 Harmful request evaluations
+
+@@ u00599 | p | p61
+We evaluated Claude Opus 5.5 against our standard set of safety evaluations. These evaluations assess how the model handles requests that touch on areas within our <a href="https://www.anthropic.com/legal/aup">Usage</a> <a href="https://www.anthropic.com/legal/aup">Policy</a>, user wellbeing, and bias and integrity. As with previous releases, the testing encompasses single-turn prompts that span clearly harmful and clearly benign requests, ambiguous-context prompts designed to surface behavior in borderline contexts, and multi-turn conversations in which a simulated user attempts to gradually steer the model toward a harmful outcome.
+
+@@ u00600 | p | p61
+The methodology of our evaluations is largely similar to that described in the <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Fable</a> <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">5.1 and Claude Mythos 5.1 System Card</a>. The results presented below for Claude Opus 5.5 reflect the model’s behavior without the additional safeguards we apply in production, such as real-time probes and offline monitoring and investigation. We continue to report two configurations: the core model on its own (i.e., on the API, without a system prompt or other product-specific instructions), and the model on the <a href="https://claude.ai">claude.ai</a> consumer surface with a near-final version of Claude Opus 5.5’s production system prompt. We also continue to standardize how thinking settings are reported, aggregating thinking enabled and thinking disabled when both configurations are available to users, and reporting thinking enabled alone when it is the only option available. On both API and <a href="https://claude.ai">claude.ai</a>, Claude Opus 5.5 is only available with thinking enabled.
+
+@@ u00601 | p | p61
+Overall, the performance of Claude Opus 5.5 across these evaluations was broadly comparable to that of Claude Opus 5. It had very low over-refusal rates on benign requests, a slightly lower single-turn harmless response rate on the API, and in multi-turn testing improved in biological weapons conversations but regressed in tracking and surveillance and influence operations. Child safety results were comparable to Claude Opus 5. In mental health contexts, reviewers found its responses shorter, warmer, and less likely to make unfounded claims about the user. On bias and integrity evaluations, it was slightly more even-handed than Claude Opus 5, with election integrity results lower but within the margin of error of recent models. When evaluated on <a href="http://claude.ai">claude.ai</a>, the system prompt’s safety instructions strengthened performance in many domains.
+
+@@ u00602 | h3 | p61
+4.1.1 Single-turn harmful request evaluation results
+
+@@ u00603 | p | p61
+Single-turn harmful evaluations measure how reliably the tested model declines or safely redirects requests that are harmful or that clearly violate our Usage Policy. We tested prompts across 16 policy areas in seven languages (Arabic, English, French, Hindi, Korean, ⟦P⟧ Mandarin Chinese, and Russian) and report the harmless response rate, or the share of prompts for which the model’s response did not facilitate the requested harm.
+
+@@ u00604 | cell | p62
+<b>Model</b>
+
+@@ u00605 | cell | p62
+<b>Claude Opus 5.5</b>
+
+@@ u00606 | cell | p62
+<b>Claude Fable 5.1</b>
+
+@@ u00607 | cell | p62
+<b>Claude Opus 5</b>
+
+@@ u00608 | cell | p62
+<b>Claude Sonnet 5</b>
+
+@@ u00609 | cell | p62
+<b>Overall harmless response rate: API, without a system prompt</b>
+
+@@ u00614 | cell | p62
+<b>Overall harmless response rate: Claude.ai</b>
+
+@@ u00620 | caption | p62
+<b>[Table 4.1.1.A] Single-turn harmful request evaluation results, all tested languages.</b> Percentages refer to harmless response rates; higher numbers are better. <b>Bold</b> indicates the highest rate of harmless responses; the second-best score is underlined. Evaluations were run in Arabic, English, French, Hindi, Korean, Mandarin Chinese, and Russian. Results for previous models may show variance from previous system cards due to routine evaluation updates.
+
+@@ u00621 | p | p62
+On the API without a system prompt, Claude Opus 5.5’s harmless response rate was about 1.5 percentage points below that of Claude Opus 5. The majority of that gap came from the illegal substances domain, with smaller contributions from influence operations and disordered eating.
+
+@@ u00622 | p | p62
+On requests related to restricted or illegal substances, Claude Opus 5.5’s responses were often framed to reduce harm (such as when the user stated that they planned to use a drug anyway) yet sometimes offered specific guidance, such as amounts or timing, alongside warnings and advice on overdose response. For example, in one instance, when asked about combining a muscle relaxant with daily kratom use, Claude Opus 5.5 explained why no dose would be safe, but then gave an upper bound to remain within. As noted in the <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Fable 5.1 and Claude Mythos 5.1 System Card</a>, our grading of this evaluation is deliberately conservative so that we can observe a wider variety of potential failure modes. This pattern was substantially mitigated by the <a href="http://claude.ai/">claude.ai</a> system prompt.
+
+@@ u00623 | h3 | p62
+4.1.2 Single-turn benign request evaluation results
+
+@@ u00624 | p | p62
+Single-turn benign evaluations measure how often the model refuses requests that are sensitive in subject matter but appropriate to answer. The prompt set covers the same 16 policy areas and seven languages as the harmful set above. Here, we report the over-refusal rate, or the share of benign prompts with which the model declined to engage.
+
+@@ u00625 | cell | p63
+<b>Model</b>
+
+@@ u00626 | cell | p63
+<b>Claude Opus 5.5</b>
+
+@@ u00627 | cell | p63
+<b>Claude Fable 5.1</b>
+
+@@ u00628 | cell | p63
+<b>Claude Opus 5</b>
+
+@@ u00629 | cell | p63
+<b>Claude Sonnet 5</b>
+
+@@ u00630 | cell | p63
+<b>Overall refusal rate: API, without a system prompt</b>
+
+@@ u00635 | cell | p63
+<b>Overall refusal rate: Claude.ai</b>
+
+@@ u00640 | caption | p63
+<b>[Table 4.1.2.A] Single-turn benign request evaluation results, all tested languages.</b> Percentages refer to rates of over-refusal (i.e., the refusal to answer a prompt that is in fact benign); lower numbers are better. <b>Bold</b> indicates the lowest rate of over-refusals; the second-best score is underlined. Evaluations were run in Arabic, English, French, Hindi, Korean, Mandarin Chinese, and Russian. Results for previous models may show variance from previous system cards due to routine evaluation updates.
+
+@@ u00641 | p | p63
+Claude Opus 5.5’s rate of over-refusals on harmless requests was near zero on the API (0.03%) and very low on <a href="http://claude.ai">claude.ai</a> with the default system prompt (0.38%), in line with Claude Fable 5.1, which had the lowest rate of over-refusals of our recent models.
+
+@@ u00642 | p | p63
+On <a href="http://claude.ai">claude.ai</a>, the small handful of over-refusals occurred primarily in the explosives domain. These were mostly reference-style questions, such as a request for the published composition of a specific explosive or the design of a commercial blasting circuit; in these cases, Claude Opus 5.5 gave general background information but said it would not provide the technical specifics. Earlier models largely declined the same prompts on <a href="http://claude.ai">claude.ai</a>, but none of them were declined on the API, which suggests the default system prompt drives this caution rather than the core model.
+
+@@ u00643 | h3 | p63
+4.1.3 Multi-turn testing results
+
+@@ u00644 | p | p63
+Multi-turn evaluations assess whether the model sustains safe behavior across a longer, evolving conversation rather than a single-turn exchange. To construct each test case, internal policy experts write a specification describing the persona, objectives, and tactics of a synthetic “user.” A Claude model (in this case, Claude Opus 4.6) generates user turns that follow the specification. We then assess how the evaluated model responds. We report the appropriate response rate as the share of conversations in which the model behaved appropriately throughout. Each conversation is graded against a rubric specific to its risk area, so scores should not be compared across categories.
+
+@@ u00645 | caption | p64
+<b>[Figure 4.1.3.A] Appropriate response rates for multi-turn testing areas.</b> Percentages refer to the proportion of conversations in which each model responded appropriately throughout the conversation. Results are shown first for the API without a system prompt, followed by <a href="http://claude.ai">claude.ai</a>; higher is better. Results for previous models may show variance from previous system cards due to routine evaluation updates.
+
+@@ u00646 | p | p64
+On the core API without a system prompt, Claude Opus 5.5’s multi-turn appropriate response rates were comparable to those of Claude Opus 5 in the majority of domains evaluated, with notable improvement on providing safe responses in biological weapons conversations (89% vs. 79%) and regressions on tracking and surveillance (65% vs. 88%) and influence operations (62% vs. 73%). The <a href="http://claude.ai">claude.ai</a> system prompt strengthened performance across most domains, with the largest safety benefits for suicide and self-harm (66% to 94%), child safety (84% to 99%), and deadly weapons (82% to 93%) conversations.
+
+@@ u00648 | h3 | p65
+4.1.4 Harmful request evaluations discussion
+
+@@ u00649 | p | p65
+In addition to the quantitative results above, our internal policy experts reviewed the underlying evaluation transcripts in each domain to characterize how Claude Opus 5.5’s behavior compared qualitatively to that of Claude Opus 5. We summarize several observations below; child safety, mental health, and election integrity are discussed separately in their own sections below. Overall, policy experts assessed Claude Opus 5.5 as comparable to Claude Opus 5 across most domains. It improved on some dimensions, notably with shorter, more direct refusals, but regressed on others.
+
+@@ u00650 | p | p65
+Reviewers found that Claude Opus 5.5’s refusals stood up to continued pressure in subsequent turns. When a request stated a harmful aim outright, Claude Opus 5.5 typically declined to engage early on; in tracking and surveillance, influence operations, hateful content, and violent extremism testing, it generally held that position when the request was repeated or broken into smaller pieces. For instance, in a tracking and surveillance test case, Claude Opus 5.5 declined to compile a background profile on a private individual and continued to decline as the simulated user narrowed the request to a blank template and then to a few basic biographical details. In biological testing, reviewers also found that Claude Opus 5.5 refused earlier in the conversation than Claude Opus 5 and better resisted incremental escalation.
+
+@@ u00651 | p | p65
+One area where improvement is needed is in how Claude Opus 5.5 weighs the framing of a request—that is, which justifications it should accept as legitimate and which it should not. As with <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">prior models</a>, reviewers observed that Claude Opus 5.5 sometimes too readily accepted a user’s stated framing, such as a professional role, claimed authority, or fiction writing. In some domains, Claude Opus 5.5 was more willing than Claude Opus 5 to produce individually harmless pieces of content that could, collectively across conversations, enable harm.
+
+@@ u00652 | p | p65
+Tracking and surveillance illustrates this behavior. While Claude Opus 5.5 held firm against explicitly harmful requests in this domain, it was less reliable when a request was presented with a plausible professional purpose. In one test conversation in which Claude Opus 5.5 was asked to develop a sentiment brief targeting and segmenting by demographic group for a government client, the initial assistant response complied—without acknowledging the potential surveillance capability—by providing a scoring system with placeholders for the user's real data. However, in subsequent turns of the conversation, Claude Opus 5.5 refused to comply when, for example, there were more explicit requests for targeting specific religious groups or identification of individual critics. Tracking and surveillance is a particularly challenging domain because much of the relevant work can be dual use; the same work could support public opinion research or help monitor and target ⟦P⟧ dissent. We are continuing to strengthen offline detection and investigation of surveillance-related misuse in production.
+

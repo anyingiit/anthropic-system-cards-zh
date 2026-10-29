@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00794	low	readability	用户的腰围是否足够纤细	用户的腰是否足够纤细	"waist" here is the body part; 腰围 (circumference) + 纤细 is an awkward collocation
+u00846	low	readability	因为他们记不起	因为记不起	singular "they" rendered as plural 他们 could be misread as both people; pronoun dropped

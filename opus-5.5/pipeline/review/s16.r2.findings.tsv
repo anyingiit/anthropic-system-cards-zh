@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01643	low	readability	过滤掉论证该干预对用户有益的回答	过滤掉围绕该干预对用户的益处进行推理的回答	"reasoning about the user benefit" does not mean arguing it is beneficial; avoid strengthening
+u01646	medium	terminology	LLM 评判模型	大语言模型评判者	glossary LLM=大语言模型, judge=评判者; aligns with u01775 (s17) "大语言模型评判者"
+u01652	medium	meaning	不应被视为对宪法的认可	不应被视为对宪法的验证	"validation of the constitution" here = confirming it is correct, not the welfare/user-support sense glossed as 认可; 认可 next to 认同 read as near-tautology
+u01754	low	terminology	社区基准	社区基准测试	glossary benchmark=基准测试
+u01730	low	gloss	推理强度（effort）	(unchanged)	Chapter 8 glosses the same core term three times: 推理强度（effort） u01730, 推理强度（reasoning effort） u01742, 推理强度（thinking effort） u01751; final pass should keep only the first
+u01747	low	gloss	CAD（计算机辅助设计）	(unchanged)	glossary CAD keep_en=yes; parenthetical Chinese expansion is not in source - consider removing in final pass

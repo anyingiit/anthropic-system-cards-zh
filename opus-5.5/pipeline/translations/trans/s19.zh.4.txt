@@ -1,0 +1,30 @@
+@@ u01951
+我们的运行框架沿用 Toolathlon-Verified 的任务定义、提示和基于执行的检查器，仅加入少量针对特定环境的设置补丁；我们在自己的运行框架中重新运行了两个参考模型（Claude Sonnet 5 和 Claude Opus 4.8），其结果与作者公布的结果相吻合，以此验证了这些补丁。为控制实时依赖漂移，我们将金融数据源固定到运行时记录的快照，并固定容器镜像。少数上游检查器缺陷（例如，真值引用了一个后来已重命名的代码仓库）保持未修改。
+
+@@ u01952
+关于与已公布排行榜可比性的说明：我们得到的 Claude Sonnet 5 和 Claude Opus 4.8 数据比已公布排行榜上的数据（分别为 71.6% 和 76.2%）高出大约三个百分点。这一差距大部分来自空尝试——即作者的运行框架未产生任何轨迹的运行（Claude Sonnet 5 为 324 次中的 8 次；Claude Opus 4.8 为 324 次中的 11 次）。排行榜将这些计为失败；排除它们之后，我们的数据与作者公布的参考轨迹在运行间噪声范围内一致。
+
+@@ u01953
+8.14.6 AutomationBench
+
+@@ u01954
+AutomationBench<sup>29</sup> 是 Zapier 推出的一个基准测试，衡量智能体能否完成逼真的端到端业务工作流。任务源自真实客户在销售、市场营销、运营、支持、财务和人力资源等领域的工作流模式。每个任务将智能体置于一家模拟公司中，其中有跨越 47 个应用（CRM（客户关系管理）、Slack、Google Workspace 等）的数十个 REST API 端点。智能体会收到一条自然语言指令。随后，它必须通过搜索自主发现正确的端点；进行⟦P⟧数十次相继且相互依赖的 API 调用；查阅并遵守多层级的业务政策文档；并正确避开刻意设置的干扰项。每个任务按通过/不通过评分，其依据为是否满足针对模拟应用状态的所有确定性断言（例如，所有正确的 CRM 更新均已应用）。
+
+@@ u01955
+<sup>29</sup> Shepard, D., and Salimans, R. (2026). AutomationBench. arXiv:2604.18934. <a href="https://arxiv.org/abs/2604.18934">https://arxiv.org/abs/2604.18934</a>
+
+@@ u01957
+在衡量私有留出评估集上表现的 AutomationBench 排行榜上，<code>max</code> 推理强度下的 Claude Opus 5.5 得分为 40.0%，相比 <code>max</code> 推理强度下 Claude Fable 5.1 的 31.4% 以及 Claude Opus 5 的 26.9% 有大幅提升。
+
+@@ u01958
+<b>[图 8.14.6.A] AutomationBench 任务成本得分。</b>Claude Opus 5.5 在各推理强度档位上均优于 Claude Opus 5。Claude Opus 5.5 的每任务成本由 Anthropic 根据 Zapier 记录的 token 数量，按含提示缓存的标价计算得出。其他模型（包括 Claude Opus 5）的成本为 Zapier 的 AutomationBench 排行榜（版本 1.0.6）上公布的数据。
+
+@@ u01959
+8.15 医疗健康
+
+@@ u01960
+我们在两个医疗健康基准测试 HealthBench<sup>30</sup> 和 HealthBench Professional<sup>31</sup> 上评估了 Claude Opus 5.5，以评估其在多种医疗健康任务上的表现。
+
+@@ u01961
+<sup>31</sup> Soskin Hicks, R., et al. (2026). HealthBench Professional: Evaluating large language models on real clinician chats. arXiv:2604.27470. <a href="https://arxiv.org/abs/2604.27470">https://arxiv.org/abs/2604.27470</a> <sup>30</sup> Arora, R. K., et al. (2025). HealthBench: Evaluating large language models towards improved human health. arXiv:2505.08775. <a href="https://arxiv.org/abs/2505.08775">https://arxiv.org/abs/2505.08775</a>
+

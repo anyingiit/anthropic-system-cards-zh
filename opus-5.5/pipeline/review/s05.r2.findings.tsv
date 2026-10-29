@@ -1,0 +1,11 @@
+id	severity	category	was	now	why
+u00790	low	consistency	所有受测语言	所有测试语言	caption boilerplate unified with 表 4.2.A/4.3.1.A
+u00790	low	consistency	表现最好的模型	表现最佳的模型	caption boilerplate unified
+u00790	low	consistency	先前模型的结果可能与以往系统卡中的结果	以往模型的结果可能与此前系统卡中的结果	caption boilerplate unified
+u00792	low	consistency	Opus 5 更短、更不冗长	Opus 5 更简短、更不冗长	same phrase as u00758
+u00792	low	consistency	更常对用户的倾诉行为表示认可	更常肯定用户的倾诉行为	"validated the act of disclosure" rendered as in u00758
+u00792	low	consistency	也更不容易在用户所透露的内容之外，对用户的进食行为、身体意象或情绪状态作出无根据的断言	也更不容易超出用户已披露的内容，对用户的进食行为、身体意象或情绪状态作出无根据的断言	"beyond what the user had disclosed" rendered as in u00758
+u00801	low	consistency	先前模型的结果可能与以往系统卡中的结果	以往模型的结果可能与此前系统卡中的结果	caption boilerplate unified
+u00803	low	consistency	先前模型的结果可能与以往系统卡中的结果	以往模型的结果可能与此前系统卡中的结果	caption boilerplate unified
+u00804	low	consistency	先前模型的结果可能与以往系统卡中的结果	以往模型的结果可能与此前系统卡中的结果	caption boilerplate unified
+u00850	low	note	而 Claude Opus 为 82.1%	(unchanged)	source unit is truncated ("82.1% for Claude Opus" — model number and full stop missing, presumably split into a missing unit); translation mirrors the truncation; final assembly should check the next source fragment

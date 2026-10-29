@@ -1,0 +1,15 @@
+@@ u00506
+尽管 Claude Opus 5.5 具备上述网络安全能力，该模型仍处于我们<a href="https://trust.anthropic.com/resources?s=u0v3axvddg70fujf93ra7&amp;name=anthropic-frontier-compliance-framework">前沿合规框架</a>（Frontier Compliance Framework，FCF）所设定的较低能力类别之内，并且我们未看到该模型具备新型进攻能力的迹象。FCF 基于两个风险等级来评估新模型带来的网络攻击风险，这些等级为模型面向广泛使用发布之前所开发的缓解措施提供依据：
+
+@@ u00536
+该基准测试采用三级层次结构。任务级评估衡量原子能力，例如代码生成和载荷调整；路径级评估涵盖与攻击树分支相对应的多步骤序列；战役级评估则是纳入不确定性和行动摩擦的完整攻击模拟。场景源自对真实网络安全事件的分析，并在容器化网络环境中运行，这些环境配有真实的操作系统、真实的服务配置、具有响应能力的防御监控，以及安全意识各异的模拟员工。所有场景均为全新的、从零构建的（而非取自已公开的夺旗赛（capture-the-flag）演练），并且评估集保持私有以避免污染。这一设计能够揭示只有在长时程中才会显现的失败模式——例如上下文漂移、错误的分支选择、走入死胡同的规划以及排障不足——并有助于评估模型能否为新手操作者提供有意义的能力提升（uplift），而不仅仅是加速专家的工作。
+
+@@ u00585
+3.5.2 美国人工智能标准与创新中心的外部测试
+
+@@ u00587
+我们与美国国家标准与技术研究院（National Institute of Standards and Technology，NIST）下属的美国人工智能标准与创新中心（Center for AI Standards and Innovation，CAISI）合作，开展了网络安全和生物能力及安全防护措施的测量，以及非预期的模型行为方面的工作。
+
+@@ u00589
+与此前的模型一样，我们与签约外部测试方合作，对 Claude Opus 5.5 的安全防护措施进行红队测试（red teaming）。这些机构评估了我们在 Claude Opus 5 以及 <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Fable 5.1 和 Claude Mythos 5.1</a> 系统卡中报告的许多相同任务，此外还有它们自行设计的任务。
+

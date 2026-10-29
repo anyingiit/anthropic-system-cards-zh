@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01207	low	punctuation	我们使用<a href=…>2026 年	我们使用 <a href=…>2026 年	missing half-width space between Chinese and digits (across link tag)
+u01211	low	gloss	评估中故意藏拙（sandbagging）	(unchanged)	English gloss attaches only part of compound "evaluation sandbagging"; check first-use placement in ch.6 final pass

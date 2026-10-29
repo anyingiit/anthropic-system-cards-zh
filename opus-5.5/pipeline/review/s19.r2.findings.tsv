@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01878	low	consistency	在使用工具评估时	在有工具的条件下评估时	Align with/without-tools wording with the Chartography section (u01860) and figure captions (有工具/无工具)
+u01883	medium	consistency	BenchCAD Vision2Code 子集得分（使用工具）。…以不同推理强度档位…我们使用 effort 参数调整所花费的测试时计算量。…显示 95% 置信区间。	BenchCAD Vision2Code 子集得分（有工具）。…以不同的推理强度档位…我们使用 effort 参数来调整所投入的测试时计算量。…图中显示 95% 置信区间。	Identical English caption boilerplate as Figure 8.13.1.B/C; unified to the same Chinese pattern
+u01913	low	readability	既验证产出的成果物	既验证生成的产物	成果物 is a Japanese-style term; 产物 is the natural Chinese for task output artifacts here
+u01902	low	gloss	大语言模型（LLM）	(unchanged)	LLM already glossed in chapter 8 (s16 batch); repeat gloss in same chapter, for the normalization pass

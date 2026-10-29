@@ -1,0 +1,23 @@
+page	severity	what	where
+69	high	Table 4.3.1.A: Claude Opus 5 row - value "100%" (Claude.ai harmful/无害率 column) is misplaced under "0.09% (± 0.09%)" in the API benign column; Claude.ai harmful cell for Opus 5 is empty	upper table, row "Claude Opus 5", columns 3-4
+5	med	TOC entries 2.2 through 2.2.5 (incl. 2.2.3.x and 2.2.4) left in English (CB evaluations, What we measured, Biological and chemical risk results..., External testing by the US Center for AI Standards and Innovation (CAISI), Conclusions) while all other TOC entries are Chinese	middle of TOC page
+5	med	TOC 2.3.1.1 page number "34" pushed onto its own line; 2.3.3 page number "35" printed inline right after the title instead of right-aligned in the page-number column	lower-middle of TOC
+49	med	Numbered list of three metrics: item 1 lost its "1." marker and is mis-indented relative to items 2 and 3	lower half, after "我们报告三项指标："
+57	med	Jailbreak-severity bullet list: 4th item "可发现性" has no bullet marker and is out-dented relative to the other three	middle of page, section 3.5 list
+42	med	Leftover underline rules from original underlined text: ~4 empty horizontal lines drawn below the bullet ending "细节。" with no text on them	middle of page, inside METR quote block
+62	low	Stray long link underline drawn under/after "式。" with no text (remnant of original "System Card" link position)	end of paragraph above 4.1.2 heading
+66	low	Stray link underline on an empty line below the 4.2 intro paragraph	below "额外安全防护措施。"
+38	low	Link underlines extend past link text / under non-link text ("第 2.3.6 节。" underline runs to the right; "（内部和外部）" underlined)	first and second paragraphs of 2.3.5 / 2.3.5.1
+11	low	Stray short link underline under "Card" in "（System Card）" (remnant of original Section 1.5 link)	first paragraph, line 4
+35	low	Stray link underline under "我们" (remnant)	second bullet, line 5
+47	low	Stray short underline under "能" at start of last line	last line of 3.2 paragraph
+48	low	Underline under "5.5 将在不久的将来通" which is not link text (remnant of Cyber Verification Program link)	paragraph about 网络安全验证计划
+55	low	"Fable 系列模型" underlined though not a link in zh (remnant)	third paragraph
+61	low	Stray underlines under "测试包" and under "大体相似。下文所列..." (remnants of link positions)	first and second paragraphs
+72	low	Stray underline under "词对，这些" (remnant of open-source evaluation link)	4.4.1 first paragraph, line 2
+69	low	Short stray horizontal rule below Table 4.3.1.B caption (looks like footnote separator with no footnote)	below lower table caption
+67	low	Table 4.2.B header cells "多轮评估（恰当回应率）" rendered in tiny non-bold subtitle font (main header text lost bold/size); same in Table 4.3.1.B on p69	table header row
+2	low	Missing paragraph break between RSP paragraph and the "在化学与生物风险方面" paragraph (runs on as next line)	RSP evaluation paragraph
+50	low	Figure caption keeps English quoted terms "Mean", "Full ACEs" while the figure panels were translated to 平均值 / 完整 ACE (inconsistent)	caption of 图 3.3.1.A
+10	low	TOC 8.17.8 "Protocols" left in English (may be a benchmark name; check)	top of TOC page
+35	low	Heading 2.3.3 wraps after "相对于人类" leaving a short first line (awkward break)	section 2.3.3 heading

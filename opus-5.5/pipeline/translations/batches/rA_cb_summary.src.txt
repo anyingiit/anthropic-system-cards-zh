@@ -1,0 +1,30 @@
+@@ u00009 | p | p2
+On chemical and biological risks, we treat Opus 5.5 as having CB-1 capabilities (relating to the synthesis of non-novel weapons) but not CB-2 capabilities (relating to the synthesis of novel weapons). Across our evaluation portfolio it differed only modestly from Claude Mythos 5.1, and it did not improve on several of the weaknesses we considered disqualifying for CB-2 in that model. These failure modes limit its ability to substitute for scarce human expertise. We are deploying Claude Opus 5.5 with the same expanded biological safeguards that we have applied to Claude Fable 5 and Claude Fable 5.1.
+
+@@ u00010 | p | p2
+Its AI R&amp;D capabilities are at or slightly above those of Claude Mythos 5.1, but it remains far from substituting for our research scientists and engineers, and our internal measures do not show a sustained AI-attributable 2× acceleration in the pace of development. External testing produced findings consistent with this determination. On alignment risks, our overall assessment remains that the risk of catastrophic harm from misalignment is low, as set out in our <a href="https://anthropic.com/aug-2026-risk-report">August 2026 Risk Report</a>.
+
+@@ u00011 | p | p2
+<b>Cyber evaluations.</b> Across our internal evaluation suite, Claude Opus 5.5 meets or exceeds the performance of Claude Mythos 5.1 and Claude Opus 5 on all cyber evaluations we report in this system card. We see no indication that it can develop novel offensive capabilities. Its cyber safeguards enforce the same policy as those on Claude Opus 5, and are comparably robust to those on Claude Fable 5.1. Given Claude Opus 5.5’s capabilities, we have opted for a temporarily wider safety margin against jailbreaks, while we work to reduce our classifiers’ false-positive rate. We have not found evidence of a critical-severity jailbreak.
+
+@@ u00012 | p | p2
+<b>Safeguards and harmlessness.</b> On our standard evaluations covering our <a href="https://www.anthropic.com/legal/aup">Usage Policy</a>, user wellbeing, and bias and integrity, Claude Opus 5.5’s performance was broadly comparable to Claude Opus 5. It rarely over-refused benign requests. Its single-turn harmless response rate was slightly lower than Claude Opus 5’s, mainly on requests about illegal substances. In ⟦P⟧ multi-turn testing, it improved in biological weapons conversations and regressed in tracking and surveillance and influence operations. Its results on child safety and mental health were comparable to Claude Opus 5’s. Its election integrity results were slightly lower than Claude Opus 5 but within the margin of error, and it was slightly more even-handed on political prompts.
+
+@@ u00014 | p | p3
+<b>Agentic safety.</b> We tested how Claude Opus 5.5 behaves as an agent in Claude Code and computer use settings, without the additional safeguards we apply in production. It assisted with dual-use and benign security tasks at the highest rate of the models we evaluated but also refused malicious requests at the lowest rate. On our agentic influence campaign evaluation, which scores how effectively a model can plan and run a simulated covert influence operation, a helpful-only variant with reduced safety training was more capable than Claude Opus 5 and slightly less capable than Claude Mythos 5.1. On every prompt injection evaluation we report, Claude Opus 5.5 performed similarly or better than Claude Opus 5. However, it is more likely than previous models to follow malicious instructions in text that a user pastes into their own prompt; we discuss this behavior and our mitigations in more detail in Section 6.5.1.
+
+@@ u00245 | h3 | p15
+2.1.2 Summary of findings and conclusions
+
+@@ u00246 | h4 | p15
+<b>2.1.2.1 On chemical and biological risks</b>
+
+@@ u00247 | p | p15
+On chemical and biological risks, we treat Opus 5.5 as having CB-1 capabilities (relating to the synthesis of non-novel weapons), but not CB-2 capabilities (relating to the synthesis of novel weapons). Across our evaluation portfolio it differed only modestly from Claude Mythos 5.1, and it did not improve on several of the weaknesses we considered disqualifying for CB-2 in that model, such as weak open-ended ideation, unreliable representation of the scientific literature, and scientific errors in areas where users lacked expertise. These failure modes limit its ability to substitute for scarce human expertise. We conclude that Claude Opus 5.5 does not cross the CB-2 threshold, and we are deploying it with the same expanded biological safeguards that we have applied to Claude Mythos 5 and Claude Mythos 5.1.
+
+@@ u00248 | h4 | p15
+<b>2.1.2.2 On autonomy risks</b>
+
+@@ u00249 | p | p15
+In automated AI research and development, we assess that Claude Opus 5.5 does not cross the next capability threshold in our RSP and FCF. It remains well below the level needed to substitute for our research scientists and engineers. Its AI R&amp;D-relevant capabilities are at or slightly above those of Claude Mythos 5.1 and on trend with other recent models, and our internal measures do not show a sustained AI-attributable 2× acceleration in the pace of development. External testing by METR (Section 2.3.6) produced findings consistent with this assessment. On alignment risks, our overall assessment remains that the risk of catastrophic harm from misalignment is low, as described in our <a href="https://anthropic.com/aug-2026-risk-report">August 2026 Risk Report</a>.
+

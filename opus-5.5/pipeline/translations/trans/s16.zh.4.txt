@@ -1,0 +1,45 @@
+@@ u01743
+<b>[图 8.4.A] FrontierCode v1.1 Main 得分</b>与各推理强度档位（<code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code> 和 <code>max</code>；GPT-6 Astra 另含 none）下每任务平均输出 token 数的关系。Cognition 为图中所示的每个模型运行了该评估并报告了结果；Claude 模型在 Claude Code 中运行，GPT 模型在 Codex CLI 中运行。Cognition 的结果文件报告了 token 数量而未报告成本，因此 x 轴以对数刻度显示每任务平均输出 token 数。结果文件不含不确定性区间，因此图中未显示；Cognition 发布的图表报告了误差线。请注意，y 轴从 33% 而非零开始，因此各点之间的差异在视觉上被放大。
+
+@@ u01745
+<b>[图 8.4.B] FrontierCode v1.1 Extended 得分</b>与各推理强度档位（<code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code> 和 <code>max</code>；GPT-6 Astra 另含 none）下每任务平均输出 token 数的关系。Cognition 为图中所示的每个模型运行了该评估并报告了结果；Claude 模型在 Claude Code 中运行，GPT 模型在 Codex CLI 中运行。Cognition 的结果文件报告了 token 数量而未报告成本，因此 x 轴以对数刻度显示每任务平均输出 token 数。结果文件不含不确定性区间，因此图中未显示；Cognition 发布的图表报告了误差线。请注意，y 轴从 48% 而非零开始，因此各点之间的差异在视觉上被放大。
+
+@@ u01746
+8.5 Terminal-Bench 4.0
+
+@@ u01747
+Terminal-Bench 4.0 在终端和命令行容器化环境中的真实世界工作上测试 AI 模型。它包含一组 66 个任务，侧重于与科学相关的问题和前沿工程问题，例如计算生物学、物理仿真、CAD（计算机辅助设计）、形式化证明和 GPU 性能优化工作。
+
+@@ u01748
+以往的 Terminal-Bench 版本<a href="https://www.anthropic.com/engineering/infrastructure-noise">对超时和资源非常敏感</a>：4.0 通过延长超时时间，并在少数可能受益的任务中自适应地提高 RAM 和 CPU 配额，基本解决了这些问题。沙箱服务提供商的选择在少数任务中可能仍是一个混杂因素，但我们预计其作用将明显小于以往版本。我们还发现，此次升级减少了各种运行框架（harness）因素（例如 CLI 内存占用、上下文压缩（compaction）策略⟦P⟧以及容器通信协议）的混杂作用，最终使 Terminal-Bench 成为一项更稳定、更严谨的评估。
+
+@@ u01751
+Claude Opus 5.5 在启用安全防护措施的情况下在 Terminal-Bench 4.0 上得分 66.36%；被安全防护措施标记的请求由回退（fallback）模型按照默认的服务端回退策略作答（占请求的 2.5%，影响了 10% 的试验）。作为对比，Claude Mythos 5.1 得分 60.9%，Claude Fable 5.1 得分 55.8%，而 Claude Opus 5 得分 52.3%。得分取平均值的方式为：Opus 5.5 每个任务五次试验（共 330 次试验），Claude Mythos 5.1 每个任务 10 次试验（共 660 次试验），Opus 5 每个任务 15 次试验（共 990 次试验）。将各次试验视为相互独立时，Opus 5.5 的标准误为 ±2.6 个百分点，其他模型为 ±1.6-2 个百分点。报告的数据对 Opus 5.5 使用 <code>--bare</code> 模式下的 Claude Code 和 <code>xhigh</code> 推理强度（thinking effort）（Opus 5.5 在 <code>max</code> 推理强度下得分 <i>64.8</i>%，与 <code>xhigh</code> 相比在噪声范围内），对比较模型则使用 <code>max</code> 推理强度。
+
+@@ u01752
+作为参考，公开排行榜报告 Claude Opus 5 的得分为 51.8%（五次试验，使用 Claude Code 运行框架），与我们内部设置的结果相差在噪声范围内。OpenAI 报告其 GPT-6 Astra 的 Terminal-Bench 4.0 最终得分为 57.9%，该得分在 <code>high</code> 推理强度下取得（在其报告中，<code>max</code> 推理强度的表现略低于 high，因此我们选取了其最高数值）。
+
+@@ u01753
+8.6 Terminal-Bench-Science 0.1
+
+@@ u01754
+Terminal-Bench-Science 是由斯坦福大学牵头的社区基准，包含 70 个取自科学研究工作流程的任务，由生命科学、物理科学、地球科学、数学科学和工程科学领域的科学家和研究人员编写并审查。该项目的科学顾问来自麻省理工学院（MIT）、普林斯顿大学、华盛顿大学、Genentech 和斯坦福大学。
+
+@@ u01755
+任务被设置为典型的智能体问题：一个智能体 CLI 在独立封闭的环境中依据自然语言指令开展工作，并根据隐藏的、针对具体任务的测试对其产出物进行评分。
+
+@@ u01756
+Claude Opus 5.5 在启用安全防护措施的情况下在 Terminal-Bench-Science 上得分 58.7%；被安全防护措施标记的请求由回退模型按照默认的服务端回退策略作答（占请求的 3.9%，影响了 5% 的试验）。该得分为每个任务 10 次试验（共 700 次试验）的平均值。Claude Fable 5.1 得分 52.6%（每个任务 10 次试验，共 700 次试验），Claude Opus 5 得分 29.0%（每个任务 12 次试验，共 840 次试验），Claude Fable 5 得分 24.7%（每个任务 10 次试验，共 700 次试验）。按任务聚类的标准误为 ±3.5–4.8 个百分点（Opus 5.5 为 ±4.8）。
+
+@@ u01757
+报告的数据使用 --bare 模式下的 Claude Code 和 <code>max</code> 推理强度。作为参考，公开排行榜报告 Claude Opus 5 的得分为 30.0%，Claude Fable 5 为 21.4%（三次试验，使用 Claude Code 运行框架），均在我们内部设置的预期噪声范围内。OpenAI 报告 GPT-6 Astra 在 <code>max</code> 推理强度下得分 64.6%。
+
+@@ u01758
+8.7 FrontierSWE v2
+
+@@ u01759
+FrontierSWE v2<sup>18</sup> 是 Proximal 推出的基准测试，包含 34 个超长程的工程与研究任务，涵盖系统实现、性能优化、科学计算、AI 研究和视觉推理，例如将 Quantum Espresso 从 Fortran 移植到 Rust、构建一个能够运行飞行模拟器的 OpenGL 场景渲染器，以及对一个大语言模型（LLM）进行后训练使其能玩交互式解谜游戏。最强的模型通常在每个任务上工作接近 20 小时，且离使该基准饱和仍相去甚远。每个模型均在 Proximal 自有的智能体运行框架中以 <code>max</code> 推理强度运行，每个任务五次试验，报告的得分为各次试验的平均值。
+
+@@ u01760
+Claude Opus 5.5 在 FrontierSWE v2 上得分 62.3%，在 Proximal 评估的模型中位列第二，落后于 GPT-6 Astra（65.5%），领先于 Claude Fable 5.1（56.3%）和 GPT-5.6 Sol（32.2%）。
+

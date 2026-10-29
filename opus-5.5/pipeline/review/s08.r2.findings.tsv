@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01176	medium	terminology	做到完全稳健	做到完全鲁棒	prompt-injection robustness = 鲁棒(性) throughout ch.5 and glossary
+u01178	medium	terminology	做到完全稳健	做到完全鲁棒	prompt-injection robustness = 鲁棒(性) throughout ch.5 and glossary
+u01177	low	punctuation	。</b> Claude	。</b>Claude	no space after Chinese full stop before body text (majority caption pattern)
+u01184	low	punctuation	。</b> 柱状图	。</b>柱状图	no space after Chinese full stop before body text (majority caption pattern)
+u01187	low	punctuation	。</b> 这是	。</b>这是	no space after Chinese full stop before body text (majority caption pattern)
+u01186	low	gloss			note only: 稳健 kept here (robustness of a design to a test suite, not prompt-injection robustness)

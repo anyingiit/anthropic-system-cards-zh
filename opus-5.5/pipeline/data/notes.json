@@ -1,0 +1,22 @@
+[
+ {
+  "page": 16,
+  "rect": [
+   72,
+   94.5,
+   541,
+   108
+  ],
+  "html": "<p style=\"font-family:ZSans;font-size:8pt;color:#8a6d3b\">【译注】本节（2.2 节）译文由项目发起人使用 GPT-6 Astra 翻译提供，经脚本格式检查后排入，未经 Claude 审校。</p>"
+ },
+ {
+  "page": 5,
+  "rect": [
+   500,
+   601.4,
+   541,
+   615
+  ],
+  "html": "<p style=\"font-family:Lora;font-size:11pt;text-align:right\">35</p>"
+ }
+]

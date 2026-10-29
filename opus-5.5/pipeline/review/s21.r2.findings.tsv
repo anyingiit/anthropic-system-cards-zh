@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02095	medium	terminology	认可	认同	glossary endorse=认同 (u02046 uses 认同)
+u02063	low	consistency	如果你能对弃用的处理方式提出意见	如果你在弃用的处理方式上拥有发言权	"input into" rendered 发言权 elsewhere in the table (u02058, u02059)

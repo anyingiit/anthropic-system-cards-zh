@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01509	low	readability	执行它自己的程序	执行它自己设定的步骤	'procedure' here is a method, 程序 reads as software program
+u01513	low	readability	CoT 并非很可监控；更可监控	CoT 可监控性并不太高；更具可监控性	awkward adjective use; aligns with glossary 可监控性
+u01520	low	readability	因其所受的对待而受到不公正的对待	因其所受的对待而遭受不公	redundant repetition of 对待

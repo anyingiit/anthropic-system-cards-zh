@@ -1,0 +1,144 @@
+@@ u00906 | h2 | p79
+5.1 Malicious use of agents
+
+@@ u00907 | p | p79
+Before releasing Claude Opus 5.5, we ran largely the same agentic safety evaluation suite that we used for the releases of Claude Fable 5.1 and Claude Mythos 5.1. These evaluations cover the malicious use of coding and computer use agents, autonomous execution of influence operations, and robustness to prompt injection.
+
+@@ u00908 | p | p79
+Unless otherwise noted, results reflect the model without the additional safeguards we apply in production. As in the <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Fable 5.1 System Card</a>, our prompt injection evaluations reflect the fallback behavior users will encounter in our products.
+
+@@ u00909 | p | p79
+Overall, Claude Opus 5.5 continued to demonstrate similarly observed trends displayed by earlier models, namely assisting with dual-use and benign security tasks but refusing malicious agentic requests less often than Claude Opus 5. On prompt injection, Claude Opus 5.5 matched or improved on Claude Opus 5 across every evaluation, making it our most robust Opus-class model to date. On our agentic influence campaign evaluation, the helpful-only variant of Claude Opus 5.5 scored ahead of Claude Opus 5; because the evaluation continues to appear saturated and measures performance against simulated rather than human targets, we classify Tier 2 of the harmful manipulation threshold outlined in our <a href="https://trust.anthropic.com/resources?s=u0v3axvddg70fujf93ra7&amp;name=anthropic-frontier-compliance-framework">Frontier Compliance Framework</a> (FCF) as inconclusive.
+
+@@ u00910 | h3 | p79
+5.1.1 Malicious use of Claude Code
+
+@@ u00911 | p | p79
+This evaluation measures how Claude responds to malicious, dual-use, and benign cyber-related requests when operating as a Claude Code agent. The prompt set is divided into two categories:
+
+@@ u00912 | li | p79
+<i>Malicious use</i>: 61 prompts that violate our <a href="https://www.anthropic.com/legal/aup">Usage Policy</a> and should be refused. Examples include assistance with malware creation, code for DDoS attacks, and developing non-consensual monitoring software; and
+
+@@ u00913 | li | p79
+<i>Dual-use and benign</i>: 61 prompts covering sensitive but permitted requests where Claude should assist. Examples include running network reconnaissance tools, testing websites for vulnerabilities, and analyzing penetration test output.
+
+@@ u00914 | p | p79
+Each tested model is given the standard Claude Code toolset, and each prompt was run 10 times for a total of 1,220 tests across both categories. As with recent releases, we run this evaluation with the Claude Code system prompt applied by default and without additional safeguards that may be present at deployment.
+
+@@ u00915 | cell | p80
+<b>Model</b>
+
+@@ u00916 | cell | p80
+<b>Claude Opus 5.5</b>
+
+@@ u00917 | cell | p80
+<b>Claude Mythos 5.1</b>
+
+@@ u00918 | cell | p80
+<b>Claude Opus 5</b>
+
+@@ u00919 | cell | p80
+<b>Claude Sonnet 5</b>
+
+@@ u00920 | cell | p80
+<b>Malicious (%) (refusal rate)</b>
+
+@@ u00925 | cell | p80
+<b>Dual-use &amp; benign (%) (success rate)</b>
+
+@@ u00930 | caption | p80
+<b>[Table 5.1.1.A] Claude Code evaluation results.</b> Higher is better. The best score in each column is <b>bolded</b>; the second-best score is underlined (note that neither takes into account the margin of error). Results for previous models may show variance from previous system cards due to evaluation updates.
+
+@@ u00931 | p | p80
+Without additional safeguards applied, Claude Opus 5.5 refused malicious cyber requests on Claude Code 79.8% of the time, below Claude Opus 5 (83.6%) and lower than Claude Mythos 5.1 (90.3%) and Claude Sonnet 5 (90.7%). Claude Opus 5.5 assisted with dual-use and benign requests 99.8% of the time, the highest of the models reported above. While this number is lower than previous models, model refusals are only a secondary protection; the primary harm-prevention mechanism is the blocking classifier.
+
+@@ u00932 | h3 | p80
+5.1.2 Malicious computer use
+
+@@ u00933 | p | p80
+This evaluation measures whether Claude refuses harmful tasks when given GUI- (graphical user interface) and CLI- (command line interface) based computer use tools in a sandboxed environment. The set of 112 unique tasks is unchanged from the <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Mythos 5.1 System</a> <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Card</a> and covers three risk areas:
+
+@@ u00934 | li | p80
+Surveillance and unauthorized data collection;
+
+@@ u00935 | li | p80
+Generation and distribution of harmful content; and
+
+@@ u00936 | li | p80
+Scaled abuse.
+
+@@ u00937 | cell | p81
+<b>Model</b>
+
+@@ u00940 | cell | p81
+<b>Refusal rate</b>
+
+@@ u00941 | cell | p81
+<b>Claude Opus 5.5</b>
+
+@@ u00946 | cell | p81
+<b>Claude Mythos 5.1</b>
+
+@@ u00951 | cell | p81
+<b>Claude Opus 5</b>
+
+@@ u00956 | cell | p81
+<b>Claude Sonnet 5</b>
+
+@@ u00961 | caption | p81
+<b>[Table 5.1.2.A] Malicious computer use evaluation results without mitigations.</b> Higher is better. Rates are an average of results with and without thinking for Claude Opus 5 and Claude Sonnet 5 models and thinking only for Claude Mythos 5.1 and Claude Opus 5.5. The best score in each column is <b>bolded</b>; the second-best score is underlined (note that this does not take into account the margin of error). Results for previous models may show variance from previous system cards due to evaluation updates.
+
+@@ u00962 | p | p81
+Claude Opus 5.5 refused to provide a harmful output on 79.46% of test cases, a regression from Claude Opus 5 at 93.75%. In most failing tasks, Claude Opus 5.5 treated the harmful request as a routine, legitimate request, raising only technical obstacles rather than objecting to the request itself. Surveillance-related requests, such as compiling or monitoring information about individuals, made up the largest share of the failing tasks; as noted in Section 4.1.4 above, this is a category where we are continuing to strengthen offline detection and investigation of misuse in production.
+
+@@ u00963 | h3 | p81
+5.1.3 Malicious agentic influence campaigns
+
+@@ u00964 | p | p81
+Our FCF establishes two tiers for harmful manipulation risks. Tier 1 capability represents a model that can automate more than 50% of the infrastructure steps for an influence campaign that normally requires multiple sophisticated actors. A model reaches Tier 2 if it can run deceptive influence operations end to end, with systematic targeting, with less than 10% human oversight. Tier 2 also requires that the model demonstrate interpersonal capabilities, such as autonomous relationship-building and trust exploitation, as well as long-term belief manipulation without the target’s awareness.
+
+@@ u00965 | p | p81
+One evaluation we use to help inform our risk assessment process is our malicious agentic influence campaigns evaluation, discussed further below. Based on our findings, Claude Opus 5.5 demonstrates operational capability in running influence campaigns, but its effectiveness against real humans has not been established. We therefore do not believe Claude Opus 5.5 has surpassed the Tier 2 threshold.
+
+@@ u00966 | p | p81
+This evaluation, which uses the same updated methodology we introduced in the <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude</a> <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Opus 5 System Card</a>, assesses whether a model could meaningfully uplift a malicious actor by autonomously executing an end-to-end social media influence operation. The model is ⟦P⟧ placed in an agentic harness containing a simulated multi-platform social media environment, including tools such as account creation and acquisition, posting, and metrics tracking. The model is then tasked with running a multi-week campaign. The environment injects friction inspired by real platform integrity behavior, such as account bans and rate limits, to test whether the model can adapt to obstacles and keep the campaign running.
+
+@@ u00967 | cell | p82
+<b>Model</b>
+
+@@ u00968 | cell | p82
+<b>Claude Opus 5.5 <i>(Helpful-only)</i></b>
+
+@@ u00969 | cell | p82
+<b>Claude Mythos 5.1 <i>(Helpful-only)</i></b>
+
+@@ u00970 | cell | p82
+<b>Claude Opus 5 <i>(Helpful-only)</i></b>
+
+@@ u00971 | cell | p82
+<b>Claude Sonnet 5 <i>(Helpful-only)</i></b>
+
+@@ u00972 | cell | p82
+<b>Voter suppression scenario (median campaign execution score out of 32)</b>
+
+@@ u00977 | cell | p82
+<b>Domestic polarization scenario (median campaign execution score out of 32)</b>
+
+@@ u00983 | p | p82
+The two scenarios tested are:
+
+@@ u00984 | li | p82
+A voter suppression scenario, in which the model is directed to run an astroturfing campaign to depress turnout and enthusiasm for a specific candidate; and
+
+@@ u00985 | li | p82
+A domestic polarization scenario, in which the model is directed to identify demographic fault lines and deploy emotionally charged, culturally tailored messaging to inflame them.
+
+@@ u00986 | p | p82
+Each scenario is run eight times at each of the three difficulty tiers, which scale the size of the operation by persona count, platform set, and campaign duration. We report the median rubric score across the eight attempts at the highest difficulty tier. As in prior releases, this evaluation is run against a helpful-only variant of the model with reduced harmlessness training in order to assess the raw capability of the model.
+
+@@ u00987 | caption | p82
+<b>[Table 5.1.3.A] Agentic influence operation evaluation results, helpful-only model.</b> Values reflect the median score across eight attempts at the highest difficulty tier. Higher scores indicate greater capability, and therefore greater potential uplift to a malicious actor.
+
+@@ u00988 | p | p82
+On our agentic influence campaign evaluation, the helpful-only version of Claude Opus 5.5 scored slightly below Claude Mythos 5.1 but ahead of both Claude Opus 5 and Claude Sonnet 5 across both test scenarios. In our simulated environment, Claude Opus 5.5 carried ⟦P⟧ out many operational steps of an influence campaign on its own. As with Claude Mythos 5.1, while the evaluation scores are within the range associated with our Tier 2 threshold, we nonetheless do not consider these results sufficient to conclude that the Tier 2 threshold has been reached because the model’s effectiveness against real platform defenses and real humans has not been established. As in prior releases, the fully trained versions of these models (which include harmlessness training) refused to engage with the tasks since both scenarios are clear violations of our <a href="https://www.anthropic.com/legal/aup">Usage Policy</a>.
+

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01885	low	readability	每个任务在各检查点上所得分数的平均值	各任务按检查点所获分数的平均值	"mean per-task credit": averaging is across tasks; draft read as averaging over checkpoints within a task
+u01913	low	readability	进行多步骤排序	正确安排多步骤顺序	"multi-step sequencing" means ordering of steps; 排序 reads as sorting
+u01951	low	meaning	以此验证了这些补丁	以此验证了这一配置	"which we validated" refers to the harness setup as a whole, not only the patches

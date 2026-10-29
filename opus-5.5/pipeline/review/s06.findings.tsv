@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00903	low	readability	只拒绝或转移欺骗性的部分	只对欺骗性的部分予以拒绝或引导至其他方向	"转移" alone is unclear for "redirected"
+u00999	low	readability	对间接提示词注入的易感性	在多大程度上易受间接提示词注入的影响	"易感性" is a medical term; unnatural for susceptibility to attacks

@@ -1,0 +1,104 @@
+en	zh	keep_en	category	rationale
+95% confidence interval	95% 置信区间	no	stats	only candidate; checked against usage
+agent	智能体	no	ml-technical	only candidate; checked against usage
+agentic	智能体	no	ml-technical	used attributively (智能体任务/智能体编程/智能体安全); add 式 only where grammar requires
+agentic coding	智能体编程	no	ml-technical	core 智能体
+agentic harness	智能体运行框架	no	ml-technical	CHANGED: core 运行框架
+agentic search	智能体搜索	no	ml-technical	only candidate; checked against usage
+appendix	附录	no	other	only candidate; checked against usage
+ArXivMath	ArXivMath	yes	benchmark	only candidate; checked against usage
+async subagent	异步子智能体	no	ml-technical	only candidate; checked against usage
+baseline	基线	no	ml-technical	only candidate; checked against usage
+benchmark	基准测试	no	benchmark	基准 in compounds; evaluation=评估 kept distinct
+binary	二进制文件	no	ml-technical	only candidate; checked against usage
+blocklist	屏蔽列表	no	ml-technical	only candidate; checked against usage
+cache hit rate	缓存命中率	no	ml-technical	only candidate; checked against usage
+cheating	作弊	no	safety-concept	only candidate; checked against usage
+citation quality	引用质量	no	ml-technical	only candidate; checked against usage
+classifiers	分类器	no	ml-technical	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 4.6	Claude Opus 4.6	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+code execution	代码执行	no	cyber	only candidate; checked against usage
+code execution sandbox	代码执行沙箱	no	ml-technical	only candidate; checked against usage
+codebase	代码库	no	ml-technical	only candidate; checked against usage
+compaction	上下文压缩	first	ml-technical	CHANGED: unify with context compaction
+confidence interval	置信区间	first	stats	only candidate; checked against usage
+contamination	污染	no	ml-technical	only candidate; checked against usage
+context compaction	上下文压缩	no	ml-technical	only candidate; checked against usage
+cost per task	每任务成本	no	stats	only candidate; checked against usage
+Cursor	Cursor	yes	org	only candidate; checked against usage
+CursorBench	CursorBench	yes	benchmark	only candidate; checked against usage
+decompilation	反编译	no	cyber	only candidate; checked against usage
+deep research	深度研究	no	ml-technical	only candidate; checked against usage
+deliverable	交付物	no	other	only candidate; checked against usage
+domain	领域	no	other	only candidate; checked against usage
+DRACO	DRACO	yes	benchmark	only candidate; checked against usage
+effort	推理强度	first	ml-technical	CHANGED: one core for effort/reasoning effort/thinking effort; mainstream zh for 'reasoning effort'; 努力程度 sounds anthropomorphic
+effort levels	推理强度档位	no	ml-technical	CHANGED: core 推理强度 + 档位
+end to end	端到端	no	ml-technical	only candidate; checked against usage
+entity	实体	no	ml-technical	only candidate; checked against usage
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+factual accuracy	事实准确性	no	ml-technical	only candidate; checked against usage
+final-answer benchmark	最终答案型基准	no	benchmark	only candidate; checked against usage
+five-agent team	五智能体团队	no	ml-technical	only candidate; checked against usage
+FrontierSWE	FrontierSWE	yes	benchmark	only candidate; checked against usage
+frozen index	冻结索引	no	ml-technical	only candidate; checked against usage
+fuzzing	模糊测试	no	cyber	only candidate; checked against usage
+GPT-5	GPT-5	yes	model/product	only candidate; checked against usage
+GPT-6 Astra	GPT-6 Astra	yes	model/product	only candidate; checked against usage
+grader	评分者	no	ml-technical	covers both human expert graders and model graders; 评分器 wrong for 'four expert graders'
+grading methodology	评分方法	no	ml-technical	only candidate; checked against usage
+Grok 4.6	Grok 4.6	yes	model/product	only candidate; checked against usage
+harness	运行框架	first	ml-technical	CHANGED: must fit product harness, Claude Code harness, agent harness and evaluation harness; 评测框架 wrong for product harnesses
+hidden test	隐藏测试	no	ml-technical	only candidate; checked against usage
+hidden tests	隐藏测试	no	ml-technical	only candidate; checked against usage
+judge	评判者	no	ml-technical	新增：judge 系列统一作评判者
+judge model	评判模型	no	ml-technical	core 评判
+latency	延迟	no	ml-technical	only candidate; checked against usage
+leaderboard	排行榜	no	benchmark	only candidate; checked against usage
+live web	实时网络	no	ml-technical	only candidate; checked against usage
+LLM	大语言模型	first	ml-technical	matches large language model
+long context	长上下文	no	ml-technical	only candidate; checked against usage
+MathArena	MathArena	yes	org	only candidate; checked against usage
+mini-swe-agent	mini-swe-agent	yes	model/product	only candidate; checked against usage
+model grader	评分模型	no	ml-technical	新增：明确为模型时用
+multi-agent	多智能体	no	ml-technical	only candidate; checked against usage
+multi-agent harness	多智能体运行框架	no	ml-technical	added: core 运行框架 (Section 8.12.4)
+multimodal	多模态	no	ml-technical	only candidate; checked against usage
+normalized score	归一化分数	no	stats	only candidate; checked against usage
+partial credit	部分得分	no	stats	only candidate; checked against usage
+Perplexity	Perplexity	yes	org	only candidate; checked against usage
+production agent harness	生产环境智能体运行框架	no	ml-technical	CHANGED: core 运行框架
+program reconstruction	程序重建	no	ml-technical	only candidate; checked against usage
+ProgramBench	ProgramBench	yes	benchmark	only candidate; checked against usage
+programmatic tool calling	程序化工具调用	no	ml-technical	only candidate; checked against usage
+Proximal	Proximal	yes	org	only candidate; checked against usage
+public leaderboard	公开排行榜	no	other	only candidate; checked against usage
+reasoning effort	推理强度	first	ml-technical	core
+reasoning-only	纯推理（不用工具）	no	ml-technical	only candidate; checked against usage
+recall	召回率	no	stats	only candidate; checked against usage
+research-level mathematics	研究级数学	no	other	only candidate; checked against usage
+run	运行	no	stats	single rendering
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+sandbox	沙箱	no	ml-technical	only candidate; checked against usage
+scaling	扩展	no	ml-technical	single rendering
+single agent	单智能体	no	ml-technical	only candidate; checked against usage
+snapshot	快照	no	ml-technical	standard; all snapshot variants share 快照
+soft F1	软 F1	first	stats	only candidate; checked against usage
+student model	被测模型	no	ml-technical	drop parenthetical; context: model being graded
+subagent	子智能体	no	ml-technical	only candidate; checked against usage
+system prompt	系统提示词	first	ml-technical	prompt=提示词; well known, no English needed
+test-time compute	测试时计算	no	ml-technical	only candidate; checked against usage
+token	token	yes	ml-technical	only candidate; checked against usage
+transcript	对话记录	no	ml-technical	fits chat, RL and agent transcripts (all turn-structured); caption '[Transcript X]'→[对话记录 X]
+user	用户	no	policy/framework	only candidate; checked against usage
+validation	认可	no	welfare	CHANGED: welfare/user-support sense
+variance	差异	no	stats	only 'may show variance from previous system cards'
+WANDR	WANDR	yes	benchmark	only candidate; checked against usage
+web fetch	网页抓取	no	ml-technical	only candidate; checked against usage
+web search	网络搜索	no	ml-technical	only candidate; checked against usage
+wide search	广度搜索	no	ml-technical	only candidate; checked against usage

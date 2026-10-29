@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00019	high	meaning/hedge	大部分提升	很大一部分提升	"much of the improvement" means a large share, not a majority; draft overstated
+u00016	low	readability	表面凭据	看似有效的凭据	"apparent credentials" = credentials that appear real; 表面凭据 is unclear
+u00227	low	meaning-precision	拦截主题范围与 Claude Opus 5 相似	拦截主题范围与 Claude Opus 5 上的分类器相似	comparison is with the classifiers on Claude Opus 5, not the model itself
+u00238	low	readability	为传达风险评估结果而产出的产出物	为传达风险评估结果而制作的文件	redundant 产出…产出物
+u00216	low	terminology/readability	众包工作者健康福利标准	众包工作者身心健康标准	wellness = well-being; 福利 reads as employee benefits

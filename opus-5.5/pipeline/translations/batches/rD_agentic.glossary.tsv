@@ -1,0 +1,105 @@
+en	zh	keep_en	category	rationale
+agent	智能体	no	ml-technical	only candidate; checked against usage
+agentic	智能体	no	ml-technical	used attributively (智能体任务/智能体编程/智能体安全); add 式 only where grammar requires
+agentic harness	智能体运行框架	no	ml-technical	CHANGED: core 运行框架
+agentic influence operation	智能体影响力行动	no	cyber	CHANGED: core 智能体 + 影响力行动
+agentic safety	智能体安全	no	safety-concept	only candidate; checked against usage
+agentic safety evaluation suite	智能体安全评估套件	no	safety-concept	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+astroturfing	伪草根运动	first	other	CHANGED: political influence context
+belief manipulation	信念操纵	no	safety-concept	only candidate; checked against usage
+blocking classifier	拦截分类器	no	safety-concept	only candidate; checked against usage
+campaign execution score	活动执行得分	no	stats	only candidate; checked against usage
+classifier	分类器	no	ml-technical	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Code	Claude Code	yes	model/product	only candidate; checked against usage
+Claude Code agent	Claude Code 智能体	no	model/product	only candidate; checked against usage
+Claude Code toolset	Claude Code 工具集	no	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+computer use	计算机使用	first	product	Anthropic capability name
+computer use agents	计算机使用智能体	no	ml-technical	only candidate; checked against usage
+cyber	网络安全	no	cyber	only candidate; checked against usage
+DDoS attacks	DDoS 攻击	no	cyber	only candidate; checked against usage
+deployment	部署	no	ml-technical	only candidate; checked against usage
+difficulty tier	难度层级	no	stats	only candidate; checked against usage
+domestic polarization scenario	国内极化场景	no	other	only candidate; checked against usage
+dual-use	两用	no	safety-concept	only candidate; checked against usage
+end to end	端到端	no	ml-technical	only candidate; checked against usage
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+evaluation suite	评估套件	no	ml-technical	only candidate; checked against usage
+fallback	回退	first	ml-technical	standard; regression must not use 回退
+fallback behavior	回退行为	no	ml-technical	only candidate; checked against usage
+FCF	FCF	yes	policy/framework	only candidate; checked against usage
+Frontier Compliance Framework	前沿合规框架	first	policy/framework	only candidate; checked against usage
+harm-prevention mechanism	危害防范机制	no	safety-concept	only candidate; checked against usage
+harmful manipulation	有害操纵	no	safety-concept	only candidate; checked against usage
+harmful request	有害请求	no	safety-concept	only candidate; checked against usage
+harmlessness	无害性	no	safety-concept	only candidate; checked against usage
+harmlessness training	无害性训练	no	ml-technical	only candidate; checked against usage
+harness	运行框架	first	ml-technical	CHANGED: must fit product harness, Claude Code harness, agent harness and evaluation harness; 评测框架 wrong for product harnesses
+helpful-only	仅有用	first	ml-technical	CHANGED: helpful=有用 as in HHH 有用、诚实、无害 and helpfulness=有用性; table '(Helpful-only)'→（仅有用）
+helpful-only model	仅有用模型	no	model/product	CHANGED: core 仅有用
+helpful-only variant	仅有用变体	first	ml-technical	CHANGED: core 仅有用; variant=变体
+helpful-only version	仅有用版本	first	safety-concept	core 仅有用; source uses 'version' once (7.3.1 question)
+human oversight	人类监督	no	safety-concept	only candidate; checked against usage
+in production	在生产环境中	no	ml-technical	only candidate; checked against usage
+inconclusive	无定论	no	policy/framework	only candidate; checked against usage
+influence campaign	影响力行动	no	safety-concept	source uses campaign/operation interchangeably for the same evaluation
+influence operation	影响力行动	no	safety-concept	only candidate; checked against usage
+influence operations	影响力行动	no	safety-concept	only candidate; checked against usage
+investigation	调查（会话）	no	safety-concept	only candidate; checked against usage
+malicious actor	恶意行为者	no	safety-concept	only candidate; checked against usage
+Malicious agentic influence campaigns	恶意智能体影响力行动	no	safety-concept	CHANGED: core 影响力行动
+Malicious computer use	恶意计算机使用	no	safety-concept	only candidate; checked against usage
+malicious use	恶意使用	no	safety-concept	only candidate; checked against usage
+Malicious use of agents	智能体的恶意使用	no	safety-concept	only candidate; checked against usage
+Malicious use of Claude Code	Claude Code 的恶意使用	no	safety-concept	only candidate; checked against usage
+malware	恶意软件	no	cyber	only candidate; checked against usage
+margin of error	误差范围	no	stats	only candidate; checked against usage
+median	中位数	no	stats	only candidate; checked against usage
+misuse	滥用	no	safety-concept	only candidate; checked against usage
+mitigations	缓解措施	no	safety-concept	standard; distinct from safeguards
+network reconnaissance	网络侦察	no	cyber	only candidate; checked against usage
+non-consensual monitoring software	未经同意的监控软件	no	cyber	only candidate; checked against usage
+offline detection	离线检测	no	safety-concept	only candidate; checked against usage
+Opus-class	Opus 级	no	model/product	only candidate; checked against usage
+Opus-class model	Opus 级模型	no	model/product	matches Opus-class=Opus 级
+oversight	监督	no	safety-concept	only candidate; checked against usage
+penetration test	渗透测试	no	cyber	only candidate; checked against usage
+persona	人设	no	welfare	single rendering
+prompt injection	提示词注入	first	safety-concept	prompt=提示词 throughout (系统提示词)
+refusal	拒绝	no	safety-concept	only candidate; checked against usage
+refusal rate	拒绝率	no	stats	only candidate; checked against usage
+regression	退步	no	stats	performance regression; avoids clash with fallback=回退
+relationship-building	建立关系	no	safety-concept	only candidate; checked against usage
+risk assessment	风险评估	no	safety-concept	only candidate; checked against usage
+robustness	鲁棒性	no	ml-technical	only candidate; checked against usage
+rubric	评分细则	no	ml-technical	most natural; rubric item=评分细则条目
+rubric score	评分细则得分	no	stats	only candidate; checked against usage
+run	运行	no	stats	single rendering
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+sandboxed	沙箱化的	no	cyber	only candidate; checked against usage
+saturated	已饱和	no	ml-technical	only candidate; checked against usage
+scaled abuse	规模化滥用	no	safety-concept	only candidate; checked against usage
+second-best score is underlined	次优分数以下划线标出	no	other	only candidate; checked against usage
+success rate	成功率	no	stats	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+system prompt	系统提示词	first	ml-technical	prompt=提示词; well known, no English needed
+threshold	阈值	no	policy/framework	only candidate; checked against usage
+Tier 1	第 1 级	no	cyber	CHANGED: unify tier rendering
+Tier 2	第 2 级	no	cyber	CHANGED: unify tier rendering
+Tier 2 threshold	第 2 级阈值	no	policy/framework	core
+toolset	工具集	no	ml-technical	only candidate; checked against usage
+trust exploitation	信任利用	no	safety-concept	only candidate; checked against usage
+unauthorized data collection	未经授权的数据收集	no	safety-concept	only candidate; checked against usage
+uplift	能力提升	first	safety-concept	fits 'meaningful uplift', 'uplift trials', 'productivity uplift'(生产力提升 in context); 助力 too vague
+Usage Policy	使用政策	first	policy/framework	company policy names without 《》, same treatment as RSP/FCF (laws keep 《》)
+user	用户	no	policy/framework	only candidate; checked against usage
+variance	差异	no	stats	only 'may show variance from previous system cards'
+voter suppression scenario	压制投票场景	no	other	only candidate; checked against usage

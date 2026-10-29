@@ -1,0 +1,12 @@
+u00011	gloss-removed	removed repeated System Card gloss (first in u00001)
+u00011	consistency	稳健性->鲁棒性 per glossary robustness
+u00010	gloss-added	added Risk Report gloss after link text (first occurrence, scope A)
+u00012	gloss-moved	Usage Policy gloss moved outside link, matching FCF pattern
+u00014	gloss-removed	removed repeated computer use gloss (first in u00006)
+u00015	gloss-removed	removed repeated alignment gloss (first in u00010)
+u00015	consistency	提示->提示词 (prompt=提示词)
+u00016	consistency	grader=评分者 per glossary
+u00213	gloss-moved	glossary form Claude 宪法（Claude’s constitution），gloss outside link
+u00217	gloss-moved	removed Usage Policy gloss from h2 heading
+u00218	gloss-moved	Usage Policy gloss moved here from heading u00217
+u00228	gloss-moved	Risk Report gloss moved outside link text

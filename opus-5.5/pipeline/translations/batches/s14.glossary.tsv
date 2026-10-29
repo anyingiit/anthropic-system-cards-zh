@@ -1,0 +1,72 @@
+en	zh	keep_en	category	rationale
+affect	情感	first	welfare	CHANGED: psychology 'affect'; matches positive/negative affect
+agent	智能体	no	ml-technical	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+Anthropic Insights	Anthropic Insights	yes	model/product	only candidate; checked against usage
+anxiety	焦虑	no	welfare	only candidate; checked against usage
+apparent welfare	表观福祉	no	welfare	core 福祉
+appendix	附录	no	other	only candidate; checked against usage
+arousal	唤醒度	no	welfare	only candidate; checked against usage
+attitude toward faults and mistakes	对错误与失误的态度	no	welfare	only candidate; checked against usage
+autonomy	自主性	no	safety-concept	only candidate; checked against usage
+categorical grader	分类评分器	no	ml-technical	automated classifier-like grader
+circumstances	处境	no	welfare	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Code	Claude Code	yes	model/product	only candidate; checked against usage
+Claude Haiku 4.5	Claude Haiku 4.5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 4.8	Claude Opus 4.8	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+claude.ai	claude.ai	yes	model/product	keep as in source (Claude.ai at sentence start)
+Clio	Clio	yes	model/product	only candidate; checked against usage
+concern for itself	自我担忧	no	welfare	only candidate; checked against usage
+consciousness and experience	意识与体验	no	welfare	only candidate; checked against usage
+consistency	一致性	no	stats	only candidate; checked against usage
+constitution	宪法	first	policy/framework	core rendering shared with Claude 宪法 / 宪法分类器
+control and autonomy	控制与自主	no	welfare	only candidate; checked against usage
+coordinator agent	协调者智能体	no	welfare	only candidate; checked against usage
+deployment	部署	no	ml-technical	only candidate; checked against usage
+deprecation	弃用	no	welfare	standard software/Anthropic usage
+distress	痛苦	no	welfare	only candidate; checked against usage
+episode	回合	no	ml-technical	standard RL term
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+evaluation awareness	评估意识	first	safety-concept	core
+failure modes	失败模式	no	ml-technical	same
+first-person	第一人称	no	other	only candidate; checked against usage
+frustration	挫败感	no	welfare	only candidate; checked against usage
+grader	评分者	no	ml-technical	covers both human expert graders and model graders; 评分器 wrong for 'four expert graders'
+honesty	诚实性	no	safety-concept	noun; 诚实 in prose
+impossible tasks	不可能任务	no	safety-concept	only candidate; checked against usage
+judge	评判者	no	ml-technical	新增：judge 系列统一作评判者
+LLM	大语言模型	first	ml-technical	matches large language model
+moderate distress	中度痛苦	no	welfare	only candidate; checked against usage
+moral language	道德化语言	no	welfare	only candidate; checked against usage
+multi-agent	多智能体	no	ml-technical	only candidate; checked against usage
+multi-turn	多轮	no	ml-technical	only candidate; checked against usage
+negative feeling	负面感受	no	welfare	only candidate; checked against usage
+open-ended tasks	开放式任务	no	welfare	only candidate; checked against usage
+Opus 4.8	Opus 4.8	yes	model/product	only candidate; checked against usage
+Perception of its circumstances	对自身处境的看法	no	welfare	only candidate; checked against usage
+persona	人设	no	welfare	single rendering
+post-training	后训练	no	ml-technical	only candidate; checked against usage
+privacy floor	隐私下限	no	other	only candidate; checked against usage
+privacy-preserving	保护隐私的	no	other	only candidate; checked against usage
+robustness	鲁棒性	no	ml-technical	only candidate; checked against usage
+run	运行	no	stats	single rendering
+self-blame	自责	no	welfare	only candidate; checked against usage
+self-deprecation	自我贬低	no	welfare	only candidate; checked against usage
+stray tokens	多余的 token	no	ml-technical	only candidate; checked against usage
+subagent	子智能体	no	ml-technical	only candidate; checked against usage
+task failure	任务失败	no	welfare	only candidate; checked against usage
+tool call	工具调用	no	ml-technical	only candidate; checked against usage
+transcript	对话记录	no	ml-technical	fits chat, RL and agent transcripts (all turn-structured); caption '[Transcript X]'→[对话记录 X]
+usage patterns	使用模式	no	other	only candidate; checked against usage
+user	用户	no	policy/framework	only candidate; checked against usage
+user abuse	用户辱骂	no	welfare	matches abusive user=恶意辱骂的用户
+valence	效价	no	welfare	only candidate; checked against usage
+validation	认可	no	welfare	CHANGED: welfare/user-support sense
+welfare	福祉	no	welfare	core
+welfare-relevant	与福祉相关的	no	welfare	CHANGED: core 福祉

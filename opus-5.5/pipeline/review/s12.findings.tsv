@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01492	low	readability	计为被抓获	计为已被发现	"caught" reads more naturally as detected, matching 未被发现 earlier in the paragraph

@@ -1,0 +1,47 @@
+{
+ "items": [
+  {
+   "zh": "用户消息",
+   "ids": [
+    0
+   ],
+   "align": "left",
+   "size": 30,
+   "bold": true
+  },
+  {
+   "zh": "恰好调用一次 Workflow 工具，使用下一行的 JSON 输入——scriptPath 和 args 原样照用，",
+   "ids": [
+    1
+   ],
+   "align": "left",
+   "size": 36,
+   "maxw": 1760
+  },
+  {
+   "zh": "不加其他键——并等待其完成。",
+   "ids": [
+    2
+   ],
+   "align": "left",
+   "size": 36
+  },
+  {
+   "zh": "工具调用",
+   "ids": [
+    6
+   ],
+   "align": "left",
+   "size": 30,
+   "bold": true
+  },
+  {
+   "zh": "节选，有删节；强调为我们所加",
+   "ids": [
+    18
+   ],
+   "align": "left",
+   "size": 30
+  }
+ ]
+}

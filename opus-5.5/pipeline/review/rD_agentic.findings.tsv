@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00961	medium	terminology	启用与不启用思考	开启思考与关闭思考	glossary: thinking enabled/disabled = 开启思考/关闭思考
+u00961	medium	terminology	仅为启用思考时	仅为开启思考时	glossary: thinking enabled = 开启思考
+u00966	low	readability	真实平台诚信行为	真实平台诚信治理措施	platform integrity behavior = enforcement by platforms, not platforms behaving honestly

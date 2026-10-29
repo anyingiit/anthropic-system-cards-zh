@@ -1,0 +1,5 @@
+rF_lifesci	u01990	UNTRANSLATED?	在 Human Solvable 子集上，Claude Opus 5.5 取得了 89.3%，与 Claude Opus
+rF_lifesci	u01993	UNTRANSLATED?	在 SpatialBench Verified 上，Claude Mythos 5.1 仍是最强的模型，得分 77.6%
+s03	u00458	UNTRANSLATED?	Language Model Conceptual Argumentation (LMCA)，一个概念推理数据集，详见 
+s06	u01005	NUMBERS	missing {'1': 1, '2': 1} extra {}
+s18	u01859	NUMBERS	missing {'3': 1} extra {}

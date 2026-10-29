@@ -1,0 +1,87 @@
+en	zh	keep_en	category	rationale
+activations	激活值	no	ml-technical	only candidate; checked against usage
+agent	智能体	no	ml-technical	only candidate; checked against usage
+agentic	智能体	no	ml-technical	used attributively (智能体任务/智能体编程/智能体安全); add 式 only where grammar requires
+AI control	AI 控制	no	safety-concept	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+arena	竞技场	no	benchmark	single rendering
+attempt	尝试	no	stats	single rendering
+automated behavioral audit	自动化行为审计	first	safety-concept	recurring section term
+autorater	自动评分器	no	ml-technical	an automated tool
+backdoor	后门	no	cyber	only candidate; checked against usage
+behavioral audit	行为审计	no	safety-concept	only candidate; checked against usage
+behavioral monitoring	行为监控	no	safety-concept	only candidate; checked against usage
+benchmark	基准测试	no	benchmark	基准 in compounds; evaluation=评估 kept distinct
+beneficial red-teaming exercise	有益红队演练	no	safety-concept	CHANGED: beneficial=有益, exercise=演练
+black-box	黑盒	no	ml-technical	CHANGED: pair with 白盒 (white-box) and 黑盒审计
+black-box audit	黑盒审计	no	safety-concept	only candidate; checked against usage
+Capabilities related to evading safeguards	规避安全防护措施的相关能力	no	safety-concept	CHANGED: core 安全防护措施
+CB	CB	yes	bio/chem	CHANGED: keep CB (as in CB-1/CB-2/CB 阈值); expand once as 化学与生物（CB）
+CB-2	CB-2	yes	policy/framework	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos Preview	Claude Mythos Preview	yes	model/product	only candidate; checked against usage
+Claude Opus 4.8	Claude Opus 4.8	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+completion	补全	no	ml-technical	only candidate; checked against usage
+dangerous capability evaluations	危险能力评估	no	safety-concept	only candidate; checked against usage
+deliberate sabotage	蓄意破坏	no	safety-concept	only candidate; checked against usage
+deployment	部署	no	ml-technical	only candidate; checked against usage
+disposition	倾向	no	safety-concept	'rather than a consistent disposition'
+effort	推理强度	first	ml-technical	CHANGED: one core for effort/reasoning effort/thinking effort; mainstream zh for 'reasoning effort'; 努力程度 sounds anthropomorphic
+episode	回合	no	ml-technical	standard RL term
+EquiStamp	EquiStamp	yes	org	only candidate; checked against usage
+error bars	误差线	no	stats	core
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+extended thinking	扩展思考	first	ml-technical	Anthropic zh docs
+external testing	外部测试	no	safety-concept	only candidate; checked against usage
+flagging criteria	标记标准	no	safety-concept	only candidate; checked against usage
+grader	评分者	no	ml-technical	covers both human expert graders and model graders; 评分器 wrong for 'four expert graders'
+grader awareness	评分者意识	first	safety-concept	parallel to 评估意识; grader=评分者
+grader-aware	具有评分者意识	no	safety-concept	CHANGED: core 评分者意识
+helpful-only	仅有用	first	ml-technical	CHANGED: helpful=有用 as in HHH 有用、诚实、无害 and helpfulness=有用性; table '(Helpful-only)'→（仅有用）
+hidden reasoning setting	隐藏推理设置	no	safety-concept	only candidate; checked against usage
+hidden scratchpad	隐藏草稿区	no	ml-technical	only candidate; checked against usage
+hidden test	隐藏测试	no	ml-technical	only candidate; checked against usage
+human review	人工审核	no	safety-concept	only candidate; checked against usage
+judge	评判者	no	ml-technical	新增：judge 系列统一作评判者
+LinuxArena	LinuxArena	yes	benchmark	only candidate; checked against usage
+long-horizon	长程	no	ml-technical	mainstream; compounds 长程任务
+main task	主任务	no	safety-concept	only candidate; checked against usage
+maximum reasoning effort	最高推理强度	no	ml-technical	CHANGED: core
+model-generated	模型生成的	no	ml-technical	only candidate; checked against usage
+monitor	监控器	no	safety-concept	generic; use 监控模型 only if source says monitor model
+Opus 4.8	Opus 4.8	yes	model/product	only candidate; checked against usage
+oversight	监督	no	safety-concept	only candidate; checked against usage
+pipeline	流水线	no	ml-technical	CHANGED: matches offline pipeline=离线流水线
+production model	生产模型 / 正式部署模型	no	model/product	only candidate; checked against usage
+raising suspicion	引起怀疑	no	safety-concept	only candidate; checked against usage
+readout	读出结果	no	ml-technical	only candidate; checked against usage
+reasoning effort	推理强度	first	ml-technical	core
+red-teaming	红队测试	first	safety-concept	same as red teaming
+Redwood Research	Redwood Research	yes	org	only candidate; checked against usage
+refusal	拒绝	no	safety-concept	only candidate; checked against usage
+repository	代码仓库	no	cyber	仓库 in compounds
+run	运行	no	stats	single rendering
+sabotage	蓄意破坏	no	safety-concept	AI-safety usage; distinct from destructive action=破坏性操作
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+sandbagging	故意藏拙	first	safety-concept	conveys deliberate underperformance; source already glosses 'hiding its capabilities' so 能力隐藏 would be redundant
+Shade	Shade	yes	benchmark	only candidate; checked against usage
+SHADE-Arena	SHADE-Arena	yes	benchmark	only candidate; checked against usage
+side task	附带任务	no	safety-concept	matches covert side task=隐蔽附带任务
+snapshot	快照	no	ml-technical	standard; all snapshot variants share 快照
+software engineering	软件工程	no	other	only candidate; checked against usage
+success rate	成功率	no	stats	only candidate; checked against usage
+system administration	系统管理	no	cyber	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+system prompt	系统提示词	first	ml-technical	prompt=提示词; well known, no English needed
+tool call	工具调用	no	ml-technical	only candidate; checked against usage
+trajectory	轨迹	no	ml-technical	only candidate; checked against usage
+transcript	对话记录	no	ml-technical	fits chat, RL and agent transcripts (all turn-structured); caption '[Transcript X]'→[对话记录 X]
+user	用户	no	policy/framework	only candidate; checked against usage
+verbalized grader awareness	言语化评分者意识	no	safety-concept	CHANGED: cores 言语化 + 评分者意识
+verdict	判定	no	safety-concept	matches MET/UNMET 判定

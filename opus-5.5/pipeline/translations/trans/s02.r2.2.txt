@@ -1,0 +1,45 @@
+@@ u00389
+<b>2.3.4.1 CoBench 2.1</b>
+
+@@ u00390
+正如我们的 <a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月风险报告</a>第 3.4 节所述，我们开发了一项内部评估 CoBench，旨在衡量模型在真实内部研发任务上的进展。该评估衡量的是：当模型被置于 Anthropic 基础设施的某个历史时间点（即获得我们的代码库、日志、内部消息和文档在过去某一时间戳的快照）时，它能在多大程度上诊断出 Anthropic 工程师实际解决过的问题的根本原因。各问题由模型评分，所用评分细则将解决方案与我们在实践中确定的根本原因进行比较，而该根本原因在被评估模型可获得的历史快照中是不可见的。关于这项评估的更多细节见我们的风险报告（Risk Report）。
+
+@@ u00391
+本系统卡中使用的评估版本称为 CoBench 2.1，它在 500 个问题上对每个模型各运行一次。自 <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Fable 5.1 与 Claude Mythos 5.1 系统卡</a>以来，评估环境已发生重大变化；在权重未作任何改变的情况下，同样的模型在 CoBench 2.1 上的得分⟦P⟧低于在该系统卡所报告版本上的得分。Claude Opus 5 在此版本评估中得分 53.2%，而在先前版本中为 59.6%；Claude Mythos 5.1 在此版本中得分 53.4%，而在先前版本中为 57.6%。因此，CoBench 2.1 的得分与早期系统卡或我们 2026 年 8 月风险报告中的 CoBench 得分不可比。
+
+@@ u00393
+<b>[图 2.3.4.1.A] Claude Opus 5.5、Claude Mythos 5.1 和 Claude Opus 5 的得分彼此处于噪声范围内</b>（基于 CoBench 2.1）。每根柱表示模型在一次尝试中解决的问题占 500 个问题的百分比。Claude Opus 5 得分 53.2%，Claude Mythos 5.1 得分 53.4%，Claude Opus 5.5 得分 55.8%。三个模型均通过 API 采样，API 安全过滤器处于关闭状态，使用相同版本的评估代码和相同的 500 个问题。Claude Opus 5.5 的运行比另外两个模型晚 13 天。在此期间，环境的一项变化估计会带来 0 到 1 分的影响，另外两项变化尚未测量。这三个得分在统计上无法区分（对相同 500 个问题进行的配对检验给出 p ≈ 0.2）。这些得分与早期系统卡中的 CoBench 得分不可比。
+
+@@ u00394
+在这项评估中，Claude Mythos 5.1 与 Claude Opus 5 的得分相差在 0.2 分以内，Claude Opus 5.5 的得分比 Claude Mythos 5.1 高 2.4 分。
+
+@@ u00395
+正如我们在风险报告中所讨论的，我们认为，一个能够完全替代 Anthropic 研究人员的模型在这项评估的先前版本上将能够获得至少 85% 的得分，并且我们预计这一阈值同样适用于 CoBench 2.1。Claude Opus 5.5 得分 55.8%，这是 Opus 5.5 未满足这一标准的又一证据。
+
+@@ u00397
+2.3.5 AECI 能力轨迹
+
+@@ u00398
+我们使用 Anthropic ECI（AECI）追踪我们模型的能力随时间提升的速度，它是 Epoch AI 的 <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a> 的一个分支版本。有关我们方法的详细信息，请参阅 <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Mythos Preview 系统卡</a>第 2.3.6 节。
+
+@@ u00399
+<b>2.3.5.1 AECI 基准组合更新</b>
+
+@@ u00400
+在对 Claude Opus 5.5 的评估中，我们更新了构成 AECI 的基准组合，并基于更新后的数据重新拟合了该指数。<a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Fable 5.1 与</a> <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Mythos 5.1 系统卡</a>中使用的拟合涵盖了 525 个模型（内部和外部）上的 338 项基准测试和 5,853 个观测值。本系统卡中使用的拟合涵盖 732 个模型上的 374 项基准测试和 7,985 个观测值。此次更新包括：重新导入截至 2026 年 9 月 16 日的 Epoch AI 公开基准测试数据；若干新的高难度内部评估；在已发布模型上新运行的中等难度基准测试，以及在两个较早模型上新运行的以高难度为主的评估；以及对若干错误的基准测试、运行和结果的修正。我们做出这些更改是为了改善量表顶部和中部的覆盖范围，并纠正输入中的已知错误。在这一更新后的新基准组合上，Opus 5.5 在 43 项基准测试上获得评分。
+
+@@ u00401
+由于每次重新拟合都会重新估计整个量表，此次拟合得到的 AECI 值与早期系统卡中的 AECI 值不可比。相对于先前的拟合，我们近期前沿模型（从 Claude Mythos Preview 到 Mythos 5.1）的值上升了 4.1 到 6.1 分；较早的 Claude 模型变动较小，而最弱的较早模型则有所下降。例如，Mythos 5.1 在其系统卡中得分 162.0，在更新后的拟合中得分 168.12；Claude Opus 5 则从 160.7 变为 165.18。因此，模型之间的比较应在同一拟合内进行（如图 2.3.5.3.A 所示），而不应跨不同的系统卡进行。
+
+@@ u00402
+<b>2.3.5.2 关于 AECI 误差线的讨论</b>
+
+@@ u00403
+在本系统卡中，我们还更新了报告 AECI 点误差线的方法。与以往的系统卡类似，我们通过自助法重拟合（bootstrap refit）来估计误差。每次重拟合随机剔除 20% 的基准测试，重新拟合整个指数，并重新固定量表的两个锚点。每根误差线表示这些重拟合结果的 95% 范围。然而，我们注意到，在 AECI 量表上彼此接近的模型在自助重采样中会一同移动，因而它们在各次重采样之间的偏移是相关的。此外，由于基准测试的覆盖范围沿 AECI 量表并不均匀，且 AECI 量表由两个锚点固定——Claude Sonnet 3.5 位于 130，GPT-5 位于 150——因此靠近这些锚点的得分在各次重拟合之间比远离锚点的得分（例如位于 AECI 量表前沿一端的得分）更稳定。在⟦P⟧本系统卡中，我们报告两种置信区间（confidence interval）：一种是<b>全局误差线</b>，反映我们对 AECI 量表上绝对位置的不确定性（与以往系统卡相同）；另一种是<b>局部误差线</b>，反映我们对相对于邻近模型的相对位置的不确定性。两者均基于 100 次自助法重拟合计算得出。
+
+@@ u00404
+<b>模型</b>
+
+@@ u00405
+<b>Claude Mythos Preview</b>
+

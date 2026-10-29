@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01064	medium	consistency	与编码评估类似	与编程评估类似	coding evaluation = 编程评估 elsewhere (5.2.2.1 heading 编程, s06 u00997)
+u01106	low	consistency	。数值越低越好。	。越低越好。	"Lower is better" rendered 越低越好 in most captions incl. s08
+u01145	low	consistency	。数值越低越好。	。越低越好。	"Lower is better" rendered 越低越好 in most captions incl. s08
+u01145	low	consistency	以<b>粗体标出；</b>次优	以<b>粗体</b>标出；次优	match bold scope of identical caption sentence in u01106 (tag count unchanged)
+u01154	low	gloss	强化⟦P⟧学习（reinforcement learning，RL）		note only: source gives only "(RL)"; English expansion is an added gloss - left for final gloss pass

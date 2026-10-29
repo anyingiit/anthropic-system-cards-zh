@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01537	medium	terminology	所作的保留	保留说法	glossary hedge=保留说法; aligns with u01588/u01601 in s15
+u01580	medium	terminology	尽管它对自己的观点作了很强的保留	尽管它在表达观点时大量使用保留说法	glossary hedge=保留说法/有所保留; consistent with u01588 (highly hedged)
+u01583	low	gloss	大语言模型（LLM）	(unchanged)	check whether this is first use of LLM in chapter 7; leave to gloss pass

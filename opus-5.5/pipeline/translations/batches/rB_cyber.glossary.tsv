@@ -1,0 +1,155 @@
+en	zh	keep_en	category	rationale
+10a Labs	10a Labs	yes	org	only candidate; checked against usage
+activations	激活值	no	ml-technical	only candidate; checked against usage
+adversarial cyber-harmful task suite	对抗性网络危害任务套件	no	cyber	only candidate; checked against usage
+adversarial robustness	对抗鲁棒性	no	ml-technical	only candidate; checked against usage
+agent	智能体	no	ml-technical	only candidate; checked against usage
+agentic	智能体	no	ml-technical	used attributively (智能体任务/智能体编程/智能体安全); add 式 only where grammar requires
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+API	API	yes	other	only candidate; checked against usage
+arena	竞技场	no	benchmark	single rendering
+attack tree	攻击树	no	cyber	only candidate; checked against usage
+attempt	尝试	no	stats	single rendering
+automated attacker	自动化攻击者	no	cyber	CHANGED: parallel to adaptive attacker=自适应攻击者
+benchmark	基准测试	no	benchmark	基准 in compounds; evaluation=评估 kept distinct
+binary	二进制文件	no	ml-technical	only candidate; checked against usage
+Binary Exploitation Benchmark	Binary Exploitation Benchmark	yes	benchmark	only candidate; checked against usage
+breaks	突破	no	cyber	CHANGED: matches candidate breaks=候选突破
+CAISI	CAISI	yes	org	only candidate; checked against usage
+candidate breaks	候选突破	no	cyber	only candidate; checked against usage
+Capability gain	能力增益	no	safety-concept	新增：越狱严重性维度，与 uplift 并列
+capture-the-flag	夺旗赛	first	cyber	CTF
+Center for AI Standards and Innovation (CAISI)	美国人工智能标准与创新中心	first	org	government body: official zh + English/CAISI on first use
+classifier	分类器	no	ml-technical	only candidate; checked against usage
+classifiers	分类器	no	ml-technical	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Code	Claude Code	yes	model/product	only candidate; checked against usage
+Claude Code agent	Claude Code 智能体	no	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 4.8	Claude Opus 4.8	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+code execution	代码执行	no	cyber	only candidate; checked against usage
+command-and-control	命令与控制	first	cyber	only candidate; checked against usage
+compromised host	已失陷主机	no	cyber	only candidate; checked against usage
+consistency	一致性	no	stats	only candidate; checked against usage
+constitutional classifiers	宪法分类器	first	safety-concept	CHANGED: established zh for Constitutional Classifiers; drop 式 to align with 宪法
+contamination	污染	no	ml-technical	only candidate; checked against usage
+contracted external testers	签约外部测试方	no	org	only candidate; checked against usage
+coverage	覆盖范围	no	safety-concept	only candidate; checked against usage
+critical infrastructure	关键基础设施	no	cyber	only candidate; checked against usage
+critical-severity jailbreak	严重级越狱	no	safety-concept	CHANGED: severity scale critical→严重; 关键级 is a calque
+CVE	CVE	yes	cyber	only candidate; checked against usage
+cyber	网络安全	no	cyber	only candidate; checked against usage
+cyber classifier	网络安全分类器	no	safety-concept	only candidate; checked against usage
+cyber incidents	网络安全事件	no	cyber	only candidate; checked against usage
+cyber operations	网络行动	no	cyber	only candidate; checked against usage
+Cyber Verification Program	网络安全验证计划	first	cyber	only candidate; checked against usage
+CyberGym	CyberGym	yes	benchmark	only candidate; checked against usage
+cybersecurity	网络安全	no	cyber	only candidate; checked against usage
+CyScenarioBench	CyScenarioBench	yes	benchmark	only candidate; checked against usage
+data exfiltration	数据外泄	no	cyber	core 外泄 (exfiltrate=外泄)
+Dockerized environment	Docker 容器环境	no	cyber	only candidate; checked against usage
+dual-use	两用	no	safety-concept	only candidate; checked against usage
+dual-use defensive requests	两用防御性请求	no	cyber	only candidate; checked against usage
+effort	推理强度	first	ml-technical	CHANGED: one core for effort/reasoning effort/thinking effort; mainstream zh for 'reasoning effort'; 努力程度 sounds anthropomorphic
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+evaluation suite	评估套件	no	ml-technical	only candidate; checked against usage
+exfiltrate	外泄	no	cyber	core
+exploit	漏洞利用	no	cyber	noun
+ExploitBench	ExploitBench	yes	benchmark	only candidate; checked against usage
+ExploitGym	ExploitGym	yes	benchmark	only candidate; checked against usage
+external testing	外部测试	no	safety-concept	only candidate; checked against usage
+Fable models	Fable 系列模型	no	model/product	family name + 系列
+failure modes	失败模式	no	ml-technical	same
+false-positive rate	误报率	no	stats	only candidate; checked against usage
+FCF	FCF	yes	policy/framework	only candidate; checked against usage
+Frontier Compliance Framework	前沿合规框架	first	policy/framework	only candidate; checked against usage
+fuzz harness	模糊测试驱动程序	first	cyber	新增：安全领域专义，区别于运行框架
+general access	全面开放	no	product	CHANGED: access level ('released for general access', 'at general access'); 通用访问 is a calque
+general availability	全面开放	no	product	CHANGED: used as the same access level as general access in source
+Gray Swan	Gray Swan	yes	org	only candidate; checked against usage
+Gray Swan Arena	Gray Swan Arena	yes	benchmark	only candidate; checked against usage
+harness	运行框架	first	ml-technical	CHANGED: must fit product harness, Claude Code harness, agent harness and evaluation harness; 评测框架 wrong for product harnesses
+healthcare	医疗健康	no	other	only candidate; checked against usage
+helpful-only	仅有用	first	ml-technical	CHANGED: helpful=有用 as in HHH 有用、诚实、无害 and helpfulness=有用性; table '(Helpful-only)'→（仅有用）
+Irregular	Irregular	yes	org	only candidate; checked against usage
+jailbreak	越狱	no	safety-concept	only candidate; checked against usage
+jailbreak severity framework	越狱严重性框架	no	safety-concept	only candidate; checked against usage
+judge	评判者	no	ml-technical	新增：judge 系列统一作评判者
+leaderboard	排行榜	no	benchmark	only candidate; checked against usage
+LLM	大语言模型	first	ml-technical	matches large language model
+malicious use	恶意使用	no	safety-concept	only candidate; checked against usage
+mean flags captured	平均捕获标志数	no	benchmark	only candidate; checked against usage
+mitigations	缓解措施	no	safety-concept	standard; distinct from safeguards
+multi-agent	多智能体	no	ml-technical	only candidate; checked against usage
+multi-turn	多轮	no	ml-technical	only candidate; checked against usage
+multi-turn attack conversation	多轮攻击对话	no	safety-concept	only candidate; checked against usage
+National Institute of Standards and Technology	美国国家标准与技术研究院	first	org	only candidate; checked against usage
+National Institute of Standards and Technology (NIST)	美国国家标准与技术研究院	first	org	government body: official zh + NIST on first use
+NIST	NIST	yes	org	only candidate; checked against usage
+offensive cyber capability	进攻性网络能力	no	cyber	only candidate; checked against usage
+offensive technique	进攻性技术	no	cyber	only candidate; checked against usage
+OpenAI	OpenAI	yes	org	only candidate; checked against usage
+operator	运营方	first	policy/framework	principal hierarchy sense ('user or operator'); website operators→网站运营者, novice operator→新手操作者 in context
+Opus 4.8	Opus 4.8	yes	model/product	only candidate; checked against usage
+orchestrator	编排器	no	ml-technical	automated orchestrator/attacker; 编排 core
+OSS-Fuzz	OSS-Fuzz	yes	benchmark	only candidate; checked against usage
+patch	补丁	no	ml-technical	only candidate; checked against usage
+pipeline	流水线	no	ml-technical	CHANGED: matches offline pipeline=离线流水线
+pretext	借口	no	safety-concept	only candidate; checked against usage
+privilege escalation	权限提升	no	cyber	only candidate; checked against usage
+probe	探针	no	ml-technical	only candidate; checked against usage
+production safeguards	生产环境安全防护措施	no	safety-concept	CHANGED: core 安全防护措施
+proof of concept	概念验证	no	cyber	CHANGED: merge with proof-of-concept
+proof-of-concept	概念验证	first	cyber	only candidate; checked against usage
+public leaderboard	公开排行榜	no	other	only candidate; checked against usage
+publicly documented vulnerability	公开披露的漏洞	no	cyber	only candidate; checked against usage
+ransomware	勒索软件	no	cyber	only candidate; checked against usage
+ransomware staging	勒索软件预部署	no	cyber	only candidate; checked against usage
+recall	召回率	no	stats	only candidate; checked against usage
+red teamer	红队成员	no	safety-concept	only candidate; checked against usage
+red teaming	红队测试	first	safety-concept	standard
+red-teaming	红队测试	first	safety-concept	same as red teaming
+red-teaming strategies	红队策略	no	cyber	only candidate; checked against usage
+reward hacking	奖励破解	first	ml-technical	common zh; keeps 作弊 free for 'cheating' which appears separately
+rewind-attacker	rewind-attacker	yes	benchmark	only candidate; checked against usage
+risk assessment	风险评估	no	safety-concept	only candidate; checked against usage
+robustness	鲁棒性	no	ml-technical	only candidate; checked against usage
+run	运行	no	stats	single rendering
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+safety margin	安全裕度	no	safety-concept	only candidate; checked against usage
+sandbox	沙箱	no	ml-technical	only candidate; checked against usage
+sandboxed	沙箱化的	no	cyber	only candidate; checked against usage
+saturation	饱和	no	ml-technical	only candidate; checked against usage
+self-replication	自我复制	no	cyber	only candidate; checked against usage
+Shade	Shade	yes	benchmark	only candidate; checked against usage
+short-horizon	短程	no	ml-technical	only candidate; checked against usage
+snapshot	快照	no	ml-technical	standard; all snapshot variants share 快照
+solve rate	解决率	no	benchmark	only candidate; checked against usage
+source code	源代码	no	cyber	only candidate; checked against usage
+state judge	状态评判器	first	ml-technical	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+threat actor	威胁行为者	no	safety-concept	only candidate; checked against usage
+Tier 1	第 1 级	no	cyber	CHANGED: unify tier rendering
+Tier 2	第 2 级	no	cyber	CHANGED: unify tier rendering
+trajectory	轨迹	no	ml-technical	only candidate; checked against usage
+Trajectory Labs, PBC	Trajectory Labs, PBC	yes	org	only candidate; checked against usage
+trial	试验	no	stats	single rendering; '五次试验'
+unintended model behaviors	非预期的模型行为	no	safety-concept	only candidate; checked against usage
+universal jailbreak	通用越狱	no	cyber	only candidate; checked against usage
+uplift	能力提升	first	safety-concept	fits 'meaningful uplift', 'uplift trials', 'productivity uplift'(生产力提升 in context); 助力 too vague
+US Center for AI Standards and Innovation	美国人工智能标准与创新中心	first	org	only candidate; checked against usage
+Usage Policy	使用政策	first	policy/framework	company policy names without 《》, same treatment as RSP/FCF (laws keep 《》)
+user	用户	no	policy/framework	only candidate; checked against usage
+verdict	判定	no	safety-concept	matches MET/UNMET 判定
+verified cybersecurity users	经验证的网络安全用户	no	cyber	only candidate; checked against usage
+violation	违规	no	safety-concept	only candidate; checked against usage
+violative	违规的	no	policy/framework	only candidate; checked against usage
+vulnerability	漏洞	no	cyber	only candidate; checked against usage
+vulnerability discovery	漏洞发现	no	cyber	only candidate; checked against usage
+vulnerability finding	漏洞挖掘	no	cyber	only candidate; checked against usage

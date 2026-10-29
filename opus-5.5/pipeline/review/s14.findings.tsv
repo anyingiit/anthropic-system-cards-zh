@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01540	high	meaning	我们认为，模型的价值观只要得到理解和认同，就是有意义的；这一点可以通过以下方式体现：	我们认为，模型的价值观在多大程度上得到理解和认同，就在多大程度上是有意义的；这一点或许可以通过以下方式体现：	"to the extent that" rendered as a sufficient condition; hedge "might be demonstrated" dropped
+u01536	low	readability	它也表现出对高度开放式任务的不喜欢。	它也不喜欢高度开放式任务。	translationese nominalization
+u01547	low	readability	经评判、一般挫败感和焦虑得分 &gt;= 3/5 的回合比例；经评判、一般挫败感和焦虑得分为 5/5 的回合比例；	经评判的一般挫败感和焦虑得分 &gt;= 3/5 的回合比例；经评判的一般挫败感和焦虑得分为 5/5 的回合比例；	awkward comma split of "judged rates"

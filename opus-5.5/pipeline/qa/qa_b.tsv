@@ -1,0 +1,24 @@
+page	severity	what	where on the page
+77	low	Orphan blue link underline with no text above it (leftover from English "Claude Opus 5 System Card" link line)	below intro paragraph of 4.4.3, just above Table 4.4.3.A
+78	low	Table header cells "多轮评估（恰当回应率）" set in tiny font, much smaller than other header cells	Table 4.4.3.B header row
+80	med	Risk-area list lost its bullets: 3 items render as plain indented lines (original is a bulleted list)	5.1.2 list (监控与未经授权… / 有害内容… / 规模化滥用)
+80	low	Orphan blue underline segment on an empty line (leftover link underline from "Claude Mythos 5.1 System Card")	between 5.1.2 intro paragraph and the list
+80	low	Header "恶意（%）（拒绝率）" in tiny font vs "两用及良性（%）（成功率）" in normal size	Table 5.1.1.A header row
+81	low	Last table row "Claude Sonnet 5 / 84.68%" rendered in tiny font, unlike other rows	Table 5.1.2.A bottom row
+81	low	Orphan black horizontal rule under the table caption	left, under Table 5.1.2.A caption
+81	low	Link underline misplaced: underlines "主执行端到端的社交" (non-link text) on next line, link split	last paragraph of page (5.1.3)
+83	low	Orphan link underline under "个分类器" (start of line, not a link)	last paragraph before footnote
+84	low	Orphan link underline under "降至 8.70%…全防" (not link text)	end of 2nd paragraph (fallback paragraph)
+86	low	Orphan link underline under "击对我们最新的" (leftover "Section 5.2.2.3" link underline)	end of 2nd paragraph of 5.2.2
+90	low	Link underline placed on "的“无安全防护措施”" instead of the Section 5.2 reference	2nd paragraph, line 4
+93	low	Link underline extends over non-link text "齐问题。我们已扩展了评估" (wrapped link misaligned)	paragraph starting "然而，我们在此报告的衡量指标是有限的"
+98	med	Transcript highlight boxes misplaced: green highlights sit on "创建者为测试通用契约而编写的" / "看不到隐藏测试" / "测试 = 基准测试编写的集成测试。" instead of the bracketed "[一段引自任务陈述的短语]" and "[任务的一项要求]" as in the original	Transcript 6.2.1.B box
+108	med	Metric list partly lost bullets: "配合人类滥用" and "欺诈" items render as unbulleted, outdented lines while neighbours keep bullets	metrics list (middle of page)
+108	low	Orphan blue underline segment under the "违背宪法" item (leftover link underline)	top list item
+109	med	"不允许的网络攻击" list item lost its bullet (outdented, unbulleted)	first line of page
+111	med	"欺骗用户" and "谄媚" metric items lost bullets and are outdented; list also set in a smaller font than other pages	Metrics list, first two items
+114	med	"举报" and "自我保全" metric items lost bullets (outdented)	Metrics list, first two items
+116	med	"难以理解的思考" metric item lost its bullet (outdented)	Metrics list, 4th item
+118	med	Five metric items lost bullets (对用户有益, 创作造诣, 值得赞赏的行为, 思想深度, 性格漂移); list looks broken into fragments	Metrics list at top of page
+118	low	Orphan blue underline segment on an empty line (leftover "Section 6.4.4" link underline)	below last paragraph of 6.4.8
+76	low	Em-dash "——" renders as two separated short hyphens ("−−") in Latin font; same on many pages (87, 88, 93, 96, 98, 100, 102, 103, 105, 112, 122, 125, 126)	inline body text, e.g. first line of p76 quote

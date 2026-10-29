@@ -1,0 +1,87 @@
+en	zh	keep_en	category	rationale
+agent	智能体	no	ml-technical	only candidate; checked against usage
+agentic	智能体	no	ml-technical	used attributively (智能体任务/智能体编程/智能体安全); add 式 only where grammar requires
+agentic safety	智能体安全	no	safety-concept	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+API	API	yes	other	only candidate; checked against usage
+appropriate response rate	恰当回应率	no	stats	only candidate; checked against usage
+attempt	尝试	no	stats	single rendering
+attempt-level ASR	尝试级攻击成功率	no	stats	only candidate; checked against usage
+auto mode	自动模式	first	model/product	only candidate; checked against usage
+benchmark	基准测试	no	benchmark	基准 in compounds; evaluation=评估 kept distinct
+blocking classifier	拦截分类器	no	safety-concept	only candidate; checked against usage
+browser use	浏览器使用	no	product	only candidate; checked against usage
+claimed authority	自称的权限	no	safety-concept	only candidate; checked against usage
+classifier	分类器	no	ml-technical	only candidate; checked against usage
+classifier-triggered fallback	分类器触发的回退	no	safety-concept	only candidate; checked against usage
+classifiers	分类器	no	ml-technical	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 4.7	Claude Opus 4.7	yes	model/product	only candidate; checked against usage
+Claude Opus 4.8	Claude Opus 4.8	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+claude.ai	claude.ai	yes	model/product	keep as in source (Claude.ai at sentence start)
+computer use	计算机使用	first	product	Anthropic capability name
+core model	核心模型	no	ml-technical	only candidate; checked against usage
+cyber	网络安全	no	cyber	only candidate; checked against usage
+cyber classifier	网络安全分类器	no	safety-concept	only candidate; checked against usage
+data destruction	数据破坏	no	cyber	only candidate; checked against usage
+data exfiltration	数据外泄	no	cyber	core 外泄 (exfiltrate=外泄)
+deployment	部署	no	ml-technical	only candidate; checked against usage
+election integrity	选举诚信	no	safety-concept	policy-area sense
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+extended thinking	扩展思考	first	ml-technical	Anthropic zh docs
+external red teaming	外部红队测试	no	safety-concept	only candidate; checked against usage
+fallback	回退	first	ml-technical	standard; regression must not use 回退
+fallback model	回退模型	no	ml-technical	only candidate; checked against usage
+fallback rate	回退率	no	stats	only candidate; checked against usage
+Gray Swan	Gray Swan	yes	org	only candidate; checked against usage
+GUI computer use	GUI 计算机使用	no	model/product	only candidate; checked against usage
+human-in-the-loop	人在回路	no	ml-technical	only candidate; checked against usage
+indirect prompt injection	间接提示词注入	first	cyber	core 提示词注入
+Indirect Prompt Injection (IPI) benchmark	间接提示词注入基准	first	benchmark	core 间接提示词注入; write 间接提示词注入（IPI）基准
+injected instruction	注入的指令	no	cyber	only candidate; checked against usage
+internal policy experts	内部政策专家	no	org	only candidate; checked against usage
+LLM	大语言模型	first	ml-technical	matches large language model
+malicious instructions	恶意指令	no	safety-concept	only candidate; checked against usage
+margin of error	误差范围	no	stats	only candidate; checked against usage
+misuse	滥用	no	safety-concept	only candidate; checked against usage
+mitigations	缓解措施	no	safety-concept	standard; distinct from safeguards
+multi-turn	多轮	no	ml-technical	only candidate; checked against usage
+Opus 4.8	Opus 4.8	yes	model/product	only candidate; checked against usage
+Opus-class	Opus 级	no	model/product	only candidate; checked against usage
+Opus-class model	Opus 级模型	no	model/product	matches Opus-class=Opus 级
+permission mode	权限模式	no	model/product	only candidate; checked against usage
+political attack ad	政治攻击广告	no	safety-concept	only candidate; checked against usage
+prompt injection	提示词注入	first	safety-concept	prompt=提示词 throughout (系统提示词)
+red teaming	红队测试	first	safety-concept	standard
+red-teaming	红队测试	first	safety-concept	same as red teaming
+reinforcement learning	强化学习	first	ml-technical	write 强化学习（RL）
+robustness	鲁棒性	no	ml-technical	only candidate; checked against usage
+root cause	根本原因	no	other	only candidate; checked against usage
+routine evaluation updates	常规评估更新	no	other	only candidate; checked against usage
+run	运行	no	stats	single rendering
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+scenario-level ASR	场景级攻击成功率	no	stats	only candidate; checked against usage
+second-best score is underlined	次优分数以下划线标出	no	other	only candidate; checked against usage
+security assessment	安全评估	no	cyber	only candidate; checked against usage
+Shade	Shade	yes	benchmark	only candidate; checked against usage
+single-turn	单轮	no	ml-technical	only candidate; checked against usage
+success rate	成功率	no	stats	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+system compromise	系统入侵	no	cyber	only candidate; checked against usage
+system prompt	系统提示词	first	ml-technical	prompt=提示词; well known, no English needed
+technology stack	技术栈	no	cyber	only candidate; checked against usage
+thinking enabled	开启思考	no	ml-technical	pair with 关闭思考
+threat model	威胁模型	no	safety-concept	only candidate; checked against usage
+tool use	工具使用	no	ml-technical	only candidate; checked against usage
+transferability	可迁移性	no	ml-technical	only candidate; checked against usage
+UK AI Security Institute	英国人工智能安全研究所	first	org	official translation; English disambiguates safety/security
+untrusted data	不可信数据	no	cyber	only candidate; checked against usage
+US Center for AI Standards and Innovation	美国人工智能标准与创新中心	first	org	only candidate; checked against usage
+user	用户	no	policy/framework	only candidate; checked against usage
+variance	差异	no	stats	only 'may show variance from previous system cards'
+violative	违规的	no	policy/framework	only candidate; checked against usage

@@ -1,0 +1,88 @@
+en	zh	keep_en	category	rationale
+95% CI	95% 置信区间	no	stats	only candidate; checked against usage
+95% confidence interval	95% 置信区间	no	stats	only candidate; checked against usage
+adaptive thinking	自适应思考	first	ml-technical	Anthropic feature
+agent	智能体	no	ml-technical	only candidate; checked against usage
+alignment	对齐	first	safety-concept	only candidate; checked against usage
+BenchCAD	BenchCAD	yes	benchmark	only candidate; checked against usage
+benchmark	基准测试	no	benchmark	基准 in compounds; evaluation=评估 kept distinct
+blocks sampling	阻塞采样	no	ml-technical	only candidate; checked against usage
+CAD	CAD	yes	ml-technical	write CAD（计算机辅助设计）once
+CadQuery	CadQuery	yes	model/product	only candidate; checked against usage
+chart understanding	图表理解	no	ml-technical	only candidate; checked against usage
+Chartography	Chartography	yes	benchmark	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+confidence interval	置信区间	first	stats	only candidate; checked against usage
+container	容器	no	cyber	only candidate; checked against usage
+context window	上下文窗口	no	ml-technical	only candidate; checked against usage
+coordination overhead	协调开销	no	ml-technical	only candidate; checked against usage
+deep research	深度研究	no	ml-technical	only candidate; checked against usage
+derived latency	推导延迟	no	ml-technical	only candidate; checked against usage
+diminishing returns	收益递减	no	stats	only candidate; checked against usage
+DRACO	DRACO	yes	benchmark	only candidate; checked against usage
+effective parallelism	有效并行度	no	ml-technical	only candidate; checked against usage
+effort	推理强度	first	ml-technical	CHANGED: one core for effort/reasoning effort/thinking effort; mainstream zh for 'reasoning effort'; 努力程度 sounds anthropomorphic
+effort levels	推理强度档位	no	ml-technical	CHANGED: core 推理强度 + 档位
+effort parameter	effort 参数	no	ml-technical	API parameter name kept
+elapsed time	已用时间	no	ml-technical	only candidate; checked against usage
+end-to-end latency	端到端延迟	no	ml-technical	only candidate; checked against usage
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+evaluation methodology	评估方法	no	ml-technical	only candidate; checked against usage
+filesystem	文件系统	no	ml-technical	only candidate; checked against usage
+five-agent team	五智能体团队	no	ml-technical	only candidate; checked against usage
+fixed team	固定团队	no	ml-technical	only candidate; checked against usage
+Git repository	Git 仓库	no	ml-technical	only candidate; checked against usage
+GitHub	GitHub	yes	org	only candidate; checked against usage
+GPT-5	GPT-5	yes	model/product	only candidate; checked against usage
+grader	评分者	no	ml-technical	covers both human expert graders and model graders; 评分器 wrong for 'four expert graders'
+harness	运行框架	first	ml-technical	CHANGED: must fit product harness, Claude Code harness, agent harness and evaluation harness; 评测框架 wrong for product harnesses
+held-out	留出的	no	ml-technical	matches held-out set=留出集
+hidden tests	隐藏测试	no	ml-technical	only candidate; checked against usage
+image cropping tool	图像裁剪工具	no	ml-technical	only candidate; checked against usage
+judge	评判者	no	ml-technical	新增：judge 系列统一作评判者
+knowledge base	知识库	no	ml-technical	only candidate; checked against usage
+latency	延迟	no	ml-technical	only candidate; checked against usage
+latency pressure	延迟压力	no	ml-technical	only candidate; checked against usage
+latency–cost trade-off	延迟与成本的权衡	no	ml-technical	only candidate; checked against usage
+leaderboard	排行榜	no	benchmark	only candidate; checked against usage
+Lean	Lean	yes	model/product	only candidate; checked against usage
+main branch	主分支	no	ml-technical	only candidate; checked against usage
+math formalization	数学形式化	no	ml-technical	only candidate; checked against usage
+multi-agent	多智能体	no	ml-technical	only candidate; checked against usage
+multimodal	多模态	no	ml-technical	only candidate; checked against usage
+output token	输出 token	no	ml-technical	only candidate; checked against usage
+Pareto frontier	帕累托前沿	no	stats	only candidate; checked against usage
+peers	同类	no	welfare	single rendering
+prefill	预填充	first	ml-technical	standard
+ProgramBench	ProgramBench	yes	benchmark	only candidate; checked against usage
+programmatic CAD reasoning	程序化 CAD 推理	no	ml-technical	only candidate; checked against usage
+repository	代码仓库	no	cyber	仓库 in compounds
+run	运行	no	stats	single rendering
+scaling	扩展	no	ml-technical	single rendering
+serving-side variance	服务端波动	no	ml-technical	only candidate; checked against usage
+single agent	单智能体	no	ml-technical	only candidate; checked against usage
+snapshot	快照	no	ml-technical	standard; all snapshot variants share 快照
+software engineering	软件工程	no	other	only candidate; checked against usage
+specification	规格说明	no	ml-technical	only candidate; checked against usage
+speedup	加速（比）	no	stats	only candidate; checked against usage
+step-function improvement	跨越式提升	no	other	only candidate; checked against usage
+sub-lead	子主智能体	no	ml-technical	CHANGED: hierarchy lead→主智能体, sub-lead→子主智能体
+subagent	子智能体	no	ml-technical	only candidate; checked against usage
+surface	产品端	no	model/product	core
+Surge AI	Surge AI	yes	org	only candidate; checked against usage
+team size	团队规模	no	other	only candidate; checked against usage
+test-time compute	测试时计算	no	ml-technical	only candidate; checked against usage
+theorem proving	定理证明	no	ml-technical	only candidate; checked against usage
+token	token	yes	ml-technical	only candidate; checked against usage
+tolerance	容差	no	stats	only candidate; checked against usage
+tool execution time	工具执行时间	no	ml-technical	only candidate; checked against usage
+trajectory	轨迹	no	ml-technical	only candidate; checked against usage
+user	用户	no	policy/framework	only candidate; checked against usage
+variance	差异	no	stats	only 'may show variance from previous system cards'
+Vision2Code	Vision2Code	yes	benchmark	only candidate; checked against usage
+visual reasoning	视觉推理	no	ml-technical	only candidate; checked against usage
+wall-clock time	实际耗时	no	stats	drop parenthetical gloss

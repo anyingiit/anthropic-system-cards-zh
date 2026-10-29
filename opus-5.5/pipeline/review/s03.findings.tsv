@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00456	low	readability	通过在 10 个工作日内获授的 API 访问权限进行	通过为期 10 个工作日的 API 访问权限进行	'over a period of 10 business days' is the access duration; draft read as access granted within 10 days
+u00483	low	readability	并有大约 30% 的可能性	或许有 30% 的可能性	'perhaps' is an epistemic hedge, not approximation
+u00488	low	terminology	在许多处境下	在许多情况下	glossary 处境 is the welfare-sense 'circumstances'; generic sense here reads unnaturally

@@ -1,0 +1,15 @@
+id	type	what
+u00909	gloss-moved	FCF gloss moved out of link text; English + abbreviation merged
+u00912	gloss-moved	Usage Policy gloss moved out of link text
+u00930	gloss-added	System Card gloss at first non-link running-text occurrence
+u00972	consistency	campaign: 活动 -> 行动 as elsewhere in chapter
+u00977	consistency	campaign: 活动 -> 行动 as elsewhere in chapter
+u00988	gloss-removed	repeated helpful-only gloss removed (glossed in u00909)
+u00990	gloss-removed	repeated prompt injection gloss removed from h2 heading
+u00992	gloss-removed	repeated computer use gloss removed (glossed in u00907)
+u00997	gloss-removed	repeated fallback gloss and link-text System Card gloss removed
+u00998	consistency	red teaming gloss uses glossary English
+u01025	consistency	same header as u01076/u01121: 无安全防护措施时的攻击成功率
+u01106	consistency	caption pattern aligned with u01058 (每列中的最佳分数; 有效回应)
+u01144	gloss-added	effort gloss at first occurrence
+u01145	consistency	caption pattern aligned with u01058 (每列中的最佳分数)

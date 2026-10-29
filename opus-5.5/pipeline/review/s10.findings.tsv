@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01351	high	omission	最有可能导致	可能最容易导致	Hedge "might be most likely" dropped; restored "might".
+u01323	low	readability	对于此前只看过模型面向用户输出的人来说在任何意义上都会令其感到明显意外的行为	会在任何有意义的程度上令此前只看过模型面向用户输出的人感到意外的行为	Stacked 对于…来说…令其 construction hard to parse; "meaningfully surprising" mapped more directly.

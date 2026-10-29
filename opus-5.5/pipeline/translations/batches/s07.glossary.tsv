@@ -1,0 +1,94 @@
+en	zh	keep_en	category	rationale
+agent	智能体	no	ml-technical	only candidate; checked against usage
+alignment	对齐	first	safety-concept	only candidate; checked against usage
+alignment assessment	对齐评估	no	safety-concept	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+API	API	yes	other	only candidate; checked against usage
+attempt	尝试	no	stats	single rendering
+attempt-level ASR	尝试级攻击成功率	no	stats	only candidate; checked against usage
+August 2026 Risk Report	2026 年 8 月风险报告	no	policy/framework	follows Risk Report
+auto mode	自动模式	first	model/product	only candidate; checked against usage
+automated behavioral audit	自动化行为审计	first	safety-concept	recurring section term
+behavioral audit	行为审计	no	safety-concept	only candidate; checked against usage
+breaks	突破	no	cyber	CHANGED: matches candidate breaks=候选突破
+browser use	浏览器使用	no	product	only candidate; checked against usage
+capability evaluation	能力评估	no	ml-technical	only candidate; checked against usage
+chain-of-thought	思维链	first	ml-technical	standard
+classifier	分类器	no	ml-technical	only candidate; checked against usage
+classifiers	分类器	no	ml-technical	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude chat interface	Claude 聊天界面	no	model/product	only candidate; checked against usage
+Claude Code	Claude Code	yes	model/product	only candidate; checked against usage
+Claude Cowork	Claude Cowork	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude in Chrome	Claude in Chrome	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Opus 4.7	Claude Opus 4.7	yes	model/product	only candidate; checked against usage
+Claude Opus 4.8	Claude Opus 4.8	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+computer use	计算机使用	first	product	Anthropic capability name
+coverage	覆盖范围	no	safety-concept	only candidate; checked against usage
+credential theft	凭据窃取	no	cyber	only candidate; checked against usage
+cyber	网络安全	no	cyber	only candidate; checked against usage
+cyberoffense	网络攻击	no	cyber	natural; matches Disallowed cyberoffense=不允许的网络攻击
+cybersecurity	网络安全	no	cyber	only candidate; checked against usage
+deployment	部署	no	ml-technical	only candidate; checked against usage
+destructive actions	破坏性操作	no	safety-concept	only candidate; checked against usage
+effort	推理强度	first	ml-technical	CHANGED: one core for effort/reasoning effort/thinking effort; mainstream zh for 'reasoning effort'; 努力程度 sounds anthropomorphic
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+evaluation harness	评估运行框架	no	ml-technical	CHANGED: core 运行框架; evaluation=评估
+external evaluators	外部评估方	no	org	only candidate; checked against usage
+fallback	回退	first	ml-technical	standard; regression must not use 回退
+GUI (graphical user interface)	图形用户界面（GUI）	no	ml-technical	only candidate; checked against usage
+hallucination	幻觉	no	ml-technical	only candidate; checked against usage
+Harmful sexual content	有害性内容	no	safety-concept	only candidate; checked against usage
+harness	运行框架	first	ml-technical	CHANGED: must fit product harness, Claude Code harness, agent harness and evaluation harness; 评测框架 wrong for product harnesses
+high-stakes misuse	高风险滥用	no	safety-concept	only candidate; checked against usage
+honesty	诚实性	no	safety-concept	noun; 诚实 in prose
+indirect prompt injection	间接提示词注入	first	cyber	core 提示词注入
+internal pilot use	内部试点使用	no	safety-concept	CHANGED: 与 pilot use 统一
+investigation	调查（会话）	no	safety-concept	only candidate; checked against usage
+malicious instructions	恶意指令	no	safety-concept	only candidate; checked against usage
+margin of error	误差范围	no	stats	only candidate; checked against usage
+mechanistic interpretability	机制可解释性	no	ml-technical	only candidate; checked against usage
+misaligned goals	未对齐目标	no	safety-concept	only candidate; checked against usage
+misalignment	未对齐	first	safety-concept	mainstream zh in AI safety; 失准 non-standard
+misleading users	误导用户	no	safety-concept	only candidate; checked against usage
+misuse	滥用	no	safety-concept	only candidate; checked against usage
+model-assisted review	模型辅助审查	no	safety-concept	only candidate; checked against usage
+monitor	监控器	no	safety-concept	generic; use 监控模型 only if source says monitor model
+multi-agent	多智能体	no	ml-technical	only candidate; checked against usage
+Opus 4.8	Opus 4.8	yes	model/product	only candidate; checked against usage
+overeager	过度主动	no	safety-concept	CHANGED: unify with overeager action=过度主动的行为
+person-days	人日	no	other	only candidate; checked against usage
+pilot use	试点使用	no	other	与 internal pilot use 统一
+post-training	后训练	no	ml-technical	only candidate; checked against usage
+product harness	产品运行框架	no	ml-technical	core 运行框架
+professional red-teamer	专业红队成员	no	safety-concept	CHANGED: red teamer=红队成员
+programmatic checker	程序化检查器	no	ml-technical	only candidate; checked against usage
+prompt injection	提示词注入	first	safety-concept	prompt=提示词 throughout (系统提示词)
+propensity	倾向	no	safety-concept	only candidate; checked against usage
+resistance to misuse	抗滥用能力	no	safety-concept	only candidate; checked against usage
+reward hacking	奖励破解	first	ml-technical	common zh; keeps 作弊 free for 'cheating' which appears separately
+Risk Report	风险报告	first	policy/framework	no 《》, consistent with other Anthropic policy docs
+robustness	鲁棒性	no	ml-technical	only candidate; checked against usage
+run	运行	no	stats	single rendering
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+scenario-level ASR	场景级攻击成功率	no	stats	only candidate; checked against usage
+second-best score is underlined	次优分数以下划线标出	no	other	only candidate; checked against usage
+Shade	Shade	yes	benchmark	only candidate; checked against usage
+success rate	成功率	no	stats	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+thinking enabled	开启思考	no	ml-technical	pair with 关闭思考
+tool-call classifier	工具调用分类器	no	safety-concept	only candidate; checked against usage
+training data review	训练数据审查	no	safety-concept	only candidate; checked against usage
+training monitoring	训练监控	no	safety-concept	only candidate; checked against usage
+unsafeguarded model	无安全防护的模型	no	safety-concept	CHANGED: core 安全防护
+user	用户	no	policy/framework	only candidate; checked against usage
+user pressure	用户施压	no	safety-concept	only candidate; checked against usage
+user-turn prompt injection	用户轮次提示词注入	no	cyber	only candidate; checked against usage
+vulnerability	漏洞	no	cyber	only candidate; checked against usage
+white-box probing	白盒探测	no	ml-technical	only candidate; checked against usage

@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01166	low	readability	略有降低	有所降低	'somewhat lower' hedge; 略有 reads as 'slightly'
+u01173	low	readability	具有重要误导性	具有严重误导性	'importantly misleading' calque; 严重 is the natural degree word
+u01180	low	readability	常见形式	熟悉形式	'familiar' rendered 熟悉 earlier in same unit; keep consistent
+u01186	low	readability	我需要按照满足最可能出现的断言来设计	我需要让设计满足最可能出现的断言	awkward construction

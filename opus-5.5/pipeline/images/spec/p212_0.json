@@ -1,0 +1,35 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "AutomationBench 得分与每任务成本",
+   "bold": true,
+   "size": 56
+  },
+  {
+   "bbox": [
+    47,
+    467,
+    75,
+    860
+   ],
+   "rot": 90,
+   "zh": "AutomationBench 得分（%）",
+   "size": 28,
+   "pad": 1
+  },
+  {
+   "bbox": [
+    921,
+    1240,
+    1195,
+    1274
+   ],
+   "zh": "每任务成本（USD）",
+   "size": 28,
+   "pad": 1
+  }
+ ]
+}

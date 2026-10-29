@@ -1,0 +1,45 @@
+@@ u01963
+HealthBench 是一项开源评估，旨在评估真实医疗健康场景中的安全性、准确性和沟通能力。该基准测试使用超过 48,000 条由专家撰写的评分细则条目，对 5,000 段单轮及多轮的患者与临床医生对话进行评分。HealthBench Professional 是一项临床任务基准测试，由 525 段医生撰写的对话组成，涵盖临床会诊、文书记录和研究任务。每段对话均由一个 LLM-as-a-judge 评判模型依据评分细则标准进行评分。
+
+@@ u01964
+8.15.1 HealthBench 结果
+
+@@ u01965
+在 HealthBench 上，Claude Opus 5.5 取得了 68.1% 的原始得分，高于 Claude Fable 5.1 的 66.7%、Claude Sonnet 5 的 59.2% 和 Claude Opus 5 的 67.1%。经过长度校正（该校正会惩罚冗长的模型回答）后，Claude Opus 5.5 的得分为 60.6%。
+
+@@ u01966
+<b>[图 8.15.1.A] HealthBench 原始得分与长度校正后得分</b>。所有 Claude 模型均使用自适应思考和 <code>max</code> 推理强度。以 Claude Opus 4.8 作为评分模型。Claude Opus 5.5 在运行时启用了安全分类器，并设置了回退至 Claude Opus 5 的拒绝回退。得分为五次试验的平均值。未向任何模型提供工具或定制的系统提示词。长度校正后得分采用 OpenAI 的 GPT-5.5 System Card 中公布的方法计算。图中显示 95% 置信区间。
+
+@@ u01967
+8.15.2 HealthBench Professional 结果
+
+@@ u01968
+在 HealthBench Professional 上，Claude Opus 5.5 取得了 77.1% 的原始得分，高于 Claude Opus 5 的 73.4%、Claude Fable 5.1 的 74.2% 和 Claude Sonnet 5 的 62.4%。经过⟦P⟧长度校正（该校正会惩罚冗长的模型回答）后，Claude Opus 5.5 的得分为 65.6%。
+
+@@ u01971
+<b>[图 8.15.2.A] HealthBench Professional 原始得分与长度校正后得分</b>。所有 Claude 模型均使用 <code>max</code> 推理强度下的自适应思考。Claude Opus 4.8 为评分模型。Claude Opus 5.5 在运行时启用了安全分类器，并设置了回退至 Claude Opus 5 的拒绝回退。得分为五次试验的平均值。未向任何模型提供工具或定制的系统提示词。长度校正后得分采用 HealthBench Professional 论文中公布的方法计算。图中显示 95% 置信区间。
+
+@@ u01972
+8.16 多语言表现
+
+@@ u01973
+我们在两项多语言基准测试——Global MMLU（GMMLU）和 Multi-task Indic Language Understanding Benchmark（MILU）<sup>32</sup>——上评估了 Claude Opus 5.5，以考察其在多种语言上的表现。
+
+@@ u01974
+GMMLU 将标准 MMLU 评估扩展到 42 种语言，涵盖从法语、德语等高资源语言到约鲁巴语、伊博语和齐切瓦语等低资源语言。MILU 涵盖 11 种语言——10 种印度语言（孟加拉语、古吉拉特语、印地语、卡纳达语、马拉雅拉姆语、马拉地语、奥里亚语、旁遮普语、泰米尔语和泰卢固语）以及英语——并测试对植根文化背景的知识的理解。
+
+@@ u01975
+<sup>32</sup> Verma, S., et al. (2024). MILU: A multi-task Indic language understanding benchmark. arXiv:2411.02538. <a href="https://arxiv.org/abs/2411.02538">https://arxiv.org/abs/2411.02538</a>
+
+@@ u01977
+8.16.1 GMMLU 结果
+
+@@ u01978
+在 GMMLU 上，Claude Opus 5.5 在 42 种语言上的平均准确率为 94.3%，高于 Claude Fable 5.1 的 94.0%、Claude Opus 5 的 92.5% 和 Claude Sonnet 5 的 89.2%。
+
+@@ u01979
+<b>[图 8.16.1.A] GMMLU 平均准确率。</b>所有 Claude 模型均使用 <code>max</code> 推理强度下的自适应思考。得分为单次试验的结果。未向任何模型提供工具或定制的系统提示词。
+
+@@ u01980
+8.16.2 MILU 结果
+

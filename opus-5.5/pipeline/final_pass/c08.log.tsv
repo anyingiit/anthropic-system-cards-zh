@@ -1,0 +1,13 @@
+id	type	what
+u01775	gloss-added	LLM judge first occurrence: LLM 评判模型（LLM judge）
+u01818	consistency	caption aligned with parallel Fig 8.12.1.B (得分)
+u01818	gloss-added	confidence interval first occurrence
+u01902	gloss-removed	LLM already glossed in u01759; LLM-as-a-judge -> LLM 评判模型 per glossary
+u01913	consistency	prompt=提示词
+u01951	consistency	prompt=提示词
+u01963	gloss-removed	LLM judge glossed earlier in u01775
+u01966	consistency	grader model=评分模型 (glossary, as u01788/u01885)
+u01971	consistency	grader model=评分模型
+u01985	gloss-added	glossary CB 风险评估, keep_en=first
+u01986	gloss-removed	adaptive thinking/effort already glossed in u01730
+u02005	gloss-removed	System Card already glossed in u01730

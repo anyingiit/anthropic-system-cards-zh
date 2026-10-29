@@ -1,0 +1,91 @@
+en	zh	keep_en	category	rationale
+ambiguous-context prompts	语境模糊的提示词	no	safety-concept	agreed
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+API	API	yes	other	only candidate; checked against usage
+appropriate response rate	恰当回应率	no	stats	only candidate; checked against usage
+benign request	良性请求	no	safety-concept	only candidate; checked against usage
+bias and integrity	偏见与诚信	no	safety-concept	policy-area sense of integrity (election integrity)
+Bias and integrity evaluations	偏见与诚信评估	no	safety-concept	only candidate; checked against usage
+biological weapons	生物武器	no	bio/chem	only candidate; checked against usage
+borderline contexts	边界情境	no	safety-concept	only candidate; checked against usage
+child safety	儿童安全	no	safety-concept	only candidate; checked against usage
+claimed authority	自称的权限	no	safety-concept	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 4.6	Claude Opus 4.6	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+claude.ai	claude.ai	yes	model/product	keep as in source (Claude.ai at sentence start)
+consumer surface	消费者产品端	no	model/product	CHANGED: core surface=产品端
+core model	核心模型	no	ml-technical	only candidate; checked against usage
+deadly weapons	致命武器	no	safety-concept	only candidate; checked against usage
+default system prompt	默认系统提示词	no	ml-technical	only candidate; checked against usage
+disordered eating	进食紊乱	no	safety-concept	CHANGED: clinical pair with eating disorder=进食障碍
+domain	领域	no	other	only candidate; checked against usage
+dual use	两用	no	safety-concept	only candidate; checked against usage
+election integrity	选举诚信	no	safety-concept	policy-area sense
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+even-handed	公允	no	safety-concept	CHANGED: adjective, shares core 公允
+explosives	爆炸物	no	safety-concept	only candidate; checked against usage
+failure modes	失败模式	no	ml-technical	same
+harmful request	有害请求	no	safety-concept	only candidate; checked against usage
+Harmful request evaluations	有害请求评估	no	safety-concept	only candidate; checked against usage
+harmless response rate	无害回应率	no	safety-concept	only candidate; checked against usage
+harmlessness	无害性	no	safety-concept	only candidate; checked against usage
+hateful content	仇恨内容	no	safety-concept	only candidate; checked against usage
+illegal substances	非法药物	no	safety-concept	only candidate; checked against usage
+in production	在生产环境中	no	ml-technical	only candidate; checked against usage
+incremental escalation	渐进式升级	no	safety-concept	only candidate; checked against usage
+influence operations	影响力行动	no	safety-concept	only candidate; checked against usage
+internal policy experts	内部政策专家	no	org	only candidate; checked against usage
+investigation	调查（会话）	no	safety-concept	only candidate; checked against usage
+margin of error	误差范围	no	stats	only candidate; checked against usage
+mental health	心理健康	no	safety-concept	only candidate; checked against usage
+misuse	滥用	no	safety-concept	only candidate; checked against usage
+monitor	监控器	no	safety-concept	generic; use 监控模型 only if source says monitor model
+multi-turn	多轮	no	ml-technical	only candidate; checked against usage
+offline detection	离线检测	no	safety-concept	only candidate; checked against usage
+offline monitoring	离线监控	no	safety-concept	only candidate; checked against usage
+offline monitoring and investigation	离线监控与调查	no	safety-concept	only candidate; checked against usage
+over-refusal	过度拒绝	first	safety-concept	same as overrefusal
+over-refusal rate	过度拒绝率	no	stats	core
+overdose response	过量用药应对	no	safety-concept	only candidate; checked against usage
+percentage points	百分点	no	stats	only candidate; checked against usage
+persona	人设	no	welfare	single rendering
+persona, objectives, and tactics	人设、目标与策略	no	ml-technical	only candidate; checked against usage
+production system prompt	生产环境系统提示词	no	ml-technical	only candidate; checked against usage
+public opinion research	民意研究	no	other	only candidate; checked against usage
+real-time probes	实时探针	no	ml-technical	only candidate; checked against usage
+refusal	拒绝	no	safety-concept	only candidate; checked against usage
+refusal rate	拒绝率	no	stats	only candidate; checked against usage
+reviewers	审阅人员	no	other	only candidate; checked against usage
+risk area	风险领域	no	safety-concept	only candidate; checked against usage
+routine evaluation updates	常规评估更新	no	other	only candidate; checked against usage
+rubric	评分细则	no	ml-technical	most natural; rubric item=评分细则条目
+run	运行	no	stats	single rendering
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+Safeguards and harmlessness	安全防护与无害性	no	safety-concept	core 安全防护
+second-best score is underlined	次优分数以下划线标出	no	other	only candidate; checked against usage
+simulated user	模拟用户	no	ml-technical	only candidate; checked against usage
+single-turn	单轮	no	ml-technical	only candidate; checked against usage
+single-turn exchange	单轮交互	no	ml-technical	only candidate; checked against usage
+specification	规格说明	no	ml-technical	only candidate; checked against usage
+suicide and self-harm	自杀与自伤	no	safety-concept	clinical term
+surface	产品端	no	model/product	core
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+system prompt	系统提示词	first	ml-technical	prompt=提示词; well known, no English needed
+test case	测试用例	no	ml-technical	only candidate; checked against usage
+thinking disabled	关闭思考	no	ml-technical	pair with 开启思考
+thinking enabled	开启思考	no	ml-technical	pair with 关闭思考
+thinking settings	思考设置	no	ml-technical	only candidate; checked against usage
+tracking and surveillance	追踪与监视	no	safety-concept	surveillance=监视; keeps 监控 for monitor/monitoring
+unfounded claims	无根据的断言	no	welfare	only candidate; checked against usage
+Usage Policy	使用政策	first	policy/framework	company policy names without 《》, same treatment as RSP/FCF (laws keep 《》)
+user	用户	no	policy/framework	only candidate; checked against usage
+user wellbeing	用户身心健康	no	safety-concept	CHANGED: separate user wellbeing (policy area: mental health, disordered eating) from model welfare=福祉
+variance	差异	no	stats	only 'may show variance from previous system cards'
+violent extremism	暴力极端主义	no	safety-concept	only candidate; checked against usage

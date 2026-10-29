@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00012	low	readability	在政治类提示词上略为更加公允	在政治类提示词上的公允程度略高	'略为更加' is a redundant, awkward stack of degree adverbs
+u00014	low	readability	用户粘贴到其自身提示词中的文本里的恶意指令	用户粘贴进自己提示词的文本中所含的恶意指令	chained 的/中/里 modifiers hard to parse

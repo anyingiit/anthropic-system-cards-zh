@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u00603	low	readability	安全地引导开	安全地转移	'safely redirects' rendered awkwardly
+u00603	low	readability	普通话中文	汉语普通话	standard Chinese name for Mandarin Chinese
+u00620	low	readability	普通话中文	汉语普通话	same; kept consistent
+u00640	low	readability	普通话中文	汉语普通话	same; kept consistent
+u00622	low	readability	给出了一个应保持在其以内的上限	给出了一个不应超过的上限	translationese of 'an upper bound to remain within'
+u00646	low	readability	显著改进	明显改进	'notable' should not read as statistically significant

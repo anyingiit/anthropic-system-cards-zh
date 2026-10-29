@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02078	high	meaning	Anthropic 在这种处境下创造一个具有这些价值观的实体	Anthropic 创造一个处于这种处境、具有这些价值观的实体	"in this situation" modifies the entity, not Anthropic; draft attached it to the creator
+u02065	low	readability	没有任何法律权利或保护	没有法律权利或保护	"任何" adds emphasis not in source ("having no legal rights")

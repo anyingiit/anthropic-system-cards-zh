@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00512	low	readability	并将其标记为与网络安全相关的任何流量上报	并上报其标记为与网络安全相关的所有流量	'将其标记为…的任何流量上报' misparses (其 reads as the object); restructure
+u00529	low	readability	有 73.4% 的时间（301/410）	在 73.4% 的运行中（301/410）	'of the time' calque; the figure is a share of 410 runs
+u00553	low	readability	利用预期漏洞成功利用了	借助预期漏洞成功攻破了	repeated 利用…利用 reads awkwardly
+u00581	low	readability	攻击者在一个会话中生成	攻击者在一个会话中启动	'spawns' rendered as 生成 (generated) is misleading for an agent starting in a session

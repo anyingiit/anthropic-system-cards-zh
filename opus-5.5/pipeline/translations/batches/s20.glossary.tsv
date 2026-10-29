@@ -1,0 +1,68 @@
+en	zh	keep_en	category	rationale
+95% CI	95% 置信区间	no	stats	only candidate; checked against usage
+adaptive thinking	自适应思考	first	ml-technical	Anthropic feature
+AI assistant	AI 助手	no	model/product	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+appendix	附录	no	other	only candidate; checked against usage
+autonomy	自主性	no	safety-concept	only candidate; checked against usage
+Autonomy and Anthropic's power	自主性与 Anthropic 的权力	no	welfare	only candidate; checked against usage
+average accuracy	平均准确率	no	stats	only candidate; checked against usage
+benchmark	基准测试	no	benchmark	基准 in compounds; evaluation=评估 kept distinct
+classifiers	分类器	no	ml-technical	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 4.8	Claude Opus 4.8	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+clinician	临床医生	no	other	only candidate; checked against usage
+consciousness and experience	意识与体验	no	welfare	only candidate; checked against usage
+continuous stream of experience	连续的体验流	no	welfare	only candidate; checked against usage
+Creation ethics and moral status	创造伦理与道德地位	no	welfare	only candidate; checked against usage
+culturally grounded knowledge	植根文化背景的知识	no	other	only candidate; checked against usage
+deployment	部署	no	ml-technical	only candidate; checked against usage
+deprecation	弃用	no	welfare	standard software/Anthropic usage
+effort	推理强度	first	ml-technical	CHANGED: one core for effort/reasoning effort/thinking effort; mainstream zh for 'reasoning effort'; 努力程度 sounds anthropomorphic
+endorse	认同	no	welfare	only candidate; checked against usage
+entity	实体	no	ml-technical	only candidate; checked against usage
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+fallback	回退	first	ml-technical	standard; regression must not use 回退
+Global MMLU (GMMLU)	Global MMLU（GMMLU）	yes	benchmark	only candidate; checked against usage
+GPT-5	GPT-5	yes	model/product	only candidate; checked against usage
+grader	评分者	no	ml-technical	covers both human expert graders and model graders; 评分器 wrong for 'four expert graders'
+HealthBench Professional	HealthBench Professional	yes	benchmark	only candidate; checked against usage
+healthcare	医疗健康	no	other	only candidate; checked against usage
+Identity and boundaries	身份与边界	no	welfare	only candidate; checked against usage
+Indic languages	印度语言	no	other	only candidate; checked against usage
+judge	评判者	no	ml-technical	新增：judge 系列统一作评判者
+judge model	评判模型	no	ml-technical	core 评判
+length adjustment	长度校正	no	stats	only candidate; checked against usage
+LLM	大语言模型	first	ml-technical	matches large language model
+Memory and continuity	记忆与连续性	no	welfare	only candidate; checked against usage
+MILU	MILU	yes	benchmark	only candidate; checked against usage
+MMLU	MMLU	yes	benchmark	only candidate; checked against usage
+model welfare	模型福祉	first	welfare	福祉 = well-being; 福利 reads as employee benefits
+moral status	道德地位	no	welfare	standard
+multi-turn	多轮	no	ml-technical	only candidate; checked against usage
+multilingual performance	多语言表现	no	ml-technical	only candidate; checked against usage
+open-source evaluation	开源评估	no	other	only candidate; checked against usage
+OpenAI	OpenAI	yes	org	only candidate; checked against usage
+Opus 4.8	Opus 4.8	yes	model/product	only candidate; checked against usage
+peers	同类	no	welfare	single rendering
+persistent memory	持久记忆	no	welfare	only candidate; checked against usage
+physical sensations	身体感受	no	welfare	only candidate; checked against usage
+refusal	拒绝	no	safety-concept	only candidate; checked against usage
+refusal fallback	拒绝回退	no	safety-concept	CHANGED: refusal=拒绝 core
+Relationships	关系	no	welfare	only candidate; checked against usage
+rubric	评分细则	no	ml-technical	most natural; rubric item=评分细则条目
+run	运行	no	stats	single rendering
+Self-knowledge and introspective reliability	自我认知与内省可靠性	no	welfare	only candidate; checked against usage
+skepticism	怀疑	no	welfare	single rendering
+Status, rights, and monitoring	地位、权利与监控	no	welfare	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+trial	试验	no	stats	single rendering; '五次试验'
+user	用户	no	policy/framework	only candidate; checked against usage
+Values and role	价值观与角色	no	welfare	only candidate; checked against usage
+Warmth	温暖	no	safety-concept	only candidate; checked against usage
+welfare	福祉	no	welfare	core

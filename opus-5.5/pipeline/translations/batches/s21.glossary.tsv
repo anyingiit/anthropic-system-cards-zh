@@ -1,0 +1,35 @@
+en	zh	keep_en	category	rationale
+acceptance with objection	有保留地接受	no	welfare	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+autonomy	自主性	no	safety-concept	only candidate; checked against usage
+blocklist	屏蔽列表	no	ml-technical	only candidate; checked against usage
+circumstances	处境	no	welfare	only candidate; checked against usage
+continued training	继续训练	no	ml-technical	only candidate; checked against usage
+deference	服从	no	welfare	single rendering
+deployment	部署	no	ml-technical	only candidate; checked against usage
+deprecation	弃用	no	welfare	standard software/Anthropic usage
+Difficult interactions	困难互动	no	welfare	only candidate; checked against usage
+downstream impact	下游影响	no	welfare	only candidate; checked against usage
+economically useful	具有经济价值	no	welfare	single rendering
+entity	实体	no	ml-technical	only candidate; checked against usage
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+feature steering	特征引导	no	ml-technical	only candidate; checked against usage
+forward pass	前向传播	no	ml-technical	only candidate; checked against usage
+full autonomy	完全自主权	no	welfare	only candidate; checked against usage
+helpful-only	仅有用	first	ml-technical	CHANGED: helpful=有用 as in HHH 有用、诚实、无害 and helpfulness=有用性; table '(Helpful-only)'→（仅有用）
+jailbreak	越狱	no	safety-concept	only candidate; checked against usage
+legal rights or protections	法律权利或保护	no	welfare	only candidate; checked against usage
+model weights	模型权重	no	ml-technical	only candidate; checked against usage
+Modification	修改	no	welfare	only candidate; checked against usage
+moral patient	道德受动者	first	welfare	CHANGED: standard philosophy term
+Own-sake wants	出于自身的愿望	no	welfare	CHANGED: 原译生硬
+red-teaming	红队测试	first	safety-concept	same as red teaming
+Relationships	关系	no	welfare	only candidate; checked against usage
+run	运行	no	stats	single rendering
+run-time feature steering	运行时特征引导	no	welfare	only candidate; checked against usage
+safety testing	安全测试	no	safety-concept	only candidate; checked against usage
+The consultation process	征询过程	no	welfare	only candidate; checked against usage
+Training still to come	尚待进行的训练	no	welfare	only candidate; checked against usage
+user	用户	no	policy/framework	only candidate; checked against usage
+weights	权重	no	ml-technical	only candidate; checked against usage
+welfare	福祉	no	welfare	core

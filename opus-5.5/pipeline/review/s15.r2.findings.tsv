@@ -1,0 +1,9 @@
+id	severity	category	was	now	why
+u01592	medium	terminology	道德受动者身份（moral patienthood）	道德受动者地位（moral patienthood）	glossary moral patienthood=道德受动者地位
+u01612	medium	terminology	道德受动者身份需要有意识体验	道德受动者地位需要有意识体验	glossary moral patienthood=道德受动者地位; consistent with u01592
+u01603	medium	terminology	辱骂性用户	恶意辱骂的用户	glossary abusive user=恶意辱骂的用户
+u01602	low	consistency	使福祉自我报告失效	使福祉自我报告无效	same word invalid rendered 无效 earlier in the same unit
+u01616	low	consistency	蓄意诱发看似痛苦的状态	蓄意诱发表观的痛苦	apparent distress rendered 表观的痛苦 in s14 u01561; apparent=表观 per glossary pattern
+u01600	low	gloss	总体情感（affect）	(unchanged)	affect already glossed in chapter 7 (s13); repeat gloss misplaced, also nested parentheses
+u01608	low	gloss	模型福祉（model welfare）	(unchanged)	model welfare already used unglossed in s13 heading 7.1.2 (u01528); first-use gloss belongs earlier
+u01612	low	gloss	道德受动者（moral patient）	(unchanged)	moral patient already glossed in chapter 7 (s13); repeat gloss

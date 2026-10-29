@@ -1,0 +1,12 @@
+id	severity	category	was	now	why
+u01446	low	gloss	自动化行为审计（automated behavioral audit）	自动化行为审计（automated behavioral audit）	Report only: term already used unglossed in u01426/u01443 earlier in chapter 6
+u01447	low	gloss	预填充（prefill）	预填充（prefill）	Report only: 预填充 already used unglossed in u01393/u01394
+u01452	low	gloss	系统卡（System Card）	系统卡（System Card）	Report only: 系统卡 used unglossed in u01429; also 评分者意识（grader awareness） duplicates the gloss already given in u01435
+u01456	medium	terminology	该评分者还会测量	该自动评分器还会测量	"The grader" here refers back to the autorater just mentioned; 评分者 in this section means the presumed task grader, so the referent was ambiguous
+u01458	low	readability	运行一套隐藏测试套件	运行一个隐藏测试套件	Redundant 套…套件
+u01469	medium	hedge	Claude Opus 5.5 会调整其回答	Claude Opus 5.5 可能会调整其回答	"can adapt" describes an occasional capability (2 of 695); 会 reads as habitual
+u01470	medium	hedge	Claude Opus 5.5 会挖掘	Claude Opus 5.5 可能会挖掘	"can dig" (1 of 695); same as u01469
+u01475	low	gloss	HHH 快照（HHH snapshot）	HHH 快照（HHH snapshot）	Report only: glossary says expand once as HHH（有用、诚实、无害）快照; also 故意藏拙（sandbagging） glossed here after unglossed heading u01473 and after u01426
+u01478	low	gloss	推理强度（effort）	推理强度（effort）	Report only: duplicate of gloss in u01383
+u01481	low	gloss	自助法置信区间（bootstrap confidence interval）	自助法置信区间（bootstrap confidence interval）	Report only: 自助法（bootstrapping） already glossed in u01394
+u01490	low	gloss	系统提示词（system prompt）	系统提示词（system prompt）	Report only: 系统提示词 used unglossed in u01396/u01410

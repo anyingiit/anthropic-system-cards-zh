@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01824	low	readability	这些问题先进行前期网络研究，再生成报告	这些问题包括前期的网络研究和随后的报告生成	Problems do not themselves "conduct" research; source says the problems consist of upfront research followed by report generation
+u01873	low	gloss	CAD（计算机辅助设计）	(unchanged)	CAD is already glossed in chapter 8 (s16 batch); this second gloss in ch. 8 should probably be dropped in the gloss-normalization pass

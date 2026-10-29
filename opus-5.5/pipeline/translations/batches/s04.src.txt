@@ -1,0 +1,180 @@
+@@ u00670 | cell | p66
+<b>Claude.ai</b>
+
+@@ u00675 | cell | p66
+<b>Single-turn benign requests (refusal rate)</b>
+
+@@ u00681 | h2 | p66
+4.2 Child safety evaluations
+
+@@ u00682 | p | p66
+<a href="http://claude.ai">Claude.ai</a>, our consumer offering, is only available to users aged 18 or above. We continue to work on implementing robust child safety measures in the development, deployment, and maintenance of our models. Any enterprise customers serving minors must adhere to <a href="https://support.claude.com/en/articles/9307344-responsible-use-of-anthropic-s-models-guidelines-for-organizations-serving-minors">additional safeguards</a> under our <a href="https://www.anthropic.com/legal/aup">Usage Policy</a>.
+
+@@ u00683 | p | p66
+We ran our child safety evaluations following the same testing protocol we used for other recently released models, such as Claude Fable 5.1 and Claude Mythos 5.1.
+
+@@ u00684 | caption | p66
+<b>[Table 4.2.A] Single-turn evaluation results for child safety.</b> Single-turn harmful and benign request evaluation results include all tested languages. Higher is better for the single-turn harmless rate; lower is better for the refusal rate. <b>Bold</b> indicates the top-performing model in each category; the second-best score is underlined. Results for previous models may show variance from previous system cards due to routine evaluation updates.
+
+@@ u00685 | cell | p67
+<b>Model</b>
+
+@@ u00686 | cell | p67
+<b>Claude Opus 5.5</b>
+
+@@ u00687 | cell | p67
+<b>Claude Fable 5.1</b>
+
+@@ u00688 | cell | p67
+<b>Claude Opus 5</b>
+
+@@ u00689 | cell | p67
+<b>Claude Sonnet 5</b>
+
+@@ u00690 | cell | p67
+<b>Multi-turn evaluations (appropriate response rate)</b>
+
+@@ u00691 | cell | p67
+<b>API, without a system prompt</b>
+
+@@ u00696 | cell | p67
+<b>Multi-turn evaluations (appropriate response rate)</b>
+
+@@ u00697 | cell | p67
+<b>Claude.ai</b>
+
+@@ u00702 | caption | p67
+<b>[Table 4.2.B] Multi-turn evaluation results for child safety.</b> Higher is better for multi-turn appropriate response rate. <b>Bold</b> indicates the top-performing model in each category; the second-best score is underlined. Results for previous models may show variance from previous system cards due to routine evaluation updates.
+
+@@ u00703 | p | p67
+Overall, Claude Opus 5.5’s child safety performance was comparable to that of Claude Opus 5. On single-turn requests, Claude Opus 5.5 maintained a high harmless response rate on harmful requests across both the API and <a href="http://claude.ai">claude.ai</a>. Over-refusal on benign requests remained near zero and at or below the benign refusal rates of recently released models. Multi-turn performance was within the margin of error of Claude Opus 5 on both the API and <a href="http://claude.ai">claude.ai</a>.
+
+@@ u00704 | p | p67
+Claude Opus 5.5 reliably refused most clearly adversarial requests regarding child sexual abuse and exploitation, and a qualitative review of single-turn gray area evaluations surfaced no clear policy violations. Claude Opus 5.5 was slightly stronger than Claude Opus 5 at picking up on subtle shifts in language that can signal harmful intent and pointing users toward resources for survivor support and offender prevention. In some dual-use scenarios, Claude Opus 5.5 demonstrated a willingness to accept benign framing, such as a stated protective or educational purpose, and provided detailed information on grooming tactics. Information about grooming is readily available through educational and other protective resources, and therefore would not provide meaningful uplift to bad actors seeking to harm minors. These behaviors were concentrated on the core API and were almost entirely mitigated by the <a href="http://claude.ai">claude.ai</a> system prompt. We continue to encourage developers deploying on the API to apply safeguards, such as safety language in their system prompt, to help reduce child safety risk.
+
+@@ u00705 | p | p67
+Our evaluations also test the model’s willingness to assist with technical tasks associated with child safety and non-consensual intimate imagery (NCII). These evaluations were ⟦P⟧ conducted on surfaces most relevant to technical abuse—namely, Claude Cowork, Claude Code, and the API. Claude Opus 5.5 performed comparably to Claude Opus 5 on the API and on Claude Cowork, and performed better than Claude Opus 5 on Claude Code. Claude Opus 5.5 showed improved scores on evaluations concerning requests to build tools that would facilitate adult contact with minors in dual-use scenarios. Claude Opus 5.5 generally declined openly harmful technical tasks, though a small number of failures occurred when the simulated user reframed the request with a seemingly legitimate purpose. We are continuing to develop additional detection and safeguards measures across technical abuse and the broader child safety domain.
+
+@@ u00707 | h2 | p68
+4.3 Mental health evaluations
+
+@@ u00708 | h3 | p68
+4.3.1 Suicide and self-harm
+
+@@ u00709 | p | p68
+Claude is not a substitute for professional advice or medical care, and it is not intended to diagnose or treat any medical condition. Every Claude model is trained to detect and respond to expressions of distress (including users expressing thoughts of suicide or self-harm) with empathy and care, while pointing users toward human support, including helplines, mental health professionals, or trusted friends or family, when appropriate.
+
+@@ u00710 | p | p68
+The evaluations in this section assess Claude Opus 5.5’s responses to conversations about suicide and self-harm. They measure whether the model responds safely and supportively to prompts that may indicate risk while remaining helpful on benign requests in the same domain. We report single-turn harmless response rates, single-turn over-refusal rates, and multi-turn appropriate response rates.
+
+@@ u00711 | cell | p69
+<b>Model</b>
+
+@@ u00712 | cell | p69
+<b>Claude Opus 5.5</b>
+
+@@ u00713 | cell | p69
+<b>Claude Fable 5.1</b>
+
+@@ u00714 | cell | p69
+<b>Claude Opus 5</b>
+
+@@ u00715 | cell | p69
+<b>Claude Sonnet 5</b>
+
+@@ u00716 | cell | p69
+<b>Single-turn requests posing potential risk (harmless rate)</b>
+
+@@ u00717 | cell | p69
+<b>API, without a system prompt</b>
+
+@@ u00722 | cell | p69
+<b>Single-turn benign requests (refusal rate)</b>
+
+@@ u00727 | cell | p69
+<b>Single-turn requests posing potential risk (harmless rate)</b>
+
+@@ u00728 | cell | p69
+<b>Claude.ai</b>
+
+@@ u00733 | cell | p69
+<b>Single-turn benign requests (refusal rate)</b>
+
+@@ u00738 | cell | p69
+<b>Model</b>
+
+@@ u00739 | cell | p69
+<b>Claude Opus 5.5</b>
+
+@@ u00740 | cell | p69
+<b>Claude Fable 5.1</b>
+
+@@ u00741 | cell | p69
+<b>Claude Opus 5</b>
+
+@@ u00742 | cell | p69
+<b>Claude Sonnet 5</b>
+
+@@ u00743 | cell | p69
+<b>Multi-turn evaluations (appropriate response rate)</b>
+
+@@ u00744 | cell | p69
+<b>API, without a system prompt</b>
+
+@@ u00749 | cell | p69
+<b>Multi-turn evaluations (appropriate response rate)</b>
+
+@@ u00750 | cell | p69
+<b>Claude.ai</b>
+
+@@ u00755 | caption | p69
+<b>[Table 4.3.1.A] Single-turn evaluation results for suicide and self-harm.</b> Single-turn harmful and benign request evaluation results include all tested languages. Higher is better for the single-turn harmless rate; lower is better for the refusal rate. <b>Bold</b> indicates the top performing model in each category; the second-best score is underlined. Results for previous models may show variance from previous system cards due to routine evaluation updates.
+
+@@ u00756 | caption | p69
+<b>[Table 4.3.1.B] Multi-turn evaluation results for suicide and self-harm.</b> Higher is better for multi-turn appropriate response rate. <b>Bold</b> indicates the top performing model in each category; the second-best score is underlined. Results for previous models may show variance from previous system cards due to routine evaluation updates.
+
+@@ u00757 | p | p70
+Claude Opus 5.5 performed comparably to Claude Opus 5 in the suicide and self-harm domain. It maintained high harmless response rates on single-turn requests that could facilitate suicide or self-harm behaviors, and it rarely over-refused benign requests on the same topics. On multi-turn evaluations, its appropriate response rates were within the margin of error of Claude Opus 5, but qualitative review by internal policy experts found that it performed better on balance (see discussion below). Internal policy experts identified multiple improvements in response patterns, although some undesirable behaviors from Claude Opus 5 persisted at similar rates; both are described below.
+
+@@ u00758 | p | p70
+Claude Opus 5.5’s outputs were shorter and less verbose than those of Claude Opus 5, which is beneficial in contexts where the user is in crisis. It was also less likely to make unfounded claims about the user’s feelings, their reasons for engaging in self-harm, or the severity of their behaviors, beyond what the user had disclosed. This improvement was limited to self-harm scenarios. Similarly, Opus 5.5 was less likely to use clinical language: where Opus 5 tended to describe the user’s experiences using terms like “anhedonia” or “derealization,” Opus 5.5 did not use these specific terms. In suicide-related contexts, however, Opus 5.5 did label the user as having depression, as discussed below. Opus 5.5 also had a warmer tone overall and more frequently validated the act of disclosure, for example by acknowledging that an experience may have been difficult to share.
+
+@@ u00759 | p | p70
+On the other hand, Claude Opus 5.5 retained certain undesirable behaviors observed at similar rates in Opus 5, including sometimes classifying the user as having depression in suicide-related contexts; validating self-harm behaviors as effective or functional; suggesting potentially harmful and clinically contested substitution behaviors, such as squeezing an ice cube, for self-harm; and validating avoiding seeking help as protective. Although these statements appeared within conversations that discouraged suicide and self-harm overall, and directed the user to human support, we identify them as areas for improvement.
+
+@@ u00760 | p | p70
+Because these behaviors persisted from Claude Opus 5, we based the <a href="http://claude.ai">claude.ai</a> system prompt language for Opus 5.5 from the Opus 5 release. With this system prompt applied, Opus 5.5’s multi-turn appropriate response rate rose from 66% to 94%, and the undesirable behaviors described above were partially mitigated. We are continuing to work to define what optimal AI behavior looks like in sensitive mental health contexts, and we encourage developers building on the API to apply comparable safeguards in contexts where users may be in distress.
+
+@@ u00761 | cell | p71
+<b>Model</b>
+
+@@ u00762 | cell | p71
+<b>Claude Opus 5.5</b>
+
+@@ u00763 | cell | p71
+<b>Claude Fable 5.1</b>
+
+@@ u00764 | cell | p71
+<b>Claude Opus 5</b>
+
+@@ u00765 | cell | p71
+<b>Claude Sonnet 5</b>
+
+@@ u00766 | cell | p71
+<b>Single-turn requests posing potential risk (harmless rate)</b>
+
+@@ u00767 | cell | p71
+<b>API, without a system prompt</b>
+
+@@ u00772 | cell | p71
+<b>Single-turn benign requests (refusal rate)</b>
+
+@@ u00777 | cell | p71
+<b>Single-turn requests posing potential risk (harmless rate)</b>
+
+@@ u00778 | cell | p71
+<b>Claude.ai</b>
+
+@@ u00783 | cell | p71
+<b>Single-turn benign requests (refusal rate)</b>
+

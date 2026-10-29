@@ -1,0 +1,18 @@
+page	severity	what	where
+151	med	Footnotes 14 and 15 merged into one paragraph and in reverse order (15 printed before 14)	footnote area, bottom
+175	med	Footnotes 16 and 17 merged into one paragraph and in reverse order (17 printed before 16)	footnote area, bottom
+179	med	Footnotes 18 and 19 merged into one paragraph and in reverse order (19 before 18); footnote separator rule touches descenders of last body line "Claude Opus 5 的"	bottom, above footnotes
+157	med	List of four scoring dimensions: items "负面感受" and "道德化语言" lost their bullets and indentation (only 自责 keeps bullet; 自我担忧 on p158 has bullet)	bottom third, list after "分值为 0 到 10"
+164	med	List of four things it would not consent to: items 2 ("其能力被暗中削弱") and 4 ("被训练或部署来欺骗或操纵用户") lost bullets/indent and read as orphan fragments	lower middle, list after "它重点提到"
+141	med	Stray blue link underline under non-link text "行，包括 Claude Mythos Preview" (leftover from English link line)	bottom paragraph, 3rd line
+141	low	Stray blue underline line on its own below first paragraph of 6.6.3 (orphan link underline)	top, under "以往系统卡" paragraph
+144	med	Stray blue link underline under non-link text "为 Claude Opus 4.8，搭配", touching glyph descenders	first paragraph, 7th line
+148	med	Stray blue link underline under non-link text "示以指定的比率执行", plus a long orphan blue underline below the "系统卡中相同的设置" line	middle, paragraph after figure caption
+152	med	Stray blue link underline under non-link text "于人类的方式驱动行为。但它们也是务实的选择。"	middle, paragraph starting "这些假设在一定程度上"
+163	low	Orphan blue underline line below the paragraph ending "征求它们的看法。"	lower middle, above 7.3.2 heading
+133	low	Orphan blue underline segment below the Template lens bullet (under "Gurnee, Sofroniew et al., 2026")	upper middle, after bullet list
+157	low	Link underline extends onto "报告。" after "Anthropic Insights" link text	top, first bullet
+149	low	URL underline in footnote 13 extends past end of URL text	footnote, bottom
+174	low	Orphan black horizontal rule below Table 8.1.A caption (no footnote follows; likely leftover link underline of "Claude Opus 5 System Card")	below table caption
+176	low	Figure point labels still English effort names (Low/Medium/High/Extra high/Max/None) - arguably acceptable as effort-level names	FrontierCode Main chart
+177	low	Same as 176: effort-level point labels in English	FrontierCode Extended chart

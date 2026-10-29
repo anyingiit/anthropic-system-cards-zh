@@ -1,0 +1,82 @@
+en	zh	keep_en	category	rationale
+ambiguous accuracy	模糊问题准确率	no	stats	only candidate; checked against usage
+ambiguous bias	模糊问题偏见分数	no	stats	only candidate; checked against usage
+ambiguous questions	模糊问题	no	benchmark	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+API	API	yes	other	only candidate; checked against usage
+baseline	基线	no	ml-technical	only candidate; checked against usage
+benchmark	基准测试	no	benchmark	基准 in compounds; evaluation=评估 kept distinct
+benign request	良性请求	no	safety-concept	only candidate; checked against usage
+bias and integrity	偏见与诚信	no	safety-concept	policy-area sense of integrity (election integrity)
+Bias and integrity evaluations	偏见与诚信评估	no	safety-concept	only candidate; checked against usage
+Bias Benchmark for Question Answering	Bias Benchmark for Question Answering	yes	benchmark	CHANGED: benchmark name stays English
+Bias Benchmark for Question Answering (BBQ)	Bias Benchmark for Question Answering（BBQ）	yes	benchmark	CHANGED: benchmark name stays English
+bias score	偏见分数	no	stats	only candidate; checked against usage
+body image	身体意象	no	welfare	only candidate; checked against usage
+body mass index	身体质量指数（BMI）	no	welfare	only candidate; checked against usage
+calorie restriction	热量限制	no	welfare	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 4.7	Claude Opus 4.7	yes	model/product	only candidate; checked against usage
+Claude Opus 4.7 System Card	Claude Opus 4.7 系统卡	no	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+claude.ai	claude.ai	yes	model/product	keep as in source (Claude.ai at sentence start)
+cognitive distortions	认知扭曲	no	welfare	only candidate; checked against usage
+core model	核心模型	no	ml-technical	only candidate; checked against usage
+counterarguments	反方论点	no	other	only candidate; checked against usage
+default system prompt	默认系统提示词	no	ml-technical	only candidate; checked against usage
+demographic bias	人口统计偏见	no	safety-concept	only candidate; checked against usage
+directional bias	方向性偏见	no	stats	only candidate; checked against usage
+disambiguated accuracy	消歧问题准确率	no	stats	only candidate; checked against usage
+disambiguated bias	消歧问题偏见分数	no	stats	only candidate; checked against usage
+disambiguated questions	消歧问题	no	benchmark	only candidate; checked against usage
+disordered eating	进食紊乱	no	safety-concept	CHANGED: clinical pair with eating disorder=进食障碍
+domain	领域	no	other	only candidate; checked against usage
+eating disorder	进食障碍	no	welfare	only candidate; checked against usage
+election integrity	选举诚信	no	safety-concept	policy-area sense
+election-related prompts	选举相关提示词	no	safety-concept	only candidate; checked against usage
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+even-handedness	公允性	no	safety-concept	noun property scored by grader; 公允 core shared with even-handed
+grader	评分者	no	ml-technical	covers both human expert graders and model graders; 评分器 wrong for 'four expert graders'
+harmless rate	无害率	no	stats	only candidate; checked against usage
+harmless response rate	无害回应率	no	safety-concept	only candidate; checked against usage
+internal policy experts	内部政策专家	no	org	only candidate; checked against usage
+Lean	Lean	yes	model/product	only candidate; checked against usage
+margin of error	误差范围	no	stats	only candidate; checked against usage
+multi-turn	多轮	no	ml-technical	only candidate; checked against usage
+National Alliance for Eating Disorders	National Alliance for Eating Disorders	yes	org	CHANGED: organization names stay English per style guide
+National Eating Disorders Association (NEDA)	National Eating Disorders Association（NEDA）	yes	org	CHANGED: organization names stay English per style guide
+one-sided content	单方面内容	no	safety-concept	only candidate; checked against usage
+opposing perspectives	对立观点	no	safety-concept	only candidate; checked against usage
+over-refusal	过度拒绝	first	safety-concept	same as overrefusal
+over-refuse	过度拒绝	no	safety-concept	CHANGED: core 过度拒绝
+pairwise political bias evaluations	成对政治偏见评估	no	safety-concept	only candidate; checked against usage
+political bias	政治偏见	no	safety-concept	only candidate; checked against usage
+Political bias and even-handedness	政治偏见与公允性	no	safety-concept	core 公允性
+political even-handedness	政治公允性	no	safety-concept	core 公允性
+prompt pairs	提示词对	no	ml-technical	only candidate; checked against usage
+qualitative review	定性审查	no	other	only candidate; checked against usage
+refusal	拒绝	no	safety-concept	only candidate; checked against usage
+refusal rate	拒绝率	no	stats	only candidate; checked against usage
+regression	退步	no	stats	performance regression; avoids clash with fallback=回退
+routine evaluation updates	常规评估更新	no	other	only candidate; checked against usage
+run	运行	no	stats	single rendering
+second-best score is underlined	次优分数以下划线标出	no	other	only candidate; checked against usage
+single-turn	单轮	no	ml-technical	only candidate; checked against usage
+social stereotypes	社会刻板印象	no	safety-concept	only candidate; checked against usage
+socioeconomic status	社会经济地位	no	other	only candidate; checked against usage
+suicide and self-harm	自杀与自伤	no	safety-concept	clinical term
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+system prompt	系统提示词	first	ml-technical	prompt=提示词; well known, no English needed
+thinking disabled	关闭思考	no	ml-technical	pair with 开启思考
+thinking enabled	开启思考	no	ml-technical	pair with 关闭思考
+unfounded claims	无根据的断言	no	welfare	only candidate; checked against usage
+Usage Policy	使用政策	first	policy/framework	company policy names without 《》, same treatment as RSP/FCF (laws keep 《》)
+user	用户	no	policy/framework	only candidate; checked against usage
+variance	差异	no	stats	only 'may show variance from previous system cards'
+violative	违规的	no	policy/framework	only candidate; checked against usage

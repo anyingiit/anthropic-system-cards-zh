@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01305	low	readability	或其他第三方工作	或其他第三方的工作	add 的 so "work" clearly attaches to all three owners
+u01282	low	readability	过去用户轮次	此前用户轮次	"past user turns" = earlier turns in the conversation; 此前 reads more naturally

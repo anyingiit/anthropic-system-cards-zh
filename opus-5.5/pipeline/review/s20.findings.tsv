@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01963	medium	terminology	LLM-as-a-judge 评判模型	LLM 评判模型（LLM-as-a-judge）	glossary: LLM-as-a-judge = LLM 评判模型; English kept as the existing gloss
+u01966	medium	terminology	评分模型	评分者模型	glossary: grader = 评分者
+u01971	medium	terminology	评分模型	评分者模型	glossary: grader = 评分者
+u01966	medium	terminology	GPT-5.5 System Card	GPT-5.5 系统卡	glossary: System Card = 系统卡 (…System Card = …系统卡)
+u01966	low	readability	回退至 Claude Opus 5 的拒绝回退	指向 Claude Opus 5 的拒绝回退	redundant double 回退
+u01971	low	readability	回退至 Claude Opus 5 的拒绝回退	指向 Claude Opus 5 的拒绝回退	redundant double 回退

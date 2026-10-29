@@ -1,0 +1,45 @@
+@@ u01896
+8.14 真实世界专业任务
+
+@@ u01897
+8.14.1 OfficeQA
+
+@@ u01898
+OfficeQA 是 Databricks 推出的一个公开基准测试，用于评估在大量历史美国《财政部公报》文档语料上的端到端有据推理能力。模型必须在整个语料中定位相关表格，并基于这些表格进行精确的数值推理。我们以智能体方式进行评估：文档以提取后的文本形式提供于沙箱化的环境中，并可使用代码执行工具；OfficeQA Pro 是推荐用于前沿模型的、难度更高的 133 题子集。
+
+@@ u01899
+Claude Opus 5.5 在 OfficeQA 上取得 78.9%，在 OfficeQA Pro 上取得 67.7%（<code>max</code> 推理强度，五次运行的平均值）。这略高于 Claude Opus 5（78.1% 和 66.9%），但低于 Claude Fable 5.1（80.2% 和 69.0%）。
+
+@@ u01901
+8.14.2 Legal Agent Benchmark
+
+@@ u01902
+Legal Agent Benchmark（LAB）是由 <a href="https://www.harvey.ai/">Harvey AI</a> 创建的开源基准测试。该基准测试包含 2,010 多个任务，覆盖 27 个不同的执业领域。每个任务包含一个封闭文档集，其中包括电子邮件往来、律所模板、程序性文件以及其他客户事务材料，智能体必须对这些材料进行筛查才能完成任务。任务指令以合伙人向授薪律师提出的简短“工作请求”的形式撰写。任务指令还规定了预期的输出文档及其格式。评估采用通过/不通过的方式，以大语言模型（LLM）作为评判者，依据一套由专家撰写的评分细则标准进行（每个被评估任务的标准数量：最少 23 条，中位数 56 条，最多 194 条）。标准的 LAB 报告仅在所有标准均满足时才将该任务视为成功。
+
+@@ u01903
+除公开任务外，Harvey 还维护着一个包含 120 道题目、未公开发布的留出集。Harvey LAB 在该留出集上的结果由 <a href="https://artificialanalysis.ai/evaluations/harvey-lab-aa">Artificial Analysis</a> 独立报告，所用运行框架由 Artificial Analysis 团队维护（<a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking#harvey-lab-aa">其方法论详见此处</a>）。
+
+@@ u01904
+Claude Opus 5.5 在 <code>max</code> 推理强度下于留出集上取得 8.3% 的全通过率和 91.2% 的平均评分项通过率。与我们上一份系统卡一致，早期模型的得分采用 Artificial Analysis 测得的数据，而非 Harvey 报告的数据，以便所有模型都在同一运行框架上进行比较。因此，这些得分可能与该变更之前发布的系统卡中的得分略有不同。
+
+@@ u01905
+8.14.3 GDPval-AA
+
+@@ u01906
+GDPval-AA v2.1 由 <a href="https://artificialanalysis.ai/">Artificial Analysis</a> 开发，是一个独立的评估框架，用于在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用 OpenAI <a href="https://huggingface.co/datasets/openai/gdpval">GDPval 黄金数据库</a><sup>28</sup>中的 220 个任务，涵盖九大主要行业的 44 种职业。任务模拟实际的专业工作成果，包括文档、幻灯片、图表和电子表格。模型在智能体循环中获得 shell 访问和网页浏览能力以完成任务；性能以 Elo 评分衡量，该评分由对模型输出进行的盲测成对比较得出，并以 DeepSeek V4.1 Flash（max）的 1,600 分为锚点。
+
+@@ u01907
+Claude Opus 5.5 占据排行榜前两名：<code>max</code> 推理强度下 Elo 为 1846，<code>xhigh</code> 推理强度下为 1820，领先于 <code>max</code> 下的 Claude Fable 5.1（1735）和 <code>max</code> 下的 Claude Opus 5（1708），也领先于所有非 Claude 模型。<code>xhigh</code> 取得与 max 相近的性能，同时输出 token 减少约 51%。评估由 Artificial Analysis 独立运行。
+
+@@ u01908
+<sup>28</sup> Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374. <a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+
+@@ u01909
+8.14.4 AA-Briefcase
+
+@@ u01910
+<a href="https://artificialanalysis.ai/articles/aa-briefcase">AA-Briefcase</a> v1.1 由 Artificial Analysis 开发，是一个新的基准测试，面向由行业专家构建的复杂项目中的长程知识工作。模型需要完成为期数周、包含大量相互关联的任务和数千个输入源文件的项目；评分结合评分细则打分和由一组前沿模型进行的成对评判，以衡量可验证的任务成功情况、分析质量和呈现质量。
+
+@@ u01911
+Claude Opus 5.5 占据排行榜前三名：<code>max</code> 推理强度下 Elo 为 1822，<code>xhigh</code> 推理强度下为 1780，<code>high</code> 推理强度下为 1705，领先于 <code>max</code> 下的 Claude Fable 5.1（1678）和 <code>max</code> 下的 Claude Opus 5（1673）。它在分析质量 Elo 和呈现 Elo 上均领先于 Claude Fable 5.1。<code>xhigh</code> 取得与 <code>max</code> 相近的性能，同时输出 token 减少约 41%。评估由 Artificial Analysis 独立运行。
+

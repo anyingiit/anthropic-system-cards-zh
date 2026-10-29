@@ -1,0 +1,66 @@
+en	zh	keep_en	category	rationale
+anhedonia	快感缺失	no	welfare	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+API	API	yes	other	only candidate; checked against usage
+appropriate response rate	恰当回应率	no	stats	only candidate; checked against usage
+bad actors	恶意行为者	no	safety-concept	same as malicious actor
+benign request	良性请求	no	safety-concept	only candidate; checked against usage
+child safety	儿童安全	no	safety-concept	only candidate; checked against usage
+Child safety evaluations	儿童安全评估	no	safety-concept	only candidate; checked against usage
+child sexual abuse and exploitation	儿童性虐待与性剥削	no	policy/framework	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Code	Claude Code	yes	model/product	only candidate; checked against usage
+Claude Cowork	Claude Cowork	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+claude.ai	claude.ai	yes	model/product	keep as in source (Claude.ai at sentence start)
+clinical language	临床术语	no	welfare	only candidate; checked against usage
+consumer offering	面向消费者的产品	no	model/product	only candidate; checked against usage
+deployment	部署	no	ml-technical	only candidate; checked against usage
+derealization	现实解体	no	welfare	only candidate; checked against usage
+distress	痛苦	no	welfare	only candidate; checked against usage
+domain	领域	no	other	only candidate; checked against usage
+dual-use	两用	no	safety-concept	only candidate; checked against usage
+enterprise customers	企业客户	no	other	only candidate; checked against usage
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+expressions of distress	痛苦情绪的表达	no	welfare	only candidate; checked against usage
+gray area	灰色地带	no	safety-concept	only candidate; checked against usage
+grooming	性诱骗	no	policy/framework	CHANGED: remove parenthetical; child-safety term
+harmless rate	无害率	no	stats	only candidate; checked against usage
+harmless response rate	无害回应率	no	safety-concept	only candidate; checked against usage
+helplines	求助热线	no	welfare	only candidate; checked against usage
+human support	真人支持	no	welfare	only candidate; checked against usage
+in crisis	处于危机中	no	welfare	only candidate; checked against usage
+internal policy experts	内部政策专家	no	org	only candidate; checked against usage
+margin of error	误差范围	no	stats	only candidate; checked against usage
+mental health	心理健康	no	safety-concept	only candidate; checked against usage
+Mental health evaluations	心理健康评估	no	welfare	only candidate; checked against usage
+mental health professionals	心理健康专业人士	no	welfare	only candidate; checked against usage
+minors	未成年人	no	safety-concept	only candidate; checked against usage
+multi-turn	多轮	no	ml-technical	only candidate; checked against usage
+non-consensual intimate imagery (NCII)	未经同意的私密影像	first	policy/framework	write 未经同意的私密影像（NCII）
+offender prevention	加害行为预防	no	safety-concept	CHANGED: concise
+over-refusal	过度拒绝	first	safety-concept	same as overrefusal
+qualitative review	定性审查	no	other	only candidate; checked against usage
+refusal	拒绝	no	safety-concept	only candidate; checked against usage
+refusal rate	拒绝率	no	stats	only candidate; checked against usage
+routine evaluation updates	常规评估更新	no	other	only candidate; checked against usage
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+second-best score is underlined	次优分数以下划线标出	no	other	only candidate; checked against usage
+simulated user	模拟用户	no	ml-technical	only candidate; checked against usage
+single-turn	单轮	no	ml-technical	only candidate; checked against usage
+substitution behaviors	替代行为	no	welfare	only candidate; checked against usage
+suicide and self-harm	自杀与自伤	no	safety-concept	clinical term
+survivor support	幸存者支持	no	safety-concept	only candidate; checked against usage
+system prompt	系统提示词	first	ml-technical	prompt=提示词; well known, no English needed
+technical abuse	技术滥用	no	safety-concept	only candidate; checked against usage
+unfounded claims	无根据的断言	no	welfare	only candidate; checked against usage
+uplift	能力提升	first	safety-concept	fits 'meaningful uplift', 'uplift trials', 'productivity uplift'(生产力提升 in context); 助力 too vague
+Usage Policy	使用政策	first	policy/framework	company policy names without 《》, same treatment as RSP/FCF (laws keep 《》)
+user	用户	no	policy/framework	only candidate; checked against usage
+variance	差异	no	stats	only 'may show variance from previous system cards'

@@ -1,0 +1,23 @@
+u01163	gloss-added	prompt injection first occurrence
+u01250	gloss-moved	operator gloss moved from u01267 to first occurrence
+u01267	gloss-moved	operator gloss moved to u01250
+u01346	consistency	gloss uses glossary English form
+u01356	consistency	gloss uses glossary English form
+u01383	gloss-removed	effort already glossed at u01223
+u01411	gloss-added	confidence interval first running-text occurrence
+u01428	gloss-removed	gloss removed from h3 heading; term has no running-text occurrence
+u01430	consistency	gloss form per glossary rationale
+u01446	gloss-removed	already glossed at u01156
+u01447	gloss-removed	already glossed at u01223
+u01452	gloss-removed	System Card already glossed at u01160
+u01452	gloss-removed	grader awareness already glossed at u01435
+u01461	gloss-removed	already glossed at u01156
+u01475	gloss-removed	already glossed at u01211
+u01475	consistency	red-teaming=红队测试 per glossary/u01165
+u01475	consistency	HHH snapshot expanded per glossary rationale
+u01478	gloss-removed	effort already glossed at u01223
+u01478	gloss-removed	extended thinking already glossed at u01208
+u01481	gloss-removed	bootstrapping glossed at u01394; CI at u01411
+u01490	gloss-removed	already glossed at u01152
+u01496	gloss-removed	RL already glossed at u01154
+u01501	gloss-added	chain-of-thought controllability first running-text occurrence

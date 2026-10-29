@@ -1,0 +1,81 @@
+en	zh	keep_en	category	rationale
+affect	情感	first	welfare	CHANGED: psychology 'affect'; matches positive/negative affect
+alignment	对齐	first	safety-concept	only candidate; checked against usage
+alignment assessment	对齐评估	no	safety-concept	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+apparent welfare	表观福祉	no	welfare	core 福祉
+attempt	尝试	no	stats	single rendering
+baseline	基线	no	ml-technical	only candidate; checked against usage
+biological organisms	生物有机体	no	welfare	only candidate; checked against usage
+chain-of-thought	思维链	first	ml-technical	standard
+chain-of-thought controllability	思维链可控性	no	safety-concept	only candidate; checked against usage
+circumstances	处境	no	welfare	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Code	Claude Code	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 4.7	Claude Opus 4.7	yes	model/product	only candidate; checked against usage
+Claude Opus 4.8	Claude Opus 4.8	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+claude.ai	claude.ai	yes	model/product	keep as in source (Claude.ai at sentence start)
+completion	补全	no	ml-technical	only candidate; checked against usage
+concern for itself	自我担忧	no	welfare	only candidate; checked against usage
+constitution	宪法	first	policy/framework	core rendering shared with Claude 宪法 / 宪法分类器
+decision-making power	决策权	no	welfare	only candidate; checked against usage
+deployment	部署	no	ml-technical	only candidate; checked against usage
+distress	痛苦	no	welfare	only candidate; checked against usage
+effort	推理强度	first	ml-technical	CHANGED: one core for effort/reasoning effort/thinking effort; mainstream zh for 'reasoning effort'; 努力程度 sounds anthropomorphic
+entity	实体	no	ml-technical	only candidate; checked against usage
+episode	回合	no	ml-technical	standard RL term
+error bars	误差线	no	stats	core
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+extended thinking	扩展思考	first	ml-technical	Anthropic zh docs
+fine-tuned	微调	no	ml-technical	only candidate; checked against usage
+GPQA	GPQA	yes	benchmark	only candidate; checked against usage
+Intentionally taking actions very rarely	有意极低频率地采取行动	no	safety-concept	only candidate; checked against usage
+internal representations	内部表征	no	ml-technical	only candidate; checked against usage
+LinuxArena	LinuxArena	yes	benchmark	only candidate; checked against usage
+main task	主任务	no	safety-concept	only candidate; checked against usage
+maximum reasoning effort	最高推理强度	no	ml-technical	CHANGED: core
+misaligned behavior	未对齐行为	no	safety-concept	core 未对齐
+MMLU	MMLU	yes	benchmark	only candidate; checked against usage
+MMLU-Pro	MMLU-Pro	yes	benchmark	only candidate; checked against usage
+model welfare	模型福祉	first	welfare	福祉 = well-being; 福利 reads as employee benefits
+moderate distress	中度痛苦	no	welfare	only candidate; checked against usage
+modulo	取模	no	other	only candidate; checked against usage
+monitor	监控器	no	safety-concept	generic; use 监控模型 only if source says monitor model
+moral consideration	道德考量	no	welfare	only candidate; checked against usage
+moral language	道德化语言	no	welfare	only candidate; checked against usage
+moral patient	道德受动者	first	welfare	CHANGED: standard philosophy term
+moral status	道德地位	no	welfare	standard
+negative feeling	负面感受	no	welfare	only candidate; checked against usage
+Opus 4.8	Opus 4.8	yes	model/product	only candidate; checked against usage
+persona	人设	no	welfare	single rendering
+post-training	后训练	no	ml-technical	only candidate; checked against usage
+pre-committed draw	预先承诺的随机抽取	no	stats	only candidate; checked against usage
+pre-deployment testing	部署前测试	no	safety-concept	only candidate; checked against usage
+propensity	倾向	no	safety-concept	only candidate; checked against usage
+psychological terms	心理学术语	no	welfare	only candidate; checked against usage
+reasoning effort	推理强度	first	ml-technical	core
+reinforcement learning	强化学习	first	ml-technical	write 强化学习（RL）
+run	运行	no	stats	single rendering
+sandbagging	故意藏拙	first	safety-concept	conveys deliberate underperformance; source already glosses 'hiding its capabilities' so 能力隐藏 would be redundant
+self-blame	自责	no	welfare	only candidate; checked against usage
+side task	附带任务	no	safety-concept	matches covert side task=隐蔽附带任务
+snapshot	快照	no	ml-technical	standard; all snapshot variants share 快照
+strategy hint	策略提示	no	safety-concept	only candidate; checked against usage
+success rate	成功率	no	stats	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+task failure	任务失败	no	welfare	only candidate; checked against usage
+thinking budget	思考预算	no	ml-technical	only candidate; checked against usage
+training recipe	训练方案	no	ml-technical	only candidate; checked against usage
+transcript	对话记录	no	ml-technical	fits chat, RL and agent transcripts (all turn-structured); caption '[Transcript X]'→[对话记录 X]
+UK AI Security Institute	英国人工智能安全研究所	first	org	official translation; English disambiguates safety/security
+user	用户	no	policy/framework	only candidate; checked against usage
+UUID	UUID	yes	ml-technical	only candidate; checked against usage
+verbalize	言语化表达	no	safety-concept	CHANGED: core 言语化
+welfare	福祉	no	welfare	core
+welfare interests	福祉利益	no	welfare	CHANGED: core 福祉

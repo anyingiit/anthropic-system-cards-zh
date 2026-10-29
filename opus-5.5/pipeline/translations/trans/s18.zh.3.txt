@@ -1,0 +1,42 @@
+@@ u01857
+8.13 多模态
+
+@@ u01858
+8.13.1 Chartography
+
+@@ u01859
+Chartography<sup>23</sup> 是 Surge AI 推出的一个图表理解基准测试，包含 100 个任务，涉及现有基准测试中很少评估的专业图表类型。其中包括 Kaplan–Meier 曲线图、K 线图、等值线图、风玫瑰图、桑基图、伯德图和三维曲面图。由于不同类型的图表能够被读取的精度不同，每个答案都对照专家为该特定图表设定的可接受范围进行评分，而不是采用单一的固定容差。
+
+@@ u01860
+在所有运行中，模型均配置为启用自适应思考和 <code>max</code> 推理强度。模型分别在有工具和无工具的条件下接受评估。在有工具的条件下评估时，模型会获得一个⟦P⟧容器（其中装有图像文件和标准库）以及一个图像裁剪工具。我们内部的 Chartography 评分实现与官方代码仓库中的任务及专家确定的可接受答案范围一致。<sup>24</sup> 为确保各模型之间的评分可比，我们遵循 Surge AI 排行榜的做法，使用 Gemini 3.5 Flash 作为评分者；以往的系统卡显示的得分略低，原因是仅对 Claude 模型使用了 Claude Sonnet 4.6 作为评判者。
+
+@@ u01861
+<sup>23</sup> Surge AI (2026). Chartography: A benchmark for professional chart understanding. Surge AI. <a href="https://surgehq.ai/blog/chartography">https://surgehq.ai/blog/chartography</a>
+
+@@ u01863
+Claude Opus 5.5 在无工具条件下得分 64.4%，在有工具条件下得分 89.0%。Claude Fable 5.1 的得分分别为 44.8% 和 88.4%，而 Claude Opus 5 的得分分别为 29.8% 和 83.4%。
+
+@@ u01864
+<b>[图 8.13.1.A] Chartography 得分。</b>Claude 模型在自适应思考和 <code>max</code> 推理强度下评估，分有工具和无工具两种条件。得分为五次运行的平均值。图中显示 95% 置信区间。Gemini 3.8 Flash 和 GPT-5.6 Sol 的得分为 Surge AI 公开报告的结果，在无工具条件下评估。
+
+@@ u01865
+在无工具条件下，Claude Opus 5.5 在原始视觉推理能力上呈现跨越式提升，大幅领先 Claude Fable 5.1。
+
+@@ u01866
+<sup>24</sup> Surge AI (2026). Chartography [Code repository]. GitHub. <a href="https://github.com/surge-ai/chartography">https://github.com/surge-ai/chartography</a>
+
+@@ u01868
+<b>[图 8.13.1.B] Chartography 得分（无工具）。</b>模型在自适应思考下以不同的推理强度档位进行评估。我们使用 effort 参数来调整所投入的测试时计算量。得分为每个推理强度档位下五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01869
+在可以使用工具的条件下，Claude Opus 5.5 在得分–成本前沿上帕累托占优于以往的 Claude 模型。
+
+@@ u01871
+<b>[图 8.13.1.C] Chartography 得分（有工具）。</b>模型在自适应思考下以不同的推理强度档位进行评估。我们使用 effort 参数来调整所投入的测试时计算量。得分为每个推理强度档位下五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01872
+8.13.2 BenchCAD
+
+@@ u01873
+BenchCAD<sup>25</sup> 是一个面向程序化 CAD（计算机辅助设计）推理的基准测试，由 17,900 个经执行验证的 CadQuery 程序构建而成，涵盖 106 个工业零件族，其中大约一半以真实的 ISO、DIN、EN、ASME 和 IEC 规格说明表为依据。该基准测试将 CAD 能力分解为四个相互匹配的任务；我们报告 Vision2Code 任务上的结果，该任务要求模型根据多视图渲染图生成 CadQuery 代码。
+

@@ -1,0 +1,6 @@
+id	type	what
+u00506	gloss-moved	FCF gloss moved out of link text; English + abbreviation merged into one parenthesis
+u00536	consistency	capture-the-flag exercises: 练习 -> 演练 per glossary
+u00585	gloss-moved	CAISI English gloss removed from h3 heading
+u00587	gloss-moved	CAISI English gloss placed at first running-text occurrence (Center for AI Standards and Innovation，CAISI)
+u00589	consistency	red-team gloss uses glossary English "red teaming"

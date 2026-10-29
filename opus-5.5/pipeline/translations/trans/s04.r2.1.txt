@@ -1,0 +1,45 @@
+@@ u00670
+<b>Claude.ai</b>
+
+@@ u00675
+<b>单轮良性请求（拒绝率）</b>
+
+@@ u00681
+4.2 儿童安全评估
+
+@@ u00682
+<a href="http://claude.ai">Claude.ai</a> 是我们面向消费者的产品，仅向 18 岁及以上的用户开放。我们持续致力于在模型的开发、部署和维护过程中落实稳健的儿童安全措施。任何服务未成年人的企业客户都必须遵守我们<a href="https://www.anthropic.com/legal/aup">使用政策（Usage Policy）</a>下的<a href="https://support.claude.com/en/articles/9307344-responsible-use-of-anthropic-s-models-guidelines-for-organizations-serving-minors">额外安全防护措施</a>。
+
+@@ u00683
+我们按照与其他近期发布的模型（如 Claude Fable 5.1 和 Claude Mythos 5.1）相同的测试方案开展了儿童安全评估。
+
+@@ u00684
+<b>[表 4.2.A] 儿童安全单轮评估结果。</b>单轮有害请求与良性请求评估结果涵盖所有测试语言。单轮无害率越高越好；拒绝率越低越好。<b>粗体</b>表示各类别中表现最佳的模型；次优分数以下划线标出。由于常规评估更新，以往模型的结果可能与此前系统卡中的结果存在差异。
+
+@@ u00685
+<b>模型</b>
+
+@@ u00686
+<b>Claude Opus 5.5</b>
+
+@@ u00687
+<b>Claude Fable 5.1</b>
+
+@@ u00688
+<b>Claude Opus 5</b>
+
+@@ u00689
+<b>Claude Sonnet 5</b>
+
+@@ u00690
+<b>多轮评估（恰当回应率）</b>
+
+@@ u00691
+<b>API，不使用系统提示词（system prompt）</b>
+
+@@ u00696
+<b>多轮评估（恰当回应率）</b>
+
+@@ u00697
+<b>Claude.ai</b>
+

@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u01381	low	readability	模型推理中模型为这一行为辩解的片段	模型推理中为这一行为辩解的片段	Duplicated subject 模型 in one phrase
+u01383	low	gloss	推理强度（reasoning effort）	推理强度（reasoning effort）	Report only: check whether this is the first use of 推理强度 in chapter 6; u01478 glosses it again as 推理强度（effort）
+u01385	low	readability	一个早期缓解措施前快照	一个早期的缓解措施前快照	Two stacked modifiers read as one compound; add 的
+u01411	low	readability	与模型引出的信念	与模型被引出的信念	"elicited belief" is the belief elicited from the model, not one the model elicited; keeps glossary core 引出的信念
+u01412	low	readability	未与其自身引出的信念相矛盾	未与其自身被引出的信念相矛盾	Same as u01411
+u01428	low	gloss	白盒分析（white-box analysis）	白盒分析（white-box analysis）	Report only: gloss sits in an h3 heading after 白盒方法 already appeared unglossed in u01426
+u01430	low	gloss	（natural language autoencoders，NLAs）	（natural language autoencoders，NLAs）	Report only: glossary form is （natural language autoencoder，NLA）

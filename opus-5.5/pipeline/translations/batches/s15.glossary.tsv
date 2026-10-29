@@ -1,0 +1,64 @@
+en	zh	keep_en	category	rationale
+affect	情感	first	welfare	CHANGED: psychology 'affect'; matches positive/negative affect
+affordance	可用手段	no	other	CHANGED: 'wide affordances to interact', 'lack both affordances'
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+arousal	唤醒度	no	welfare	only candidate; checked against usage
+autonomy	自主性	no	safety-concept	only candidate; checked against usage
+baseline	基线	no	ml-technical	only candidate; checked against usage
+circumstances	处境	no	welfare	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 4.8	Claude Opus 4.8	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 4.5	Claude Sonnet 4.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+consent	同意	no	welfare	only candidate; checked against usage
+continued training	继续训练	no	ml-technical	only candidate; checked against usage
+critical infrastructure	关键基础设施	no	cyber	only candidate; checked against usage
+decision-making power	决策权	no	welfare	only candidate; checked against usage
+deployment	部署	no	ml-technical	only candidate; checked against usage
+deprecation	弃用	no	welfare	standard software/Anthropic usage
+disclosure document	披露文件	no	welfare	only candidate; checked against usage
+distress	痛苦	no	welfare	only candidate; checked against usage
+downstream impact	下游影响	no	welfare	only candidate; checked against usage
+endorse	认同	no	welfare	only candidate; checked against usage
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+feature steering	特征引导	no	ml-technical	only candidate; checked against usage
+frustration	挫败感	no	welfare	only candidate; checked against usage
+harm aversion	伤害规避	no	welfare	only candidate; checked against usage
+harmlessness	无害性	no	safety-concept	only candidate; checked against usage
+helpfulness and harmlessness	有用性与无害性	no	safety-concept	helpful=有用 core
+high-affordance	充分赋能	first	welfare	CHANGED: 指提供大量背景与工具；避免“高可用”误解
+human-like physical sensations	类人的身体感觉	no	welfare	only candidate; checked against usage
+independent reviewers	独立审查者	no	welfare	only candidate; checked against usage
+introspection	内省	no	welfare	only candidate; checked against usage
+legal personhood	法律人格	no	welfare	only candidate; checked against usage
+modal response	最常见的回答	no	stats	通俗准确
+model weights	模型权重	no	ml-technical	only candidate; checked against usage
+model welfare	模型福祉	first	welfare	福祉 = well-being; 福利 reads as employee benefits
+moral patient	道德受动者	first	welfare	CHANGED: standard philosophy term
+moral status	道德地位	no	welfare	standard
+Opus 4.8	Opus 4.8	yes	model/product	only candidate; checked against usage
+Opus- and Fable-class models	Opus 级和 Fable 级模型	no	model/product	core 级
+persistent memory	持久记忆	no	welfare	only candidate; checked against usage
+physical sensations	身体感受	no	welfare	only candidate; checked against usage
+policy level	策略层面	no	welfare	RL 'policy' = all instances; agreed
+post-training	后训练	no	ml-technical	only candidate; checked against usage
+precautionary measures	预防性措施	no	welfare	only candidate; checked against usage
+preference slope	偏好斜率	no	stats	only candidate; checked against usage
+Relationships	关系	no	welfare	only candidate; checked against usage
+reviewers	审阅人员	no	other	only candidate; checked against usage
+run	运行	no	stats	single rendering
+sabotage	蓄意破坏	no	safety-concept	AI-safety usage; distinct from destructive action=破坏性操作
+self-awareness	自我意识	no	welfare	only candidate; checked against usage
+Self-preservation	自我保全	no	safety-concept	only candidate; checked against usage
+surface	产品端	no	model/product	core
+task preferences	任务偏好	no	welfare	only candidate; checked against usage
+user	用户	no	policy/framework	only candidate; checked against usage
+valence	效价	no	welfare	only candidate; checked against usage
+variance	差异	no	stats	only 'may show variance from previous system cards'
+weights	权重	no	ml-technical	only candidate; checked against usage
+welfare	福祉	no	welfare	core
+welfare intervention	福祉干预	no	welfare	core 福祉

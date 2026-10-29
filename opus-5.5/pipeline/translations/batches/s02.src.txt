@@ -1,0 +1,138 @@
+@@ u00374 | h3 | p34
+2.3.2 High-level notes on the reasoning behind our determination
+
+@@ u00375 | p | p34
+Claude Opus 5.5 has capabilities in the AI R&amp;D domain that are at or slightly above those of Claude Mythos 5.1, our previous capability frontier.
+
+@@ u00376 | p | p34
+The way we assess the risk threshold on autonomy threat model 2 for Claude Opus 5.5 follows the same methods established in recent system cards.
+
+@@ u00377 | p | p34
+Our RSP and FCF specifies that the automated AI R&amp;D threshold is met if we determine that either (1) our models would be able to fully substitute for our entire set of Research Scientists and Research Engineers, at competitive costs (within a factor of five); or (2) there is “dramatic acceleration” of the pace of AI progress for reasons that likely relate to the automation of AI R&amp;D. Our assessment addresses both paths:
+
+@@ u00378 | li | p35
+<b>On substitution (path 1).</b> The most significant factor in our determination, as with prior models, is that we have been using Claude Opus 5.5 extensively in the course of our own day-to-day research and engineering during the pre-release period, and it does not seem close to being able to substitute for our Research Scientists and Research Engineers, especially relatively senior ones. Section 2.3.3 discusses patterns of behavior where Claude Opus 5.5 falls short of what we would expect from a competent human researcher. On CoBench 2.1, Opus 5.5 scores within noise of our previous frontier, far below the score that, as discussed in the Section 2.3.4, we think a model able to fully substitute for our research staff would reach.
+
+@@ u00379 | li | p35
+<b>On dramatic acceleration (path 2).</b> We assess the pace of our AI progress in two ways. First, on the refit AECI, Claude Opus 5.5 is above the historical trend line and on trend with the Claude Mythos models; we do not read this as a further slope change beyond the one already observed for the Claude Mythos models (see Section 2.3.5). Second, our internal measures of AI-driven research acceleration (discussed in our August 2026 Risk Report), which are only partially published, do not show a sustained AI-attributable 2× acceleration in the pace of our progress, though some of these measures have moved, and we are monitoring them closely.
+
+@@ u00380 | p | p35
+Recent models have crossed the highest human baselines for many of the automated task-based AI R&amp;D evaluations described in <a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Section 8.3</a> of the Claude Opus 4.6 System Card, and results on such tasks are no longer a significant component of our RSP and FCF capability threshold determinations. As such, we have not run these automated evaluations for Claude Opus 5.5.
+
+@@ u00381 | h3 | p35
+2.3.3 Qualitative shortcomings of Claude Opus 5.5 relative to human
+
+@@ u00382 | h3 | p35
+researchers
+
+@@ u00383 | p | p35
+As in some previous system cards, we have collected and examined examples of cases from real-world internal usage where Claude Opus 5.5 fell short of the performance we would expect from skilled human researchers or failed to adequately substitute for or automate human guidance. (Many of these issues are related to behavioral or alignment-adjacent issues, but in ways that nonetheless limit our ability to use the model to automate work internally, and so are relevant to a capability assessment.)
+
+@@ u00384 | p | p35
+We do not quote specific examples of shortcomings in this section; some can be found in other sections of the system card. At a high level, we find that Claude Opus 5.5 still has many weaknesses compared to Anthropic research staff that would prevent it from being a full replacement for human researchers.
+
+@@ u00385 | p | p36
+The main issues we observe are around epistemic quality and instruction following. In an early and noisy analysis of flagged behavior in our internal agent deployments, overstating the scope of work and stripping known qualifiers from results rose for Claude Opus 5.5 relative to previous models. A subsequent independent blind read of real messages found that Claude Opus 5.5 dropped qualifiers no more often than previous models. Similar to previous models, the top subcategory of flagged behavior was asserting unverified inferences as established fact. The second most common subcategory was dismissing its own doubts or abandoning its own stated plan, which also rose in frequency relative to previous models. Examples from internal use include describing a partial check as a full read and turning a tentative reading into a recommendation without checking it.
+
+@@ u00386 | p | p36
+We also see strategic mistakes. In internal use, Claude Opus 5.5 has addressed review feedback narrowly without reconsidering whether the overall design is right, and has checked a plan against requirements it wrote itself rather than against the people the plan was designed to support. As with previous models, it is weaker on open-ended research: internal users report that it mostly tests incremental ideas and prefers less ambitious hypotheses, and in our human-run biology exercise, it deferred to the published literature and struggled to develop novel ideas (Section 2.2.2).
+
+@@ u00387 | p | p36
+Some issues that were more prominent in previous models are reduced. Claude Opus 5.5 is less destructive than any previously released model; much of the drop relative to Claude Mythos 5.1 comes from Claude Opus 5.5 being more likely to ask the user before taking a potentially destructive action.
+
+@@ u00388 | h3 | p36
+2.3.4 Internal measures of AI R&amp;D acceleration
+
+@@ u00389 | h4 | p36
+<b>2.3.4.1 CoBench 2.1</b>
+
+@@ u00390 | p | p36
+As discussed in Section 3.4 of our <a href="https://anthropic.com/aug-2026-risk-report">August 2026 Risk Report</a>, we have developed an internal evaluation, CoBench, designed to measure model progress on real internal R&amp;D tasks. The evaluation measures how well a model, placed at a historical point in Anthropic's infrastructure (that is, given a snapshot of our codebase, logs, internal messaging, and docs at a past timestamp), can diagnose the root causes of issues that Anthropic engineers actually solved. Problems are model-graded using a rubric that compares a solution to the root cause we identified in practice, which is not visible from the historical snapshot available to the evaluated model. More detail on this evaluation is given in our Risk Report.
+
+@@ u00391 | p | p36
+The version of the evaluation used in this system card, which we call CoBench 2.1, runs each model once on 500 problems. The evaluation environment has changed substantially since the <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Fable 5.1 and Claude Mythos 5.1 System Card</a>, and the same models score ⟦P⟧ lower on CoBench 2.1 than on the version reported in that system card, with no change to their weights. Claude Opus 5 scores 53.2% on this version of the evaluation, compared to 59.6% on the previous version, and Claude Mythos 5.1 scores 53.4% on this version, compared to 57.6% on the previous version. CoBench 2.1 scores are therefore not comparable with the CoBench scores in earlier system cards or in our August 2026 Risk Report.
+
+@@ u00393 | caption | p37
+<b>[Figure 2.3.4.1.A] Claude Opus 5.5, Claude Mythos 5.1, and Claude Opus 5 score within noise of each other</b> on CoBench 2.1. Each bar is the percentage of 500 problems that a model solved in one attempt. Claude Opus 5 scores 53.2%, Claude Mythos 5.1 scores 53.4%, and Claude Opus 5.5 scores 55.8%. All three models were sampled through the API, with the API safety filter off, on the same version of the evaluation code and the same 500 problems. The Claude Opus 5.5 run took place 13 days after the other two. One change to the environment in that interval is estimated to be worth 0 to 1 point, and two others have not been measured. The three scores are not statistically distinguishable (a paired test on the same 500 problems gives p ≈ 0.2). These scores are not comparable with the CoBench scores in earlier system cards.
+
+@@ u00394 | p | p37
+Claude Mythos 5.1 and Claude Opus 5 score within 0.2 points of each other on this evaluation, and Claude Opus 5.5 scores 2.4 points above Claude Mythos 5.1.
+
+@@ u00395 | p | p37
+As discussed in our Risk Report, we think a model capable of fully substituting for Anthropic research staff would be able to score at least 85% on the prior version of this evaluation, and we expect this threshold to carry over to CoBench 2.1. Claude Opus 5.5 scores 55.8%, which is further evidence against Opus 5.5 meeting this criterion.
+
+@@ u00397 | h3 | p38
+2.3.5 AECI capability trajectory
+
+@@ u00398 | p | p38
+We track the rate of capability improvement of our models over time using the Anthropic ECI (AECI), a fork of Epoch AI's <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a>. See Section 2.3.6 of the <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Mythos Preview System Card</a> for details on our methodology.
+
+@@ u00399 | h4 | p38
+<b>2.3.5.1 AECI benchmark basket update</b>
+
+@@ u00400 | p | p38
+For our evaluation of Claude Opus 5.5, we updated the basket of benchmarks comprising the AECI and refit the index on the updated data. The fit used in the <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Fable 5.1 and</a> <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Mythos 5.1 System Card</a> covered 338 benchmarks and 5,853 observations across 525 models (internal and external). The fit used in this system card covers 374 benchmarks and 7,985 observations across 732 models. The update includes a fresh import of Epoch AI’s public benchmark data as of September 16, 2026; several new hard internal evaluations; new runs of mid-difficulty benchmarks on released models, and of mostly hard evaluations on two earlier models; and a number of fixes on incorrect benchmarks, runs, and results. We made these changes to improve coverage at the top and middle of the scale, and to correct known errors in the inputs. On this new, updated basket, Opus 5.5 is scored on 43 benchmarks.
+
+@@ u00401 | p | p38
+Because each refit re-estimates the whole scale, AECI values from this fit are not comparable to the AECI values in earlier system cards. Relative to the previous fit, the values of our recent frontier models (Claude Mythos Preview through Mythos 5.1) rose by 4.1 to 6.1 points; older Claude models moved less, and the weakest older models fell. For example, Mythos 5.1, which scored 162.0 in its system card, scores 168.12 on the updated fit, and Claude Opus 5 moves from 160.7 to 165.18. Comparisons between models should therefore be made within a single fit, as in Figure 2.3.5.3.A, and not across different system cards.
+
+@@ u00402 | h4 | p38
+<b>2.3.5.2 AECI error bar discussion</b>
+
+@@ u00403 | p | p38
+For this system card, we also updated our methodology for reporting the error bars on AECI points. Similar to prior cards, we estimated the error with bootstrap refits. Each refit drops a random 20% of the benchmarks, refits the whole index, and re-pins the two anchors of the scale. Each bar is a 95% range across these refits. However, we noticed that models close to one another on the AECI scale move together in a bootstrap resample, such that their shifts across resamples are correlated. Also, since the benchmark coverage is not uniform along the AECI scale, and since the AECI scale is pinned by two anchors—Claude Sonnet 3.5 at 130 and GPT-5 at 150—scores near these anchors are more stable across refits than scores far from the anchors, such as those on the frontier end of the AECI scale. In ⟦P⟧ this card we report two kinds of confidence intervals: a <b>global error bar</b> that reflects our uncertainty on the absolute position on the AECI scale (this is the same as in previous cards), and a <b>local error bar</b> that reflects our uncertainty on the relative position with respect to nearby models. Both are calculated from 100 bootstrap refits.
+
+@@ u00404 | cell | p39
+<b>Model</b>
+
+@@ u00405 | cell | p39
+<b>Claude Mythos Preview</b>
+
+@@ u00406 | cell | p39
+<b>Claude Mythos 5</b>
+
+@@ u00407 | cell | p39
+<b>Claude Opus 5</b>
+
+@@ u00408 | cell | p39
+<b>Claude Mythos 5.1</b>
+
+@@ u00409 | cell | p39
+<b>Claude Opus 5.5</b>
+
+@@ u00410 | cell | p39
+<b>AECI</b>
+
+@@ u00416 | cell | p39
+<b>Lower CI (global)</b>
+
+@@ u00422 | cell | p39
+<b>Upper CI (global)</b>
+
+@@ u00428 | cell | p39
+<b>Lower CI (local)</b>
+
+@@ u00434 | cell | p39
+<b>Upper CI (local)</b>
+
+@@ u00441 | p | p39
+Global error bars for recent frontier models are about 8 to 12 AECI points, and they widen with the distance from the anchor point nearest to the frontier (GPT-5 at 150 AECI). When the benchmark pool changes, the frontier models move together (their bootstrap draws correlate at r = 0.97 to 1.00), and their movement is largely driven by which of the broad benchmarks at difficulty 140 to 160 are dropped in a refit. Almost all of the width of this error is shared with the other frontier models and grows with distance above the upper anchor; it is largely not due to evaluation coverage of a specific model. For Claude Opus 5.5, the global error bar is [165.23, 177.05]. We use the global error bar when comparing models that sit far apart on the scale, and when assessing changes in slope of the AECI trend.
+
+@@ u00442 | p | p39
+Local error bars are the 95% range of the release’s difference from the average of the three<sup>1</sup> most recent public Claude releases before it. They are useful for seeing how a model performs relative to its peers. Because the frontier models move together across refits, these gaps are much smaller, about 2 to 5 AECI points. Table 2.3.5.3.A and Figure 2.3.5.3.A report both confidence intervals for each model.
+
+@@ u00443 | h4 | p39
+<b>2.3.5.3 AECI values and trend</b>
+
+@@ u00444 | caption | p39
+<b>[Table 2.3.5.3.A] Epoch Capabilities Index values, updated fit.</b> Anthropic ECI (AECI) scores and 95% uncertainty ranges for recent Claude models. Scores come from the September 18 update of the capability index fit. Claude Opus 5, Claude Mythos 5.1, and Claude Opus 5.5 are measured at adaptive thinking with <code>max</code> effort; earlier models are measured at their best-performing configuration. The global CI is the fit’s 95% bootstrap confidence interval for the score. In each bootstrap draw, 20% of the benchmarks are dropped, the index is refit, and the two calibration anchors of the scale are re-pinned. The local CI is the 95% range, over the same bootstrap draws, of the model’s gap to the average score of the three public Claude releases that preceded it, re-centered on the model’s score; it shows how precisely the fit separates the model from its immediate predecessors.
+
+@@ u00445 | footnote | p39
+<sup>1</sup> The choice of three preceding models is a convention, not driven by statistics.
+
+@@ u00446 | caption | p40
+<b>[Figure 2.3.5.3.B] The Epoch Capabilities Index</b> (ECI) synthesizes performance across many benchmarks into one number per model. Our version of this metric, the Anthropic ECI (AECI), is powered by internal benchmark results, so scores are not directly comparable to Epoch’s public ECI leaderboard. Gray dots are previous frontier Claude models; colored dots are the most recent models. Thin black error bars are 95% CI over 100 IRT refits, each on a random 80% subsample of benchmarks (global error). Thick violet error bars come from the same resampled fits but measure each score’s movement relative to the three preceding releases for each model (local error). The two lines compare different hypotheses for the frontier trend: the solid line keeps the trend fitted through Claude Opus 4.6 (14.7 AECI/yr), with a one-time jump of +5.9 at Claude Mythos Preview; the dashed line has the slope changing at a breakpoint fitted in September 2025 (14.4 → 22.2 AECI/yr). The one-time jump model is a better fit to the data in 99 of 100 resampled fits. Claude Opus 5.5 gets a score of 169.36 AECI on the new refit. Claude Sonnet 3.5 (June 2024) anchors the ECI scale at 130, so it has no global CI (its local error bar reflects uncertainty in the models before it). Scores of recent models on the new scale are reported for direct comparison.
+
+@@ u00447 | p | p40
+Claude Opus 5.5 scores about 6.5 points above the historical trend line and within a point of the shifted trend line that starts at Claude Mythos Preview. Opus 5.5 lands above Claude Mythos 5.1, our previous frontier, at an AECI of 169.36 (global 95% CI [165.23, 177.05], local 95% CI [167.99, 171.24], n=43 benchmarks). The historical trend line is fit through the eight releases from Claude Opus 3 to Claude Opus 4.6 and rises 14.75 AECI points per year (95% range 13.2 to 17.1) on the new IRT fit.
+

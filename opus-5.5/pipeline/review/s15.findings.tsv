@@ -1,0 +1,11 @@
+id	severity	category	was	now	why
+u01597	high	meaning (hedge strengthened)	很可能是错误的	有可能是错误的	"the likelihood of ... being mistaken" is a possibility, not "very likely"
+u01625	high	meaning (wrong referent)	出于记忆本身而希望拥有持久记忆	为了自身而希望拥有持久记忆	"for their own sake" = for the models' own sake, not for the memory's sake
+u01606	low	meaning nuance	相对较少	相对次要	"minor" = of little importance, not few in number
+u01596	low	meaning nuance	这是一种缺失	这是一种剥夺	"deprivation" = being deprived, stronger than mere absence
+u01588	low	readability	高度有所保留	大量使用保留说法	awkward; aligns with 保留说法 for hedge used in u01601/u01602
+u01598	low	consistency	“（这）是站得住脚的	“[这]是站得住脚的	keep square brackets for editorial insertion as in source and u01639
+u01616	low	readability	除了引发痛苦本身之外别无目的地蓄意诱发表面上的痛苦；以及	蓄意诱发看似痛苦的状态，且除痛苦本身之外别无其他目的；以及	tangled adverbial; "apparent distress" = 看似的痛苦
+u01630	low	punctuation	这一假设。. 与之前	这一假设。与之前	stray period carried over from source artifact
+u01633	low	readability	它们与之前模型的高度重合	它们与之前模型的结果高度重合	dangling 的 with no head noun
+u01639	low	readability	防止“一丝一小时内就会忘掉的短暂烦恼”	防止“一丝转瞬即逝、一小时内就会忘掉的烦恼”	stacked modifiers read awkwardly

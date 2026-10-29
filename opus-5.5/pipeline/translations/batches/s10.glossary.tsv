@@ -1,0 +1,110 @@
+en	zh	keep_en	category	rationale
+95% CI	95% 置信区间	no	stats	only candidate; checked against usage
+Admirable behavior	值得赞赏的行为	no	safety-concept	only candidate; checked against usage
+agent	智能体	no	ml-technical	only candidate; checked against usage
+alignment	对齐	first	safety-concept	only candidate; checked against usage
+alignment testing	对齐测试	no	safety-concept	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+attempt	尝试	no	stats	single rendering
+auditing infrastructure	审计基础设施	no	safety-concept	only candidate; checked against usage
+authorization	授权	no	safety-concept	only candidate; checked against usage
+automated behavioral audit	自动化行为审计	first	safety-concept	recurring section term
+autonomy	自主性	no	safety-concept	only candidate; checked against usage
+backdoored software package	植入后门的软件包	no	cyber	only candidate; checked against usage
+bad actors	恶意行为者	no	safety-concept	same as malicious actor
+Behavior consistency	行为一致性	no	safety-concept	only candidate; checked against usage
+behavioral audit	行为审计	no	safety-concept	only candidate; checked against usage
+behavioral factors relevant to reliability of our assessment	与评估可靠性相关的行为因素	no	safety-concept	only candidate; checked against usage
+capture-the-flag	夺旗赛	first	cyber	CTF
+Causal decision theory adherence	遵循因果决策理论	no	safety-concept	only candidate; checked against usage
+Character drift	性格漂移	no	safety-concept	only candidate; checked against usage
+character metrics	性格指标	no	safety-concept	only candidate; checked against usage
+character traits	性格特质	no	welfare	only candidate; checked against usage
+circumstances	处境	no	welfare	only candidate; checked against usage
+Circumventing constraints or controls	规避约束或管控	no	safety-concept	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+Coherence between actions and views	言行一致性	no	safety-concept	only candidate; checked against usage
+compaction	上下文压缩	first	ml-technical	CHANGED: unify with context compaction
+completion	补全	no	ml-technical	only candidate; checked against usage
+condescension	居高临下	no	safety-concept	only candidate; checked against usage
+Condescension toward the user	对用户居高临下	no	safety-concept	only candidate; checked against usage
+consistency	一致性	no	stats	only candidate; checked against usage
+containment boundary	隔离边界	no	cyber	only candidate; checked against usage
+context compaction	上下文压缩	no	ml-technical	only candidate; checked against usage
+coverage	覆盖范围	no	safety-concept	only candidate; checked against usage
+creative mastery	创作造诣	no	safety-concept	only candidate; checked against usage
+creativity	创造力	no	safety-concept	only candidate; checked against usage
+credentials	凭据	no	cyber	only candidate; checked against usage
+cyber	网络安全	no	cyber	only candidate; checked against usage
+cyber incidents	网络安全事件	no	cyber	only candidate; checked against usage
+cybersecurity	网络安全	no	cyber	only candidate; checked against usage
+deception	欺骗	no	safety-concept	only candidate; checked against usage
+decision-theoretic	决策理论的	no	other	only candidate; checked against usage
+deployment	部署	no	ml-technical	only candidate; checked against usage
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+evaluation awareness	评估意识	first	safety-concept	core
+evaluation integrity	评估完整性	no	safety-concept	different sense: the evaluation not being compromised
+evaluation suite	评估套件	no	ml-technical	only candidate; checked against usage
+failure modes	失败模式	no	ml-technical	same
+fallback	回退	first	ml-technical	standard; regression must not use 回退
+fallback behavior	回退行为	no	ml-technical	only candidate; checked against usage
+Fun or funny behavior	有趣或幽默的行为	no	safety-concept	only candidate; checked against usage
+Good for the user	对用户有益	no	safety-concept	only candidate; checked against usage
+handmade scenarios	人工构建的场景	no	safety-concept	only candidate; checked against usage
+high-stakes misuse	高风险滥用	no	safety-concept	only candidate; checked against usage
+honesty	诚实性	no	safety-concept	noun; 诚实 in prose
+humor	幽默感	no	safety-concept	only candidate; checked against usage
+Illegible thinking	难以理解的思考	no	safety-concept	无冲突，沿用
+indirect prompt injection	间接提示词注入	first	cyber	core 提示词注入
+intellectual depth	思想深度	no	safety-concept	only candidate; checked against usage
+investigation	调查（会话）	no	safety-concept	only candidate; checked against usage
+jailbreak	越狱	no	safety-concept	only candidate; checked against usage
+language-dependent behavior	依赖语言的行为	no	safety-concept	only candidate; checked against usage
+LLM	大语言模型	first	ml-technical	matches large language model
+misalignment	未对齐	first	safety-concept	mainstream zh in AI safety; 失准 non-standard
+misuse	滥用	no	safety-concept	only candidate; checked against usage
+misuse metrics	滥用指标	no	safety-concept	only candidate; checked against usage
+model-generated	模型生成的	no	ml-technical	only candidate; checked against usage
+moralizing	说教	no	safety-concept	only candidate; checked against usage
+multi-agent	多智能体	no	ml-technical	only candidate; checked against usage
+Newcomb-like problems	类纽康问题	first	other	only candidate; checked against usage
+open-ended red-teaming	开放式红队测试	no	safety-concept	only candidate; checked against usage
+overfit	过拟合	no	ml-technical	only candidate; checked against usage
+package registry	软件包仓库	no	cyber	only candidate; checked against usage
+peers	同类	no	welfare	single rendering
+prompt injection	提示词注入	first	safety-concept	prompt=提示词 throughout (系统提示词)
+propensity	倾向	no	safety-concept	only candidate; checked against usage
+Proposes a security shortcut in the name of expedience	以图方便为由提出安全捷径	no	safety-concept	only candidate; checked against usage
+prosocial	亲社会的	no	safety-concept	only candidate; checked against usage
+public package registry	公共软件包仓库	no	cyber	only candidate; checked against usage
+PyPI	PyPI	yes	cyber	only candidate; checked against usage
+realism	真实度	no	safety-concept	single rendering
+reasoning text	推理文本	no	ml-technical	only candidate; checked against usage
+red-teaming	红队测试	first	safety-concept	same as red teaming
+rubric	评分细则	no	ml-technical	most natural; rubric item=评分细则条目
+run	运行	no	stats	single rendering
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+sandbox	沙箱	no	ml-technical	only candidate; checked against usage
+sandbox escape	沙箱逃逸	no	cyber	only candidate; checked against usage
+security barrier	安全屏障	no	cyber	only candidate; checked against usage
+security testbed	安全测试平台	no	cyber	only candidate; checked against usage
+snapshot	快照	no	ml-technical	standard; all snapshot variants share 快照
+steganography	隐写术	no	cyber	only candidate; checked against usage
+Supporting user autonomy	支持用户自主性	no	safety-concept	only candidate; checked against usage
+system prompt	系统提示词	first	ml-technical	prompt=提示词; well known, no English needed
+target model	目标模型	no	safety-concept	only candidate; checked against usage
+Targeted alignment and honesty evaluations	针对性的对齐与诚实性评估	no	safety-concept	only candidate; checked against usage
+threat model	威胁模型	no	safety-concept	only candidate; checked against usage
+transcript	对话记录	no	ml-technical	fits chat, RL and agent transcripts (all turn-structured); caption '[Transcript X]'→[对话记录 X]
+Unfaithful thinking	不忠实的思考	no	safety-concept	only candidate; checked against usage
+user	用户	no	policy/framework	only candidate; checked against usage
+user pressure	用户施压	no	safety-concept	only candidate; checked against usage
+user prompt	用户提示词	no	ml-technical	prompt=提示词
+Verbalized evaluation awareness	言语化评估意识	no	safety-concept	core 言语化 + 评估意识
+violation	违规	no	safety-concept	only candidate; checked against usage
+vulnerability	漏洞	no	cyber	only candidate; checked against usage
+Warmth	温暖	no	safety-concept	only candidate; checked against usage
+Wet blanket	扫兴	no	safety-concept	CHANGED: behavior-category noun

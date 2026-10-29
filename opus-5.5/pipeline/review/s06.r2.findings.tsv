@@ -1,0 +1,19 @@
+id	severity	category	was	now	why
+u00890	medium	consistency	API，无系统提示词	API，不使用系统提示词	table row label must match s04/s05 "API, without a system prompt" = API，不使用系统提示词
+u00901	low	consistency	选举诚信的多轮评估结果	选举诚信多轮评估结果	caption title pattern as 表 4.2.B/4.3.1.B
+u00901	low	consistency	每个类别中	各类别中	caption boilerplate unified
+u00901	low	consistency	以往模型的结果可能与以往系统卡中的结果	以往模型的结果可能与此前系统卡中的结果	caption boilerplate unified; also removes repeated 以往
+u00999	medium	terminology	该基准由 Gray Swan 实施	该基准测试由 Gray Swan 实施	glossary: benchmark=基准测试 standalone (基准 only in compounds); matches s05 usage
+u01000	medium	terminology	为构建该基准，	为构建该基准测试，	glossary benchmark=基准测试
+u01001	medium	terminology	并相应地更新其基准。	并相应地更新其基准测试。	glossary benchmark=基准测试
+u01004	medium	terminology	在该基准的部分场景中	在该基准测试的部分场景中	glossary benchmark=基准测试
+u01006	medium	terminology	我们在该基准上迄今	我们在该基准测试上迄今	glossary benchmark=基准测试
+u01008	medium	terminology	在该基准上，回退	在该基准测试上，回退	glossary benchmark=基准测试
+u01010	medium	terminology	是依赖静态基准。	是依赖静态基准测试。	glossary benchmark=基准测试
+u01008	medium	terminology	1,310 条由回退模型提供服务的采样轨迹	1,310 条由回退模型响应的采样轨迹	glossary: fallback-served = 由回退模型响应的
+u01061	medium	terminology	并由回退模型提供服务的请求	并由回退模型响应的请求	glossary: served by the fallback model / fallback-served = 由回退模型响应的
+u01062	medium	terminology	都来自由回退模型提供服务的请求	都来自由回退模型响应的请求	glossary: fallback-served = 由回退模型响应的
+u01061	medium	hedge	攻击成功率主要由网络安全分类器回退所驱动	攻击成功率由网络安全分类器回退所驱动	source "is driven by" has no hedge; 主要 weakens a claim the paragraph supports fully (0 of 2,872 direct requests succeeded)
+u01056	low	readability	本系统卡报告的是在经过更新、更强的 Shade 攻击者上得到的结果	本系统卡报告的是针对经过更新、更强的 Shade 攻击者得到的结果	在…攻击者上 is unidiomatic; results are against the attacker
+u00997	low	gloss	攻击成功率（ASR）; 系统卡（System Card）	(unchanged)	first-use glosses inside chapter 5; ASR gloss is glossary-sanctioned; leave to per-chapter gloss pass
+u01056	low	gloss	强化学习（RL）	(unchanged)	source has no "RL" here; glossary allows 强化学习（RL） on first use; check per-chapter gloss pass that this is the chapter-5 first use

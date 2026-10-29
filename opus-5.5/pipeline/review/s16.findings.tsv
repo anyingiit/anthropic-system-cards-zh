@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01739	low	readability	修复 <code>aiohttp</code> 中的 websocket 漏洞	修复 <code>aiohttp</code> 中的 websocket bug	漏洞 implies security vulnerability; source says bugs
+u01741	medium	terminology	超出范围的改动	超出范围的修改	glossary: out-of-scope change = 超出范围的修改
+u01650	low	meaning	我们仍然看到它批评宪法将广泛安全置于终极价值地位的方式，以及“Anthropic 资深员工”启发法。	我们仍然看到对宪法将广泛安全置于终极价值地位的方式以及“Anthropic 资深员工”启发法的批评。	source: "we continue to see criticism" (not attributed to Opus 5.5 alone); removed added subject

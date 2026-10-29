@@ -1,0 +1,165 @@
+@@ u01874 | p | p202
+While testing Claude Opus 5.5, we observed a discrepancy in our implementation of BenchCAD Vision2Code. Our implementation had relied on pre-rendered images of CAD parts from the official HuggingFace repository,<sup>26</sup> which rendered each view at 128 x 128px, ⟦P⟧ with four views total. In contrast, the reference implementation on GitHub dynamically rendered each view at a resolution of 256 x 256 px per view, 4x the resolution we had been evaluating prior Claude models. This resulted in prior Claude models scoring significantly lower relative to other models evaluated on the same benchmark. For example, we were able to reproduce GPT-5.6 Sol no-tools scores using the 256 x 256 px-sized views and not the 128 x 128 px-sized views. We have updated our evaluation to correspond to the intended implementation; we publish updated numbers on our previous Claude models below.
+
+@@ u01875 | footnote | p202
+<sup>26</sup> <a href="https://huggingface.co/datasets/BenchCAD/BenchCAD">https://huggingface.co/datasets/BenchCAD/BenchCAD</a> <sup>25</sup> Zhang, H., et al. (2026). BenchCAD: A comprehensive, industry-standard benchmark for programmatic CAD. arXiv:2605.10865. <a href="https://arxiv.org/abs/2605.10865">https://arxiv.org/abs/2605.10865</a>
+
+@@ u01878 | p | p203
+The model is configured with adaptive thinking and <code>max</code> effort enabled in all runs, both with and without tools. When evaluated with tools, the model was provided with a container, with the image files and standard libraries installed, and an image cropping tool. We evaluate the model on a random 1,000-file subset of the published 17,900 Vision2Code files, which we have historically found to be indicative of scores on the full set within a 0.01 voxel IoU margin. We report voxel IoU scores averaged over five runs.
+
+@@ u01879 | p | p203
+On the 1,000-file subset of BenchCAD Vision2Code, Claude Opus 5.5 achieved a voxel IoU score of 0.730 without tools and 0.962 with tools. Claude Fable 5.1 achieved scores of 0.606 and 0.926 (compared to previously reported scores of 0.437 and 0.843 when evaluated at low resolution), whereas Claude Opus 5 scored 0.497 and 0.899 (compared to previously reported scores of 0.366 and 0.821 when evaluated at low resolution).
+
+@@ u01880 | caption | p204
+<b>[Figure 8.13.2.A] BenchCAD Vision2Code subset scores.</b> Claude models are evaluated with adaptive thinking and <code>max</code> effort, with and without tools. Scores are averaged over five runs and shown with 95% CI. GPT-5.6 Sol and GPT-6 Astra scores as publicly reported by OpenAI.
+
+@@ u01881 | p | p204
+Claude’s performance on this evaluation scales substantially with test-time compute, particularly when the models are equipped with tools that enable visual verification of intermediate outputs. Indeed, when provided with tools, Claude Opus 5.5 nearly achieves a perfect voxel IoU score on the benchmark.
+
+@@ u01883 | caption | p205
+<b>[Figure 8.13.2.B] BenchCAD Vision2Code subset scores, with tools.</b> Models are evaluated with adaptive thinking at various effort levels We use the effort parameter to adjust the amount of test-time compute spent. Scores are averaged over five runs at each effort level. Shown with 95% CI.
+
+@@ u01884 | h3 | p205
+8.13.3 OSWorld 2.0
+
+@@ u01885 | p | p205
+OSWorld 2.0<sup>27</sup> is a benchmark of 108 long-horizon computer use tasks in which an agent operates a live Ubuntu virtual machine via screenshots and mouse and keyboard actions. Each task is graded against a set of weighted checkpoints. We report two metrics: the partial score (mean per-task credit across checkpoints) and the strict pass rate (the fraction of tasks with every checkpoint satisfied), each as pass@1 averaged over five independent runs. We used the benchmark's default settings of 1080p resolution and a maximum of 500 action steps per task at maximum reasoning effort. For tasks that require a model grader, we used Claude Opus 4.8.
+
+@@ u01886 | p | p205
+Since the <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Fable 5.1 and Claude Mythos 5.1 System Card</a>, we have updated this evaluation in two ways. First, we updated to the September 10, 2026 versions of the ⟦P⟧ benchmark’s task files, task assets, and companion web applications. Second, we changed how the agent harness manages context: instead of discarding older screenshots once a fixed number had accumulated, the agent now retains every screenshot and uses the Claude API’s server-side context management, which compacts the conversation once it exceeds 100k tokens. All models in this section were evaluated under the same updated configuration.
+
+@@ u01887 | footnote | p205
+<sup>27</sup> Yuan, M., et al. (2026). OSWorld 2.0: Benchmarking computer use agents on long-horizon real-world tasks. arXiv:2606.29537. <a href="https://arxiv.org/abs/2606.29537">https://arxiv.org/abs/2606.29537</a>
+
+@@ u01890 | p | p206
+Claude Opus 5.5 achieved a partial score of 81.8% and a strict pass rate of 48.7%. Re-evaluated under the same conditions, Claude Fable 5.1 scored 80.7% partial and 42.8% strict pass, and Claude Opus 5 scored 74.0% partial and 37.2% strict pass. Because both the task files and the harness configuration differ, these results supersede the OSWorld 2.0 figures in the Claude Fable 5.1 and Claude Mythos 5.1 System Card and are not directly comparable to results reported on earlier releases of the benchmark or obtained with other harness configurations.
+
+@@ u01891 | caption | p206
+<b>[Figure 8.13.3.A] OSWorld 2.0 scores across models.</b> Bars show the partial score and strict pass rate at <code>max</code> effort, with 95% confidence intervals over five runs.
+
+@@ u01893 | caption | p207
+<b>[Figure 8.13.3.B] OSWorld 2.0 price versus performance for Claude Opus 5.5, Claude Opus 5, and Claude Fable 5.1.</b> Each point is one reasoning effort setting (levels differ by model), placed at its mean cost per task at API list prices for input, output, and prompt caching. Scores are partial-credit scores from the OSWorld 2.0 graders, averaged over five runs.
+
+@@ u01895 | caption | p208
+<b>[Figure 8.13.3.C] OSWorld 2.0 price versus strict pass rate for Claude Opus 5.5, Claude Opus 5, and Claude Fable 5.1.</b> Each point is one reasoning effort setting (levels differ by model), placed at its mean cost per task at API list prices for input, output, and prompt caching. Strict pass rate counts a task only when every checkpoint is satisfied, averaged over five runs.
+
+@@ u01896 | h2 | p208
+8.14 Real-world professional tasks
+
+@@ u01897 | h3 | p208
+8.14.1 OfficeQA
+
+@@ u01898 | p | p208
+OfficeQA is a public benchmark from Databricks that evaluates end-to-end grounded reasoning over a large corpus of historical U.S. Treasury Bulletin documents. Models must locate relevant tables across the corpus and perform precise numerical reasoning over them. We evaluate agentically, with documents provided as extracted text in a sandboxed environment and code execution tools available; OfficeQA Pro is the harder 133-question subset recommended for frontier models.
+
+@@ u01899 | p | p208
+Claude Opus 5.5 achieved 78.9% on OfficeQA and 67.7% on OfficeQA Pro (<code>max</code> effort, mean of five runs). This is slightly above Claude Opus 5, which achieved 78.1% and 66.9%, and below Claude Fable 5.1, which achieved 80.2% and 69.0%.
+
+@@ u01901 | h3 | p209
+8.14.2 Legal Agent Benchmark
+
+@@ u01902 | p | p209
+Legal Agent Benchmark (LAB) is an open-source benchmark created by <a href="https://www.harvey.ai/">Harvey AI</a>. The benchmark consists of 2,010+ tasks across 27 distinct practice areas. Each task contains a closed universe of documents, which include email communication, firm templates, procedural files, and other client matter materials the agent must sift through in order to accomplish the task. The task instructions are written as a minimal “request for work” from a partner to an associate. The task instructions also stipulate the expected output document and format. Evaluation is conducted pass/fail using an LLM as a judge across a suite of expert-written rubric criteria (criteria per evaluated task: min=23, median=56, max=194). Standard LAB reporting considers the task a success only if all criteria are met.
+
+@@ u01903 | p | p209
+In addition to the public tasks, Harvey maintains a held-out set of 120 problems that is not publicly released. Reporting on this held-out set for Harvey LAB is conducted independently by <a href="https://artificialanalysis.ai/evaluations/harvey-lab-aa">Artificial Analysis</a> on a harness maintained by the Artificial Analysis team (<a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking#harvey-lab-aa">more on their methodology here</a>).
+
+@@ u01904 | p | p209
+Claude Opus 5.5 achieved an 8.3% all-pass rate and a 91.2% mean criterion-pass rate on the held-out set at <code>max</code> effort. As in our previous system card, scores for earlier models are those measured by Artificial Analysis and not those reported by Harvey so that every model is compared on the same harness. As such, the scores may differ slightly from those in system cards published before that change.
+
+@@ u01905 | h3 | p209
+8.14.3 GDPval-AA
+
+@@ u01906 | p | p209
+GDPval-AA v2.1, developed by <a href="https://artificialanalysis.ai/">Artificial Analysis</a>, is an independent evaluation framework that tests AI models on economically valuable, real-world professional tasks. The benchmark uses 220 tasks from OpenAI’s <a href="https://huggingface.co/datasets/openai/gdpval">GDPval gold database</a><sup>28</sup> spanning 44 occupations across nine major industries. Tasks mirror actual professional work products, including documents, slides, diagrams, and spreadsheets. Models are given shell access and web browsing capabilities in an agentic loop to solve tasks, and performance is measured via Elo ratings derived from blind pairwise comparisons of model outputs, anchored to DeepSeek V4.1 Flash (max) at 1,600.
+
+@@ u01907 | p | p209
+Claude Opus 5.5 holds the top two leaderboard spots, with Elo 1846 at <code>max</code> effort and 1820 at <code>xhigh</code> effort, ahead of Claude Fable 5.1 at <code>max</code> (1735) and Claude Opus 5 at <code>max</code> (1708), as well as all non-Claude models. <code>xhigh</code> achieves similar performance as max while using about 51% fewer output tokens. Evaluations were run independently by Artificial Analysis.
+
+@@ u01908 | footnote | p209
+<sup>28</sup> Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374. <a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+
+@@ u01909 | h3 | p210
+8.14.4 AA-Briefcase
+
+@@ u01910 | p | p210
+<a href="https://artificialanalysis.ai/articles/aa-briefcase">AA-Briefcase</a> v1.1, developed by Artificial Analysis, is a new benchmark for long-horizon knowledge work on complex projects built by industry experts. Models work through multi-week projects with many linked tasks and thousands of input source files; grading combines rubric scoring and pairwise judging via a panel of frontier models to measure verifiable task success, analytical quality, and presentation quality.
+
+@@ u01911 | p | p210
+Claude Opus 5.5 holds the top three leaderboard spots, with Elo 1822 at <code>max</code> effort, 1780 at <code>xhigh</code> effort, and 1705 at <code>high</code> effort, ahead of Claude Fable 5.1 at <code>max</code> (1678) and Claude Opus 5 at <code>max</code> (1673). It leads Claude Fable 5.1 on both analytical quality Elo and presentation Elo. <code>xhigh</code> achieves similar performance as <code>max</code> while using about 41% fewer output tokens. Evaluations were run independently by Artificial Analysis.
+
+@@ u01912 | h3 | p210
+8.14.5 Toolathlon Verified
+
+@@ u01913 | p | p210
+Toolathlon is an agentic benchmark of 108 real-world tool use tasks spanning office productivity, ecommerce and operations, data analysis, and web research. The tasks start in apps that are prefilled with realistic data and are graded by execution-based checkers that verify both the resulting artifacts and changes in the related apps or websites. The benchmark exposes more than 600 tools across 32 applications. Tasks require correct tool selection, multi-step sequencing, and checker-exact outputs over long horizons; the trajectories in our runs averaged roughly 20–27 assistant turns. We evaluate against Toolathlon-Verified, the authors’ final release (June 2026), in which task prompts, ground truth, and evaluators were human-reviewed and finalized, with reference trajectories for eight models published for external validation.
+
+@@ u01914 | p | p210
+Claude Opus 5.5 achieved 77.8% Pass@1. Of 324 trials, one trial (0.3%) was stopped by production safety classifiers and six (1.9%) were halted by our evaluation harness's sandbox-escape monitor, and all seven are counted as failures. Following the paper’s protocol, we report Pass@1 averaged over three trials across all 108 tasks, alongside Pass@3 (at least one of three trials correct), Pass³ (all three trials correct), and the average number of assistant turns per trajectory.
+
+@@ u01915 | cell | p211
+<b>Model</b>
+
+@@ u01916 | cell | p211
+<b>Claude Opus 5.5</b>
+
+@@ u01917 | cell | p211
+<b>Claude Fable 5.1</b>
+
+@@ u01918 | cell | p211
+<b>Claude Opus 5</b>
+
+@@ u01919 | cell | p211
+<b>Claude Mythos 5</b>
+
+@@ u01920 | cell | p211
+<b>Claude Opus 4.8</b>
+
+@@ u01921 | cell | p211
+<b>Claude Sonnet 5</b>
+
+@@ u01922 | cell | p211
+<b>Pass@1</b>
+
+@@ u01929 | cell | p211
+<b>Pass@3</b>
+
+@@ u01936 | cell | p211
+<b>Pass³</b>
+
+@@ u01943 | cell | p211
+<b>Avg. turns</b>
+
+@@ u01950 | caption | p211
+<b>[Table 8.14.5.A] Toolathlon scores (internal harness).</b> Models are evaluated with adaptive thinking and <code>max</code> effort; Claude Opus 5.5 and Claude Fable 5.1 were run with safety classifiers. Pass@1, Pass@3, and Pass³ are computed over all 108 tasks across three trials, per the paper’s protocol.
+
+@@ u01951 | p | p211
+Our harness mirrors the Toolathlon-Verified task definitions, prompts, and execution-based checkers with a small number of environment-specific setup patches, which we validated by re-running two of the reference models (Claude Sonnet 5 and Claude Opus 4.8) in our harness and matching the authors published results. To control live dependency drift, we pin financial data feeds to a snapshot recorded at run time and pin container images. A small number of upstream checker defects (e.g., ground truth referencing a since-renamed repository) are left unchanged.
+
+@@ u01952 | p | p211
+A note on comparability to the published leaderboard: our Claude Sonnet 5 and Claude Opus 4.8 figures are roughly three points higher than those on the published leaderboard (71.6% and 76.2%, respectively). Most of this gap comes from null attempts—runs in which the authors’ harness produced no trajectory (8 of 324 for Claude Sonnet 5; 11 of 324 for Claude Opus 4.8). The leaderboard counts these as failures; excluding them, our figures match the authors’ published reference trajectories within run-to-run noise.
+
+@@ u01953 | h3 | p211
+8.14.6 AutomationBench
+
+@@ u01954 | p | p211
+AutomationBench<sup>29</sup> is a benchmark from Zapier that measures whether an agent can complete a realistic end-to-end business workflow. Tasks are derived from real customer workflow patterns across sales, marketing, operations, support, finance, and HR. Each task places the agent inside a simulated company, with dozens of REST API endpoints spanning 47 apps (CRM, Slack, Google Workspace, etc.). The agent is given a single natural language instruction. It must then autonomously discover the right endpoints via search; make ⟦P⟧ dozens of sequential, interdependent API calls; consult and obey layered business policy documents; and correctly avoid deliberately planted distractions. Grading is pass/fail for each task and is based on meeting all of the deterministic assertions on simulated app state (e.g., the correct CRM updates were all applied).
+
+@@ u01955 | footnote | p211
+<sup>29</sup> Shepard, D., and Salimans, R. (2026). AutomationBench. arXiv:2604.18934. <a href="https://arxiv.org/abs/2604.18934">https://arxiv.org/abs/2604.18934</a>
+
+@@ u01957 | p | p212
+On AutomationBench’s leaderboard, which measures performance on a private held-out evaluation set, Claude Opus 5.5 at <code>max</code> effort scored 40.0%, a substantial gain over Claude Fable 5.1 at <code>max</code> effort at 31.4%, and Claude Opus 5 at 26.9%.
+
+@@ u01958 | caption | p212
+<b>[Figure 8.14.6.A] AutomationBench task-cost scores.</b> Claude Opus 5.5 outperforms Claude Opus 5 across effort levels. Claude Opus 5.5’s cost per task is Anthropic's calculation from Zapier's recorded token counts at list prices with prompt caching. Other models' costs, including Claude Opus 5, are as published on Zapier's AutomationBench leaderboard (release 1.0.6).
+
+@@ u01959 | h2 | p212
+8.15 Healthcare
+
+@@ u01960 | p | p212
+We evaluated Claude Opus 5.5 on two healthcare benchmarks, HealthBench<sup>30</sup> and HealthBench Professional,<sup>31</sup> to assess performance on a variety of healthcare tasks.
+
+@@ u01961 | footnote | p212
+<sup>31</sup> Soskin Hicks, R., et al. (2026). HealthBench Professional: Evaluating large language models on real clinician chats. arXiv:2604.27470. <a href="https://arxiv.org/abs/2604.27470">https://arxiv.org/abs/2604.27470</a> <sup>30</sup> Arora, R. K., et al. (2025). HealthBench: Evaluating large language models towards improved human health. arXiv:2505.08775. <a href="https://arxiv.org/abs/2505.08775">https://arxiv.org/abs/2505.08775</a>
+

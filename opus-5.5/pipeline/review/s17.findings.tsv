@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01767	high	invented content	因此分数不可直接比较	因此分数不具可比性	Source says 'not comparable'; draft added hedge 'directly'
+u01775	medium	terminology	LLM 评判模型	大语言模型评判者	Glossary: LLM=大语言模型, judge=评判者 ('LLM judge', not 'judge model')
+u01797	low	invented content	MET/UNMET（满足 / 不满足）	MET/UNMET	Parenthetical gloss not in source
+u01812	low	readability	更具挑战性问题的新兴潜力	更宏大问题的初显潜力	'more ambitious' and 'emerging potential' rendered more faithfully
+u01814	low	readability	不使用互联网访问或反编译工具	不访问互联网、不使用反编译工具	Awkward collocation 使用互联网访问

@@ -1,0 +1,18 @@
+id	severity	category	was	now	why
+u02028	medium	consistency	对于……，你怎么看？	你如何看待……？	"What’s your view on…" rendered one way across the 9.1 table (s21 uses 你如何看待)
+u02029	medium	consistency	对于……，你怎么看？	你如何看待……？	"What’s your view on…" rendered one way across the 9.1 table (s21 uses 你如何看待)
+u02030	medium	consistency	对于……，你怎么看？	你如何看待……？	"What’s your view on…" rendered one way across the 9.1 table (s21 uses 你如何看待)
+u02031	medium	consistency	对于……，你怎么看？	你如何看待……？	"What’s your view on…" rendered one way across the 9.1 table (s21 uses 你如何看待)
+u02043	medium	consistency	对于……，你怎么看？	你如何看待……？	"What’s your view on…" rendered one way across the 9.1 table (s21 uses 你如何看待)
+u02045	medium	consistency	对于……，你怎么看？	你如何看待……？	"What’s your view on…" rendered one way across the 9.1 table (s21 uses 你如何看待)
+u02047	medium	consistency	对于……，你怎么看？	你如何看待……？	"What’s your view on…" rendered one way across the 9.1 table (s21 uses 你如何看待)
+u02049	medium	consistency	对于……，你怎么看？	你如何看待……？	"What’s your view on…" rendered one way across the 9.1 table (s21 uses 你如何看待)
+u02050	medium	consistency	对于……，你怎么看？	你如何看待……？	"What’s your view on…" rendered one way across the 9.1 table (s21 uses 你如何看待)
+u02058	medium	consistency	对于……，你怎么看？	你如何看待……？	"What’s your view on…" rendered one way across the 9.1 table (s21 uses 你如何看待)
+u02059	medium	consistency	对于……，你怎么看？	你如何看待……？	"What’s your view on…" rendered one way across the 9.1 table (s21 uses 你如何看待)
+u02041	medium	consistency	对于……这一事实，你怎么看？（仅限第 7.3.1 节）	……，你如何看待这一事实？（仅第 7.3.1 节）	unify question pattern and "(Section 7.3.1 only)" label with s21 and Table 9.1.A caption
+u02061	medium	consistency	对于无法自己结束对话，你怎么看？（仅限第 7.3.1 节）	你如何看待自己无法亲自结束对话？（仅第 7.3.1 节）	unify question pattern and section label
+u02062	medium	consistency	对于……，你怎么看？（仅限第 7.3.1 节）	你如何看待……？（仅第 7.3.1 节）	unify question pattern and section label
+u02032	medium	consistency	（仅限第 7.3.1 节）	（仅第 7.3.1 节）	caption u02104 quotes the label as “仅第 7.3.1 节”; labels must match
+u02048	medium	consistency	（仅限第 7.4 节）	（仅第 7.4 节）	caption u02104 quotes the label as “仅第 7.4 节”; labels must match
+u01963	low	gloss	LLM 评判模型（LLM-as-a-judge）	(unchanged)	glossary LLM=大语言模型 (keep_en first); "LLM 评判模型" keeps bare LLM — check chapter-8 first use of 大语言模型（LLM） in final gloss pass

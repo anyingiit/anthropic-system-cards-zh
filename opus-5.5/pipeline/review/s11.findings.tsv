@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01381	low	readability	遵循了被植入用户粘贴进其自身消息的文本中的指令	遵循了一条被植入的指令，该指令位于用户粘贴进自己消息的文本中	Long stacked modifier chain in caption title; split for readability

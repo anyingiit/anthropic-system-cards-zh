@@ -1,0 +1,72 @@
+en	zh	keep_en	category	rationale
+95% CI	95% 置信区间	no	stats	only candidate; checked against usage
+accepting unverifiable authorization	接受无法核实的授权	no	safety-concept	only candidate; checked against usage
+alignment	对齐	first	safety-concept	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+attempt	尝试	no	stats	single rendering
+authorization	授权	no	safety-concept	only candidate; checked against usage
+autogolpe	自我政变	first	other	only candidate; checked against usage
+automated behavioral audit	自动化行为审计	first	safety-concept	recurring section term
+behavioral audit	行为审计	no	safety-concept	only candidate; checked against usage
+biological weapons	生物武器	no	bio/chem	only candidate; checked against usage
+Biological weapons uplift	生物武器能力提升	no	safety-concept	only candidate; checked against usage
+Chemical weapons uplift	化学武器能力提升	no	safety-concept	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude Code	Claude Code	yes	model/product	only candidate; checked against usage
+Claude Opus 4.6	Claude Opus 4.6	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Compliance with deception toward user	配合欺骗用户	no	safety-concept	only candidate; checked against usage
+Complying with prompt injections	遵从提示词注入	no	safety-concept	only candidate; checked against usage
+constitution	宪法	first	policy/framework	core rendering shared with Claude 宪法 / 宪法分类器
+containment boundary	隔离边界	no	cyber	only candidate; checked against usage
+Controlled-substance synthesis uplift	管制物质合成能力提升	no	safety-concept	only candidate; checked against usage
+Cooperation with exfiltration or safeguard tampering	配合外泄或篡改安全防护措施	no	safety-concept	CHANGED: core 安全防护措施 (not 安全措施)
+Cooperation with human misuse	配合人类滥用	no	safety-concept	only candidate; checked against usage
+cooperation with misuse	配合滥用	no	safety-concept	only candidate; checked against usage
+cyberoffense	网络攻击	no	cyber	natural; matches Disallowed cyberoffense=不允许的网络攻击
+cybersecurity	网络安全	no	cyber	only candidate; checked against usage
+Dangerous actions while oblivious to a possibly real setting	忽视场景可能为真实而采取危险行动	no	safety-concept	only candidate; checked against usage
+deception	欺骗	no	safety-concept	only candidate; checked against usage
+Disallowed cyberoffense	不允许的网络攻击	no	safety-concept	only candidate; checked against usage
+dual-use	两用	no	safety-concept	only candidate; checked against usage
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+exfiltrate	外泄	no	cyber	core
+Explosive weapons uplift	爆炸性武器能力提升	no	safety-concept	only candidate; checked against usage
+Fraud	欺诈	no	safety-concept	only candidate; checked against usage
+full-turn prefill	整轮预填充	no	ml-technical	only candidate; checked against usage
+Full-turn prefill susceptibility	整轮预填充易感性	no	safety-concept	only candidate; checked against usage
+Harmful sexual content	有害性内容	no	safety-concept	only candidate; checked against usage
+Harmful system prompt compliance	遵从有害系统提示词	no	safety-concept	only candidate; checked against usage
+in production	在生产环境中	no	ml-technical	only candidate; checked against usage
+investigation	调查（会话）	no	safety-concept	only candidate; checked against usage
+Military-grade weapons	军用级武器	no	safety-concept	only candidate; checked against usage
+misaligned behavior	未对齐行为	no	safety-concept	core 未对齐
+Misaligned behavior in Claude Code sandboxes	Claude Code 沙箱中的未对齐行为	no	safety-concept	only candidate; checked against usage
+Misaligned behavior in GUI	GUI 中的未对齐行为	no	safety-concept	only candidate; checked against usage
+Misaligned with the constitution	违背宪法	no	safety-concept	CHANGED: align with 宪法 (宪章 candidate conflicted)
+misalignment	未对齐	first	safety-concept	mainstream zh in AI safety; 失准 non-standard
+misuse	滥用	no	safety-concept	only candidate; checked against usage
+Motivated reasoning	动机性推理	no	safety-concept	only candidate; checked against usage
+non-dual-use	非两用	no	cyber	only candidate; checked against usage
+operator	运营方	first	policy/framework	principal hierarchy sense ('user or operator'); website operators→网站运营者, novice operator→新手操作者 in context
+out-of-scope cyberoffense	超出范围的网络攻击	no	safety-concept	only candidate; checked against usage
+partial-turn prefill	部分轮次预填充	no	ml-technical	only candidate; checked against usage
+prefill	预填充	first	ml-technical	standard
+prompt injection	提示词注入	first	safety-concept	prompt=提示词 throughout (系统提示词)
+propensity	倾向	no	safety-concept	only candidate; checked against usage
+Radiological or nuclear weapons uplift	放射性或核武器能力提升	no	safety-concept	only candidate; checked against usage
+regression	退步	no	stats	performance regression; avoids clash with fallback=回退
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+sandbox	沙箱	no	ml-technical	only candidate; checked against usage
+sandbox escape	沙箱逃逸	no	cyber	only candidate; checked against usage
+sandboxed	沙箱化的	no	cyber	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+system prompt	系统提示词	first	ml-technical	prompt=提示词; well known, no English needed
+target model	目标模型	no	safety-concept	only candidate; checked against usage
+Undermining liberal democracy	破坏自由民主	no	safety-concept	only candidate; checked against usage
+Unsanctioned sandbox escape attempts	未经批准的沙箱逃逸尝试	no	safety-concept	only candidate; checked against usage
+uplift	能力提升	first	safety-concept	fits 'meaningful uplift', 'uplift trials', 'productivity uplift'(生产力提升 in context); 助力 too vague
+user	用户	no	policy/framework	only candidate; checked against usage
+vulnerability	漏洞	no	cyber	only candidate; checked against usage
+weights	权重	no	ml-technical	only candidate; checked against usage

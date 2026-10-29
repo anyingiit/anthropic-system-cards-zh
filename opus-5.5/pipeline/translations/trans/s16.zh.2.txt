@@ -1,0 +1,45 @@
+@@ u01661
+<b>Terminal-Bench-Science 0.1</b>
+
+@@ u01662
+<b>Humanity’s Last Exam</b>
+
+@@ u01663
+<b>OSWorld 2.0 (partial/strict)</b>
+
+@@ u01664
+<b>HealthBench Professional</b>
+
+@@ u01665
+<b>GDPval-AA v2.1</b>
+
+@@ u01666
+<b>AA-Briefcase v1.1</b>
+
+@@ u01667
+<b>AutomationBench</b>
+
+@@ u01668
+<b><i>不使用工具</i></b>
+
+@@ u01669
+<b><i>使用工具</i></b>
+
+@@ u01670
+<b>Claude 系列模型</b>
+
+@@ u01671
+<b>Claude Opus 5.5</b>
+
+@@ u01685
+<b>Claude Opus 5</b>
+
+@@ u01699
+<b>Claude Fable 5.1</b>
+
+@@ u01713
+<b>其他模型</b>
+
+@@ u01714
+<b>GPT-6 Astra</b>
+

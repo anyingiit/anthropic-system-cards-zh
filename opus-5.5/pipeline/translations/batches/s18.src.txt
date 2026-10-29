@@ -1,0 +1,123 @@
+@@ u01821 | caption | p191
+<b>[Figure 8.12.1.B] Score vs. tokens for the 166 “golden” ProgramBench tasks</b>. A single point on the curve is the average fraction of hidden tests that would pass if every problem were stopped at this amount of token usage. Shaded regions give the 95% confidence interval, computed from score variance across the tasks. The shaded band fades as problems finish their runs: the fainter the band, the fewer problems are still contributing data at that point on the curve. This evaluation was run on an alternate, broadly comparable snapshot of Claude Opus 5.5.
+
+@@ u01822 | p | p191
+Taken together with Figure 8.12.1.A, Figure 8.12.1.B further demonstrates the latency–cost trade-off of multi-agent harnesses: when latency matters, five-agent teams and async subagents can productively absorb additional token budget by distributing work across agents, allowing them to reach a given score faster at a higher cost.
+
+@@ u01823 | h3 | p191
+8.12.2 Multi-agent DRACO
+
+@@ u01824 | p | p191
+We also evaluated small multi-agent teams on DRACO, a deep research benchmark consisting of 100 curated tasks derived from user queries across a variety of domains (more details in Section 8.11.2). These problems consist of upfront web research followed by report generation and are of a much shorter duration than ProgramBench. Single-task latencies ranged from 13 to 71 minutes.
+
+@@ u01825 | p | p191
+On shorter problems like these, we find that multi-agent teams can take longer than their single-agent counterparts to finish a task due to their coordination overhead. However, one of the values of multi-agent teams is that they speed up the delivery of work when latency ⟦P⟧ is an important consideration. For that reason, we chose to use this dataset to examine the ways in which multi-agent teams respond to latency incentives.
+
+@@ u01828 | p | p192
+We tested two different kinds of latency incentives. The first is a general latency pressure, in which we provide an instruction to Claude on the importance of time efficiency and display a cumulative elapsed time after every step. The second is a latency budget, which gives Claude a fixed time window in which to complete its work. Rather than providing an instruction, we display the budget alongside the elapsed time. We obtained time budgets by taking the single-agent latency for each task and scaling that amount by 1.0x, 0.75x, 0.5x, and 0.25x. In this way, each task gets a range of budgets that are scaled to its unique time to accomplish. Figure 8.12.2.A shows the results of this experiment.
+
+@@ u01829 | caption | p192
+<b>[Figure 8.12.2.A] Score vs. latency for the DRACO tasks.</b> Multi-agent teams dominate the score–latency Pareto frontier. Each point is the mean of two runs; latency is the mean derived latency per task (see Section 8.12.5).
+
+@@ u01830 | p | p192
+Although multi-agent teams are slower when not pressed for time, they dominate the score–latency Pareto frontier at increasingly tight time budgets. At a latency budget of 0.5x, the five-agent team is capable of more than matching single-agent performance, with a roughly 2.8x speedup. When a reasonable budget cannot be predicted up front, latency pressure also drives both multi-agent teams to complete the task earlier than the unprompted single agent.
+
+@@ u01832 | p | p193
+All of these runs are at <code>max</code> effort. Note that while reducing effort and tightening a latency budget can both bring down task latency, these two dials have a fundamentally different effect on multi-agent behavior. The former results in less work overall, whereas the latter preserves more of the work at a given latency by sustaining higher effective parallelism. This is true even among fixed teams, which exhibit less idleness.
+
+@@ u01833 | p | p193
+For async subagents, there is a limit to this higher effective parallelism. At tighter latency budgets, the coordination and latency overhead of spawning new subagents becomes large enough that the lead spawns them at a much lower rate and prefers to act as a single agent. At the same latency where this collapse occurs, the pre-spawned five-agent team is still capable of a highly productive level of parallelism, highlighting the benefit of pre-spawned teams of agents at this latency scale.
+
+@@ u01834 | h3 | p193
+8.12.3 Large agent teams
+
+@@ u01835 | p | p193
+Many high-value tasks, such as conducting scientific research, doing large-scale software engineering projects, and operating a business, may exceed what a single agent can accomplish, and instead require large teams of agents (from dozens to thousands) that decompose the work, coordinate, and communicate. To measure how well models operate in such teams, we created a new set of evaluations built around large, complex, and realistic tasks. Each task supports more than 100 agents working concurrently. We use these evaluations to measure and improve both the capability and the alignment of agents operating in large teams.
+
+@@ u01836 | p | p193
+Here, we present results on two such tasks and report how Claude Opus 5.5’s performance changes as the team grows from 1 to 100 agents, with each team working for 24 hours. (The quantitative results come from a slightly different model version than the released one; performance is comparable.) The first is a knowledge base task: agents read a company’s documents and write an indexed knowledge base of notes based on them; we score the result based on how accurately a reader with access to only these notes can answer questions about the company. The second is a math formalization task: agents must prove a challenging theorem in Lean from fixed statements, with intermediate theorems’ formalizations as weighted milestones.
+
+@@ u01837 | p | p193
+Opus 5.5 outperforms Claude Opus 5 and Claude Fable 5.1 on these two tasks across team sizes. Opus 5.5 outperforms both models at every team size in both tasks. For all models, scores generally rise with team size, with diminishing returns.
+
+@@ u01838 | caption | p194
+<b>[Figure 8.12.3.A] Knowledge base construction task accuracy by agent team size.</b> Data points represent the result attained by an agent team of the indicated scale within a 24-hour window, averaged across three distinct attempts. Performance reflects the proportion of held-out questions correctly answered by a reader relying exclusively on team-generated documentation (0–1 range).
+
+@@ u01840 | caption | p195
+<b>[Figure 8.12.3.B] Lean formalization task accuracy by agent team size.</b> Data points represent the result attained by an agent team of the indicated scale within a 24-hour window, averaged across three distinct attempts. Performance reflects the weighted proportion of 49 formal theorem proofs successfully validated by the Lean environment (0–1 range).
+
+@@ u01841 | p | p195
+The differences between 10, 30, and 100 agents become more pronounced when we look inside the 24-hour window. Figure 8.12.3.C and Figure 8.12.3.D show Opus 5.5’s performance on both tasks at the two-hour, six-hour, and 24-hour marks across team sizes. Larger teams reach a given level of performance much earlier, so scaling up the team substantially reduces the time needed to complete the task even when the 24-hour scores are close.
+
+@@ u01843 | caption | p196
+<b>[Figure 8.12.3.C] Knowledge base: score within two, six, and 24 hours.</b> Each point is the best score a Claude Opus 5.5 team of that size had reached by that point in time, averaged over three independent 24-hour runs. The score is the fraction of held-out questions a reader answered correctly using only the team’s notes. Note that the y-axis begins at 0.3, so differences are visually magnified.
+
+@@ u01845 | caption | p197
+<b>[Figure 8.12.3.D] Lean theorem proving: score within two, six, and 24 hours.</b> Each point is the best score a Claude Opus 5.5 team of that size had reached by that point in time, averaged over three independent 24-hour runs. The score is the weighted share of 49 theorem statements whose proofs the Lean kernel verified (0–1).
+
+@@ u01846 | p | p197
+We use a fixed-team harness (see Section 8.12.4): one lead and N−1 helpers start together with the full task and work concurrently for up to 24 hours on one shared Linux machine with no network access. Each agent has a shell, a file editor, and two messaging tools (Send Message and Wait for Message). Any agent can directly message any other agent. The team’s work is kept in one shared Git repository, which is used for grading task performance. The model is instructed to use the terminal command to check for the time and plan accordingly.
+
+@@ u01847 | p | p197
+We conclude the section with an interesting qualitative observation: different organizational structures emerged on the two tasks. Reading the transcripts of the 100-agent teams, we found that the Lean team organized itself into two tiers: the lead appointed a dozen sub-leads and stayed in contact with them, while each sub-lead handed out work to its own group of helpers and reported back. In contrast, the knowledge-base team remained flat: the lead divided the records among the helpers at the start of the task, each helper then owned its part of the knowledge base, and helpers communicated relatively little with one another for the rest of the run. [Figure 8.12.3.E] illustrates the two structures.
+
+@@ u01849 | caption | p198
+<b>[Figure 8.12.3.E] Emergent team structures in two 100-agent Claude Opus 5.5 teams.</b> The harness designated a lead for each 100-agent team, but the team structures and messaging habits of each team were determined by the agents. A sub-lead is a helper agent that becomes the main sender of messages to at least three other helpers; each helper agent is shown “reporting to” the lead or sub-lead that messaged it most. On the Lean task, 12 sub-leads emerged; on the knowledge base task, helpers mostly talked directly to the lead, and there were no sub-leads.
+
+@@ u01850 | h3 | p198
+8.12.4 Multi-agent harnesses
+
+@@ u01851 | p | p198
+<b>Fixed team</b>. A fixed team of peer agents work on the task concurrently. All agents have identical tools and all see the full task description. Depending on the task, one agent may be designated the lead: on DRACO, the run ends when the lead finishes, and the report as it stands then is graded. On ProgramBench, there is no lead: the agents are peers given the same prompt, the shared repository’s main branch is graded, and the run ends when every agent has finished. On both evaluations, how the work is divided is left to the agents. In addition to the task tools, every agent has two messaging tools: Send Message, which delivers a message to one or more teammates (inserted following the recipient’s next tool result), and Wait for Message, which blocks sampling until an incoming message arrives. On ProgramBench, each agent works in its own checkout of the task repository and can share code with other agents via Git. DRACO has no repository: its agents share one container’s filesystem. This harness is designed to mirror real-world settings in which multiple agents collaborate on a shared task, and to reduce latency by letting peers work in parallel.
+
+@@ u01852 | p | p198
+<b>Async subagents</b>. This harness is initialized with a lead agent that can spawn asynchronous, long-lived subagents at will while retaining direct access to the task tools. The spawning tool provides immediate confirmation rather than waiting on subagent execution. Each subagent sees only the instructions provided by the lead, not the original task description. Subagents can message the lead and any other subagent that is still working. A subagent’s final response is delivered to the lead as a message, after which the ⟦P⟧ subagent idles until the lead wakes it with new instructions. Subagents have access to the task tools and Send Message; the lead additionally has access to Wait for Message and tools to create subagents, terminate subagents, and check subagent status (working, idle, queued, or terminated). There is no cap on the number of subagents that can be spawned.
+
+@@ u01855 | h3 | p199
+8.12.5 Evaluation methodology
+
+@@ u01856 | p | p199
+We focus on the comparison between single- and multi-agent harnesses, including score, latency, and token usage. In particular, token usage is counted the same way the token limits are enforced: every token that enters an agent's context window, input and output alike, is counted once per window rather than once per model request, and the counts are summed over all agents on a task. Latency is reported as a derived per-task latency rather than raw wall-clock time. We calculate the latency of each agent trajectory by dividing the agent’s input and output token counts by fixed reference prefill and decode rates and adding its measured tool execution time. We account for agent idleness by carrying clocks across hand-offs: a spawned agent starts at its spawner’s clock, and an agent that receives a message or a result moves its clock forward to the sender’s clock at the time of sending if that clock is later than its own. We report the longest agent trajectory on ProgramBench (the largest clock over all agents at each grading point) and, on DRACO, the lead agent’s final clock (the lead’s answer ends the task) as the end-to-end latency of the harness. Using derived latency isolates the latency of the harness (e.g., how much sequential model work and tool time it requires) from serving-side variance (e.g., batching, queuing, hardware), so harnesses are compared at the same model speed across time. Tool execution time is reported as measured, and so it still reflects conditions at the time of the run.
+
+@@ u01857 | h2 | p199
+8.13 Multimodal
+
+@@ u01858 | h3 | p199
+8.13.1 Chartography
+
+@@ u01859 | p | p199
+Chartography<sup>23</sup> is a chart-understanding benchmark from Surge AI covering a set of 100 tasks on specialized chart types rarely evaluated in existing benchmarks. These include Kaplan–Meier charts, candlestick charts, contour maps, wind rose diagrams, Sankey diagrams, Bode plots, and 3D surface plots. Because different chart types can be read to different degrees of precision, each answer is graded against an acceptable range set by experts for that specific chart rather than a single fixed tolerance.
+
+@@ u01860 | p | p199
+The model is configured with adaptive thinking and <code>max</code> effort enabled in all runs. It is evaluated with and without tools. When evaluated with tools, the model is provided with a ⟦P⟧ container, with the image file and standard libraries installed, and an image cropping tool. Our internal grading implementation of Chartography matches the tasks and expert-determined acceptable answer ranges in the official repository.<sup>24</sup> In order to ensure comparable grading across models, we follow the Surge AI Leaderboard in using Gemini 3.5 Flash as a grader; previous system cards showed slightly lower scores due to using Claude Sonnet 4.6 as a judge only for Claude models.
+
+@@ u01861 | footnote | p199
+<sup>23</sup> Surge AI (2026). Chartography: A benchmark for professional chart understanding. Surge AI. <a href="https://surgehq.ai/blog/chartography">https://surgehq.ai/blog/chartography</a>
+
+@@ u01863 | p | p200
+Claude Opus 5.5 achieved a score of 64.4% without tools and 89.0% with tools. Claude Fable 5.1 scored 44.8% and 88.4%, whereas Claude Opus 5 achieved scores of 29.8% and 83.4%, respectively.
+
+@@ u01864 | caption | p200
+<b>[Figure 8.13.1.A] Chartography scores.</b> Claude models are evaluated with adaptive thinking and <code>max</code> effort, with and without tools. Scores are averaged over five runs. Shown with 95% CI. Gemini 3.8 Flash and GPT-5.6 Sol scores as publicly reported by Surge AI, evaluated without tools.
+
+@@ u01865 | p | p200
+Without tools, Claude Opus 5.5 shows step-function improvement in raw visual reasoning capabilities, outperforming Claude Fable 5.1 by a wide margin.
+
+@@ u01866 | footnote | p200
+<sup>24</sup> Surge AI (2026). Chartography [Code repository]. GitHub. <a href="https://github.com/surge-ai/chartography">https://github.com/surge-ai/chartography</a>
+
+@@ u01868 | caption | p201
+<b>[Figure 8.13.1.B] Chartography scores, without tools.</b> Models are evaluated with adaptive thinking at various effort levels. We use the effort parameter to adjust the amount of test-time compute spent. Scores are averaged over five runs at each effort level. Shown with 95% CI.
+
+@@ u01869 | p | p201
+Given access to tools, Claude Opus 5.5 Pareto-dominates prior Claude models on the score–cost frontier.
+
+@@ u01871 | caption | p202
+<b>[Figure 8.13.1.C] Chartography scores, with tools.</b> Models are evaluated with adaptive thinking at various effort levels. We use the effort parameter to adjust the amount of test-time compute spent. Scores are averaged over five runs at each effort level. Shown with 95% CI.
+
+@@ u01872 | h3 | p202
+8.13.2 BenchCAD
+
+@@ u01873 | p | p202
+BenchCAD<sup>25</sup> is a benchmark for programmatic CAD reasoning built from 17,900 execution-verified CadQuery programs spanning 106 industrial part families, roughly half of which are anchored to real ISO, DIN, EN, ASME, and IEC specification tables. The benchmark decomposes CAD capability into four matched tasks; we report results on the Vision2Code task, which requires models to generate CadQuery code from multi-view renders.
+

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01770	low	terminology	最终答案型基准。	最终答案型基准测试。	glossary benchmark=基准测试
+u01801	low	gloss	系统提示词（system prompt）	(unchanged)	check whether system prompt was already glossed earlier in chapter 8 / glossary keep_en setting

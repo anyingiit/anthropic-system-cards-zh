@@ -1,0 +1,101 @@
+en	zh	keep_en	category	rationale
+95% CI	95% 置信区间	no	stats	only candidate; checked against usage
+AA-Briefcase	AA-Briefcase	yes	benchmark	only candidate; checked against usage
+adaptive thinking	自适应思考	first	ml-technical	Anthropic feature
+agent	智能体	no	ml-technical	only candidate; checked against usage
+agentic	智能体	no	ml-technical	used attributively (智能体任务/智能体编程/智能体安全); add 式 only where grammar requires
+agentic loop	智能体循环	no	ml-technical	only candidate; checked against usage
+all-pass rate	全通过率	no	stats	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+API	API	yes	other	only candidate; checked against usage
+Artificial Analysis	Artificial Analysis	yes	org	only candidate; checked against usage
+AutomationBench	AutomationBench	yes	benchmark	only candidate; checked against usage
+BenchCAD	BenchCAD	yes	benchmark	only candidate; checked against usage
+benchmark	基准测试	no	benchmark	基准 in compounds; evaluation=评估 kept distinct
+business workflow	业务工作流	no	other	only candidate; checked against usage
+CAD	CAD	yes	ml-technical	write CAD（计算机辅助设计）once
+classifiers	分类器	no	ml-technical	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude API	Claude API	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Opus 4.8	Claude Opus 4.8	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+client matter	客户事务材料	no	other	only candidate; checked against usage
+clinician	临床医生	no	other	only candidate; checked against usage
+closed universe of documents	封闭文档集	no	other	only candidate; checked against usage
+code execution	代码执行	no	cyber	only candidate; checked against usage
+computer use	计算机使用	first	product	Anthropic capability name
+computer use agents	计算机使用智能体	no	ml-technical	only candidate; checked against usage
+container	容器	no	cyber	only candidate; checked against usage
+cost per task	每任务成本	no	stats	only candidate; checked against usage
+CRM	CRM	yes	other	write CRM（客户关系管理）once
+Databricks	Databricks	yes	org	only candidate; checked against usage
+DeepSeek V4.1 Flash	DeepSeek V4.1 Flash	yes	model/product	only candidate; checked against usage
+dependency drift	依赖漂移	no	ml-technical	only candidate; checked against usage
+effort	推理强度	first	ml-technical	CHANGED: one core for effort/reasoning effort/thinking effort; mainstream zh for 'reasoning effort'; 努力程度 sounds anthropomorphic
+effort levels	推理强度档位	no	ml-technical	CHANGED: core 推理强度 + 档位
+effort parameter	effort 参数	no	ml-technical	API parameter name kept
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+evaluation harness	评估运行框架	no	ml-technical	CHANGED: core 运行框架; evaluation=评估
+GDPval-AA	GDPval-AA	yes	benchmark	only candidate; checked against usage
+GitHub	GitHub	yes	org	only candidate; checked against usage
+GPT-5	GPT-5	yes	model/product	only candidate; checked against usage
+GPT-6 Astra	GPT-6 Astra	yes	model/product	only candidate; checked against usage
+grader	评分者	no	ml-technical	covers both human expert graders and model graders; 评分器 wrong for 'four expert graders'
+ground truth	真值	no	ml-technical	CHANGED: unify with ground-truth
+grounded reasoning	有据推理	no	ml-technical	only candidate; checked against usage
+harness	运行框架	first	ml-technical	CHANGED: must fit product harness, Claude Code harness, agent harness and evaluation harness; 评测框架 wrong for product harnesses
+HealthBench Professional	HealthBench Professional	yes	benchmark	only candidate; checked against usage
+healthcare	医疗健康	no	other	only candidate; checked against usage
+held-out	留出的	no	ml-technical	matches held-out set=留出集
+held-out set	留出集	no	ml-technical	only candidate; checked against usage
+image cropping tool	图像裁剪工具	no	ml-technical	only candidate; checked against usage
+judge	评判者	no	ml-technical	新增：judge 系列统一作评判者
+knowledge work	知识工作	no	other	only candidate; checked against usage
+leaderboard	排行榜	no	benchmark	only candidate; checked against usage
+Legal Agent Benchmark (LAB)	Legal Agent Benchmark（LAB）	yes	benchmark	CHANGED: benchmark name stays English
+LLM	大语言模型	first	ml-technical	matches large language model
+long-horizon	长程	no	ml-technical	mainstream; compounds 长程任务
+maximum reasoning effort	最高推理强度	no	ml-technical	CHANGED: core
+mean criterion-pass rate	平均评分项通过率	no	stats	only candidate; checked against usage
+median	中位数	no	stats	only candidate; checked against usage
+model grader	评分模型	no	ml-technical	新增：明确为模型时用
+monitor	监控器	no	safety-concept	generic; use 监控模型 only if source says monitor model
+natural language instruction	自然语言指令	no	ml-technical	only candidate; checked against usage
+OpenAI	OpenAI	yes	org	only candidate; checked against usage
+Opus 4.8	Opus 4.8	yes	model/product	only candidate; checked against usage
+OSWorld	OSWorld	yes	benchmark	only candidate; checked against usage
+OSWorld 2.0	OSWorld 2.0	yes	benchmark	only candidate; checked against usage
+pairwise judging	成对评判	no	stats	only candidate; checked against usage
+partial score	部分得分	no	stats	only candidate; checked against usage
+Pass³	Pass³	yes	stats	only candidate; checked against usage
+prompt caching	提示缓存	no	ml-technical	only candidate; checked against usage
+reasoning effort	推理强度	first	ml-technical	core
+repository	代码仓库	no	cyber	仓库 in compounds
+resolution	分辨率	no	other	only candidate; checked against usage
+rubric	评分细则	no	ml-technical	most natural; rubric item=评分细则条目
+run	运行	no	stats	single rendering
+run-to-run noise	运行间噪声	no	stats	only candidate; checked against usage
+sandbox	沙箱	no	ml-technical	only candidate; checked against usage
+sandbox-escape monitor	沙箱逃逸监控器	no	safety-concept	only candidate; checked against usage
+sandboxed	沙箱化的	no	cyber	only candidate; checked against usage
+server-side context management	服务端上下文管理	no	ml-technical	only candidate; checked against usage
+snapshot	快照	no	ml-technical	standard; all snapshot variants share 快照
+strict pass rate	严格通过率	no	stats	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+test-time compute	测试时计算	no	ml-technical	only candidate; checked against usage
+token	token	yes	ml-technical	only candidate; checked against usage
+tool use	工具使用	no	ml-technical	only candidate; checked against usage
+trajectory	轨迹	no	ml-technical	only candidate; checked against usage
+trial	试验	no	stats	single rendering; '五次试验'
+U.S. Treasury Bulletin	美国《财政部公报》	no	other	only candidate; checked against usage
+validation	认可	no	welfare	CHANGED: welfare/user-support sense
+virtual machine	虚拟机	no	ml-technical	only candidate; checked against usage
+Vision2Code	Vision2Code	yes	benchmark	only candidate; checked against usage
+voxel IoU	体素 IoU	first	stats	only candidate; checked against usage
+Zapier	Zapier	yes	org	only candidate; checked against usage

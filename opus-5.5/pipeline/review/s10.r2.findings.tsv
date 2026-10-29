@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01316	medium	consistency	涵盖下文定义的…；y 轴截断于	针对下文定义的…；y 轴被截断，	unify audit-figure caption boilerplate with s09 (图 6.4.2.A/6.4.3.A/6.4.5.A)
+u01319	medium	consistency	最高分 10 以下。所报告的得分为…（…2 至 10 次）的平均值，…许多单独的对话	上限低于最高分 10。报告的分数是…的平均值（…2 到 10 次），…许多段独立的对话	unify caption boilerplate with s09; also clearer reading of "truncated below the maximum score"
+u01330	medium	consistency	涵盖…；y 轴截断于最高分 10 以下；所报告的得分为…2 至 10 次…单独的对话	针对…；y 轴被截断，上限低于最高分 10；报告的分数是…2 到 10 次…段独立的对话	unify caption boilerplate with s09
+u01362	medium	consistency	y 轴截断于最高分 10 以下。所报告的得分为…单独的对话	y 轴被截断，上限低于最高分 10。报告的分数是…段独立的对话	unify caption boilerplate with s09
+u01346	low	gloss	RL 环境（RL environments）	(unchanged)	redundant gloss: zh already contains RL; RL environments is not a glossary keep_en term
+u01356	low	gloss	多个采样轨迹（rollouts）	(unchanged)	gloss creates nested parentheses inside （…）; consider dropping or moving in final pass

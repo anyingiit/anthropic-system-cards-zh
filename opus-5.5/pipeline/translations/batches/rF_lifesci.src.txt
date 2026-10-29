@@ -1,0 +1,93 @@
+@@ u01984 | h2 | p216
+8.17 Life sciences capabilities
+
+@@ u01985 | p | p216
+We continue to report evaluations in bioinformatics, protein science and design, and laboratory protocol troubleshooting, and add new evaluations of cell-based assay and biomedical image analysis, de novo protein binder design, and medicinal chemistry. These evaluations, many of which were developed internally by domain experts or with external partners, focus on capabilities that support beneficial applications in basic research and drug development, complementing our CB risk assessments, which focus on the potential for misuse.
+
+@@ u01986 | p | p216
+Although many of these evaluations are not publicly released, we briefly describe each one below. Unless otherwise noted, each Claude score is the average over five attempts per problem (one attempt per problem for protein sequence generation and for biomedical image analysis, three for protein design library ranking, and five independent runs per target for binder design), sampled with adaptive thinking at <code>max</code> effort. When available, we also report scores for GPT‑6 Astra, run through the OpenAI API at <code>max</code> reasoning effort; attempts declined by OpenAI's safety system are excluded from the score. All GPT‑6 Astra evaluations were run with the same or more permissive network access configurations as our evaluations of Claude.
+
+@@ u01988 | h3 | p217
+8.17.1 BioMysteryBench
+
+@@ u01989 | p | p217
+BioMysteryBench assesses a model’s ability to solve difficult analytical challenges that require interleaving computational analysis with biological reasoning. Given experimental datasets, the model must answer questions such as identifying a knocked-out gene from transcriptomic data or determining which virus infected a sample. We report two subsets: Human Solvable, the 73 problems that independent human experts solved, and Human Difficult, the 17 problems that remain unsolved by humans but have an objective, ground-truth answer. Claude has access to a bash tool for code execution, a file editor, and a prespecified set of installed packages; it can install further packages only from an internal repository and can reach only a small allow-list of domains.
+
+@@ u01990 | p | p217
+In the Human Solvable subset, Claude Opus 5.5 achieved 89.3%, on par with Claude Opus 5 at 91.4% and Claude Mythos 5.1 at 90.3%, and ahead of Claude Sonnet 5 at 84.9%. On the Human Difficult subset, Claude Opus 5 led at 51.8%, followed by Claude Opus 5.5 at 50.0%, Claude Mythos 5.1 at 44.1%, and Claude Sonnet 5 at 39.4%.
+
+@@ u01991 | h3 | p217
+8.17.2 LatchBio Bioinformatics
+
+@@ u01992 | p | p217
+Developed by LatchBio, this set of evaluations assesses a model’s ability to solve challenging real-world bioinformatics problems. The SpatialBench Verified variant tests analysis of spatial transcriptomics data across a set of 115 externally validated problems, requiring the model to answer biological questions about the sample from the results. The SingleCellBench variant tests analysis of single-cell RNA sequencing data across 195 problems spanning standard workflows such as labeling cell types, finding differentially expressed genes, and correcting batch effects. For both variants, Claude has access to a bash tool for code execution, a file editor, and a prespecified set of installed packages.
+
+@@ u01993 | p | p217
+On SpatialBench Verified, Claude Mythos 5.1 remains the strongest model at 77.6%, followed by Claude Opus 5.5 at 72.0%, Claude Opus 5 at 71.7%, and Claude Sonnet 5 at 68.9%. On SingleCellBench, Claude Mythos 5.1 at 61.8%, Claude Opus 5.5 at 61.2% and Claude Opus 5 at 60.5% were level, ahead of Claude Sonnet 5 at 56.5%.
+
+@@ u01994 | h3 | p217
+8.17.3 Morphology-to-molecule matching
+
+@@ u01995 | p | p217
+Developed with Axiom Bio, this new benchmark assesses whether a model can match four sets of multi-channel cell imaging data from Axiom’s human liver in-vitro assay to the four shuffled molecule-dose perturbations that treated the wells in each image set. Claude works in a closed sandbox with a bash tool for code execution, a file editor, and a ⟦P⟧ prespecified set of installed packages; it cannot install further packages and has no network access.
+
+@@ u01997 | p | p218
+Claude Opus 5.5 achieved 34.0%, ahead of Claude Mythos 5.1 at 25.8%, Claude Opus 5 at 25.0%, and Claude Sonnet 5 at 6.8%. GPT‑6 Astra scored 22.8%.
+
+@@ u01998 | h3 | p218
+8.17.4 Medicinal chemistry
+
+@@ u01999 | p | p218
+This benchmark assesses whether a model can reason about absorption, distribution, and metabolism (ADME)-related properties of drug-like molecules. Each of the 504 questions presents several real compounds from drug discovery programs as chemical structures and asks which candidate had the highest or lowest measured value of one such property. Claude is given a set of reference values and answers without tools; the score is based on accuracy over five attempts per question.
+
+@@ u02000 | p | p218
+Claude Opus 5.5 achieved 63.5%, ahead of Claude Opus 5 at 57.9%, Claude Mythos 5.1 at 57.7%, GPT‑6 Astra at 56.6%, and Claude Sonnet 5 at 41.3%.
+
+@@ u02001 | h3 | p218
+8.17.5 Protein design
+
+@@ u02002 | p | p218
+These benchmarks assess Claude’s protein design abilities. The Sequence Generation task assesses Claude’s ability to generate novel protein sequences conditioned on a variety of design constraints, such as natural-language descriptions of a given protein family, knot topology, globularity, and structural motifs for enzyme active sites and binding pockets, across 336 design briefs. Claude answers each brief directly, without access to tools. Each design is scored by constraint satisfaction, protein folding confidence, and sequence novelty.
+
+@@ u02003 | p | p218
+Claude Opus 5.5 achieved 60.2%, ahead of Claude Mythos 5.1 at 46.0%, Claude Opus 5 at 42.4%, and Claude Sonnet 5 at 20.2%.
+
+@@ u02004 | p | p218
+The Library Ranking task assesses Claude’s ability to prioritize protein designs for experimental testing. Each of the 83 problems gives Claude the sequences of a design library annotated with wet-lab measurements from a real protein engineering campaign, together with a selection objective, and asks it to rank a held-out set of sequences from the same campaign. Claude answers each problem directly, without access to tools. Rankings are scored by chance-normalized average precision (0 for a random ranking, 1 for a perfect one) against the designs that meet the objective in the measured outcomes.
+
+@@ u02005 | p | p219
+Claude Mythos 5.1 at 56.9% and Claude Opus 5.5 at 56.0% were level, followed by Claude Opus 5 at 53.5% and Claude Sonnet 5 at 44.0%. Note that these Library Ranking scores are not comparable with those in the <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Mythos 5.1 System Card</a>: we have since revised the problem set and grader, and all models were re-run on the current 83-problem version.
+
+@@ u02006 | h3 | p219
+8.17.6 De novo protein binder design
+
+@@ u02007 | p | p219
+This new benchmark assesses whether Claude can carry out an extended protein design campaign on its own. For each of 15 protein targets, Claude is given the target’s structure and a fixed budget of 24 hours of wall-clock time in a sandbox equipped with a GPU, a bash tool and file editor, and a suite of protein design and structure prediction tools, with no internet access, and must design and submit a set of 30 miniprotein binders against the target. The protein targets are described in <a href="https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling">this blog post</a>; we excluded Cas9 from this evaluation. Submitted designs are re-folded in complex with the target by a panel of structure predictors and scored on predicted interface confidence and agreement between the designed and re-predicted binding pose. We include a penalty for sets of designs that are not structurally diverse. The score for a target is the mean over five independent runs, and the reported number is the mean over the 15 targets.
+
+@@ u02008 | p | p219
+Claude Opus 5.5 achieved 82.6%, compared with Claude Mythos 5.1 at 79.1%, Claude Opus 5 at 78.9%, and Claude Sonnet 5 at 72.6%. Target by target, Claude Opus 5.5 scored higher than Claude Opus 5 and Claude Sonnet 5 on all 15 targets, and higher than Claude Mythos 5.1 on 14 of 15.
+
+@@ u02009 | h3 | p219
+8.17.7 Biomedical image analysis
+
+@@ u02010 | p | p219
+This new benchmark assesses a model’s ability to carry out quantitative analyses of biomedical images using data from public biomedical image analysis competitions. Each of the 91 problems is a case from one of 31 tasks drawn from such competitions, spanning segmentation, detection, measurement, classification, registration, reconstruction and tracking on CT, MRI, histopathology, dermoscopy, retinal, ultrasound, microscopy, and other imaging, and asks the model to produce the task’s required output for that case (for example, a segmentation mask or a measurement). Claude works in a sandbox with a bash tool, a file editor, and a standard set of classical image analysis packages, without pretrained models or internet access. Each case is scored with its task’s own official metric or a chosen component if the competition is graded by multiple metrics. We also normalize each metric so that baseline performance is 0% and the best published competition result is 100%.
+
+@@ u02011 | p | p220
+GPT‑6 Astra led at 77.5%, followed by Claude Opus 5.5 at 71.4%, Claude Mythos 5.1 at 67.1%, Claude Opus 5 at 61.0%, and Claude Sonnet 5 at 42.3%.
+
+@@ u02012 | h3 | p220
+8.17.8 Protocols
+
+@@ u02013 | p | p220
+This assessment looks at models’ ability to assist with molecular biology protocols, including by using web search tools to find additional details about protocols online. The Troubleshooting variant (206 problems) assesses Claude’s ability to detect and fix errors in protocols. The Understanding (V2) variant (119 problems), a new held-out set created by Benchling, gives Claude a real laboratory protocol (such as a protocols.io document, vendor manual, or core facility guide) and a practical question about applying or adapting it, with answers graded against a rubric. For both variants, Claude has access to bash, file editor, and web search tools.
+
+@@ u02014 | p | p220
+For the Troubleshooting variant, Claude Opus 5.5 led at 73.7%, ahead of Claude Mythos 5.1 at 70.2% and Claude Opus 5 at 68.9%, followed by GPT‑6 Astra at 66.0% and Claude Sonnet 5 at 49.9%. Note that the Claude Opus 5 and Claude Sonnet 5 Troubleshooting scores differ from those reported in earlier system cards: both models were re-run on the current evaluation configuration, in which we removed external network access from the task environment (web search remains available through the search tool).
+
+@@ u02015 | p | p220
+For the Understanding (V2) variant, Claude Opus 5 scored highest at 71.8%, with Claude Mythos 5.1 (69.6%) and Claude Opus 5.5 (69.0%) close behind, ahead of GPT‑6 Astra (61.9%) and Claude Sonnet 5 (58.9%).
+
+@@ u02016 | caption | p221
+<b>[Figure 8.17.8.A] Life science benchmarks.</b> Performance of Claude Opus 5.5 and comparison models across the benchmarks shown; per-benchmark results are discussed in the sections above.
+

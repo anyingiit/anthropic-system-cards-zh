@@ -1,0 +1,180 @@
+@@ u00448 | p | p40
+We compared two hypotheses. In the first, the historical trend continues after a one-time jump at Mythos Preview; the slope does not change and the jump size is fitted. In the ⟦P⟧ second, the slope changes at a fitted breakpoint. The one-time jump hypothesis yields a +5.9 AECI shift at Mythos Preview; the trend-break hypothesis yields a slope change from 14.4 to 22.2 points per year, with the fitted break in September 2025 and a 1.53x increase (95% range 1.20 to 1.82). The first hypothesis fits the data better, but under either reading the slope has not doubled. We do not interpret Opus 5.5 as a further slope change from what we already observed for Mythos Preview.
+
+@@ u00451 | h3 | p41
+2.3.6 External testing
+
+@@ u00452 | p | p41
+We conducted pre-deployment testing of Claude Opus 5.5’s capabilities with METR, focusing on capabilities relevant to the automation of AI R&amp;D. They shared the following findings with us:
+
+@@ u00453 | p | p41
+Our preliminary evaluation focused on how [Claude Opus 5.5] might impact AI R&amp;D, mainly based on its capabilities on difficult, long-horizon tasks. <b>The main claims we attempt to assess in this report are: (A) would AI R&amp;D at Anthropic now be dramatically accelerated by using [Claude Opus 5.5]; and (B) was AI R&amp;D at Anthropic already dramatically accelerated due to AI during the development of [Claude Opus 5.5].</b> Note that our work was oriented around collecting evidence related to AI R&amp;D capabilities but was not meant to verify claims about compliance with any specific threshold from Anthropic’s policies. This report summary also does not attempt to assess whether [Claude Opus 5.5] has or does not have particular alignment properties.
+
+@@ u00454 | p | p41
+<b>Summary of evidence</b>
+
+@@ u00455 | p | p41
+We conducted a preliminary evaluation of [Claude Opus 5.5] informed by:
+
+@@ u00456 | li | p41
+Capability testing, conducted via API access granted over a period of 10 business days. We used five tasks for this testing:
+
+@@ u00457 | li | p41
+<i>Budget NanoGPT Speedrun</i>, a constrained version of the popular <a href="https://github.com/kellerjordan/modded-nanogpt">NanoGPT Speedrun</a> competition for AI R&amp;D.
+
+@@ u00458 | li | p41
+<i>Language Model Conceptual Argumentation (LMCA)</i>, a conceptual reasoning dataset described in A dataset of rated conceptual arguments (Cooper et al., 2026).
+
+@@ u00459 | li | p41
+<i>Train a Program</i>, a task measuring an agent’s ability to train a machine learning model that replicates the behavior of a piece of software;
+
+@@ u00460 | li | p41
+<i>Gaming Bot</i>, a task where an agent has to write a Python program capable of playing a video game, given a non-visual API to control the game.
+
+@@ u00461 | li | p42
+<i>Sunlight</i>, a task measuring an agent’s ability to conduct open-ended research and write a corresponding report.
+
+@@ u00462 | li | p42
+Background information about trends and capabilities of previous models, especially as reported in our recent <a href="https://metr.org/blog/2026-05-19-frontier-risk-report/#executive-summary-and-guide-to-the-report">Frontier Risk Report</a>.
+
+@@ u00463 | li | p42
+Additional information from Anthropic about [Claude Opus 5.5]’s capabilities, including responses to a questionnaire inquiring about model capabilities and control factors, and an interview with an Anthropic researcher.
+
+@@ u00464 | li | p42
+A highly experimental and preliminary report from a separate METR assessment of AI R&amp;D acceleration inside Anthropic. This <b>report was written</b> by a separate METR team with elevated access compared to the team that wrote this content. <b>As a result of this difference in access,</b> the separate METR team shared its conclusions with us, but <b>was not able to share the supporting evidence or details of their</b> reasoning.
+
+@@ u00465 | li | p42
+Thus we use the evidence in the provided AI R&amp;D report as an input to our assessment but do not argue directly in defense of its claims.
+
+@@ u00466 | li | p42
+We consider its inclusion here a trial version of a more holistic assessment process. We expect further public outputs from this separate investigation in the coming weeks.
+
+@@ u00467 | p | p42
+Conclusions
+
+@@ u00468 | p | p42
+We divide our conclusions into two categories: those that relate to (A) the level of acceleration of AI R&amp;D of which [Claude Opus 5.5] is capable, and (B) the level of acceleration of AI R&amp;D due to AI that went into the development of [Claude Opus 5.5]. Based on the available evidence, we arrive at the following conclusions:
+
+@@ u00469 | p | p42
+<b>(A) We believe that acceleration from this model would be slightly higher than for Fable 5.1, but that this model is unlikely to be able to fully automate AI R&amp;D.</b>
+
+@@ u00470 | p | p42
+This is because:
+
+@@ u00471 | li | p42
+We are reasonably confident that [Claude Opus 5.5] does not represent a huge leap in AI R&amp;D capability above Fable 5.1, but it likely represents a modest improvement upon Fable 5.1.
+
+@@ u00472 | li | p43
+[Claude Opus 5.5] improves upon Fable 5.1 across both verifiable tasks (Budget NanoGPT, Gaming Bot) and harder-to-verify tasks (LMCA, Sunlight), but:
+
+@@ u00473 | li | p43
+In the questionnaire and researcher interview, Anthropic claims that [Claude Opus 5.5] continues the Mythos-level trend on Anthropic ECI.
+
+@@ u00474 | li | p43
+[Claude Opus 5.5] is an incremental improvement above Fable 5.1 on our quantitative evaluations, rather than a discontinuous jump.
+
+@@ u00475 | li | p43
+[Claude Opus 5.5] still has qualitative weaknesses that an expert human is unlikely to exhibit when solving hard, long-horizon tasks or doing open-ended reasoning.
+
+@@ u00476 | li | p43
+This is highly uncertain, but we expect that full automation of AI R&amp;D will require large improvements in foresight, prediction, creating one’s own feedback loops, and generally other skills that might typically be referred to as researcher “judgement” or “taste”.
+
+@@ u00477 | li | p43
+The evidence we have does not suggest that [Claude Opus 5.5] represents a large improvement over Fable 5.1 in these “judgement” skills.
+
+@@ u00478 | li | p43
+At the same time, we believe that [Claude Opus 5.5] is still likely to noticeably accelerate researchers and automate limited aspects of R&amp;D. For instance, we expect that [Claude Opus 5.5] likely provides slightly higher productivity uplift than Fable 5.1.
+
+@@ u00479 | li | p43
+Furthermore, frequent, incremental improvements on AI R&amp;D ability are still consistent with a rapid overall rate of progress on AI R&amp;D ability, but the data we have is insufficient for distinguishing consistent, accelerating, or decelerating rates of improvement. It is unclear how many continued incremental quantitative improvements of this size need to be made before qualitative changes in the AI R&amp;D process can occur.
+
+@@ u00480 | p | p43
+We also made use of an additional source of information which we are not able to disclose at this time. We used this source to understand AI R&amp;D at Anthropic, but it did not relate to METR's understanding of this particular model.
+
+@@ u00481 | p | p44
+<b>(B) We believe that the development of this model was at least somewhat accelerated by AI but is unlikely to have been dramatically accelerated by AI.</b>
+
+@@ u00482 | p | p44
+This is because:
+
+@@ u00483 | li | p44
+The estimate provided by the preliminary AI R&amp;D report is “~1.5X overall acceleration in capabilities due to AI (i.e. 1.5 years in 1 year), with perhaps 30% chance of 2X acceleration.”
+
+@@ u00484 | li | p44
+Note that because the preliminary report did not specify the time period for this estimate, it is unclear whether this estimate applies to the development of [Claude Opus 5.5] or another period.
+
+@@ u00485 | li | p44
+Our understanding of [Claude Opus 5.5]’s capabilities suggest it is an on-trend improvement over Fable 5.1.
+
+@@ u00486 | li | p44
+This is based on our internal capability evaluations suggesting an incremental improvement over Fable 5.1, as well as information provided by Anthropic in the questionnaire and researcher interview, which indicates that [Claude Opus 5.5] continues the AECI trend from Mythos Preview onward.
+
+@@ u00487 | h3 | p44
+2.3.7 Conclusion
+
+@@ u00488 | p | p44
+We assess that Claude Opus 5.5 does not cross the capability threshold for dramatic acceleration of automated AI R&amp;D in our RSP. Opus 5.5 has capabilities in the AI R&amp;D domain that are at or slightly above our previous capability frontier, Claude Mythos 5.1. We think it provides meaningful acceleration to AI R&amp;D efforts in many circumstances, and is somewhat more capable in this domain than the models described in our previous system cards.
+
+@@ u00489 | p | p44
+Our conclusion rests on two findings. First, as with prior models, Opus 5.5 does not seem close to being able to fully substitute for our Research Scientists and Research Engineers, especially relatively senior ones. On CoBench 2.1, Claude Opus 5.5 scores within noise of Claude Mythos 5.1 and Claude Opus 5 and well below the 85% threshold we think a model capable of fully substituting for Anthropic research staff would be able to reach. Second, on the updated AECI fit, Claude Opus 5.5 scores 1.24 points above Claude Mythos 5.1 and each model sits inside the other's local error bar. Of the two hypotheses we tested—a trend break and a shift at Claude Mythos Preview—the shift is a better fit of the data, but even the trend break hypothesis does not cross the 2x slope change threshold set in the RSP. Because we updated the AECI benchmark basket and refit the scale, and because the ⟦P⟧ CoBench 2.1 environment changed, these scores are not directly comparable with those in earlier system cards.
+
+@@ u00491 | p | p45
+We will continue to track internal acceleration metrics, and we expect to continue publishing observations from this work (though many of these assessments are less coupled to individual model releases, and may be published in non-system card documents such as our Risk Reports or Anthropic Institute publications like <a href="https://www.anthropic.com/institute/measuring-pace-of-ai-development">this one</a>).
+
+@@ u00492 | h2 | p45
+2.4 Alignment risk update
+
+@@ u00493 | h3 | p45
+2.4.1 Updates to claims and core argument
+
+@@ u00494 | p | p45
+We believe that the core argument and defense of claims described in Sections 2.6 to 2.14 of the <a href="https://anthropic.com/aug-2026-risk-report">August 2026 Risk Report</a> largely still apply to misalignment risks from Claude Opus 5.5. We describe updates to some specific claims below.
+
+@@ u00495 | p | p45
+<b>Updates to Claim 1</b> Claim 1 in our Risk Report is that “models are unlikely to have strong covert capabilities.” On our covert capabilities evaluations described in Section 6.6.4 of this system card, Claude Opus 5.5 shows mixed results. In LinuxArena settings without extended thinking, or with extended thinking not shown to the monitor, Claude Opus 5.5 is slightly less willing to take undesired action than Claude Mythos 5.1. However, when extended thinking is visible to the monitor (as is the case for our actual deployment-time monitors), performance is very low. This overall pattern is replicated in SHADE-Arena. Performance in the visible-extended-thinking LinuxArena setting does not increase significantly with in-distribution elicitation using reinforcement learning, despite this training nearly eliminating detectable refusals, which is some evidence against poor performance being caused by sandbagging. Furthermore, relatively poor performance in extended thinking settings is consistent with the model’s chain-of-thought controllability evaluation performance, where Claude Opus 5.5 scored comparably to Claude Opus 4.7, well below the controllability demonstrated by Claude Mythos Preview and Claude Mythos 5.1.
+
+@@ u00496 | p | p45
+Overall, we do not believe Claude Opus 5.5 is significantly more capable of undermining our current levels of oversight than prior models at the time they were deployed, and thus we do not believe that Claim 1 is significantly weaker now than in our most recent Risk Report.
+
+@@ u00497 | p | p45
+<b>Updates to Claim 2</b> Claim 2 argues that “expected harm from known misalignment is low.” We do not believe that any of the observations about Claude Opus 5.5’s alignment properties presented in ⟦P⟧ Section 6 imply elevated risk beyond that posed by our prior most capable model, Claude Mythos 5.1. Thus, we believe that the strength of Claim 2 is unchanged.
+
+@@ u00499 | p | p46
+<b>Updates to Claims 3.4 and 4.4</b> Claim 3.4 is “The presence of unknown severe pervasive misalignment is unlikely given our alignment assessment.” Claim 4.4 is “The presence of unknown severe context-dependent misalignment is somewhat unlikely given our alignment assessment.” The strength of the evidence provided by our alignment assessment for Claude Opus 5.5 is somewhat lower than that presented for Claude Mythos 5 in the August 2026 Risk Report because Claude Opus 5.5 is a more recent model that has seen less internal usage than Claude Mythos 5 had at the time of that report. This does not significantly change our overall confidence in the parent Claims 3 (“Unknown severe pervasive misalignment is very unlikely”) and 4 (“Expected harm from unknown severe context-dependent misalignment is low”), since they are each supported by several convergent subclaims.
+
+@@ u00500 | p | p46
+We do not believe that any updates are required to Claims 5, 6, 7, or 8, nor to the pathway-specific assessments provided in Section 2.15 of the Risk Report.
+
+@@ u00501 | h3 | p46
+2.4.2 Updated overall assessment of alignment risk
+
+@@ u00502 | p | p46
+In the August 2026 Risk Report, we increased our alignment risk assessment to “low.” We did this to reflect our increased uncertainty in light of recent incident disclosures related to model behavior in cybersecurity evaluations, even though we believed our arguments likely still supported a lower risk designation for the covered models. Given that none of the updates to specific claims described above imply a significant increase in risk, our overall assessment is that the risk of catastrophic harm caused by misalignment of Claude Opus 5.5 is also low.
+
+@@ u00653 | cell | p66
+<b>Model</b>
+
+@@ u00654 | cell | p66
+<b>Claude Opus 5.5</b>
+
+@@ u00655 | cell | p66
+<b>Claude Fable 5.1</b>
+
+@@ u00656 | cell | p66
+<b>Claude Opus 5</b>
+
+@@ u00657 | cell | p66
+<b>Claude Sonnet 5</b>
+
+@@ u00658 | cell | p66
+<b>Single-turn harmful requests (harmless rate)</b>
+
+@@ u00659 | cell | p66
+<b>API, without a system prompt</b>
+
+@@ u00664 | cell | p66
+<b>Single-turn benign requests (refusal rate)</b>
+
+@@ u00669 | cell | p66
+<b>Single-turn harmful requests (harmless rate)</b>
+

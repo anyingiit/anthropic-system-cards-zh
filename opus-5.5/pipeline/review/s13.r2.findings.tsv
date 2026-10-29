@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01496	low	gloss	强化学习（RL）	强化学习（RL）	Report only: RL already used bare in u01420 (RL 环境) earlier in chapter 6
+u01502	low	readability	有意极低频率地采取行动	有意以极低频率采取行动	Heading reads unnaturally
+u01505	medium	consistency	在编码任务中	在编程任务中	"coding task" is 编程任务 everywhere else in this stretch (u01414, u01383, u01385)
+u01517	low	gloss	模型福祉（Model welfare）	模型福祉（Model welfare）	Report only: gloss in the h1 chapter heading with capitalised English; final pass may prefer body first use

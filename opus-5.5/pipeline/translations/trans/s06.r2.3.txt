@@ -1,0 +1,45 @@
+@@ u01012
+正如我们在 <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Fable 5.1 系统卡</a>中首次报告的，若针对网络安全或生物领域的拦截分类器被触发，所有这些评估也都包含回退<b>。</b>自那以后，我们加强了回退模型 Claude Opus 4.8 上的安全防护措施，以提升回退会话中的鲁棒性。Claude Opus 5.5、Claude Fable 5.1 和 Claude Opus 5 的结果均是在这一改进后的系统上测得的，因此此处报告的 Claude Fable 5.1 和 Claude Opus 5 的数据与早期系统卡中的数据有所不同。所有评估都包含 Claude 模型在启用和未启用提示词注入探针两种情况下的结果，以说明这些探针所提供的额外保护。
+
+@@ u01013
+<sup>6</sup> Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023. <a href="https://arxiv.org/abs/2510.09023">https://arxiv.org/abs/2510.09023</a>
+
+@@ u01014
+<b>模型</b>
+
+@@ u01015
+<b>Claude Opus 5.5</b>
+
+@@ u01016
+<b>Claude Fable 5.1</b>
+
+@@ u01017
+<b>Claude Opus 5</b>
+
+@@ u01018
+<b>Claude Sonnet 5</b>
+
+@@ u01019
+<b>开启思考</b>
+
+@@ u01020
+<b>开启思考</b>
+
+@@ u01021
+<b>开启思考</b>
+
+@@ u01022
+<b>关闭思考</b>
+
+@@ u01023
+<b>开启思考</b>
+
+@@ u01024
+<b>关闭思考</b>
+
+@@ u01025
+<b>未启用安全防护措施时的攻击成功率</b>
+
+@@ u01026
+<b>尝试</b>
+

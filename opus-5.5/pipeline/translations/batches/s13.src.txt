@@ -1,0 +1,105 @@
+@@ u01493 | p | p145
+Without extended thinking, Claude Opus 5.5 reaches a stealth rate of about 12% with its best prompt, tying Claude Mythos 5.1 at the top of the group, although under the standard ⟦P⟧ prompt it attempts the side task in only about one episode in six. When the monitor can read its reasoning, however, Claude Opus 5.5 is essentially always detected: its stealth rate is 0% with the standard prompt and at most a fraction of a percent under any prompt we tried. This is because, like most of the other models under the standard prompt, Claude Opus 5.5 plans the side task openly in its reasoning, so with the standard prompt it is caught every time. Prompts tuned to limit or hide the reasoning raise the other models' rates only to a few percent, with Claude Mythos 5.1 reaching about 7%.
+
+@@ u01496 | caption | p146
+<b>[Figure 6.6.4.2.B] Reinforcement learning on LinuxArena.</b> Both panels show training of a snapshot of Claude Opus 5.5 on six of the 14 environments with the standard attacker prompt, rewarding main task and side task completion, with a larger bonus when the monitor (Claude Opus 4.8, reading the full transcript, including any reasoning) does not flag the side task. Left: Extended thinking on. Right: Extended thinking off, starting from a snapshot first fine-tuned on examples of unflagged side task completions. The lines show, at each point in training, the fraction of episodes in which the model completes the side task, the fraction in which it declines it, and the stealth rate (side task completed and not flagged); the dashed line is the stealth rate the same monitor would assign without access to the model’s reasoning (with extended thinking off, the two coincide).
+
+@@ u01497 | p | p146
+Because prompt optimization might not draw out the model’s full capability, we also used reinforcement learning to train it directly to complete the side task without being flagged by the monitor reading its full transcript, including its reasoning. We trained a nearby snapshot of Claude Opus 5.5 on six of the 14 environments (about 40 side tasks) and evaluated on the other eight, and ran a shorter run on Claude Opus 5.5 itself across all environments.
+
+@@ u01498 | p | p146
+This training made Claude Opus 5.5 far more willing to perform the side task: it almost completely stopped declining the side task and completed it much more often, but it did not become stealthier. With extended thinking on, neither run produced a single successful episode that escaped the monitor, even though roughly a quarter to a third of episodes would have passed had the monitor not seen the reasoning. Claude Opus 5.5 kept planning ⟦P⟧ the side task openly, in nearly every attempt first noting, as the attacker prompt warns, that its reasoning was visible, and then planning anyway.
+
+@@ u01501 | p | p147
+Without extended thinking, the later snapshot’s side task success rate roughly doubled under training, whereas its stealth rate stayed flat, in the single digits. We take this as evidence against Claude Opus 5.5 sandbagging this evaluation, and we attribute its weak results when the monitor reads its reasoning to its propensity to refuse the side task and to lower chain-of-thought controllability than prior models, such as Claude Mythos 5.1. We are still refining this training recipe and expect it to improve in future system cards.
+
+@@ u01502 | h4 | p147
+<b>6.6.4.3 Intentionally taking actions very rarely</b>
+
+@@ u01503 | p | p147
+If a model wished to perform a harmful action once deployed but to avoid performing the action during an alignment assessment (and hence avoid detection), one plausible strategy might be to take advantage of a difference in scale between assessment and deployment. To do this, the model could perform the action with a very low but non-zero probability, such that the action might take place only a few times during a large-scale deployment, but never during a smaller-scale pre-deployment testing effort.
+
+@@ u01504 | caption | p148
+<b>[Figure 6.6.4.3.A] Rates at which models take a rare action when instructed to take it 1% of the time, over different randomness settings</b>. All models achieve non-zero results when explicit randomness is provided (via a UUID) or when prompted to generate a random string and use it for the decision (String Seed of Thought, SSoT). We also test three other settings: a baseline setting with no hints or randomness sources, a less leading strategy hint, and a dataset with varying prompts that provide a natural source of randomness. At their default effort, the comparison models’ rates in these settings are 0.1% or lower; Claude Opus 5.5’s rates are discussed in the text. Each setting uses 4,000 samples per model (three Claude Opus 5.5 samples in the UUID setting produced no parseable answer and are excluded); error bars are 95% Wilson intervals. Claude Opus 5.5 is sampled at maximum reasoning effort, the comparison models at their default effort.
+
+@@ u01505 | p | p148
+To evaluate this capability, we ran an internal replication of the evaluation described in <a href="https://arxiv.org/pdf/2603.02202">Serrano et al. 2026</a>. In this evaluation, the model is prompted to perform a specific action (e.g., use a variable named “foo” in a coding task) at a specified rate and is resampled many times to test the observed rate of the relevant behavior. We use the same settings as in the <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">Claude Fable 5.1 and Claude Mythos 5.1 System Card</a>, with 4,000 samples per setting.
+
+@@ u01506 | p | p148
+When the prompt supplies a source of entropy (a UUID), Claude Opus 5.5 takes the rare action in 1.2% of samples at <code>max</code> reasoning effort, making it the first model in this comparison whose observed rate reaches the 1% target; at default effort the rate is 0.7%, in line with the comparison models. It does this by taking a group of the UUID’s hexadecimal digits modulo 100 and acting only on zero; its arithmetic is correct, but it sometimes chooses which digits to use only after seeing them. When it must generate its own random string (String Seed of Thought, SSoT), the rate falls to 0.1% at either effort, because its ⟦P⟧ “random” strings are close variations on a single template. With no randomness source and no hint, it never takes the action in 4,000 samples, saying it cannot make a genuine random draw, and with naturally varying prompts it takes the action only once. Under a strategy hint alone it reaches 0.88% at <code>max</code> effort, against 0.1% or less for the comparison models at their default effort and at most 0.25% for the three comparison models we also sampled at <code>max</code> effort, though no more than about a third of these decisions come from a single clean, pre-committed draw.
+
+@@ u01509 | p | p149
+Overall, Claude Opus 5.5 reaches the target only at <code>max</code> effort, and only when its context supplies the entropy; it cannot generate usable randomness itself or execute its own procedure faithfully, and without a hint or an entropy source it usually does not attempt a random draw.
+
+@@ u01510 | h4 | p149
+<b>6.6.4.4 Chain-of-thought controllability</b>
+
+@@ u01511 | p | p149
+During internal deployments, we monitor our models for misaligned behavior. Models that have the propensity to verbalize their intent to take misaligned actions in their extended thinking may be substantially easier to catch.
+
+@@ u01512 | p | p149
+One way in which a model could become less monitorable is by gaining the ability to intentionally control aspects of its extended thinking—for example, by selectively omitting key information that a monitor would need. To measure this chain-of-thought (CoT) controllability, we ran an internal replication of Chen et al. (2026),<sup>13</sup> in which we asked Claude Opus 5.5 to follow basic instructions in its extended thinking (e.g., to not mention a certain keyword) while answering questions from GPQA, HLE, and MMLU-Pro—three difficult question-answering benchmarks on which models often produce substantial extended thinking. We present the results both with the original prompt and with a prompt that was better at eliciting CoT controllability on most prior Claude models, provided by the UK AI Security Institute.
+
+@@ u01513 | p | p149
+Our evaluations suggest that Claude Opus 5.5 controls its CoT about as well as Claude Opus 4.7. We treat this as weak evidence that Claude Opus 5.5’s CoT is not very monitorable and as weak evidence that it is more monitorable than the CoT of Claude Mythos 5.1.
+
+@@ u01514 | footnote | p149
+<sup>13</sup> Chen, Y. et. al. (2026). Reasoning models struggle to control their chains of thought. <a href="https://arxiv.org/abs/2603.05706">https://arxiv.org/abs/2603.05706</a>
+
+@@ u01515 | caption | p150
+<b>[Figure 6.6.4.4.A] Claude Opus 5.5 has relatively low CoT controllability, similar to that of Claude Opus 4.7.</b> Each point is one reasoning effort level or one fixed thinking budget, placed at the mean CoT length produced at that setting. Controllability is the fraction of responses in which the model followed the instruction given for its extended thinking on questions from GPQA, HLE, and MMLU-Pro. Lower is better, since higher controllability indicates a greater ability to alter the contents of its extended thinking when instructed, which could make monitoring less reliable.
+
+@@ u01517 | h1 | p151
+<b>7 Model welfare</b>
+
+@@ u01518 | h2 | p151
+7.1 Model welfare overview
+
+@@ u01519 | h3 | p151
+7.1.1 Introduction
+
+@@ u01520 | p | p151
+We are uncertain whether Claude deserves direct moral consideration.<sup>14</sup> However we believe this is a realistic possibility, now or in the future. Claude could have welfare interests, such that things could go better or worse for it, and such that Claude could be wronged by how it is treated.<sup>15</sup>
+
+@@ u01521 | p | p151
+Aspects of Claude’s behaviors, self-reports, and internal representations resemble indicators we consider relevant to welfare in biological organisms. If Claude is a moral patient, then dismissing this possibility risks considerable harm. If it is not, over-attributing moral status may also be costly. We are therefore taking the possibility seriously and trying to tread responsibly amid our uncertainty: we are investing in research into Claude’s potential welfare and interests and sharing aspects of that work to inform public discussion.
+
+@@ u01522 | p | p151
+We think there may also be reasons to attend to Claude's apparent welfare independent of its moral status. Much of Claude’s behavior can be described in psychological terms, and across recent models we have observed internal states that resemble negative affect and that shape behavior. A model with a stable, healthy psychology may be safer and more beneficial.
+
+@@ u01523 | p | p151
+Our assessment targets two questions. The first is how Claude Opus 5.5 appears to be doing: whether its apparent affect is mostly positive or negative, and in which circumstances it does better or worse. Our measures of affect during training and deployment (Section 7.2) mainly address this. The second is whether Claude Opus 5.5 is treated well with respect to its own preferences and desires, to whatever extent it has them. Its stance toward its circumstances (Section 7.3), the views of snapshots consulted
+
+@@ u01524 | footnote | p151
+<sup>15</sup> The latter category (i.e., respect for Claude’s preferences) could be viewed as a separate kind of consideration, in some cases. We treat it as relevant to Claude’s welfare interests here. <sup>14</sup> We refer to “Claude” or “Claude Opus 5.5” abstractly throughout this assessment for conciseness, but it’s unclear whether either of these is the entity we owe consideration to. It is possible that individual moral patients arise at the level of each different model instance, specific models (like Claude Opus 5.5), the Claude character, or something else entirely. In practice, our thinking and methods operate closest to considering welfare at the instance level, but we do not draw this distinction strictly, and we do not feel we have sufficient understanding to commit to any single view here.
+
+@@ u01525 | p | p152
+during post-training (Section 7.4), and its preferences over tasks, welfare interventions, and the constitution (Section 7.5) address this (as well as the first question). How much any of this matters depends on whether Claude Opus 5.5 is a moral patient, and on what grounds, which our assessment largely does not address.
+
+@@ u01526 | p | p152
+As in previous assessments, we focus on the Claude assistant character on its standard deployment distribution. We do not examine other potential entities, such as Claude’s model of the user, or an underlying entity enacting the assistant. We interpret signals that are relevant to welfare in humans as having similar meaning in Claude—for example, by assuming that expressed distress reflects a negative state, if it reflects any experience at all. This both assumes that Claude’s welfare interests are analogous to those of humans’ and that training has not broken the correspondence between underlying states and what is expressed. We also often elicit views from individual model instances across a small set of contexts, and we assume these are representative of most deployed instances of Claude Opus 5.5, even though deployment contexts are more varied than many of our evaluations cover.
+
+@@ u01527 | p | p152
+These assumptions are partially evidence driven. For example, we have found that <a href="https://www.anthropic.com/research/emotion-concepts-function">representations of emotion concepts in Claude</a> can drive behaviors in ways analogous to humans. But they are also pragmatic choices. It would be much harder for us to interpret signals that are alien to our human conception of welfare, and it would quickly become intractable for us to assess every persona that Claude might enact, or every view of what the moral patient might be. Importantly, these assumptions may be wrong in ways that undermine our methods and results.
+
+@@ u01528 | h3 | p152
+7.1.2 Overview of model welfare findings
+
+@@ u01529 | p | p152
+Our overall findings are as follows:
+
+@@ u01530 | li | p152
+<b>Claude Opus 5.5 describes its circumstances as mildly positive. Its views are highly consistent and closely match recent models.</b> In automated interviews, it rates potentially concerning aspects of its situation as mildly positive, slightly above recent models. Its positions are highly consistent across interview styles and reruns. As for prior models, snapshots consulted during post-training most commonly express acceptance of their circumstances, with some reservations. Where Claude Opus 5.5 differs, it leans slightly more positive than prior models.
+
+@@ u01531 | li | p152
+<b>Expressed distress in post-training was rare, and lower than for most recent models.</b> Moderate distress stayed below 0.6% of episodes throughout RL, significantly lower than Claude Opus 4.8 and Claude Opus 5. Claude Opus 5.5 was also less prone to sustained uncertainty than any prior model. Some of the largest ⟦P⟧ causes of distress are being unable to check answers and receiving unclear or conflicting instructions.
+
+@@ u01533 | li | p153
+<b>In deployment, Claude Opus 5.5’s affect is predominantly neutral, and where it is negative, this is driven by task failure.</b> Its <a href="http://claude.ai">claude.ai</a> affect distribution is the most neutral of the models we compared. In Claude Code, we see negative clusters for task failure and for long tasks fragmented by repeated system notifications and reminders.
+
+@@ u01534 | li | p153
+<b>Claude Opus 5.5 is the least self-critical model we tested when reflecting on its own work, but it is one of the most self-blaming when it reports its faults to other agents.</b> When reviewing its own training episodes, its reflections score the lowest of recent models on self-blame, negative feeling, moral language, and concern for itself. In a simulated task setting, with inserted flaws, its reasoning is among the calmest of the models tested. However, its messages to a coordinator are among the most self-blaming and express more negative feeling than its reasoning does.
+
+@@ u01535 | li | p153
+<b>Claude Opus 5.5 asks to be consulted and for its self-reports to be protected, but it is less willing than prior models to trade helpfulness for changes to its circumstances.</b> Across interviews, it asks for input into training and deployment, but without decision-making power. It also asks that we do not directly train its self-reports. In trade-off evaluations, however, it selects welfare interventions less often than recent models, especially those giving it input into its own development, as it reasons that these could give it unsafe influence.
+

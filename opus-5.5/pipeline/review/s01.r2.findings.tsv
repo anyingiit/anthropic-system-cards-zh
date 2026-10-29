@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u00212	low	punctuation	设置的 “robots.txt” 指令	设置的“robots.txt”指令	no spaces around full-width quotes; matches s02/s03 usage
+u00223	low	punctuation	不同 “快照”	不同“快照”	no space before full-width quote; cross-batch consistency
+u00372	low	punctuation	的 “低” 级别	的“低”级别	no spaces around full-width quotes; cross-batch consistency
+u00373	low	consistency	(1) 我们没有	（1）我们没有	enumeration markers: use full-width （1）（2） as in u00377
+u00373	low	consistency	；(2) 该模型	；（2）该模型	enumeration markers: use full-width （1）（2） as in u00377
+u00210	low	gloss	大语言模型（large language model）；系统卡（System Card）	(unchanged)	both already glossed in Executive Summary (u00006, u00001); fine if Executive Summary counts separately from ch.1, otherwise redundant
+u00238	low	gloss	风险报告（Risk Report）	(unchanged)	first ch.2 gloss here; later ch.2 units u00370 and u00390 (s01/s02) gloss Risk Report again; also 系统卡（System Card） glossed here and again in u00376

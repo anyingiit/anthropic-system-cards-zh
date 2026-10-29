@@ -1,0 +1,12 @@
+page	severity	what	where on the page
+189	low	Two stray blue underline remnants from the original's wrapped "Section 8.12.x" links sit under unrelated Chinese words (under "队协作" and "配置相同的任"); they are not links	para 1 line 3 left; para 3 line 3 left
+202	med	Footnotes 25 and 26 are merged into one paragraph and in reversed order (26 URL first, then 25 BenchCAD reference), unlike the original's two separate footnotes	footnote area, bottom
+212	med	Footnotes 30 and 31 are merged into one run-on paragraph and in reversed order (31 Soskin Hicks first, then 30 Arora); 30 starts mid-line	footnote area, bottom
+220	low	Section heading "8.17.8 Protocols" left in English, while sibling headings 8.17.3-8.17.7 are translated (the body and figure use 故障排查/理解)	heading near top
+223	low	Em dashes in Latin font show as two separated short dashes ("AI−−任何", "约束−−你"); also on 214, 224, 225	table rows (identity/values); also 214 body, 224-225 table
+226	low	Code block's first line "None" was translated to "无" inside the monospaced blocklist block	9.2 code block, line 1
+226	med	HLE blocklist: the original one-entry-per-line list is reflowed into space-separated running text; the list structure is lost	9.2 code block
+227	med	Same blocklist reflow: entries run together on lines, with long grey empty block area below (about 70% of page empty grey box)	whole code block
+228	med	Blocklist reflow breaks entries across lines at "/" or "-" (e.g. "scribd.com/ document/...", "deepseek- triggers...", "...-future -for-ai", "ustc- ai4science..."), so you can't tell single entries apart; the grey box is mostly empty	code block
+229	med	Blocklist reflow breaks entries mid-token (e.g. "moltbook.com/post/4aa979ce-6773-4c8c- b6e2...", "cais.github.io/hle" + "l_fetch:" split as "hle l_fetch:"); grey box mostly empty	code block
+230	low	Blocklist reflow continues: entries wrap mid-token ("hle-public- questions", "kofdai-verantyx- hle")	code block

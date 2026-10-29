@@ -1,0 +1,147 @@
+@@ u01761 | h2 | p179
+8.8 CursorBench 4.0
+
+@@ u01762 | p | p179
+CursorBench 4.0<sup>19</sup> is Cursor’s agentic coding benchmark. It is composed of coding tasks drawn from real-world Cursor usage, and executed end to end in Cursor’s production agent harness. All scores were measured and reported independently by Cursor; per-task costs for Claude Opus 5.5 are our estimates from Cursor's reported token counts at list prices, and all other costs are as published by Cursor.
+
+@@ u01763 | p | p179
+Opus 5.5 scored 57.8% on CursorBench at <code>max</code> effort, 56.0% at <code>xhigh</code> and <code>high</code>, and 52.5% at <code>medium</code>. This is the highest score on Cursor’s public leaderboard, 6.0 points above Claude Fable 5.1 at <code>max</code> effort (51.8% for $17.28 per task), 11.2 points above Claude Opus 5 at <code>max</code> effort (46.6% for $11.95), and 16.1 points above GPT-5.6 Sol at <code>max</code> effort (41.7% for $8.23).
+
+@@ u01764 | p | p179
+Notably, most of Opus 5.5’s performance is available well below <code>max</code> effort. At <code>high</code> effort, Opus 5.5 reaches 56.0% for about $4 per task, above every other model on the leaderboard at roughly a quarter of the cost of Claude Fable 5.1 at <code>max</code> effort. At <code>medium</code> effort it scores 52.5% for about $3 per task, still above Claude Fable 5.1 at <code>max</code> effort and at roughly a ⟦P⟧ quarter of the cost of Claude Opus 5 at <code>max</code> effort. Costs for Opus 5.5 are estimated from the token counts Cursor reported at list prices. All other scores and costs are as published by Cursor.
+
+@@ u01765 | footnote | p179
+<sup>19</sup> Cursor (2026). CursorBench. <a href="https://cursor.com/cursorbench">https://cursor.com/cursorbench</a> <sup>18</sup> Proximal (2026). FrontierSWE v2. <a href="https://www.frontierswe.com/blog/v2">https://www.frontierswe.com/blog/v2</a>
+
+@@ u01767 | p | p180
+Note that previous system cards reported older versions of CursorBench, so the scores are not comparable.
+
+@@ u01768 | caption | p180
+<b>[Figure 8.8.A] CursorBench v4.0 score</b> versus average cost per task across reasoning effort levels. Cursor executed the evaluation end to end in its production agent harness and independently measured and reported the scores. For models other than Claude Opus 5.5, the scores and costs per task are as Cursor published them on its public leaderboard in September 2026. Opus 5.5’s scores are from a result file Cursor sent directly to us, and its cost per task is computed by us from the mean token counts in that file at list prices ($4 per million uncached input tokens, $5 per million five-minute cache-write tokens, $0.20 per million cache-read tokens, and $20 per million output tokens). Every model is shown at five reasoning effort levels (<code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code>, and <code>max</code>), except for Grok 4.6, which is shown at four (<code>low</code>, <code>medium</code>, <code>high</code>, and <code>xhigh</code>). Neither source includes uncertainty intervals, so none are shown. Note that the y-axis begins at 23%, not at zero, so differences between points are visually magnified.
+
+@@ u01769 | h2 | p180
+8.9 ArXivMath
+
+@@ u01770 | p | p180
+ArXivMath is a final-answer benchmark of research-level mathematics maintained by MathArena. Problems are extracted monthly from recent arXiv papers, then filtered through automated and manual checks to ensure they are self-contained, non-trivial, and ⟦P⟧ verifiable. Because problems are drawn from active research, the benchmark is more realistic and more closely connected to mathematical research than contest or Olympiad benchmarks.
+
+@@ u01773 | p | p181
+We evaluated Claude Opus 5.5 on the latest ArXivMath release (August 2026, 57 problems). This release is constructed differently from earlier ones: MathArena now prioritizes results that resolve or refute previously stated conjectures, and 25 of the 57 problems come from such results, “formulated so that simply guessing the conjectured value gives the wrong answer.” The set therefore rewards deriving an answer over recalling the prior literature.
+
+@@ u01774 | p | p181
+Opus 5.5 at max effort scored 91.2% without tools and 96.9% with tools (code execution sandbox, no internet access), averaged over four attempts per problem. For comparison, under the same setup Claude Fable 5.1 scored 82.9% without tools and 92.1% with tools, and Claude Opus 5 scored 78.1% and 90.4%, respectively. Figures 8.9.A and 8.9.B show scores across effort levels against cost per task.
+
+@@ u01775 | p | p181
+MathArena’s own August leaderboard uses a different setting: each model runs in its vendor’s agentic harness with Python and SageMath, a prompt that asks for a best guess when the model cannot find a solution, two attempts per problem, and an LLM judge. Under that setting, they report GPT-6 Astra (max) at 88.6% and Claude Fable 5.1 (high) at 87.7%. These numbers are closest to our “with tools” results but are not directly comparable.
+
+@@ u01776 | caption | p182
+<b>[Figure 8.9.A] ArXivMath (August 2026) accuracy scores without tools.</b> Claude Opus 5.5, Claude Fable 5.1, and Claude Opus 5 were evaluated internally, without safeguards classifiers, at various effort levels.
+
+@@ u01778 | caption | p183
+<b>[Figure 8.9.B] ArXivMath (August 2026) accuracy scores with tools.</b> Claude Opus 5.5, Claude Fable 5.1, and Claude Opus 5 were evaluated internally, without safeguards classifiers, at various effort levels.
+
+@@ u01779 | h2 | p183
+8.10 Long context
+
+@@ u01780 | h3 | p183
+8.10.1 ProgramBench
+
+@@ u01781 | p | p183
+ProgramBench is a long-context agentic coding benchmark of 200 program reconstruction tasks. Given only a binary compiled from an open-source project and that project’s documentation, the agent must rebuild a codebase that reproduces the original program’s behavior without using the internet or decompilation tools. Tasks range from small terminal utilities (jq, ripgrep) to large systems (FFmpeg, SQLite, the PHP interpreter). Submissions are graded against over 247,000 execution-based behavioral tests generated via agent-driven fuzzing.
+
+@@ u01782 | p | p183
+We excluded 34 tasks for which the reference binary itself scored below 0.9 on the hidden test suite (indicating test flakiness), leaving 166 tasks. Among those tasks, we score only against tests the reference binary passes. We report the hidden test pass rate using the same mini-swe-agent harness the upstream repo uses, without the six-hour time limit. On this set, Claude Opus 5.5 scored 91.2%, whereas Claude Fable 5.1 scored 87.6% and Claude Opus 5 scored 85.4%.
+
+@@ u01784 | p | p184
+We believe ProgramBench is a strong measure of long-context coding performance: Opus 5.5 episodes cover a range of context lengths up to the full 1M token window, and the tasks test long-context capabilities that closely align with practical downstream use cases.
+
+@@ u01785 | h2 | p184
+8.11 Agentic search
+
+@@ u01786 | h3 | p184
+8.11.1 Humanity’s Last Exam
+
+@@ u01787 | p | p184
+Humanity’s Last Exam (HLE)<sup>20</sup> is a multimodal benchmark comprising 2,500 questions across dozens of subjects. The questions were written and reviewed by subject-matter experts, kept only if frontier LLMs could not answer them, and designed not to be quickly answerable via internet search.
+
+@@ u01788 | p | p184
+We tested Claude Opus 5.5 in two configurations: (1) reasoning-only without tools and (2) with web search, web fetch, programmatic tool calling, and code execution. In all runs, thinking was set to auto and the total tokens used across contexts was capped at 1M. Context compaction was not used for these results. Claude Opus 4.6 served as the model grader.
+
+@@ u01789 | p | p184
+To guard against result contamination in the tools variant, we blocklist sources known to discuss HLE for both the searcher and fetcher (see Appendix 9.2). We also screen every correctly answered transcript with text rules for signs of HLE-specific sources and use Claude Opus 5 to review each flagged transcript. Confirmed cheating cases are re-graded as incorrect.
+
+@@ u01790 | footnote | p184
+<sup>20</sup> Phan, L., et al. (2025). Humanity’s Last Exam. arXiv:2501.14249. <a href="https://arxiv.org/abs/2501.14249">https://arxiv.org/abs/2501.14249</a>
+
+@@ u01791 | caption | p185
+<b>[Figure 8.11.1.A] Humanity’s Last Exam (HLE, with tools) reasoning effort scaling</b>. Accuracy on HLE as reasoning effort scales from <code>low</code> to <code>max</code> against average cost per task (log scale). Costs are billed assuming a perfect cache hit rate and with web search fees excluded.
+
+@@ u01793 | caption | p186
+<b>[Figure 8.11.1.B] Humanity’s Last Exam (HLE, no tools) test-time compute scaling</b>. Accuracy on HLE as reasoning effort scales from <code>low</code> to <code>max</code> against average cost per task (log scale). Costs are billed assuming a perfect cache hit rate and with web search fees excluded.
+
+@@ u01794 | h3 | p186
+8.11.2 DRACO
+
+@@ u01795 | p | p186
+Deep Research Accuracy, Completeness, and Objectivity (DRACO<sup>21</sup>) is a deep research benchmark from Perplexity that aims to evaluate how well models perform at the types of complex research questions real users would ask. DRACO consists of 100 curated tasks derived from user queries across a variety of domains. The questions are graded using expert-written rubrics that cover four categories: factual accuracy, breadth and depth of analysis, presentation quality, and citation quality.
+
+@@ u01796 | p | p186
+We evaluated Claude models with web search, web fetch, programmatic tool calling, code execution, and a 980k token task budget.
+
+@@ u01797 | p | p186
+<b>Grading methodology</b> The original DRACO paper uses Gemini 3 Pro, which is no longer available, as the primary judge model. For our evaluations, we used Claude Opus 4.6 to grade responses against the per-task rubrics using the same binary MET/UNMET verdicts aggregated into a normalized ⟦P⟧ score, per the paper’s formula in Section 4.2. We follow the paper’s protocol of five independent grading runs per response and report the mean. Our judge prompt is taken from the paper’s <a href="https://arxiv.org/abs/2602.11685">Appendix C.5</a>. The paper’s Appendix A shows judge choice can shift absolute scores by 10 to 25 points while preserving system ordering, so our scores are not directly comparable to the paper’s headline numbers.
+
+@@ u01798 | footnote | p186
+<sup>21</sup> Zhong, J., et al. (2026). DRACO: a cross-domain benchmark for Deep Research Accuracy, Completeness, and Objectivity. arXiv:2602.11685. <a href="https://arxiv.org/abs/2602.11685">https://arxiv.org/abs/2602.11685</a>
+
+@@ u01801 | p | p187
+Beyond the judge model, we also used our own agent harness (no Appendix C.4 system prompt; web search, web fetch, programmatic tool calling and code execution with a 980k-token budget) and instructed the model to write its final report to a file in its execution environment and graded only that file’s contents, rather than grading the full agent transcript; this isolates the deliverable from intermediate tool output.
+
+@@ u01802 | caption | p187
+<b>[Figure 8.11.2.A] DRACO score</b> versus average cost per task across reasoning effort levels. Normalized score on DRACO at a 980k task budget as reasoning effort rises from <code>low</code> to <code>max</code> against average cost per task (log scale). Costs are billed assuming a perfect cache hit rate and with web search fees excluded.
+
+@@ u01803 | h3 | p187
+8.11.3 WANDR
+
+@@ u01804 | p | p187
+<a href="https://www.perplexity.ai/hub/blog/wandr-benchmark-evaluating-research-agents-that-must-search-wide-and-deep">WANDR (Wide ANd Deep Research)</a> is a benchmark from Perplexity that aims to provide a wide search counterpart to the DRACO deep research benchmark. It comprises 500 tasks in which the model must search for tens to hundreds of entities, find facts about each, and list these facts along with citations in structured records. We ran a modified version of this evaluation; we note the differences in methodology below.
+
+@@ u01806 | p | p188
+We evaluated Claude models with web search, web fetch, programmatic tool calling, code execution, and a 980k token task budget. Tasks are graded using a judge model that has access to the same web fetch tool as the student model. The grader re-fetches the cited URLs; the judge model then determines whether the references support the solution.
+
+@@ u01807 | p | p188
+The primary metric is “soft F1,” which balances precision (how much of the model’s solution is verified) against recall (how much of the requested fact collection it completed). Partial credit is awarded when only some of the required facts can be verified. Results are averaged over the 500 tasks; individual entity rows that fail format validation are dropped instead of failing the entire task.
+
+@@ u01808 | p | p188
+In our evals, the models were given offline web search and web fetch tools that could only access to a frozen index; Perplexity’s version uses the live web. Claude models were judged using Claude Opus 4.6, which is different from what Perplexity uses, GPT-5.4. Our prompts differed slightly as well. Since the tools and grading logic differed from Perplexity’s harness, our results are not directly comparable to reported numbers on competitor models.
+
+@@ u01809 | caption | p188
+<b>[Figure 8.11.3.A] WANDR soft F1 score</b> versus average cost per task across reasoning effort levels at a 980k token task budget (log scale). Costs are billed assuming a perfect cache hit rate, with web search fees excluded.
+
+@@ u01811 | h2 | p189
+8.12 Multi-agent
+
+@@ u01812 | p | p189
+We evaluated Claude Opus 5.5’s performance in multi-agent configurations. Below, we highlight the advantages of small teams over a single agent on ProgramBench (Section 8.12.1) and DRACO (Section 8.12.2), and discuss the emerging potential of large teams coordinating on more ambitious problems (Section 8.12.3). We also describe the multi-agent harnesses we used for these results (Section 8.12.4) and the measurement methodology (Section 8.12.5).
+
+@@ u01813 | h3 | p189
+8.12.1 Multi-agent ProgramBench
+
+@@ u01814 | p | p189
+ProgramBench<sup>22</sup> is an agentic benchmark of 200 program reconstruction tasks. Given only a binary compiled from an open-source project and that project’s documentation, the agent must rebuild a codebase that reproduces the original program’s behavior without using internet access or decompilation tools. We use 166 “golden” tasks, each with a reference binary that scores at least 0.9 on the hidden test suite. This is the same criterion described in Section 8.10.1, however this task list differs from that section’s in four tasks because the lists were compiled from different runs of the reference binaries, between which a few tasks crossed the 0.9 line or failed to grade. In this section, we present the multi-agent ProgramBench results and compare them to a single agent configuration.
+
+@@ u01815 | p | p189
+We compared two small-scale multi-agent harness configurations against the single-agent baseline: a fixed five-agent team and dynamically spawned async subagents (details in Section 8.12.4). The single-agent baseline in this section uses the same task tools and grading as the multi-agent configurations, not the harness of Section 8.10.1, so its scores are not directly comparable with those reported there. Additionally, while the single-agent configuration presented in Section 8.10.1 used a 1M token budget, here we use context compaction and a 20M token budget to ensure that the larger token expenditure of multi-agent teams does not act as a confounder.
+
+@@ u01816 | p | p189
+We grade at a series of intermediate snapshots and use the resulting per-task trajectories of score, latency, and tokens to construct the cumulative curves in Figures 8.12.1.A and 8.12.1.B. Note that due to logistical challenges, this evaluation was run on an alternate, broadly comparable snapshot of Opus 5.5.
+
+@@ u01817 | footnote | p189
+<sup>22</sup> Yang, J., et al. (2026). ProgramBench: Can language models rebuild programs from scratch? arXiv:2605.03546. <a href="https://arxiv.org/abs/2605.03546">https://arxiv.org/abs/2605.03546</a>
+
+@@ u01818 | caption | p190
+<b>[Figure 8.12.1.A] Score vs. latency for the 166 “golden” ProgramBench tasks.</b> A single point on the curve is the average fraction of hidden tests that would pass if every problem were stopped at that number of seconds. Shaded regions give the 95% confidence interval, computed from score variance across the tasks. The shaded band fades as problems finish their runs: the fainter the band, the fewer problems are still contributing data at that point on the curve. This evaluation was run on an alternate, broadly comparable snapshot of Claude Opus 5.5.
+
+@@ u01819 | p | p190
+As Figure 8.12.1.A shows, on these tasks, both the five-agent team and async subagents show latency improvement at the same score compared to the single agent. In particular, the five-agent team achieves a 2.7x latency improvement over the single agent to reach the same score of 0.6. The async subagent curve is largely between the two, improving on the single agent but by a smaller margin than the five-agent team.
+

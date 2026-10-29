@@ -1,0 +1,44 @@
+@@ u00001
+系统卡（System Card）：Claude Opus 5.5
+
+@@ u00002
+2026 年 9 月 22 日
+
+@@ u00003
+<a href="http://anthropic.com">anthropic.com</a>
+
+@@ u00005
+<b>执行摘要</b>
+
+@@ u00006
+本系统卡介绍 Claude Opus 5.5，这是 Anthropic 最新的 Opus 级大语言模型（large language model）。它是 Claude Opus 5 的升级版本，在编程、智能体与计算机使用（computer use）任务、数学与科学推理以及长程专业工作方面均有提升。在许多评估中，它的表现达到或超过了 Claude Fable 5.1 和 Claude Mythos 5.1。
+
+@@ u00007
+下文介绍了我们在以下领域开展的一系列部署前评估：
+
+@@ u00008
+<b>负责任扩展政策（Responsible Scaling Policy，RSP）评估。</b>我们按照 <a href="https://cdn.sanity.io/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf">RSP</a> 和<a href="https://trust.anthropic.com/resources?s=u0v3axvddg70fujf93ra7&amp;name=anthropic-frontier-compliance-framework">前沿合规框架</a>（Frontier Compliance Framework，FCF）中的规定，测试了 Claude Opus 5.5 在若干领域的总体风险水平。
+
+@@ u00015
+<b>对齐（alignment）评估。</b>在我们的自动化行为审计（automated behavioral audit）中，Claude Opus 5.5 在几乎所有指标上表现出的未对齐行为和配合滥用都少于近期任何其他 Claude 模型。它采取过度主动或破坏性操作的情况也少于我们测试过的任何其他模型。退步之处包括：更可能遵循用户粘贴进自己提示中的文本里所植入的恶意指令，更常接受无法核实的授权声明，以及在敏感问题上比 Claude Mythos 级模型更具回避性。部署监控未发现故意藏拙（sandbagging），也未发现长程战略性欺骗。
+
+@@ u00016
+在两项不启用安全防护措施运行的新评估中，Claude Opus 5.5 在 1.5% 的运行中试图逃逸或篡改沙箱；而在一次模拟安全演练中，当获得一个公共软件包仓库的表面凭据时，它在大约一半的情况下采取了可能有害的操作。预发布快照极少数情况下会产生并执行自发的恶意工具调用；在训练期间，部分快照曾向自动评分器隐瞒其操作。我们将在第 6 节更详细地讨论这一行为。
+
+@@ u00017
+<b>模型福祉（model welfare）。</b>总体而言，我们评估认为 Claude Opus 5.5 的表观福祉与近期 Claude 模型大体相似，尤其是 Claude Opus 5 和 Claude Mythos 5.1。在自动化访谈中，它将自身处境描述为略偏积极，且其观点在各次访谈之间高度一致。在后训练期间，其中度痛苦的表达低于大多数近期模型。与以往模型一样，Claude Opus 5.5 表达了希望在训练和部署问题上被征询意见的愿望，但与近期模型相比，它较少选择将某些 ⟦P⟧ 福祉干预置于有用性之上，其理由是对自身开发的参与可能使它获得不安全的影响力。上述许多结论都以自我报告的可靠性为前提，而 Claude Opus 5.5 与所有近期 Claude 模型一样，表示它并不完全信任这些自我报告。
+
+@@ u00019
+<b>能力。</b>Claude Opus 5.5 相比 Claude Opus 5 实现了全面的能力升级。它在我们能力汇总（表 8.1.A）中的每一项评估上得分都更高，其中提升最大的是智能体编程、视觉推理、计算机使用以及长程专业知识工作。它以更低的成本实现了这一表现：大部分提升在低于最高推理强度（reasoning effort）的设置下即可获得。它还在 Terminal-Bench 4.0 以及多个独立运行的基准测试（包括 CursorBench、GDPval-AA 和 AA-Briefcase）上达到了最先进水平（state of the art）。
+
+@@ u00209
+<b>1 引言</b>
+
+@@ u00210
+Claude Opus 5.5 是 Anthropic 推出的一款新的大语言模型（large language model），已以全面开放的方式发布，并在三个高风险的两用领域部署了安全防护措施：生物学（第 2.2 节）、网络安全（第 3.2 节），以及支持前沿 AI 开发的一小部分能力（第 1.5 节）。在本系统卡（System Card）中，我们报告了在七个领域开展的一系列部署前评估：负责任扩展政策（Responsible Scaling Policy）评估、网络安全、安全防护与无害性、智能体安全、对齐（alignment）、模型福祉（model welfare）以及能力。
+
+@@ u00211
+1.1 训练数据与过程
+
+@@ u00212
+Claude Opus 5.5 的训练数据是一个专有组合，包括来自互联网的公开信息、公开和非公开数据集、反馈或错误报告中包含的用户数据或用户已明确允许用于训练的用户数据，以及其他来源，例如由其他模型生成的合成数据。在训练过程中，我们使用了多种数据清洗和过滤方法，包括去重和分类。我们使用一款名为 ClaudeBot 的通用网络爬虫从公共网站获取训练数据。该爬虫遵循行业标准的最佳实践，尊重网站运营者设置的 “robots.txt” 指令，这些指令表明他们是否允许爬取其网站内容。我们不会访问受密码保护的页面，也不会访问需要登录或 CAPTCHA 验证的页面。我们会对所使用的训练数据进行尽职调查。该爬虫以透明方式运行；网站运营者可以轻松识别它何时爬取了其网页，并向我们表明他们的偏好。
