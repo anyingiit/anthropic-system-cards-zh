@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01187	medium	terminology	Claude Mythos 5 System Card 以来	Claude Mythos 5 系统卡以来	Glossary: System Card -> 系统卡; other batches render this title as 系统卡
+u01196	low	readability	中等与高风险场景	中等风险与高风险场景	Avoid ambiguity of medium- and high-stakes
+u01217	low	readability	前体物来源	前体物获取渠道	sourcing means procuring, not origin

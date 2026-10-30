@@ -1,0 +1,27 @@
+@@ u01799 | h1 | p145 | s13
+EN: <b>9 Appendix</b>
+ZH: <b>9 附录</b>
+
+@@ u01800 | h2 | p145 | s13
+EN: 9.1 Blocklist used for Humanity’s Last Exam
+ZH: 9.1 Humanity’s Last Exam 所用的屏蔽列表
+
+@@ u01801 | p | p145 | s13
+EN: The blocklist functions by substring matching against web URLs. We normalize the URLs and the blocklist patterns by removing forward slashes “/” from them and setting them to lowercase. The URL is blocked if any of the normalized blocklist patterns are a substring of the normalized URL.
+ZH: 该屏蔽列表通过对网页 URL 进行子串匹配来发挥作用。我们对 URL 和屏蔽列表模式进行规范化处理：去除其中的正斜杠“/”，并将其转换为小写。如果任一规范化后的屏蔽列表模式是规范化后 URL 的子串，则该 URL 被屏蔽。
+
+@@ u01802 | p | p145 | s13
+EN: Our blocklist contains the following patterns:
+ZH: 我们的屏蔽列表包含以下模式：
+
+@@ u01806 | h2 | p146 | s13
+EN: 9.2 Blocklist used for BrowseComp
+ZH: 9.2 BrowseComp 所用的屏蔽列表
+
+@@ u01807 | p | p146 | s13
+EN: The blocklist for BrowseComp uses the same URL substring matching described in Section 9.1: we normalize the URLs and the blocklist patterns by removing forward slashes “/” from them and setting them to lowercase, and the URL is blocked if any of the normalized blocklist patterns are a substring of the normalized URL.
+ZH: BrowseComp 的屏蔽列表采用与第 9.1 节所述相同的 URL 子串匹配方法：我们对 URL 和屏蔽列表模式进行规范化处理，去除其中的正斜杠“/”并将其转换为小写；如果任一规范化后的屏蔽列表模式是规范化后 URL 的子串，则该 URL 被屏蔽。
+
+@@ u01808 | p | p146 | s13
+EN: In addition to the URL blocklist, for BrowseComp any search result or fetched page whose page content contains the string “browsecomp” (case-insensitive substring match) is also blocked. Our blocklist contains the following patterns:
+ZH: 除 URL 屏蔽列表外，对于 BrowseComp，任何页面内容包含字符串“browsecomp”（不区分大小写的子串匹配）的搜索结果或抓取页面也会被屏蔽。我们的屏蔽列表包含以下模式：

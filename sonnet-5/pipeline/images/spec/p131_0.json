@@ -1,0 +1,47 @@
+{
+ "items": [
+  {
+   "bbox": [
+    772,
+    4,
+    1328,
+    78
+   ],
+   "zh": "OfficeQA 得分",
+   "align": "center",
+   "bold": true,
+   "size": 60,
+   "pad": 4
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "Anthropic 智能体运行框架（预提取文档）",
+   "align": "center",
+   "size": 30,
+   "pad": 3
+  },
+  {
+   "bbox": [
+    0,
+    620,
+    30,
+    995
+   ],
+   "zh": "精确匹配准确率（%）",
+   "rot": 90,
+   "size": 27,
+   "pad": 3
+  },
+  {
+   "ids": [
+    20
+   ],
+   "zh": "OfficeQA 完整版",
+   "align": "center",
+   "size": 28,
+   "pad": 3
+  }
+ ]
+}

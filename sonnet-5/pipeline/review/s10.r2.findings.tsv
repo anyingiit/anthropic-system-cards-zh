@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01553	low	punctuation	参见<a href=…>Claude Opus 4.7 系统卡</a>	参见 <a href=…>Claude Opus 4.7 系统卡</a>	half-width space before Latin-initial link text, matching u01363 pattern
+u01554	low	punctuation	参见<a href=…>Mythos</a>	参见 <a href=…>Mythos</a>	same spacing rule as u01553
+u01547	low	gloss	推理强度（effort）/ 自适应思考（adaptive thinking）/ 上下文压缩（context compaction）/ 系统卡（System Card）	(unchanged)	four first-use glosses in one caption; final pass should confirm these are ch.8 first uses (System Card gloss in a caption is likely redundant if ch.8 body uses it earlier)

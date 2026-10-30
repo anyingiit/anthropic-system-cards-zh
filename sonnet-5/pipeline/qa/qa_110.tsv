@@ -1,0 +1,17 @@
+page	severity	what	where
+112	high	Chinese paragraph is cut off mid-sentence ("...在负面和正面") and its continuation is not translated (continues in English on p113)	last paragraph of 7.4.3, bottom of page
+112	low	uneven extra vertical gaps between bullet items in the welfare-trait list	7.4.3 bullet list
+113	med	ordinary prose paragraph left in English (continuation of 7.4.3 paragraph from p112)	top paragraph above "自动化行为审计得分" chart
+115	med	Terminal-Bench 2.1 GPT-5.5 cell "83.4 (Codex CLI)" rendered tiny and on one line, value much smaller than other cells and not bold as original	table 8.1, Terminal-Bench 2.1 row, GPT-5.5 column
+116	low	footnote numbers fused to text and missing space between arXiv ID and URL in footnotes 16-19	footnotes at bottom
+117	med	ordinary prose paragraph left in English (GKE cluster / 80.4% mean reward)	first paragraph at top of page
+119	high	Chinese paragraph is cut off mid-sentence ("...进行评判（我们") and its continuation is not translated (continues in English on p120)	last paragraph of 8.6, bottom of page
+120	med	ordinary prose fragment left in English ("used Gemini 3.1 Pro, ... minimum given by any judge.")	first two lines at top of page
+121	high	Chinese paragraph is cut off mid-sentence ("...Mythos 5") and its continuation is not translated (continues in English on p122)	last paragraph of 8.8, bottom of page
+122	med	ordinary prose paragraph left in English ("scores 84-93%. We believe ProgramBench...")	top paragraph above 8.9
+123	low	footnote marker 26 detached from "execution" and placed at start of next sentence ("26Sonnet 5")	8.9.2 BrowseComp first paragraph
+125	med	whole prose paragraph left in English ("We evaluated GDP.pdf on an internal harness...")	first paragraph at top of page
+127	low	unusually large vertical gaps between paragraphs compared with original	8.10.3 BenchCAD body
+131	high	Chinese paragraph is cut off mid-sentence ("...在最高") and its continuation is not translated (continues in English on p132)	last paragraph of 8.11.1, bottom of page
+132	med	ordinary prose fragment left in English ("effort, and a fraction of episodes (~9-15%)...")	first two lines at top of page
+133	high	Chinese paragraph is cut off mid-sentence ("...率为 88.48%。按") with the rest missing	last paragraph of 8.11.3, bottom of page

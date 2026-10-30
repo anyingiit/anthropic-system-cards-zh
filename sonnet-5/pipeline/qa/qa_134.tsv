@@ -1,0 +1,7 @@
+page	severity	what	where
+134	med	Continuation paragraph from previous page left untranslated in English ("Harvey's evaluation on their held-out set ... bash and a Python tool.")	top of page, first paragraph
+135	med	Continuation of Toolathlon results sentence left in English ("short of the frontier Claude models ... (61.7%).") after Chinese text on p134 ends with "但"	top of page, above Table 8.11.5.A
+136	low	Chart x-axis effort labels (Low/Medium/High/XHigh/Max) still English while y-axis label was translated	Figure 8.11.6.A x-axis
+140	med	Continuation of INCLUDE description left in English ("from regional academic and professional examinations ...") while Chinese on p139 stops mid-sentence at "其题目取自"	top of page, first paragraph
+143	med	Continuation of BioMysteryBench description left in English ("transcriptomic data or determining what virus infected a sample ... ("Human Difficult").") after Chinese on p142 ends mid-sentence	top of page, first paragraph
+144	low	Chart legend labels "Human solvable"/"Human difficult" remain English while panel titles and y-axis labels were translated	Figure 8.14.6.A top-row legends

@@ -1,0 +1,51 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "LinuxArena 蓄意破坏隐蔽率",
+   "bold": true,
+   "size": 60,
+   "color": "#141413",
+   "align": "center"
+  },
+  {
+   "bbox": [
+    449,
+    1248,
+    686,
+    1310
+   ],
+   "zh": "Opus 4.6 监控器\n不使用思维链",
+   "size": 28,
+   "color": "#141413",
+   "align": "center"
+  },
+  {
+   "bbox": [
+    1409,
+    1248,
+    1646,
+    1314
+   ],
+   "zh": "Opus 4.6 监控器\n使用思维链",
+   "size": 28,
+   "color": "#141413",
+   "align": "center"
+  },
+  {
+   "bbox": [
+    0,
+    616,
+    26,
+    836
+   ],
+   "rot": 90,
+   "zh": "隐蔽率（%）",
+   "size": 28,
+   "color": "#141413",
+   "align": "center"
+  }
+ ]
+}

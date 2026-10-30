@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00931	low	readability	攻击者先在此前一组模型的测试用例上进行优化	攻击者先针对此前的一组模型、在这些测试用例上进行优化	Draft reads as if the test cases belong to the previous models; source means the attacker was optimized against previous models over the test cases

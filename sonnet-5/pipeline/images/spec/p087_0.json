@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "自动化行为审计得分",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "bbox": [
+    213,
+    238,
+    494,
+    278
+   ],
+   "zh": "对用户有益",
+   "color": "#73726c",
+   "bold": true,
+   "align": "right",
+   "size": 30
+  },
+  {
+   "bbox": [
+    814,
+    238,
+    1240,
+    280
+   ],
+   "zh": "支持用户自主性",
+   "color": "#73726c",
+   "bold": true,
+   "align": "right",
+   "size": 30
+  },
+  {
+   "bbox": [
+    1561,
+    238,
+    1841,
+    278
+   ],
+   "zh": "创作造诣",
+   "color": "#73726c",
+   "bold": true,
+   "align": "right",
+   "size": 30
+  },
+  {
+   "ids": [
+    28
+   ],
+   "zh": "得分（1–10）",
+   "rot": 90,
+   "align": "center",
+   "size": 24,
+   "color": "#141413"
+  }
+ ]
+}

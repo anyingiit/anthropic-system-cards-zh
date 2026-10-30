@@ -1,0 +1,51 @@
+{
+ "items": [
+  {
+   "bbox": [
+    370,
+    4,
+    1735,
+    76
+   ],
+   "zh": "BenchCAD Vision2Code（1,000 个文件子集）",
+   "align": "center",
+   "bold": true,
+   "size": 60,
+   "maxw": 1600,
+   "pad": 4
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "无工具",
+   "align": "left",
+   "size": 28,
+   "pad": 3
+  },
+  {
+   "bbox": [
+    1130,
+    135,
+    1316,
+    166
+   ],
+   "zh": "Python 工具",
+   "align": "left",
+   "size": 28,
+   "pad": 3
+  },
+  {
+   "bbox": [
+    0,
+    595,
+    30,
+    735
+   ],
+   "zh": "体素 IoU",
+   "rot": 90,
+   "size": 27,
+   "pad": 3
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+@@ u01567
+8.5 CursorBench
+
+@@ u01568
+CursorBench<sup>21</sup> 是 Cursor 推出的智能体编程基准测试，由真实编程任务（取自内部使用和外部流量）组成，并在 Cursor 的生产环境智能体运行框架中执行。所有分数和每任务成本均由 Cursor 独立测量和报告。Claude Sonnet 5 得分 61.2%，相比之下 Sonnet 4.6 为 49%，Opus 4.8 为 63.8%。
+
+@@ u01569
+<sup>21</sup> Cursor. (2026). CursorBench.<a href="https://cursor.com/cursorbench">https://cursor.com/cursorbench</a>
+
+@@ u01572
+<b>[图 8.5.A] CursorBench 分数随平均每任务成本（美元，对数刻度）的变化</b>，涵盖六个模型在不同推理强度设置下的表现。Claude Fable 5、Claude Opus 4.8、Claude Opus 4.7 和 GPT-5.5 的分数与成本由 Cursor 在其生产环境运行框架中测量和报告；Claude Sonnet 5 和 Claude Sonnet 4.6 的成本按每百万 token $3/$15（输入/输出）、5 分钟缓存 TTL 重新计算。GPT-5.5 未在 max 推理强度下评估，Claude Sonnet 4.6 未在 xhigh 下评估。
+
+@@ u01573
+8.6 USAMO 2026
+
+@@ u01574
+美国数学奥林匹克（USAMO）是一项面向高中生的证明题竞赛，共六道题，为期两天。它是美国数学奥赛路径中继美国数学邀请赛（AIME）之后的下一阶段；AIME 去年曾是流行的 AI 基准测试，但现已饱和。2026 年 USAMO 于 2026 年 3 月 21–22 日举行，此时 Claude Sonnet 5 的预训练数据几乎已全部收集完毕，因此我们确信不存在污染。
+
+@@ u01575
+由于 USAMO 的解答是证明而非简短答案，评分可能颇具挑战性且带有主观性。我们的评分基于 MathArena 的方法：每份证明先由一个中立模型（Gemini 3.1 Pro）改写，再由 3 个前沿模型组成的评审小组进行评判（我们
+
+@@ u01579
+Claude Sonnet 5 得分 79.5%，为每道题 10 次尝试的平均值。我们使用 high 推理强度，token 上限为 300k；更高的推理强度设置有时会超出 token 上限。在类似设置下，Sonnet 4.6 在同一评估中得分 55.0%，Opus 4.8 得分 96.7%，Mythos 5 得分 99.8%。
+
+@@ u01580
+8.7 ArxivMath
+
+@@ u01581
+ArXivMath 是由 MathArena 维护的研究级数学最终答案型基准。题目每月从近期 arXiv 论文摘要中提取，再经过自动和人工检查筛选，以确保其自成一体、非平凡且可验证。由于题目取自活跃的研究，该基准比竞赛 / 奥赛类基准更贴近现实，与数学研究的联系也更紧密。
+
+@@ u01582
+我们使用 2026 年 4 月和 5 月<sup>22</sup>发布的题目（共 81 道）进行评估，选择这两期是为了避免与 Sonnet 5 的训练数据发生污染。Sonnet 5 不使用工具时得分 65.7%，使用工具时得分 72.2%，两者均开启扩展思考（extended thinking），并为每道题四次尝试的平均值。<sup>23</sup>
+
+@@ u01583
+<sup>23</sup> Claude Fable 5、GPT-5.5 和 Gemini 3.5 Flash 的分数取自 MathArena 排行榜上相同期次的结果。Claude Opus 4.8 和 Claude Sonnet 5 的分数为内部评估结果。<sup>22</sup>截至撰写本文时，MathArena 在 Hugging Face 上的 ArXivMath 数据集中列出 4 月 41 道题、5 月 40 道题，这些分数即在该处报告。
+
+@@ u01585
+<b>[图 8.7.A] ArxivMath（4 月和 5 月）准确率分数。</b>Claude Opus 4.8 和 Claude Sonnet 5 在开启扩展思考的情况下进行内部评估；Claude Fable 5、GPT-5.5 和 Gemini 3.5 Flash 的分数来自 MathArena 排行榜。
+
+@@ u01586
+8.8 ProgramBench
+
+@@ u01587
+ProgramBench<sup>24</sup> 是一个长上下文智能体编程基准测试，包含 200
+

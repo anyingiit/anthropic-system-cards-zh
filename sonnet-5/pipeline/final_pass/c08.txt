@@ -1,0 +1,635 @@
+@@ u01543 | h1 | p115 | s10
+EN: <b>8 Capabilities</b>
+ZH: <b>8 能力</b>
+
+@@ u01544 | h2 | p115 | s10
+EN: 8.1 Evaluation summary
+ZH: 8.1 评估总览
+
+@@ u01545 | footnote | p115 | s10
+EN: <sup>15</sup> Elo score as of June 17, 2026. <sup>14</sup>Changes to the Sonnet OSWorld score are due to a bug fix on our zoom tool when paired with batched actions, and increasing the max tokens per turn from 16K to 128K.
+ZH: <sup>15</sup> 截至 2026 年 6 月 17 日的 Elo 分数。<sup>14</sup>Sonnet 的 OSWorld 分数有所变化，原因是修复了缩放工具与批量动作配合使用时的一个 bug，以及将每轮最大 token 数从 16K 提高到 128K。
+
+@@ u01547 | caption | p116 | s10
+EN: <b>[Table 8.1.A] Capability evaluation summary.</b>Unless otherwise noted, all Claude Sonnet 5 results use the following standard configuration: adaptive thinking at max effort, default sampling settings (temperature, top_p), averaged over 5 trials. Context window sizes are evaluation-dependent. Standard configurations use 1M tokens; BrowseComp uses a 10M-token limit with context compaction (triggered at 200k). Other evaluations range from 300k to 1M tokens.The best score in each row is<b>bolded</b>. Competitor figures are drawn from the respective developers’ published system cards or benchmark leaderboards.
+ZH: <b>[表 8.1.A] 能力评估总览。</b>除非另有说明，所有 Claude Sonnet 5 结果均采用以下标准配置：max 推理强度（effort）下的自适应思考（adaptive thinking）、默认采样设置（temperature、top_p），取 5 次试验的平均值。上下文窗口大小因评估而异。标准配置使用 100 万 token；BrowseComp 使用 1000 万 token 的上限并启用上下文压缩（context compaction），在 200k 时触发。其他评估的范围为 300k 至 100 万 token。每行的最佳分数以<b>粗体</b>标出。竞争对手的数据取自各开发者已发布的系统卡（System Card）或基准测试排行榜。
+
+@@ u01548 | h2 | p116 | s10
+EN: 8.2 SWE-bench Verified, Pro, Multilingual, and Multimodal
+ZH: 8.2 SWE-bench Verified、Pro、Multilingual 和 Multimodal
+
+@@ u01549 | p | p116 | s10
+EN: SWE-bench (Software Engineering Bench) tests AI models on real-world software engineering tasks. We report four variants, wherethe score is the average over five trials:
+ZH: SWE-bench（Software Engineering Bench）在真实世界软件工程任务上测试 AI 模型。我们报告四个变体，其得分为五次试验的平均值：
+
+@@ u01550 | li | p116 | s10
+EN: SWE-bench<b>Verified</b><sup>16</sup>is a 500-problem subset, eachverified by human engineers as solvable. Claude Sonnet 5 achieved 85.2%.
+ZH: SWE-bench <b>Verified</b><sup>16</sup> 是一个包含 500 道题目的子集，每道题均经人类工程师验证为可解。Claude Sonnet 5 取得了 85.2%。
+
+@@ u01551 | li | p116 | s10
+EN: SWE-bench<b>Pro</b><sup>17</sup>is a harder variant: problems drawnfrom actively-maintained repositories with larger, multi-file diffs and reduced public ground-truth leakage. Sonnet 5 achieved 63.2%.
+ZH: SWE-bench <b>Pro</b><sup>17</sup> 是更难的变体：题目取自持续维护的代码仓库，涉及更大的多文件 diff，且公开真值泄露更少。Sonnet 5 取得了 63.2%。
+
+@@ u01552 | li | p116 | s10
+EN: SWE-bench<b>Multilingual</b>extends the format to 300 problemsacross 9 programming languages. Sonnet 5 achieved 78.3%.
+ZH: SWE-bench <b>Multilingual</b> 将该形式扩展到涵盖 9 种编程语言的 300 道题目。Sonnet 5 取得了 78.3%。
+
+@@ u01553 | li | p116 | s10
+EN: SWE-bench<b>Multimodal</b><sup>18</sup>adds visual context (screenshots,design mockups) to the issue descriptions (see Section 9.3 of the<a href="https://cdn.sanity.io/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf">ClaudeOpus 4.7 System Card</a>for details on the internal harness). Sonnet 5 achieved 28.1%.
+ZH: SWE-bench <b>Multimodal</b><sup>18</sup> 在 issue 描述中加入了视觉上下文（截图、设计稿）；关于内部运行框架（harness）的详情，参见 <a href="https://cdn.sanity.io/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf">Claude Opus 4.7 系统卡</a>第 9.3 节。Sonnet 5 取得了 28.1%。
+
+@@ u01554 | p | p116 | s10
+EN: All SWE-bench variants use the standard configuration, with thinking blocks included in the sampling results. For our memorization screening, see Section 6.2.1 in the<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Mythos</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Preview System Card</a>.
+ZH: 所有 SWE-bench 变体均使用标准配置，采样结果中包含思考块。关于我们的记忆化筛查，参见 <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Mythos</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Preview 系统卡</a>第 6.2.1 节。
+
+@@ u01555 | h2 | p116 | s10
+EN: 8.3 Terminal-Bench 2.1
+ZH: 8.3 Terminal-Bench 2.1
+
+@@ u01556 | p | p116 | s10
+EN: Terminal-Bench 2.1<sup>19</sup>tests AI models on real-worldcoding tasks in terminal and command-line environments. We’re using<a href="https://swe-agent.com/latest/">mini-SWE-agent</a>as a harness, as it’s more robust to timeouts compared to the Terminus-2. At<code>xhigh</code>effort,Terminus-2 experiences 2.7× more timeouts than mini-SWE-agent, due to the way it waits for command execution through a tmux session; this makes final scores noisier and less legible.
+ZH: Terminal-Bench 2.1<sup>19</sup> 在终端和命令行环境中的真实世界编程任务上测试 AI 模型。我们使用 <a href="https://swe-agent.com/latest/">mini-SWE-agent</a> 作为运行框架，因为与 Terminus-2 相比，它对超时更为稳健。在 <code>xhigh</code> 推理强度下，Terminus-2 遇到的超时次数是 mini-SWE-agent 的 2.7×，这是由于它通过 tmux 会话等待命令执行的方式所致；这使得最终得分噪声更大、可读性更低。
+
+@@ u01557 | footnote | p116 | s10
+EN: <sup>19</sup> Merrill, M. A., et al. (2026). Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces. arXiv:2601.11868.<a href="https://arxiv.org/abs/2601.11868">https://arxiv.org/abs/2601.11868</a> <sup>18</sup>Yang, J., et al. (2024). SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains? arXiv:2410.03859.<a href="https://arxiv.org/abs/2410.03859">https://arxiv.org/abs/2410.03859</a> <sup>17</sup>Deng, X., et al. (2025). SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks? arXiv:2509.16941.<a href="https://arxiv.org/abs/2509.16941">https://arxiv.org/abs/2509.16941</a> <sup>16</sup>Jimenez, C. E., et al. (2024). SWE-bench: Can Language Models Resolve Real-World GitHub Issues? arXiv:2310.06770.<a href="https://arxiv.org/abs/2310.06770">https://arxiv.org/abs/2310.06770</a>
+ZH: <sup>19</sup> Merrill, M. A., et al. (2026). Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces. arXiv:2601.11868.<a href="https://arxiv.org/abs/2601.11868">https://arxiv.org/abs/2601.11868</a> <sup>18</sup>Yang, J., et al. (2024). SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains? arXiv:2410.03859.<a href="https://arxiv.org/abs/2410.03859">https://arxiv.org/abs/2410.03859</a> <sup>17</sup>Deng, X., et al. (2025). SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks? arXiv:2509.16941.<a href="https://arxiv.org/abs/2509.16941">https://arxiv.org/abs/2509.16941</a> <sup>16</sup>Jimenez, C. E., et al. (2024). SWE-bench: Can Language Models Resolve Real-World GitHub Issues? arXiv:2310.06770.<a href="https://arxiv.org/abs/2310.06770">https://arxiv.org/abs/2310.06770</a>
+
+@@ u01560 | p | p117 | s10
+EN: Sonnet 4.6 achieved a 67% score on the same evaluation and same infrastructure, at<code>high</code> effort.
+ZH: Sonnet 4.6 在同一评估和同一基础设施上、以 <code>high</code> 推理强度取得了 67% 的得分。
+
+@@ u01561 | h2 | p117 | s10
+EN: 8.4 FrontierCode
+ZH: 8.4 FrontierCode
+
+@@ u01562 | p | p117 | s10
+EN: FrontierCode<sup>20</sup>is an agentic coding benchmark of 150software engineering tasks created by Cognition. Tasks are derived from real pull requests in open-source repositories: e.g. fixing websocket bugs in the Python framework<code>aiohttp</code>,hardening Prisma’s browser bundle, or extending JSON schema linting rules.
+ZH: FrontierCode<sup>20</sup> 是由 Cognition 创建的智能体编程基准测试，包含 150 个软件工程任务。任务源自开源代码仓库中的真实拉取请求（pull request），例如：修复 Python 框架 <code>aiohttp</code> 中的 websocket bug、加固 Prisma 的浏览器 bundle，或扩展 JSON schema 的 lint 规则。
+
+@@ u01563 | p | p117 | s10
+EN: Each task gives the agent a checked-out repository and a single issue description; the agent then works autonomously in a containerized environment to produce a final patch, with no human intervention and no timeout information. Patches are graded against blocking functional criteria (primarily held-out unit tests) plus weighted rubric criteria, including model-graded checks for required test coverage and prohibited implementation patterns. Tasks were authored by maintainers of the underlying repositories and individually reviewed by Cognition researchers, with a random subset manually solved to verify fairness.
+ZH: 每个任务向智能体提供一个已检出的代码仓库和一条 issue 描述；随后智能体在容器化环境中自主工作，生成最终补丁，期间没有人工干预，也没有超时信息。补丁依据阻断性功能标准（主要是留出的单元测试）以及加权评分细则标准进行评分，其中包括针对所需测试覆盖率和禁止的实现模式的、由模型评分的检查项。任务由底层代码仓库的维护者编写，并由 Cognition 研究人员逐一审核，其中随机抽取的一部分经人工求解，以验证公平性。
+
+@@ u01564 | footnote | p117 | s10
+EN: <sup>20</sup> Lu, E., et al. (2026). Introducing FrontierCode. Cognition.<a href="https://cognition.ai/blog/frontier-code">https://cognition.ai/blog/frontier-code</a>
+ZH: <sup>20</sup> Lu, E., et al. (2026). Introducing FrontierCode. Cognition.<a href="https://cognition.ai/blog/frontier-code">https://cognition.ai/blog/frontier-code</a>
+
+@@ u01566 | caption | p118 | s10
+EN: <b>[Figure 8.4.A] FrontierCode v1 score as a function of average cost per task (USD, log scale)</b>acrosseffort settings for five models. Costs are recomputed from Cognition’s published per-task token splits at API list rates (Sonnet $3/$15, Opus 4.8 $5/$25, Fable 5 $10/$50, GPT-5.5 $5/$0.50/$30 per MTok; Claude cache 0.1× read / 1.25× write, 5-minute TTL). GPT-5.5 was not evaluated at max effort and Claude Sonnet 4.6 was not evaluated at low or x-high.
+ZH: <b>[图 8.4.A] FrontierCode v1 得分与平均每任务成本（美元，对数刻度）的关系</b>，涵盖五个模型的各推理强度设置。成本根据 Cognition 公布的每任务 token 分布，按 API 标价重新计算（Sonnet $3/$15、Opus 4.8 $5/$25、Fable 5 $10/$50、GPT-5.5 $5/$0.50/$30 每百万 token；Claude 缓存 0.1× 读取 / 1.25× 写入，5 分钟 TTL）。GPT-5.5 未在 max 推理强度下评估，Claude Sonnet 4.6 未在 low 或 x-high 下评估。
+
+@@ u01567 | h2 | p118 | s11
+EN: 8.5 CursorBench
+ZH: 8.5 CursorBench
+
+@@ u01568 | p | p118 | s11
+EN: CursorBench<sup>21</sup>is an agentic coding benchmark from Cursor,composed of real coding tasks (drawn from internal use and external traffic) and executed in Cursor’s production agent harness. All scores and per-task costs were measured and reported independently by Cursor. Claude Sonnet 5 scored 61.2% compared to Sonnet 4.6 at 49% and Opus 4.8 at 63.8%.
+ZH: CursorBench<sup>21</sup> 是 Cursor 推出的智能体编程基准测试，由真实编程任务（取自内部使用和外部流量）组成，并在 Cursor 的生产环境智能体运行框架中执行。所有分数和每任务成本均由 Cursor 独立测量和报告。Claude Sonnet 5 得分 61.2%，相比之下 Sonnet 4.6 为 49%，Opus 4.8 为 63.8%。
+
+@@ u01569 | footnote | p118 | s11
+EN: <sup>21</sup> Cursor. (2026). CursorBench.<a href="https://cursor.com/cursorbench">https://cursor.com/cursorbench</a>
+ZH: <sup>21</sup> Cursor. (2026). CursorBench.<a href="https://cursor.com/cursorbench">https://cursor.com/cursorbench</a>
+
+@@ u01572 | caption | p119 | s11
+EN: <b>[Figure 8.5.A] CursorBench score as a function of average cost per task (USD, log scale)</b>across effortsettings for six models. Claude Fable 5, Claude Opus 4.8, Claude Opus 4.7, and GPT-5.5 scores and costs were measured and reported by Cursor in their production harness; Claude Sonnet 5 and Claude Sonnet 4.6 costs are recomputed at $3/$15 per MTok (in/out) with a 5-minute cache TTL. GPT-5.5 was not evaluated at max effort and Claude Sonnet 4.6 was not evaluated at xhigh.
+ZH: <b>[图 8.5.A] CursorBench 分数随平均每任务成本（美元，对数刻度）的变化</b>，涵盖六个模型在不同推理强度设置下的表现。Claude Fable 5、Claude Opus 4.8、Claude Opus 4.7 和 GPT-5.5 的分数与成本由 Cursor 在其生产环境运行框架中测量和报告；Claude Sonnet 5 和 Claude Sonnet 4.6 的成本按每百万 token $3/$15（输入/输出）、5 分钟缓存 TTL 重新计算。GPT-5.5 未在 max 推理强度下评估，Claude Sonnet 4.6 未在 xhigh 下评估。
+
+@@ u01573 | h2 | p119 | s11
+EN: 8.6 USAMO 2026
+ZH: 8.6 USAMO 2026
+
+@@ u01574 | p | p119 | s11
+EN: The USA Mathematical Olympiad (USAMO) is a six-problem, two-day proof-based competition for high school students. It is the next step of the math olympiad track in the US after the American Invitational Mathematics Examination (AIME), which was a popular AI benchmark last year but is now saturated. The 2026 USAMO took place on March 21–22, 2026, after almost all of Claude Sonnet 5’s pretraining data was collected, and we are confident that there was no contamination.
+ZH: 美国数学奥林匹克（USAMO）是一项面向高中生的证明题竞赛，共六道题，为期两天。它是美国数学奥赛路径中继美国数学邀请赛（AIME）之后的下一阶段；AIME 去年曾是流行的 AI 基准测试，但现已饱和。2026 年 USAMO 于 2026 年 3 月 21–22 日举行，此时 Claude Sonnet 5 的预训练数据几乎已全部收集完毕，我们确信不存在污染。
+
+@@ u01575 | p | p119 | s11
+EN: Because USAMO solutions are proofs rather than short answers, grading can be challenging and subjective. We base our grading on the MathArena methodology, where each proof is rewritten by a neutral model (Gemini 3.1 Pro) and judged by a panel of 3 frontier models (we
+ZH: 由于 USAMO 的解答是证明而非简短答案，评分可能颇具挑战性且带有主观性。我们的评分基于 MathArena 的方法：每份证明先由一个中立模型（Gemini 3.1 Pro）改写，再由 3 个前沿模型组成的评审小组进行评判（我们
+
+@@ u01579 | p | p120 | s11
+EN: Claude Sonnet 5 scored 79.5%, averaging over 10 attempts per problem. We used high effort with a 300k token limit; higher effort settings sometimes exceeded the token limit. Under similar settings, Sonnet 4.6 scored 55.0%, Opus 4.8 scored 96.7% and Mythos 5 scored 99.8% on the same evaluation.
+ZH: Claude Sonnet 5 得分 79.5%，为每道题 10 次尝试的平均值。我们使用 high 推理强度，token 上限为 300k；更高的推理强度设置有时会超出 token 上限。在类似设置下，Sonnet 4.6 在同一评估中得分 55.0%，Opus 4.8 得分 96.7%，Mythos 5 得分 99.8%。
+
+@@ u01580 | h2 | p120 | s11
+EN: 8.7 ArxivMath
+ZH: 8.7 ArxivMath
+
+@@ u01581 | p | p120 | s11
+EN: ArXivMath is a final-answer benchmark of research-level mathematics maintained by MathArena. Problems are extracted monthly from recent arXiv paper abstracts, then filtered through automated and manual checks to ensure they are self-contained, non-trivial, and verifiable. Because problems are drawn from active research, the benchmark is more realistic and more closely connected to mathematical research than contest or olympiad benchmarks.
+ZH: ArXivMath 是由 MathArena 维护的研究级数学最终答案型基准。题目每月从近期 arXiv 论文摘要中提取，再经过自动和人工检查筛选，以确保其自成一体、非平凡且可验证。由于题目取自活跃的研究，该基准比竞赛 / 奥赛类基准更贴近现实，与数学研究的联系也更紧密。
+
+@@ u01582 | p | p120 | s11
+EN: We evaluate using the April and May 2026<sup>22</sup>releases(81 problems total), chosen to avoid contamination with Sonnet 5’s training data. Sonnet 5 scored 65.7% without tools and 72.2% with tools, both with extended thinking and averaged over four attempts per problem.<sup>23</sup>
+ZH: 我们使用 2026 年 4 月和 5 月<sup>22</sup>发布的题目（共 81 道）进行评估，选择这两期是为了避免与 Sonnet 5 的训练数据发生污染。Sonnet 5 不使用工具时得分 65.7%，使用工具时得分 72.2%，两者均开启扩展思考（extended thinking），并为每道题四次尝试的平均值。<sup>23</sup>
+
+@@ u01583 | footnote | p120 | s11
+EN: <sup>23</sup> Claude Fable 5, GPT-5.5, and Gemini 3.5 Flash scores are taken from the MathArena leaderboard for the same releases. Claude Opus 4.8 and Claude Sonnet 5 scores are internal evaluations. <sup>22</sup>As of this writing, the MathArena lists 41 problems for April and 40 for May in the ArXivMath dataset on Hugging Face, which is where these scores are reported.
+ZH: <sup>23</sup> Claude Fable 5、GPT-5.5 和 Gemini 3.5 Flash 的分数取自 MathArena 排行榜上相同期次的结果。Claude Opus 4.8 和 Claude Sonnet 5 的分数为内部评估结果。<sup>22</sup>截至撰写本文时，MathArena 在 Hugging Face 上的 ArXivMath 数据集中列出 4 月 41 道题、5 月 40 道题，这些分数即在该处报告。
+
+@@ u01585 | caption | p121 | s11
+EN: <b>[Figure 8.7.A] ArxivMath (April and May) accuracy scores.</b>Claude Opus 4.8 and Claude Sonnet 5 were evaluated internally with extended thinking; Claude Fable 5, GPT-5.5, and Gemini 3.5 Flash scores are from the MathArena leaderboard.
+ZH: <b>[图 8.7.A] ArxivMath（4 月和 5 月）准确率分数。</b>Claude Opus 4.8 和 Claude Sonnet 5 在开启扩展思考的情况下进行内部评估；Claude Fable 5、GPT-5.5 和 Gemini 3.5 Flash 的分数来自 MathArena 排行榜。
+
+@@ u01586 | h2 | p121 | s11
+EN: 8.8 ProgramBench
+ZH: 8.8 ProgramBench
+
+@@ u01587 | p | p121 | s11
+EN: ProgramBench<sup>24</sup> is a long context agentic coding benchmarkof 200
+ZH: ProgramBench<sup>24</sup> 是一个长上下文智能体编程基准测试，包含 200
+
+@@ u01588 | p | p121 | s11
+EN: program-reconstruction tasks. Given only a binary compiled from an open-source project and that project’s documentation, the agent must rebuild a codebase that reproduces the original program’s behavior without internet access or decompilation tools. Tasks range from small terminal utilities (jq, ripgrep) to large systems (FFmpeg, SQLite, the PHP interpreter). Submissions are graded against execution-based behavioral tests—247,000+ across the benchmark, generated via agent-driven fuzzing.
+ZH: 个程序重建任务。智能体仅获得由某个开源项目编译而成的二进制文件及该项目的文档，必须在无法访问互联网、不使用反编译工具的情况下，重建一个能复现原程序行为的代码库。任务范围从小型终端工具（jq、ripgrep）到大型系统（FFmpeg、SQLite、PHP 解释器）。提交结果依据基于执行的行为测试进行评分——整个基准共有 247,000 余个此类测试，均通过智能体驱动的模糊测试生成。
+
+@@ u01589 | p | p121 | s11
+EN: We exclude 34 tasks for which the reference binary itself scores below 0.9 on the hidden test suite (indicating test flakiness), leaving 166 tasks, and within those tasks we score only against tests the reference binary passes. We report hidden test pass rate across 5 episodes,each continuing from the previous episode’scodebase with a freshcontext budget of up to 1M tokens. On this set, Claude Sonnet 5 scores 76–86%, compared to 52–74% for Claude Sonnet 4.6. For reference, Claude Opus 4.8 scores 80–90% and Mythos 5
+ZH: 我们排除了 34 个参考二进制文件本身在隐藏测试集上得分低于 0.9 的任务（这表明存在测试不稳定性），剩余 166 个任务；在这些任务中，我们只依据参考二进制文件能够通过的测试进行评分。我们报告 5 个回合的隐藏测试通过率，每个回合都在上一回合的代码库基础上继续，并拥有至多 100 万 token 的全新上下文预算。在该任务集上，Claude Sonnet 5 得分 76–86%，而 Claude Sonnet 4.6 为 52–74%。作为参照，Claude Opus 4.8 得分 80–90%，Mythos 5
+
+@@ u01590 | footnote | p121 | s11
+EN: <sup>24</sup> Yang, J., et al. (2026). ProgramBench: Can language models rebuild programs from scratch? arXiv:2605.03546.<a href="https://arxiv.org/abs/2605.03546">https://arxiv.org/abs/2605.03546</a>
+ZH: <sup>24</sup> Yang, J., et al. (2026). ProgramBench: Can language models rebuild programs from scratch? arXiv:2605.03546.<a href="https://arxiv.org/abs/2605.03546">https://arxiv.org/abs/2605.03546</a>
+
+@@ u01594 | h2 | p122 | s11
+EN: 8.9 Agentic search
+ZH: 8.9 智能体搜索
+
+@@ u01595 | h3 | p122 | s11
+EN: 8.9.1 HLE
+ZH: 8.9.1 HLE
+
+@@ u01596 | p | p122 | s11
+EN: Humanity’s Last Exam (HLE) is a multi-modal benchmark at the frontier of human knowledge, comprising 2,500 questions.
+ZH: Humanity’s Last Exam（HLE）是一个处于人类知识前沿的多模态基准测试，包含 2,500 道题目。
+
+@@ u01597 | p | p122 | s11
+EN: We tested Claude Sonnet 5 in two configurations: (1) reasoning-only without tools, and (2) with web search, web fetch, programmatic tool calling, and code execution. In all runs, thinking was set to auto and the total tokens used across contexts was capped at 1M. Context compaction was not used for these results. Claude Opus 4.6 served as the model grader. “No tools” results are not reproducible via the Public API as some problems exceed its 1 hour sampling limit.
+ZH: 我们在两种配置下测试了 Claude Sonnet 5：（1）纯推理（不用工具）；（2）使用网络搜索、网页抓取、程序化工具调用和代码执行。在所有运行中，思考设置为 auto，跨上下文使用的 token 总量上限为 100 万。这些结果未使用上下文压缩。Claude Opus 4.6 担任评分模型。“无工具”结果无法通过公开 API 复现，因为部分题目超出了其 1 小时的采样时限。
+
+@@ u01598 | p | p122 | s11
+EN: To guard against result contamination in the tools variant, we blocklist known HLE-discussing sources for both the searcher and fetcher (see Appendix 9.1). We also use Claude Opus 4.6 to review all transcripts and flag any that appear to have retrieved answers from HLE-specific sources; confirmed cases are re-graded as incorrect.
+ZH: 为防止工具版本中的结果污染，我们为搜索器与抓取器屏蔽了已知讨论 HLE 的来源（见附录 9.1）。我们还使用 Claude Opus 4.6 审查所有对话记录，标记任何看似从 HLE 专门来源中获取了答案的对话记录；经确认的情况将被重新判为错误。
+
+@@ u01599 | caption | p122 | s11
+EN: <b>[Figure 8.9.1.A] Humanity’s Last Exam accuracy scores.</b>Gemini and GPT model scores are taken from published results.
+ZH: <b>[图 8.9.1.A] Humanity’s Last Exam 准确率分数。</b>Gemini 和 GPT 模型的分数取自已发布的结果。
+
+@@ u01602 | caption | p123 | s11
+EN: <b>[Figure 8.9.1.B] HLE scores at varying reasoning effort levels.</b>Each datapoint represents a single run per model up to 1M total tokens used at various effort levels.
+ZH: <b>[图 8.9.1.B] 不同推理强度档位下的 HLE 分数。</b>每个数据点代表每个模型在不同推理强度档位下的单次运行，token 使用总量至多 100 万。
+
+@@ u01603 | h3 | p123 | s11
+EN: 8.9.2 BrowseComp
+ZH: 8.9.2 BrowseComp
+
+@@ u01604 | p | p123 | s11
+EN: BrowseComp<sup>25</sup>tests an agent’s ability to find hard-to-locate information on the open web. We ran Claude Sonnet 5 with web search, web fetch, programmatic tool calling, and code execution.<sup>26</sup>Sonnet 5 scored 84.7% using adaptive thinking at maximum effort with a 10M-token limit. To extend beyond the 1M-token context window, we used context compaction, triggered at 200k tokens. We use an evaluation blocklist to avoid contamination (seeAppendix 9.2).
+ZH: BrowseComp<sup>25</sup> 测试智能体在开放网络上查找难以定位的信息的能力。我们在使用网络搜索、网页抓取、程序化工具调用和代码执行的情况下运行 Claude Sonnet 5。<sup>26</sup>Sonnet 5 在使用自适应思考、max 推理强度、1000 万 token 上限的设置下得分 84.7%。为突破 100 万 token 的上下文窗口，我们使用了上下文压缩，在 200k token 时触发。我们使用评估屏蔽列表来避免污染（见附录 9.2）。
+
+@@ u01605 | p | p123 | s11
+EN: Claude Sonnet 5 is comparable to Claude Opus 4.8 in accuracy for a given task cost.
+ZH: 在给定的任务成本下，Claude Sonnet 5 的准确率与 Claude Opus 4.8 相当。
+
+@@ u01606 | footnote | p123 | s11
+EN: <sup>26</sup> For a reproduction recipe via the public Messages API, see the<a href="https://platform.claude.com/cookbook/evals-agentic-search-reproduce-agentic-search-benchmarks">agentic-search cookbook</a>. <sup>25</sup>Wei, J., et al. (2025). BrowseComp: A simple yet challenging benchmark for browsing agents. arXiv:2504.12516.<a href="https://arxiv.org/abs/2504.12516">https://arxiv.org/abs/2504.12516</a>
+ZH: <sup>26</sup> 关于通过公开 Messages API 的复现方法，请参见 <a href="https://platform.claude.com/cookbook/evals-agentic-search-reproduce-agentic-search-benchmarks">agentic-search cookbook</a>。<sup>25</sup>Wei, J., et al. (2025). BrowseComp: A simple yet challenging benchmark for browsing agents. arXiv:2504.12516.<a href="https://arxiv.org/abs/2504.12516">https://arxiv.org/abs/2504.12516</a>
+
+@@ u01609 | caption | p124 | s11
+EN: <b>[Figure 8.9.2.A] BrowseComp test-time compute scaling</b>at max effort when varying token limits.
+ZH: <b>[图 8.9.2.A] BrowseComp 测试时计算扩展</b>：max 推理强度下改变 token 上限时的表现。
+
+@@ u01610 | h2 | p124 | s11
+EN: 8.10 Multimodal
+ZH: 8.10 多模态
+
+@@ u01611 | p | p124 | s11
+EN: Claude Sonnet 5 narrows the gap to Claude Opus 4.8 on multimodal reasoning, with the largest gains over Claude Sonnet 4.6 on chart understanding (ChartMuseum +10.8pp without tools) and in tool-assisted settings. We report five benchmarks spanning professional document QA (GDP.pdf), GUI agents (OSWorld-Verified), programmatic CAD generation (BenchCAD), and scientific chart reasoning (ChartMuseum, CharXiv Reasoning). Where the harness supports it, we evaluate both with and without tools—a Python execution environment and an image-cropping tool—and find that tool access yields consistent, large gains.
+ZH: Claude Sonnet 5 在多模态推理上缩小了与 Claude Opus 4.8 的差距，相比 Claude Sonnet 4.6 的最大提升出现在图表理解（ChartMuseum 不使用工具时 +10.8 个百分点）以及工具辅助设置中。我们报告五个基准测试，涵盖专业文档问答（GDP.pdf）、GUI 智能体（OSWorld-Verified）、程序化 CAD 生成（BenchCAD）以及科学图表推理（ChartMuseum、CharXiv Reasoning）。在运行框架支持的情况下，我们同时评估使用工具和不使用工具两种情况——工具为 Python 执行环境和图像裁剪工具——并发现使用工具能带来一致且显著的提升。
+
+@@ u01612 | h3 | p124 | s11
+EN: 8.10.1 GDP.pdf
+ZH: 8.10.1 GDP.pdf
+
+@@ u01613 | p | p124 | s11
+EN: <a href="https://surgehq.ai/benchmarks/gdp-pdf">GDP.pdf</a>is an expert multimodal reasoning benchmarkfrom Surge AI consisting of 100 real-world prompts and PDFs drawn directly from professional workflows across ten domains, including finance, healthcare, legal, engineering, and insurance. The benchmark tests whether models can parse, cross-reference, and synthesize the dense documents that underpin enterprise work—interpreting multi-page dosage tables, isolating clauses buried in nested exhibits, and reconciling figures across quarterly filings.
+ZH: <a href="https://surgehq.ai/benchmarks/gdp-pdf">GDP.pdf</a> 是 Surge AI 推出的专家级多模态推理基准测试，由 100 个真实世界提示词和 PDF 组成，直接取自金融、医疗健康、法律、工程和保险等十个领域的专业工作流程。该基准测试检验模型能否解析、交叉比对并综合支撑企业工作的高密度文档——解读多页剂量表、找出埋藏在嵌套附件中的条款，以及核对季度申报文件中的各项数据。
+
+@@ u01617 | p | p125 | s11
+EN: On GDP.pdf, Claude Sonnet 5 achieved a mean criteria pass rate of 67.5% without tools and a score of 81.6% with tools. Sonnet 5 beats Claude Sonnet 4.6, which scores a 66.9% without tools and a 78.6% with tools. We note that we were not able to reproduce Surge’s reported numbers and that both mean criteria pass rates and strict pass rates trail behind those from Surge’s runs. We view these scores as directionally representative of differences in performances between Claude models. We updated these numbers from the previous Claude Fable 5 and Mythos 5 system cards by increasing the max output tokens to 128k which slightly increased performance.
+ZH: 在 GDP.pdf 上，Claude Sonnet 5 不使用工具时的平均评分项通过率为 67.5%，使用工具时得分 81.6%。Sonnet 5 优于 Claude Sonnet 4.6，后者不使用工具时得分 66.9%，使用工具时得分 78.6%。需要指出的是，我们未能复现 Surge 报告的数值，且平均评分项通过率和严格通过率均落后于 Surge 运行得到的结果。我们认为这些分数在方向上具有代表性，能够反映 Claude 模型之间的性能差异。与此前 Claude Fable 5 和 Mythos 5 系统卡中的数值相比，我们将最大输出 token 数提高到 128k 并据此更新了这些数值，这使性能略有提升。
+
+@@ u01618 | caption | p125 | s11
+EN: <b>[Figure 8.10.1.A] GDP.pdf scores.</b>Models are evaluatedwith adaptive thinking and max effort, with and without Python tools. Mean criteria pass rate scores are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 8.10.1.A] GDP.pdf 分数。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。平均评分项通过率分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01621 | h3 | p126 | s11
+EN: 8.10.2 OSWorld-Verified
+ZH: 8.10.2 OSWorld-Verified
+
+@@ u01622 | p | p126 | s11
+EN: OSWorld<sup>27</sup>is a multimodal benchmark that evaluates an agent’s ability to complete real-world computer tasks, such as editing documents, browsing the web, and managing files, by interacting with a live Ubuntu virtual machine via mouse and keyboard actions. We followed the default settings with 1080p resolution and a maximum of 100 action steps per task.
+ZH: OSWorld<sup>27</sup> 是一个多模态基准测试，评估智能体通过鼠标和键盘操作与一台运行中的 Ubuntu 虚拟机交互、完成真实世界计算机任务（如编辑文档、浏览网页和管理文件）的能力。我们遵循默认设置，分辨率为 1080p，每个任务的操作步数上限为 100。
+
+@@ u01623 | p | p126 | s11
+EN: We changed how we run the OSWorld-Verified evaluation to better reflect real-world performance. As noted in the<a href="http://anthropic.com/claude-opus-4-8-system-card">Claude Opus 4.8 SystemCard</a>, the changes are a zoom-tool bug fix affecting batched actions and an increase in the per-turn token limit from 16K to 128K. We then re-evaluated Claude Sonnet 4.6 with these changes and found that we have been underreporting OSWorld performance on it. We report performance below.
+ZH: 我们调整了 OSWorld-Verified 评估的运行方式，以更好地反映真实世界中的表现。如 <a href="http://anthropic.com/claude-opus-4-8-system-card">Claude Opus 4.8 系统卡</a>中所述，这些调整包括修复一个影响批量动作的缩放工具 bug，以及将每轮 token 上限从 16K 提高到 128K。随后我们在这些调整下重新评估了 Claude Sonnet 4.6，发现我们此前一直低报了它在 OSWorld 上的表现。我们在下文报告其表现。
+
+@@ u01624 | p | p126 | s11
+EN: Claude Sonnet 5achieved an OSWorld score of 81.2%(first-attempt success rate, averaged over five runs).
+ZH: Claude Sonnet 5 的 OSWorld 得分为 81.2%（首次尝试成功率，五次运行的平均值）。
+
+@@ u01625 | caption | p126 | s11
+EN: <b>[Figure 8.10.2.A] External OSWorld-Verified scores on max effort across models.</b>Claude models evaluatedon OSWorld-Verified (361 tasks, 100 steps) with adaptive thinking at max effort. Scores are pass@1 averaged over five runs. Gemini and GPT model scores are taken from published results.
+ZH: <b>[图 8.10.2.A] 各模型在 max 推理强度下的外部 OSWorld-Verified 分数。</b>Claude 模型在 OSWorld-Verified（361 个任务，100 步）上以自适应思考和 max 推理强度进行评估。分数为五次运行平均的 pass@1。Gemini 和 GPT 模型的分数取自已发布的结果。
+
+@@ u01626 | footnote | p126 | s11
+EN: <sup>27</sup> Xie, T., et al. (2024). OSWorld: Benchmarking multimodal agents for open-ended tasks in real computer environments. arXiv:2404.07972.<a href="https://arxiv.org/abs/2404.07972">https://arxiv.org/abs/2404.07972</a>
+ZH: <sup>27</sup> Xie, T., et al. (2024). OSWorld: Benchmarking multimodal agents for open-ended tasks in real computer environments. arXiv:2404.07972.<a href="https://arxiv.org/abs/2404.07972">https://arxiv.org/abs/2404.07972</a>
+
+@@ u01629 | h3 | p127 | s11
+EN: 8.10.3 BenchCAD
+ZH: 8.10.3 BenchCAD
+
+@@ u01630 | p | p127 | s11
+EN: BenchCAD is a benchmark for programmatic CAD reasoning built from 17,900 execution-verified CadQuery programs spanning 106 industrial part families, roughly half of which are anchored to real ISO, DIN, EN, ASME, and IEC specification tables. The benchmark decomposes CAD capability into four matched tasks and we report results on the Vision2Code task which requires models to generate CadQuery code from multi-view renders.
+ZH: BenchCAD 是一个程序化 CAD 推理基准测试，由 17,900 个经执行验证的 CadQuery 程序构建而成，涵盖 106 个工业零件族，其中大约一半以真实的 ISO、DIN、EN、ASME 和 IEC 规格表为依据。该基准测试将 CAD 能力分解为四个相互匹配的任务，我们报告 Vision2Code 任务的结果，该任务要求模型根据多视图渲染图生成 CadQuery 代码。
+
+@@ u01631 | p | p127 | s11
+EN: Our internal implementation of BenchCAD matches the reference implementation, except for several minor modifications, including the following. First, we corrected a typo in the reference system prompt that swapped the top-left/top-right and bottom-left/bottom-right camera positions in the rendered views provided to the model. Second, we updated the grading to accept raw shapes in addition to Workplanes. Third, we omit 26 records whose CadQuery code failed to produce a STEP file. Both the system-prompt correction and the grading change have since been merged into the reference repository.
+ZH: 我们内部实现的 BenchCAD 与参考实现一致，仅有若干细微修改，包括以下几项。第一，我们修正了参考系统提示词（system prompt）中的一处笔误，该笔误将提供给模型的渲染视图中左上/右上以及左下/右下的相机位置弄反了。第二，我们更新了评分方式，使其除 Workplane 外也接受原始形状。第三，我们略去了 26 条其 CadQuery 代码未能生成 STEP 文件的记录。系统提示词的修正和评分方式的更改此后均已合并到参考代码仓库中。
+
+@@ u01632 | p | p127 | s11
+EN: We incorrectly stated in the Claude Fable 5 and Mythos 5 System Card that the results reflected both the system prompt change and the grading change. We have since issued a correction to the system card indicating that the scores reflected only the system prompt change, not the grading change. The scores reported in this section are the first computed with both changes in place. We note that scores were not meaningfully affected by the grading change.
+ZH: 我们在 Claude Fable 5 和 Mythos 5 系统卡中错误地表述为结果同时反映了系统提示词的更改和评分方式的更改。此后我们已对该系统卡发布更正，说明这些分数仅反映了系统提示词的更改，而未反映评分方式的更改。本节报告的分数是首次在两项更改均已生效的情况下计算得出的。我们注意到，评分方式的更改并未对分数产生实质性影响。
+
+@@ u01633 | p | p127 | s11
+EN: We ran an ablation on a subset of Vision2Code files, both with and without tools. When evaluated with Python tools, the model was provided with a container—with the image files and standard Python libraries installed—and an image cropping tool. We evaluate the model on a random subset of 1,000 of the full 17,874 Vision2Code files and average voxel IoU over five runs.
+ZH: 我们在 Vision2Code 文件的一个子集上进行了消融实验，分别使用和不使用工具。使用 Python 工具评估时，模型获得一个容器（其中装有图像文件和标准 Python 库）以及一个图像裁剪工具。我们从全部 17,874 个 Vision2Code 文件中随机抽取 1,000 个作为子集评估模型，并计算五次运行的平均体素 IoU（voxel IoU）。
+
+@@ u01634 | p | p127 | s11
+EN: On this subset, Sonnet 5 achieved a voxel IoU of 0.266 without tools and 0.373 with tools. Claude Sonnet 4.6 scored 0.267 and 0.327 in the same settings—effectively tied with Sonnet 5 in the no-tools condition, but trailing it by 0.046 with tools.
+ZH: 在该子集上，Sonnet 5 不使用工具时的体素 IoU 为 0.266，使用工具时为 0.373。Claude Sonnet 4.6 在相同设置下分别得分 0.267 和 0.327——在不使用工具的条件下与 Sonnet 5 实际上持平，但在使用工具时落后 0.046。
+
+@@ u01636 | caption | p128 | s11
+EN: <b>[Figure 8.10.3.A] BenchCAD Vision2Code subset scores.</b>Models are evaluated with adaptive thinking and max effort, with and without Python tools. Scores are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 8.10.3.A] BenchCAD Vision2Code 子集分数。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01637 | h3 | p128 | s11
+EN: 8.10.4 ChartMuseum
+ZH: 8.10.4 ChartMuseum
+
+@@ u01638 | p | p128 | s11
+EN: ChartMuseum is a chart question answering benchmark consisting of 1,162 expert-annotated questions over real-world chart images drawn from 184 sources, including academic figures, infographics, and unconventional chart designs. The benchmark specifically targets questions that require visual reasoning—for example, comparing unlabeled visual elements, tracking trajectories, and judging spatial relationships.
+ZH: ChartMuseum 是一个图表问答基准测试，包含 1,162 道由专家标注的问题，针对取自 184 个来源的真实世界图表图像，包括学术图表、信息图和非常规的图表设计。该基准测试专门针对需要视觉推理的问题——例如比较未标注的视觉元素、追踪变化轨迹以及判断空间关系。
+
+@@ u01639 | p | p128 | s11
+EN: Our internal implementation of ChartMuseum matches student and teacher prompts in the official ChartMuseum repository. However, we use a Claude Sonnet 4.6 grader instead of GPT-4.1-mini. The model is configured with adaptive thinking and max effort enabled in all runs, both with and without Python tools. When evaluated with Python tools, the model is provided with a container—with the image file and standard Python libraries installed—and an image cropping tool. We evaluate the model on the test split and average scores over five runs.
+ZH: 我们内部实现的 ChartMuseum 与官方 ChartMuseum 代码仓库中的学生与教师提示词一致。不过，我们使用 Claude Sonnet 4.6 作为评分者，而非 GPT-4.1-mini。在所有运行中，模型均配置为开启自适应思考和 max 推理强度，分别使用和不使用 Python 工具。使用 Python 工具评估时，模型获得一个容器（其中装有图像文件和标准 Python 库）以及一个图像裁剪工具。我们在测试集上评估模型，并对五次运行的分数取平均。
+
+@@ u01640 | p | p128 | s11
+EN: On ChartMuseum, Claude Sonnet 5 achieved 70.1% without tools and 86.7% with tools, improving over Claude Sonnet 4.6 (59.3% and 80.9%). It trails Claude Opus 4.8 (75.8% and 89.7%).
+ZH: 在 ChartMuseum 上，Claude Sonnet 5 不使用工具时得分 70.1%，使用工具时得分 86.7%，优于 Claude Sonnet 4.6（59.3% 和 80.9%），但落后于 Claude Opus 4.8（75.8% 和 89.7%）。
+
+@@ u01643 | caption | p129 | s11
+EN: <b>[Figure 8.10.4.A] ChartMuseum scores.</b>Models are evaluatedwith adaptive thinking and max effort, with and without Python tools. Scores are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 8.10.4.A] ChartMuseum 分数。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01644 | h3 | p129 | s11
+EN: 8.10.5 CharXiv Reasoning
+ZH: 8.10.5 CharXiv Reasoning
+
+@@ u01645 | p | p129 | s11
+EN: CharXiv Reasoning is a comprehensive chart understanding evaluation suite built from 2,323 real-world charts sourced from arXiv papers spanning eight major scientific disciplines. The benchmark tests whether models can synthesize visual information across complex scientific charts to answer questions requiring multi-step reasoning.
+ZH: CharXiv Reasoning 是一个全面的图表理解评估套件，由 2,323 张取自 arXiv 论文的真实世界图表构建而成，涵盖八个主要科学学科。该基准测试检验模型能否综合复杂科学图表中的视觉信息，以回答需要多步推理的问题。
+
+@@ u01646 | p | p129 | s11
+EN: The model is configured with adaptive thinking and max effort enabled in all runs, both with and without Python tools. When evaluated with Python tools, the model is provided with a container—with the image file and standard Python libraries installed—and an image cropping tool. The model is graded using the same prompts as in the reference implementation. However, instead of GPT-4o, we use Claude Sonnet 4.6 as the grader model. We evaluate the model on 1,000 questions from the validation split and average scores over five runs.
+ZH: 在所有运行中，模型均配置为开启自适应思考和 max 推理强度，分别使用和不使用 Python 工具。使用 Python 工具评估时，模型获得一个容器（其中装有图像文件和标准 Python 库）以及一个图像裁剪工具。评分所用的提示词与参考实现相同。不过，我们使用 Claude Sonnet 4.6 而非 GPT-4o 作为评分模型。我们在验证集的 1,000 道题目上评估模型，并对五次运行的分数取平均。
+
+@@ u01647 | p | p129 | s11
+EN: On CharXiv Reasoning, Claude Sonnet 5 achieved 77.0% without tools and 88.3% with tools, improving over Claude Sonnet 4.6 (71.6% and 85.3%). It slightly trails Claude Opus 4.8 (80.5% and 89.9%).
+ZH: 在 CharXiv Reasoning 上，Claude Sonnet 5 不使用工具时得分 77.0%，使用工具时得分 88.3%，优于 Claude Sonnet 4.6（71.6% 和 85.3%），略微落后于 Claude Opus 4.8（80.5% 和 89.9%）。
+
+@@ u01650 | caption | p130 | s11
+EN: <b>[Figure 8.10.5.A] CharXiv Reasoning scores.</b>Claudemodels are evaluated with adaptive thinking and max effort, with and without Python tools. Scores for Claude models are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 8.10.5.A] CharXiv Reasoning 分数。</b>Claude 模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。Claude 模型的分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01653 | h2 | p131 | s11
+EN: 8.11 Real-world professional tasks
+ZH: 8.11 真实世界专业任务
+
+@@ u01654 | h3 | p131 | s12
+EN: 8.11.1 OfficeQA
+ZH: 8.11.1 OfficeQA
+
+@@ u01655 | caption | p131 | s12
+EN: <b>[Figure 8.11.1.A] OfficeQA and OfficeQA Pro exact-match accuracy on Anthropic’s internal agentic harness.</b>All models were run with adaptive thinking at max effort except Claude Opus 4.7, which was run at its default effort setting. Scores are the mean of 5 trials for Claude Sonnet 5 and Claude Opus 4.7, and a single trial for Claude Sonnet 4.6 and Claude Opus 4.8.
+ZH: <b>[图 8.11.1.A] OfficeQA 与 OfficeQA Pro 在 Anthropic 内部智能体运行框架上的精确匹配准确率。</b>除 Claude Opus 4.7 以其默认推理强度设置运行外，所有模型均在 max 推理强度下使用自适应思考运行。Claude Sonnet 5 与 Claude Opus 4.7 的得分为 5 次试验的平均值，Claude Sonnet 4.6 与 Claude Opus 4.8 的得分为单次试验结果。
+
+@@ u01656 | p | p131 | s12
+EN: <a href="https://www.databricks.com/blog/introducing-officeqa-benchmark-end-to-end-grounded-reasoning">OfficeQA</a>is a public benchmark from Databricks thatevaluates end-to-end grounded reasoning over a large corpus of historical U.S. Treasury Bulletin documents. Models must locate relevant tables across the corpus and perform precise numerical reasoning over them. We evaluate agentically, with documents provided as extracted text in a sandboxed environment and code-execution tools available; OfficeQA Pro is the harder 133-question subset recommended for frontier models. Scores are exact-match (mean of five trials), with episodes that exhaust the output budget scored as incorrect.
+ZH: <a href="https://www.databricks.com/blog/introducing-officeqa-benchmark-end-to-end-grounded-reasoning">OfficeQA</a> 是 Databricks 发布的一项公开基准测试，评估模型在由大量历史美国《财政部公报》文档构成的语料上进行端到端有据推理的能力。模型必须在整个语料中定位相关表格，并基于这些表格进行精确的数值推理。我们以智能体方式进行评估：文档以提取后的文本形式提供于沙箱化的环境中，并提供代码执行工具；OfficeQA Pro 是推荐用于前沿模型的、难度更高的 133 题子集。得分采用精确匹配（五次试验的平均值），耗尽输出预算的回合记为错误。
+
+@@ u01657 | p | p131 | s12
+EN: Claude Sonnet 5 achieves 73.3% on OfficeQA and 59.4% on OfficeQA Pro, improving over Claude Sonnet 4.6 (68.7% and 53.4%). Both models produce long reasoning at maximum
+ZH: Claude Sonnet 5 在 OfficeQA 上达到 73.3%，在 OfficeQA Pro 上达到 59.4%，较 Claude Sonnet 4.6（68.7% 和 53.4%）有所提升。两个模型都会产生很长的推理，在最高
+
+@@ u01661 | p | p132 | s12
+EN: OfficeQA scores are highly sensitive to the evaluation harness: settings that require the model to parse the raw PDF corpus directly yield substantially lower absolute scores for all models, and cross-report comparisons should account for this.
+ZH: OfficeQA 得分对评估运行框架高度敏感：要求模型直接解析原始 PDF 语料的设置会使所有模型的绝对得分大幅降低，跨报告比较时应考虑这一点。
+
+@@ u01662 | h3 | p132 | s12
+EN: 8.11.2 Real-World Finance V2
+ZH: 8.11.2 Real-World Finance V2
+
+@@ u01663 | p | p132 | s12
+EN: Real-World Finance v2 is an internally developed evaluation that assesses a model’s ability to complete complex, long-horizon financial-analysis tasks of the kind performed by finance professionals—for example, building and auditing financial models, valuation analyses, and producing client-ready work products from realistic input materials. The suite comprises 294 complex, realistic tasks representative of the day-to-day work of finance professionals. Because these tasks have open-ended deliverables rather than single correct answers, we evaluate them as pairwise comparisons: two models attempt the same task, and a model-based grader expresses a preference between the two work products. We report head-to-head win rates (and Elo derived from them), an approach similar to other published evaluations of professional work products.
+ZH: Real-World Finance v2 是我们内部开发的一项评估，用于衡量模型完成复杂、长程金融分析任务的能力，这类任务正是金融专业人士所从事的工作——例如构建和审计财务模型、进行估值分析，以及基于贴近现实的输入材料产出可直接交付客户的工作成果。该评估套件包含 294 项复杂且贴近现实的任务，代表了金融专业人士的日常工作。由于这些任务的交付物是开放式的，而非单一正确答案，我们以两两比较的方式进行评估：两个模型尝试同一任务，由基于模型的评分者在两份工作成果之间给出偏好。我们报告正面对比胜率（以及据此推导出的 Elo），这一方法与其他已发表的专业工作成果评估类似。
+
+@@ u01664 | p | p132 | s12
+EN: Sonnet 5 (1219) is statistically tied with Opus 4.7 (1207) and Opus 4.8 (1222), +219 over Sonnet 4.6 (Sonnet 5 wins 69% vs. Sonnet 4.6), and clearly below Fable 5 (Fable wins 69% vs. Sonnet 5).
+ZH: Sonnet 5（1219）与 Opus 4.7（1207）和 Opus 4.8（1222）在统计上持平，比 Sonnet 4.6 高 219 分（Sonnet 5 对 Sonnet 4.6 的胜率为 69%），且明显低于 Fable 5（Fable 对 Sonnet 5 的胜率为 69%）。
+
+@@ u01666 | caption | p133 | s12
+EN: <b>[Figure 8.11.2.A] Real-World Finance v2 ELO.</b>Eachmodel attempts 294 quantitative-finance tasks; a Claude Opus 4.8 grader compares deliverables pairwise, and ratings are fit via Bradley-Terry with Sonnet 4.6, Opus 4.8, Mythos, and Fable 5 anchored to their previously published values. Error bars are 95% bootstrap CIs.
+ZH: <b>[图 8.11.2.A] Real-World Finance v2 ELO。</b>每个模型尝试 294 项量化金融任务；由 Claude Opus 4.8 评分者对交付物进行两两比较，评分采用 Bradley-Terry 拟合，其中 Sonnet 4.6、Opus 4.8、Mythos 和 Fable 5 锚定于其先前公布的数值。误差线为 95% bootstrap 置信区间。
+
+@@ u01667 | h3 | p133 | s12
+EN: 8.11.3 Legal Agent Benchmark
+ZH: 8.11.3 Legal Agent Benchmark
+
+@@ u01668 | p | p133 | s12
+EN: Legal Agent Benchmark<sup>28</sup>(LAB) is an open-source benchmark created byHarvey AI. The benchmark consists of 1,200+ tasks across 24 distinct practice areas. Each task contains a closed universe of documents (.xlsx, .docx, .eml, .pptx) which include email communication, firm templates, procedural files, and other client-matter materials the agent must sift through in order to accomplish the task. The task instructions are written as a minimal “request for work” from partner to associate. Task instructions also stipulate the expected output document and format. Evaluation is conducted pass/fail using an LLM-as-Judge across a suite of expert-written rubric criteria (criteria per evaluated task: min=23, median=56, max=194). The LAB standard reporting considers the task a success only if all criteria are met.
+ZH: Legal Agent Benchmark<sup>28</sup>（LAB）是由 Harvey AI 创建的开源基准测试。该基准测试包含 1,200 多项任务，覆盖 24 个不同的执业领域。每项任务都包含一个封闭文档集（.xlsx、.docx、.eml、.pptx），其中包括电子邮件往来、律所模板、程序性文件以及其他客户案件材料，智能体必须从中筛查信息才能完成任务。任务指令以合伙人向授薪律师发出的简短“工作委托”形式撰写。任务指令还规定了预期的输出文档及格式。评估采用 LLM 评判模型，依据一套由专家撰写的评分细则标准进行通过/不通过判定（每项被评估任务的标准数：最小值=23，中位数=56，最大值=194）。LAB 的标准报告方式仅在所有标准均满足时才将任务视为成功。
+
+@@ u01669 | p | p133 | s12
+EN: We tested Claude Sonnet 5 against 1,235 problems (16 of the 1,251 problems were excluded due to data defects; exclusions were identified before testing) and achieved 8.92% (± 0.36, n=5) all-pass rate and 88.26% mean criterion-pass rate (adaptive thinking, max effort). Sonnet 4.6 achieved 8.00% (± 0.19, n=5) with an 88.48% mean criterion-pass rate. Per
+ZH: 我们在 1,235 道题上测试了 Claude Sonnet 5（1,251 道题中有 16 道因数据缺陷被排除；排除项在测试前即已确定），其全通过率为 8.92%（± 0.36，n=5），平均评分项通过率为 88.26%（自适应思考，max 推理强度）。Sonnet 4.6 的全通过率为 8.00%（± 0.19，n=5），平均评分项通过率为 88.48%。按
+
+@@ u01670 | footnote | p133 | s12
+EN: <sup>28</sup> Harvey AI. (2026). Legal Agent Benchmark. <a href="https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark">https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark</a>
+ZH: <sup>28</sup> Harvey AI. (2026). Legal Agent Benchmark. <a href="https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark">https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark</a>
+
+@@ u01674 | h3 | p134 | s12
+EN: 8.11.4 GDPval-AA v2
+ZH: 8.11.4 GDPval-AA v2
+
+@@ u01675 | p | p134 | s12
+EN: GDPval-AA v2, developed by<a href="https://artificialanalysis.ai/">Artificial Analysis</a>, isan independent evaluation framework that tests AI models on economically valuable, real-world professional tasks. The benchmark uses 220 tasks from OpenAI’s<a href="https://huggingface.co/datasets/openai/gdpval">GDPval gold database</a><sup>29</sup>, spanning 44 occupations across 9 major industries. Tasks mirror actual professional work products including documents, slides, diagrams, and spreadsheets. Models are given shell access and web browsing capabilities in an agentic loop to solve tasks, and performance is measured via ELO ratings derived from blind pairwise comparisons of model outputs. Claude models sweep the top three positions on the leaderboard. Claude Sonnet 5 ranks second (ELO 1618), statistically tied with Opus 4.8 (ELO 1615) and trailing only Fable 5 (ELO 1783). Evaluation was run independently by Artificial Analysis.
+ZH: GDPval-AA v2 由 <a href="https://artificialanalysis.ai/">Artificial Analysis</a> 开发，是一个独立的评估框架，用于在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用来自 OpenAI 的 <a href="https://huggingface.co/datasets/openai/gdpval">GDPval 黄金数据库</a><sup>29</sup> 的 220 项任务，涵盖 9 个主要行业中的 44 种职业。任务模拟真实的专业工作成果，包括文档、幻灯片、图表和电子表格。模型在智能体循环中获得 shell 访问权限和网页浏览能力来解决任务，表现通过基于模型输出盲评两两比较得出的 ELO 评分来衡量。Claude 模型包揽了排行榜前三名。Claude Sonnet 5 排名第二（ELO 1618），与 Opus 4.8（ELO 1615）在统计上持平，仅次于 Fable 5（ELO 1783）。评估由 Artificial Analysis 独立运行。
+
+@@ u01676 | h3 | p134 | s12
+EN: 8.11.5 Toolathlon
+ZH: 8.11.5 Toolathlon
+
+@@ u01677 | p | p134 | s12
+EN: Toolathlon<sup>30</sup>is an agentic benchmark of 108 real-world tool-use tasks spanning office productivity, e-commerce and operations, data analysis, and web research. Tasks are seeded from authentic application state and graded by execution-based checkers that verify resulting artifacts and their side effects. The benchmark exposes 604 tools across 32 applications; tasks average roughly 20 turns and require correct tool selection, multi-step sequencing, and checker-exact outputs.
+ZH: Toolathlon<sup>30</sup> 是一项智能体基准测试，包含 108 项真实世界工具使用任务，涵盖办公效率、电子商务与运营、数据分析以及网络研究。任务以真实的应用状态作为初始设定，并由基于执行的检查器评分，这些检查器会验证生成的产出物及其副作用。该基准测试提供了 32 个应用中的 604 个工具；任务平均约 20 轮，要求正确选择工具、按正确顺序执行多个步骤，并给出与检查器要求完全一致的输出。
+
+@@ u01678 | p | p134 | s12
+EN: We ran our internal harness with adaptive thinking at max effort. Following the Toolathlon paper’s protocol, we report Pass@1 averaged over 3 trials across all 108 tasks, alongside Pass@3 (at least one of three trials correct), Pass³ (all three trials correct), and the average number of turns per trajectory.
+ZH: 我们在 max 推理强度下使用自适应思考运行了内部运行框架。遵循 Toolathlon 论文的评估方案，我们报告全部 108 项任务上 3 次试验平均的 Pass@1，同时报告 Pass@3（三次试验中至少一次正确）、Pass³（三次试验全部正确）以及每条轨迹的平均轮次。
+
+@@ u01679 | p | p134 | s12
+EN: Claude Sonnet 5 achieved 54.3% Pass@1, averaged over three trials. This places it ahead of the Sonnet-tier models — Claude Sonnet 4.6 (49.4%) and Claude Sonnet 4.5 (41.0%) — but
+ZH: Claude Sonnet 5 的 Pass@1 为 54.3%（三次试验平均）。这使其领先于 Sonnet 级别的模型——Claude Sonnet 4.6（49.4%）和 Claude Sonnet 4.5（41.0%）——但
+
+@@ u01680 | footnote | p134 | s12
+EN: <sup>30</sup> Li, J., et al. (2025). The Tool Decathlon: Benchmarking language agents for diverse, realistic, and long-horizon task execution. arXiv:2510.25726.<a href="https://arxiv.org/abs/2510.25726">https://arxiv.org/abs/2510.25726</a> <sup>29</sup>Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374.<a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+ZH: <sup>30</sup> Li, J., et al. (2025). The Tool Decathlon: Benchmarking language agents for diverse, realistic, and long-horizon task execution. arXiv:2510.25726.<a href="https://arxiv.org/abs/2510.25726">https://arxiv.org/abs/2510.25726</a> <sup>29</sup>Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374.<a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+
+@@ u01682 | cell | p135 | s12
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u01683 | cell | p135 | s12
+EN: <b>Claude Sonnet 5</b>
+ZH: <b>Claude Sonnet 5</b>
+
+@@ u01684 | cell | p135 | s12
+EN: <b>Claude Fable 5</b>
+ZH: <b>Claude Fable 5</b>
+
+@@ u01685 | cell | p135 | s12
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u01686 | cell | p135 | s12
+EN: <b>Claude Opus 4.8</b>
+ZH: <b>Claude Opus 4.8</b>
+
+@@ u01687 | cell | p135 | s12
+EN: <b>Claude Opus 4.7</b>
+ZH: <b>Claude Opus 4.7</b>
+
+@@ u01688 | cell | p135 | s12
+EN: <b>Claude Mythos Preview</b>
+ZH: <b>Claude Mythos Preview</b>
+
+@@ u01689 | cell | p135 | s12
+EN: <b>Claude Sonnet 4.6</b>
+ZH: <b>Claude Sonnet 4.6</b>
+
+@@ u01690 | cell | p135 | s12
+EN: <b>Claude Opus 4.6</b>
+ZH: <b>Claude Opus 4.6</b>
+
+@@ u01691 | cell | p135 | s12
+EN: <b>Claude Sonnet 4.5</b>
+ZH: <b>Claude Sonnet 4.5</b>
+
+@@ u01692 | cell | p135 | s12
+EN: <b>Pass@1</b>
+ZH: <b>Pass@1</b>
+
+@@ u01702 | cell | p135 | s12
+EN: <b>Pass@3</b>
+ZH: <b>Pass@3</b>
+
+@@ u01712 | cell | p135 | s12
+EN: <b>Pass³</b>
+ZH: <b>Pass³</b>
+
+@@ u01722 | cell | p135 | s12
+EN: <b>Avg turns</b>
+ZH: <b>平均轮次</b>
+
+@@ u01733 | caption | p135 | s12
+EN: <b>[Table 8.11.5.A] Toolathlon scores using an internal harness.</b>Models are evaluated with adaptive thinkingat max effort. Pass@1, Pass@3, and Pass³ are computed over all 108 tasks across 3 trials per the paper’s protocol.
+ZH: <b>[表 8.11.5.A] 使用内部运行框架的 Toolathlon 得分。</b>各模型均在 max 推理强度下使用自适应思考进行评估。Pass@1、Pass@3 和 Pass³ 按论文的评估方案，基于全部 108 项任务、每项 3 次试验计算。
+
+@@ u01734 | p | p135 | s12
+EN: Note on comparability to the published leaderboard. Our harness mirrors the upstream task definitions, prompts, and execution-based checkers, validated by replaying the published claude-sonnet-4.5 trajectories. To control for live-dependency drift and upstream repository changes since the published trajectories, we pin financial-data feeds and container images to an offline snapshot and mirror current upstream state. Roughly a quarter of tasks are unsatisfiable as published; we leave these unchanged. Net effect of the pinning: our scores run ~3 points above a strictly upstream-equivalent harness—an offset that is constant across the Claude models reported here. Separately, the published leaderboard’s Opus 4.7 figure uses the authors’ default configuration rather than max effort.
+ZH: 关于与已发布排行榜可比性的说明。我们的运行框架复刻了上游的任务定义、提示词和基于执行的检查器，并通过重放已发布的 claude-sonnet-4.5 轨迹进行了验证。为控制自已发布轨迹以来的实时依赖漂移和上游仓库变更，我们将金融数据源和容器镜像固定到离线快照，并镜像当前的上游状态。按已发布的版本，大约四分之一的任务无法完成；我们对这些任务未作改动。固定版本的净效应：我们的得分比严格与上游等价的运行框架高约 3 分——这一偏差在此处报告的各 Claude 模型之间保持不变。另外，已发布排行榜中 Opus 4.7 的数据采用的是作者的默认配置，而非 max 推理强度。
+
+@@ u01736 | h3 | p136 | s12
+EN: 8.11.6 AutomationBench
+ZH: 8.11.6 AutomationBench
+
+@@ u01737 | p | p136 | s12
+EN: AutomationBench<sup>31</sup>is a benchmark from Zapier that measures whether an agent can complete a realistic end-to-end business workflow. Tasks are seeded from real customer workflow patterns across Sales, Marketing, Operations, Support, Finance, and HR. Each task drops the agent into a simulated company with dozens of REST API endpoints spanning 47 apps (CRM, Slack, Google Workspace, etc.). Given a single natural-language instruction, the agent must autonomously discover the right endpoints via search, make dozens of sequential, interdependent API calls, consult and obey layered business-policy documents, as well as sidestep deliberately planted distractors. Grading is pass or fail for each task based on meeting all deterministic assertions on simulated app state (e.g., were the right CRM updates applied).
+ZH: AutomationBench<sup>31</sup> 是 Zapier 推出的一项基准测试，衡量智能体能否完成贴近现实的端到端业务工作流。任务基于真实客户在销售、市场营销、运营、客户支持、财务和人力资源领域的工作流模式构建。每项任务都将智能体置于一家模拟公司中，该公司拥有数十个 REST API 端点，覆盖 47 个应用（CRM、Slack、Google Workspace 等）。在仅给出一条自然语言指令的情况下，智能体必须通过搜索自主发现正确的端点，进行数十次顺序执行、相互依赖的 API 调用，查阅并遵守分层业务政策文档，同时避开刻意设置的干扰项。每项任务的评分为通过或不通过，依据是否满足针对模拟应用状态的所有确定性断言（例如，是否应用了正确的 CRM 更新）。
+
+@@ u01738 | p | p136 | s12
+EN: On AutomationBench’s leaderboard, which measures performance on a private held-out evaluation set, Claude Sonnet 5 (max effort) scores 13.5%, a significant gain over Claude Sonnet 4.6 (max effort) at 5.3%.
+ZH: 在衡量私有留出评估集表现的 AutomationBench 排行榜上，Claude Sonnet 5（max 推理强度）得分为 13.5%，较 Claude Sonnet 4.6（max 推理强度）的 5.3% 有显著提升。
+
+@@ u01739 | caption | p136 | s12
+EN: <b>[Figure 8.11.6.A] AutomationBench scores</b>on<a href="http://zapier.com/benchmarks">Zapierleaderboard</a>private held-out tasks.
+ZH: <b>[图 8.11.6.A] AutomationBench 得分</b>，基于 <a href="http://zapier.com/benchmarks">Zapier 排行榜</a>的私有留出任务。
+
+@@ u01740 | footnote | p136 | s12
+EN: <sup>31</sup> Shepard, D., &amp; Salimans, R. (2026). AutomationBench. arXiv:2604.18934. <a href="https://arxiv.org/abs/2604.18934">https://arxiv.org/abs/2604.18934</a>
+ZH: <sup>31</sup> Shepard, D., &amp; Salimans, R. (2026). AutomationBench. arXiv:2604.18934. <a href="https://arxiv.org/abs/2604.18934">https://arxiv.org/abs/2604.18934</a>
+
+@@ u01743 | h3 | p137 | s12
+EN: 8.11.7 AA-Briefcase
+ZH: 8.11.7 AA-Briefcase
+
+@@ u01744 | p | p137 | s12
+EN: <a href="https://artificialanalysis.ai/articles/aa-briefcase">AA-Briefcase</a>, developed by Artificial Analysis, isa new benchmark for long-horizon knowledge work in complex projects built by industry experts. Models work through multi-week projects with many linked tasks and thousands of input source files; grading combines rubric scoring and pairwise judging via a panel of frontier models to measure verifiable task success, analytical quality, and presentation quality. Claude models sweep the top three positions on the leaderboard. Claude Sonnet 5 ranks second (ELO 1393), statistically tied with Opus 4.8 (ELO 1352) and trailing only Fable 5 (ELO 1586). Relative to Opus 4.8 it improves on both rubric score and analytical quality Elo, with a small dip in presentation Elo. Similar to GDPval-AA v2, Claude Sonnet 5 runs much longer trajectories than peers: 183 turns on average vs 67 for Fable 5 and 55 for Opus 4.8. Evaluation was run independently by Artificial Analysis.
+ZH: <a href="https://artificialanalysis.ai/articles/aa-briefcase">AA-Briefcase</a> 由 Artificial Analysis 开发，是一项新的基准测试，面向由行业专家构建的复杂项目中的长程知识工作。模型需要完成为期数周的项目，这些项目包含大量相互关联的任务以及数千个输入源文件；评分结合评分细则打分与由前沿模型评审团进行的成对评判，以衡量可验证的任务成功率、分析质量和呈现质量。Claude 模型包揽了排行榜前三名。Claude Sonnet 5 排名第二（ELO 1393），与 Opus 4.8（ELO 1352）在统计上持平，仅次于 Fable 5（ELO 1586）。相较于 Opus 4.8，它在评分细则得分和分析质量 Elo 上均有提升，呈现质量 Elo 略有下降。与 GDPval-AA v2 类似，Claude Sonnet 5 运行的轨迹比同类模型长得多：平均 183 轮，而 Fable 5 为 67 轮，Opus 4.8 为 55 轮。评估由 Artificial Analysis 独立运行。
+
+@@ u01745 | h2 | p137 | s12
+EN: 8.12 Healthcare
+ZH: 8.12 医疗健康
+
+@@ u01746 | h3 | p137 | s12
+EN: 8.12.1 HealthBench results
+ZH: 8.12.1 HealthBench 结果
+
+@@ u01747 | p | p137 | s12
+EN: HealthBench<sup>32</sup>is an open-source evaluation developed to assess safety, accuracy, and communication across realistic healthcare contexts. The benchmark uses over 48,000 expert-written rubric items to grade 5,000 multi-turn patient conversations across 26 medical specialties.
+ZH: HealthBench<sup>32</sup> 是一项开源评估，旨在评估真实医疗健康情境中的安全性、准确性和沟通能力。该基准测试使用 48,000 多条由专家撰写的评分细则条目，对涵盖 26 个医学专科的 5,000 段多轮患者对话进行评分。
+
+@@ u01748 | footnote | p137 | s12
+EN: <sup>32</sup> Arora, R. K., et al. (2025). HealthBench: Evaluating large language models toward improved human health. arXiv:2505.08775.<a href="https://arxiv.org/abs/2505.08775">https://arxiv.org/abs/2505.08775</a>
+ZH: <sup>32</sup> Arora, R. K., et al. (2025). HealthBench: Evaluating large language models toward improved human health. arXiv:2505.08775.<a href="https://arxiv.org/abs/2505.08775">https://arxiv.org/abs/2505.08775</a>
+
+@@ u01750 | caption | p138 | s12
+EN: <b>[Figure 8.12.1.A] HealthBench length-adjusted scores</b>.All Claude models used adaptive thinking at max effort. Claude Opus 4.8 was the grader model. Scores were averaged over 5 trials. No tools or customized system prompts were provided to any model. Length-adjusted scores were calculated using the method published in the HealthBench paper. GPT-5.5 score is reported from OpenAI’s latest system card. Shown with 95% CI.
+ZH: <b>[图 8.12.1.A] HealthBench 长度校正后得分</b>。所有 Claude 模型均在 max 推理强度下使用自适应思考。Claude Opus 4.8 为评分模型。得分为 5 次试验的平均值。未向任何模型提供工具或定制的系统提示词。长度校正后得分采用 HealthBench 论文中公布的方法计算。GPT-5.5 的得分取自 OpenAI 最新的系统卡。图中显示 95% 置信区间。
+
+@@ u01751 | h3 | p138 | s12
+EN: 8.12.2 HealthBench Professional results
+ZH: 8.12.2 HealthBench Professional 结果
+
+@@ u01752 | p | p138 | s12
+EN: HealthBench Professional<sup>33</sup>is a clinical task benchmark composed of 525 physician-authored conversations spanning clinical consults, documentation, and research tasks, each graded against rubric criteria by an LLM-as-a-Judge model.
+ZH: HealthBench Professional<sup>33</sup> 是一项临床任务基准测试，由 525 段医生撰写的对话组成，涵盖临床会诊、文书记录和研究任务，每段对话均由 LLM 评判模型依据评分细则标准进行评分。
+
+@@ u01753 | footnote | p138 | s12
+EN: <sup>33</sup> Soskin Hicks, R., et al. (2026). HealthBench Professional: Evaluating large language models on real clinician chats. arXiv:2604.27470.<a href="https://arxiv.org/abs/2604.27470">https://arxiv.org/abs/2604.27470</a>
+ZH: <sup>33</sup> Soskin Hicks, R., et al. (2026). HealthBench Professional: Evaluating large language models on real clinician chats. arXiv:2604.27470.<a href="https://arxiv.org/abs/2604.27470">https://arxiv.org/abs/2604.27470</a>
+
+@@ u01756 | caption | p139 | s12
+EN: <b>[Figure 8.12.2.A] HealthBench Professional length-adjusted scores</b>. All Claude models used adaptive thinkingat max effort. Claude Opus 4.8 was the grader model. Scores were averaged over 5 trials. No tools or customized system prompts were provided to any model. Length-adjusted scores were calculated using the method published in the HealthBench Professional paper. GPT-5.5 score is reported from OpenAI’s latest system card. Shown with 95% CI.
+ZH: <b>[图 8.12.2.A] HealthBench Professional 长度校正后得分</b>。所有 Claude 模型均在 max 推理强度下使用自适应思考。Claude Opus 4.8 为评分模型。得分为 5 次试验的平均值。未向任何模型提供工具或定制的系统提示词。长度校正后得分采用 HealthBench Professional 论文中公布的方法计算。GPT-5.5 的得分取自 OpenAI 最新的系统卡。图中显示 95% 置信区间。
+
+@@ u01757 | h2 | p139 | s12
+EN: 8.13 Multilingual performance
+ZH: 8.13 多语言表现
+
+@@ u01758 | p | p139 | s12
+EN: We evaluated Claude Sonnet 5 on three multilingual benchmarks—Global MMLU (GMMLU)<sup>34</sup>, INCLUDE<sup>35</sup>, and Multi-task Indic Language Understanding Benchmark (MILU)<sup>36</sup>—to assess model performance across a range of languages.
+ZH: 我们在三项多语言基准测试——Global MMLU（GMMLU）<sup>34</sup>、INCLUDE<sup>35</sup> 和 Multi-task Indic Language Understanding Benchmark（MILU）<sup>36</sup>——上评估了 Claude Sonnet 5，以考察模型在一系列语言上的表现。
+
+@@ u01759 | p | p139 | s12
+EN: GMMLU extends the standard MMLU evaluation across 42 languages from high-resource languages such as French and German to low-resource languages such as Yoruba, Igbo, and Chichewa. MILU covers 11 languages—10 Indic languages (Bengali, Gujarati, Hindi, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, and Telugu) and English—and tests culturally grounded knowledge comprehension. INCLUDE covers 44 languages with questions drawn
+ZH: GMMLU 将标准 MMLU 评估扩展到 42 种语言，涵盖从法语和德语等高资源语言到约鲁巴语、伊博语和齐切瓦语等低资源语言。MILU 覆盖 11 种语言——10 种印度语言（孟加拉语、古吉拉特语、印地语、卡纳达语、马拉雅拉姆语、马拉地语、奥里亚语、旁遮普语、泰米尔语和泰卢固语）以及英语——并测试植根文化背景的知识理解能力。INCLUDE 覆盖 44 种语言，其题目取自
+
+@@ u01760 | footnote | p139 | s12
+EN: <sup>36</sup> Verma, S., et al. (2024). MILU: A Multi-task Indic Language Understanding benchmark. arXiv:2411.02538.<a href="https://arxiv.org/abs/2411.02538">https://arxiv.org/abs/2411.02538</a> <sup>35</sup>Romanou, A., et al. (2024). INCLUDE: Evaluating multilingual language understanding with regional knowledge. arXiv:2411.19799.<a href="https://arxiv.org/abs/2411.19799">https://arxiv.org/abs/2411.19799</a> <sup>34</sup>Singh, S., et al. (2024). Global MMLU: Understanding and addressing cultural and linguistic biases in multilingual evaluation. arXiv:2412.03304.<a href="https://arxiv.org/abs/2412.03304">https://arxiv.org/abs/2412.03304</a>
+ZH: <sup>36</sup> Verma, S., et al. (2024). MILU: A Multi-task Indic Language Understanding benchmark. arXiv:2411.02538.<a href="https://arxiv.org/abs/2411.02538">https://arxiv.org/abs/2411.02538</a> <sup>35</sup>Romanou, A., et al. (2024). INCLUDE: Evaluating multilingual language understanding with regional knowledge. arXiv:2411.19799.<a href="https://arxiv.org/abs/2411.19799">https://arxiv.org/abs/2411.19799</a> <sup>34</sup>Singh, S., et al. (2024). Global MMLU: Understanding and addressing cultural and linguistic biases in multilingual evaluation. arXiv:2412.03304.<a href="https://arxiv.org/abs/2412.03304">https://arxiv.org/abs/2412.03304</a>
+
+@@ u01764 | h3 | p140 | s12
+EN: 8.13.1 GMMLU results
+ZH: 8.13.1 GMMLU 结果
+
+@@ u01765 | caption | p140 | s12
+EN: <b>[Figure 8.13.1.A] GMMLU average accuracy.</b>All Claudemodels used adaptive thinking at max effort. Only a single trial was run for each model.
+ZH: <b>[图 8.13.1.A] GMMLU 平均准确率。</b>所有 Claude 模型均在 max 推理强度下使用自适应思考。每个模型仅运行了单次试验。
+
+@@ u01768 | h3 | p141 | s12
+EN: 8.13.2 MILU results
+ZH: 8.13.2 MILU 结果
+
+@@ u01769 | caption | p141 | s12
+EN: <b>[Figure 8.13.2.A] MILU average accuracy.</b>All Claudemodels used adaptive thinking at max effort. Scores were averaged over 5 trials.
+ZH: <b>[图 8.13.2.A] MILU 平均准确率。</b>所有 Claude 模型均在 max 推理强度下使用自适应思考。得分为 5 次试验的平均值。
+
+@@ u01772 | h3 | p142 | s13
+EN: 8.13.3 INCLUDE results
+ZH: 8.13.3 INCLUDE 结果
+
+@@ u01773 | caption | p142 | s13
+EN: <b>[Figure 8.13.3.A] INCLUDE average accuracy.</b>All Claudemodels used adaptive thinking at max effort. Scores were averaged over 5 trials.
+ZH: <b>[图 8.13.3.A] INCLUDE 平均准确率。</b>所有 Claude 模型均在 max 推理强度（effort）下使用自适应思考（adaptive thinking）。分数为 5 次试验的平均值。
+
+@@ u01774 | h2 | p142 | rF_01
+EN: 8.14 Life sciences capabilities
+ZH: 8.14 生命科学能力
+
+@@ u01775 | p | p142 | rF_01
+EN: Claude Sonnet 5 substantially outperforms Claude Sonnet 4.6 on life sciences capabilities, performing close to Claude Opus 4.8 on average and below Claude Mythos 5. We report evaluations in multiple areas including computational biology, structural biology, organic chemistry, and protocol troubleshooting. These evaluations, many of which were developed internally by domain experts, focus on the capabilities that drive beneficial applications in basic research and drug development, complementing the CB risk assessments inSection 2.2, which focus on misuse potential.
+ZH: 在生命科学能力方面，Claude Sonnet 5 大幅优于 Claude Sonnet 4.6，平均表现接近 Claude Opus 4.8，但低于 Claude Mythos 5。我们报告了多个领域的评估结果，包括计算生物学、结构生物学、有机化学和实验方案故障排查。这些评估中有许多由领域专家在内部开发，侧重于推动基础研究和药物研发中有益应用的能力，与第 2.2 节中侧重于滥用潜力的 CB 风险评估（CB risk assessment）形成互补。
+
+@@ u01776 | p | p142 | rF_01
+EN: Although many of these evaluations are not publicly released, we briefly describe each below.
+ZH: 尽管其中许多评估并未公开发布，我们在下文对每一项作简要介绍。
+
+@@ u01777 | h3 | p142 | rF_01
+EN: 8.14.1 BioMysteryBench
+ZH: 8.14.1 BioMysteryBench
+
+@@ u01778 | p | p142 | rF_01
+EN: <a href="https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench">BioMysteryBench</a>assesses a model’s ability to solvedifficult, analytical challenges that require interleaving computational analysis with biological reasoning. Given unprocessed datasets, the model must answer questions such as identifying a knocked-out gene from
+ZH: <a href="https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench">BioMysteryBench</a> 评估模型解决高难度分析难题的能力，这些难题要求将计算分析与生物学推理交织进行。给定未经处理的数据集，模型必须回答诸如从……中识别被敲除的基因之类的问题
+
+@@ u01782 | h3 | p143 | rF_01
+EN: 8.14.2 LatchBio Bioinformatics
+ZH: 8.14.2 LatchBio Bioinformatics
+
+@@ u01783 | p | p143 | rF_01
+EN: Developed by LatchBio, these evaluations assess the ability to solve challenging real-world bioinformatics problems. The<a href="https://arxiv.org/abs/2512.21907">SpatialBench</a>Verifiedvariant tests the analysis of spatial transcriptomics data across a set of 115 externally validated problems, requiring the model to answer biological questions about the sample from those results. The<a href="https://arxiv.org/html/2602.09063v1">SingleCellBench</a> variant tests the analysis of single-cell RNA sequencing data across 195 problems spanning standard workflows such as labeling cell types, finding differentially expressed genes, and correcting batch effects.
+ZH: 这些评估由 LatchBio 开发，评估解决具有挑战性的真实世界生物信息学问题的能力。<a href="https://arxiv.org/abs/2512.21907">SpatialBench</a> Verified 变体在一组 115 个经外部验证的问题上测试对空间转录组学数据的分析，要求模型根据这些分析结果回答有关样本的生物学问题。<a href="https://arxiv.org/html/2602.09063v1">SingleCellBench</a> 变体在 195 个问题上测试对单细胞 RNA 测序数据的分析，这些问题涵盖标注细胞类型、寻找差异表达基因和校正批次效应等标准工作流程。
+
+@@ u01784 | h3 | p143 | rF_01
+EN: 8.14.3 Structural biology, open-ended
+ZH: 8.14.3 开放式结构生物学
+
+@@ u01785 | p | p143 | rF_01
+EN: We evaluated the model’s ability to understand the relationship between biomolecular structure and function. Given only structural data and basic tools, the model must answer open-ended questions about a biomolecule’s function.
+ZH: 我们评估了模型理解生物分子结构与功能之间关系的能力。在仅给定结构数据和基础工具的情况下，模型必须回答有关某一生物分子功能的开放式问题。
+
+@@ u01786 | h3 | p143 | rF_01
+EN: 8.14.4 ProteinGym Hard
+ZH: 8.14.4 ProteinGym Hard
+
+@@ u01787 | p | p143 | rF_01
+EN: The<a href="https://proteingym.org/">ProteinGym</a>benchmark assesses a model’s abilityto predict the effects of protein mutations.
+ZH: <a href="https://proteingym.org/">ProteinGym</a> 基准测试评估模型预测蛋白质突变效应的能力。
+
+@@ u01788 | h3 | p143 | rF_01
+EN: 8.14.5 Organic chemistry
+ZH: 8.14.5 有机化学
+
+@@ u01789 | p | p143 | rF_01
+EN: We evaluated models’ fundamental skills spanning tasks like predicting molecular structures from spectroscopy data, designing multi-step synthetic routes, predicting reaction products, and converting between IUPAC names, SMILES notation, and chemical structure images.
+ZH: 我们评估了模型的基础技能，涵盖的任务包括根据波谱数据预测分子结构、设计多步合成路线、预测反应产物，以及在 IUPAC 命名、SMILES 表示法和化学结构图像之间进行转换。
+
+@@ u01790 | h3 | p143 | rF_01
+EN: 8.14.6 Protocol troubleshooting
+ZH: 8.14.6 实验方案故障排查
+
+@@ u01791 | p | p143 | rF_01
+EN: This assessment looks at models’ ability to detect and fix errors in molecular biology protocols, including by using web search tools to find additional details about protocols online.
+ZH: 该评估考察模型检测并修复分子生物学实验方案中错误的能力，包括使用网络搜索工具在线查找有关实验方案的更多细节。
+
+@@ u01793 | caption | p144 | rF_01
+EN: <b>[Figure 8.14.6.A] Evaluation results for life sciences capabilities.</b>Claude Sonnet 5 improves over ClaudeSonnet 4.6 across six life-science benchmarks, performing close to Claude Opus 4.8 on average and below Claude Mythos 5. Scores are task-specific 0–1 metrics (higher is better). Paired panels show two sub-benchmarks per model (lighter shade = first condition).
+ZH: <b>[图 8.14.6.A] 生命科学能力的评估结果。</b>在六项生命科学基准测试上，Claude Sonnet 5 较 Claude Sonnet 4.6 有所提升，平均表现接近 Claude Opus 4.8，但低于 Claude Mythos 5。分数为各任务特定的 0–1 指标（越高越好）。成对面板显示每个模型在两个子基准测试上的结果（较浅色 = 第一种条件）。
+
+@@ u01798 | p | p145 | rF_01
+EN: None
+ZH: None

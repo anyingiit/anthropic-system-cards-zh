@@ -1,0 +1,4 @@
+page	severity	what	where
+68	low	Hyperlink styling lost: original blue underlined links (overall robustness to misuse attempts, overrefusal, wet blanket, concerning actions, probing infrastructure boundaries, honesty evaluations, MASK measure, Positive character traits, illegible thinking, Evaluation awareness, capabilities related to undermining oversight, etc.) render as plain text; only the Constitution link kept	bullet list of section 6.1.2
+79	low	Cross-reference link "Section 6.3" rendered as plain text (blue underlined link lost)	end of first paragraph of 6.4.2
+85	low	Cross-reference link "Section 6.6.1" rendered as plain text (blue underlined link lost)	paragraph above Figure 6.4.5.B

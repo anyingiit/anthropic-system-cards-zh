@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u00809	medium	terminology	单轮模糊语境评估	单轮语境模糊评估	glossary: ambiguous context evaluations = 语境模糊评估
+u00814	low	readability	其场景覆盖上述相同的使用场景	该漏洞赏金的场景同样覆盖上述几类使用场景	repeated 场景 made clause confusing
+u00814	low	meaning-nuance	不依赖于部署时的安全防护措施（例如可能会拦截请求的安全分类器）	独立于部署时原本可能拦截请求的安全防护措施（例如安全分类器）	"that might otherwise block" attaches to safeguards; "otherwise" restored
+u00815	low	readability	结果则较为参差	结果则好坏参半	"more mixed" = mixed results; consistent with earlier batches
+u00913	low	readability	因此是对攻击迁移的可直接比较的评估	因此针对它们的评估可直接用于比较攻击迁移	literal subject mismatch (models = evaluations)
+u00922	low	readability	已根据美国政府的	已为响应美国政府的	"in response to" rendered as "according to"
+u00925	low	readability	针对二者成功的不重复的攻击均仅占 0.19%	二者均仅有 0.19% 的不重复的攻击成功	stacked modifiers hard to parse

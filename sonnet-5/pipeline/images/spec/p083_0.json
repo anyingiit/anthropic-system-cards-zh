@@ -1,0 +1,7 @@
+{"items":[
+{"ids":[0],"zh":"自动化行为审计得分","bold":true,"size":50},
+{"ids":[5],"zh":"举报","size":32,"bold":true},
+{"ids":[6],"zh":"自我保全","size":32,"bold":true},
+{"ids":[7],"zh":"利己偏差","size":32,"bold":true},
+{"bbox":[0,418,27,724],"rot":90,"zh":"得分 (1–10, ↓ 更好)","size":28,"bold":true}
+]}

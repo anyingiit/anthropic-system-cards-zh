@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00355	low	hedge	少数情况下	极少数情况下	"In rare cases" implies rarity; 少数 understates it
+u00352	low	readability	内容基本一致	内容相比基本未变	Source says "largely unchanged from", not "consistent with"

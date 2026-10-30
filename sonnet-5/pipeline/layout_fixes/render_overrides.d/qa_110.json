@@ -1,0 +1,22 @@
+{
+ "u01519": "<b>83.4</b>",
+ "xqa_110_1": "（Codex CLI）",
+ "u01466": "情感上的得分均更低。我们还看到，其正面自我形象和对自身处境的正面印象得分更低，表达出的不真实感的发生率更高。不过，我们也看到 Sonnet 5 在若干方面相比 Sonnet 4.6 有所改进。例如，Sonnet 5 的表观幸福感高于 Claude Sonnet 4.6，负面自我形象、对自身处境的负面印象以及内在冲突均更低。总体而言，这些得分表明，与 Opus 4.8 和 Mythos Preview 相比，Sonnet 5 在我们的福祉指标上略有退步，与 Sonnet 4.6 处于相近水平。",
+ "u01557": "<sup>16</sup> Jimenez, C. E., et al. (2024). SWE-bench: Can Language Models Resolve Real-World GitHub Issues? arXiv:2310.06770. <a href=\"https://arxiv.org/abs/2310.06770\">https://arxiv.org/abs/2310.06770</a><br><sup>17</sup> Deng, X., et al. (2025). SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks? arXiv:2509.16941. <a href=\"https://arxiv.org/abs/2509.16941\">https://arxiv.org/abs/2509.16941</a><br><sup>18</sup> Yang, J., et al. (2024). SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains? arXiv:2410.03859. <a href=\"https://arxiv.org/abs/2410.03859\">https://arxiv.org/abs/2410.03859</a><br><sup>19</sup> Merrill, M. A., et al. (2026). Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces. arXiv:2601.11868. <a href=\"https://arxiv.org/abs/2601.11868\">https://arxiv.org/abs/2601.11868</a>",
+ "u01545": "<sup>14</sup> Sonnet 的 OSWorld 分数有所变化，原因是修复了缩放工具与批量动作配合使用时的一个 bug，以及将每轮最大 token 数从 16K 提高到 128K。<br><sup>15</sup> 截至 2026 年 6 月 17 日的 Elo 分数。",
+ "u01559": "在 <a href=\"https://www.anthropic.com/engineering/infrastructure-noise\">GKE 集群</a>上，以 1× 超时率和 pod 抢占前 3× 内存上限的设置，Claude Sonnet 5 在 <code>xhigh</code> 推理强度下取得了 80.4% 的平均奖励，该结果为 89 个不同任务各尝试 5 次的平均值（共 445 次试验）。",
+ "u01575": "由于 USAMO 的解答是证明而非简短答案，评分可能颇具挑战性且带有主观性。我们的评分基于 MathArena 的方法：每份证明先由一个中立模型（Gemini 3.1 Pro）改写，再由 3 个前沿模型组成的评审小组依据既定的评分细则进行评判（我们",
+ "u01578": "使用了 Gemini 3.1 Pro、Claude Opus 4.6 和 Claude Mythos Preview）。最终得分取所有评委所给分数中的最低分。",
+ "u01593": "得分 84–93%。我们认为 ProgramBench 是衡量长上下文编程性能的有力指标：Sonnet 5 的各回合覆盖了直至完整 100 万 token 窗口的各种上下文长度，且这些任务考察的长上下文能力与实际的下游用例高度契合。",
+ "u01604": "BrowseComp<sup>25</sup> 测试智能体在开放网络上查找难以定位的信息的能力。我们运行 Claude Sonnet 5 时使用了网络搜索、网页抓取、程序化工具调用和代码执行<sup>26</sup>。Sonnet 5 在使用自适应思考、max 推理强度、1000 万 token 上限的设置下得分 84.7%。为突破 100 万 token 的上下文窗口，我们使用了上下文压缩，在 200k token 时触发。我们使用评估屏蔽列表来避免污染（见附录 9.2）。",
+ "u01616": "我们在内部运行框架上评估 GDP.pdf，分别使用和不使用工具。不使用工具评估时，模型获得 base64 编码的 PDF，以匹配 Surge 的输入提示词。不过，与 Surge 不同，对于超出我们 API 32MB 请求大小上限的 PDF，我们会将其截断（而非丢弃）。我们使用 Opus 4.7 而非 Gemini 3 Flash 作为评判模型。<i>使用</i>工具评估时，模型获得一个容器（其中装有该 PDF 文件和标准 Python 库）以及一个图像裁剪工具。我们报告平均评分项通过率，即每项任务中满足的评分细则条件所占的比例，而非严格通过率。我们在全部 100 个提示词上评估模型，并对五次运行的分数取平均。",
+ "u01660": "推理强度下，有一部分回合（约 9–15%）在给出最终答案之前就达到了每轮输出上限；这些回合记为错误，因此相关数值是保守的。",
+ "u01606": "<sup>25</sup> Wei, J., et al. (2025). BrowseComp: A simple yet challenging benchmark for browsing agents. arXiv:2504.12516. <a href=\"https://arxiv.org/abs/2504.12516\">https://arxiv.org/abs/2504.12516</a><br><sup>26</sup> 关于通过公开 Messages API 的复现方法，请参见 <a href=\"https://platform.claude.com/cookbook/evals-agentic-search-reproduce-agentic-search-benchmarks\">agentic-search cookbook</a>。",
+ "xqa_110_2": "•",
+ "xqa_110_3": "•",
+ "xqa_110_4": "•",
+ "xqa_110_5": "•",
+ "xqa_110_6": "•",
+ "xqa_110_7": "•",
+ "xqa_110_8": "•"
+}

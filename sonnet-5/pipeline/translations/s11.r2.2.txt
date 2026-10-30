@@ -1,0 +1,45 @@
+@@ u01588
+个程序重建任务。智能体仅获得由某个开源项目编译而成的二进制文件及该项目的文档，必须在无法访问互联网、不使用反编译工具的情况下，重建一个能复现原程序行为的代码库。任务范围从小型终端工具（jq、ripgrep）到大型系统（FFmpeg、SQLite、PHP 解释器）。提交结果依据基于执行的行为测试进行评分——整个基准共有 247,000 余个此类测试，均通过智能体驱动的模糊测试生成。
+
+@@ u01589
+我们排除了 34 个参考二进制文件本身在隐藏测试集上得分低于 0.9 的任务（这表明存在测试不稳定性），剩余 166 个任务；在这些任务中，我们只依据参考二进制文件能够通过的测试进行评分。我们报告 5 个回合的隐藏测试通过率，每个回合都在上一回合的代码库基础上继续，并拥有至多 100 万 token 的全新上下文预算。在该任务集上，Claude Sonnet 5 得分 76–86%，而 Claude Sonnet 4.6 为 52–74%。作为参照，Claude Opus 4.8 得分 80–90%，Mythos 5
+
+@@ u01590
+<sup>24</sup> Yang, J., et al. (2026). ProgramBench: Can language models rebuild programs from scratch? arXiv:2605.03546.<a href="https://arxiv.org/abs/2605.03546">https://arxiv.org/abs/2605.03546</a>
+
+@@ u01594
+8.9 智能体搜索
+
+@@ u01595
+8.9.1 HLE
+
+@@ u01596
+Humanity’s Last Exam（HLE）是一个处于人类知识前沿的多模态基准测试，包含 2,500 道题目。
+
+@@ u01597
+我们在两种配置下测试了 Claude Sonnet 5：（1）纯推理（不用工具）；（2）使用网络搜索、网页抓取、程序化工具调用和代码执行。在所有运行中，思考设置为 auto，跨上下文使用的 token 总量上限为 100 万。这些结果未使用上下文压缩。Claude Opus 4.6 担任评分模型。“无工具”结果无法通过公开 API 复现，因为部分题目超出了其 1 小时的采样时限。
+
+@@ u01598
+为防止工具版本中的结果污染，我们为搜索器与抓取器屏蔽了已知讨论 HLE 的来源（见附录 9.1）。我们还使用 Claude Opus 4.6 审查所有对话记录，标记任何看似从 HLE 专门来源中获取了答案的对话记录；经确认的情况将被重新判为错误。
+
+@@ u01599
+<b>[图 8.9.1.A] Humanity’s Last Exam 准确率分数。</b>Gemini 和 GPT 模型的分数取自已发布的结果。
+
+@@ u01602
+<b>[图 8.9.1.B] 不同推理强度档位下的 HLE 分数。</b>每个数据点代表每个模型在不同推理强度档位下的单次运行，token 使用总量至多 100 万。
+
+@@ u01603
+8.9.2 BrowseComp
+
+@@ u01604
+BrowseComp<sup>25</sup> 测试智能体在开放网络上查找难以定位的信息的能力。我们在使用网络搜索、网页抓取、程序化工具调用和代码执行的情况下运行 Claude Sonnet 5。<sup>26</sup>Sonnet 5 在使用自适应思考、max 推理强度、1000 万 token 上限的设置下得分 84.7%。为突破 100 万 token 的上下文窗口，我们使用了上下文压缩，在 200k token 时触发。我们使用评估屏蔽列表来避免污染（见附录 9.2）。
+
+@@ u01605
+在给定的任务成本下，Claude Sonnet 5 的准确率与 Claude Opus 4.8 相当。
+
+@@ u01606
+<sup>26</sup> 关于通过公开 Messages API 的复现方法，请参见 <a href="https://platform.claude.com/cookbook/evals-agentic-search-reproduce-agentic-search-benchmarks">agentic-search cookbook</a>。<sup>25</sup>Wei, J., et al. (2025). BrowseComp: A simple yet challenging benchmark for browsing agents. arXiv:2504.12516.<a href="https://arxiv.org/abs/2504.12516">https://arxiv.org/abs/2504.12516</a>
+
+@@ u01609
+<b>[图 8.9.2.A] BrowseComp 测试时计算扩展</b>：max 推理强度下改变 token 上限时的表现。
+

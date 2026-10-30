@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00308	high	meaning	该模型似乎远未能替代	该模型似乎尚不接近能够替代	EN "did not seem close to substituting" was intensified to "far from"; hedge strength restored
+u00014	low	readability	结果则较为复杂	结果则好坏参半	"more mixed" means mixed results (better and worse), not "complex"
+u00315	low	readability	不使用超参数（hparams）	未提供超参数（hparams）	"no hparams" denotes the variant where hyperparameters are not supplied; "not using hyperparameters" is technically incoherent
+u00007	low	readability	在 8.9.2 BrowseComp 中…通过公开 Messages API 的复现方法	在第 8.9.2 节 BrowseComp 中…通过公开 Messages API 进行复现的方法	section reference form per style guide; smoother phrasing

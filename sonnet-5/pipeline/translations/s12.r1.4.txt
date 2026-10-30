@@ -1,0 +1,45 @@
+@@ u01747
+HealthBench<sup>32</sup> 是一项开源评估，旨在评估真实医疗健康情境中的安全性、准确性和沟通能力。该基准测试使用 48,000 多条由专家撰写的评分细则条目，对涵盖 26 个医学专科的 5,000 段多轮患者对话进行评分。
+
+@@ u01748
+<sup>32</sup> Arora, R. K., et al. (2025). HealthBench: Evaluating large language models toward improved human health. arXiv:2505.08775.<a href="https://arxiv.org/abs/2505.08775">https://arxiv.org/abs/2505.08775</a>
+
+@@ u01750
+<b>[图 8.12.1.A] HealthBench 长度校正后得分</b>。所有 Claude 模型均在 max 推理强度下使用自适应思考。Claude Opus 4.8 为评分模型。得分为 5 次试验的平均值。未向任何模型提供工具或定制的系统提示词。长度校正后得分采用 HealthBench 论文中公布的方法计算。GPT-5.5 的得分取自 OpenAI 最新的系统卡。图中显示 95% 置信区间。
+
+@@ u01751
+8.12.2 HealthBench Professional 结果
+
+@@ u01752
+HealthBench Professional<sup>33</sup> 是一项临床任务基准测试，由 525 段医生撰写的对话组成，涵盖临床会诊、文书记录和研究任务，每段对话均由 LLM 评判模型依据评分细则标准进行评分。
+
+@@ u01753
+<sup>33</sup> Soskin Hicks, R., et al. (2026). HealthBench Professional: Evaluating large language models on real clinician chats. arXiv:2604.27470.<a href="https://arxiv.org/abs/2604.27470">https://arxiv.org/abs/2604.27470</a>
+
+@@ u01756
+<b>[图 8.12.2.A] HealthBench Professional 长度校正后得分</b>。所有 Claude 模型均在 max 推理强度下使用自适应思考。Claude Opus 4.8 为评分模型。得分为 5 次试验的平均值。未向任何模型提供工具或定制的系统提示词。长度校正后得分采用 HealthBench Professional 论文中公布的方法计算。GPT-5.5 的得分取自 OpenAI 最新的系统卡。图中显示 95% 置信区间。
+
+@@ u01757
+8.13 多语言表现
+
+@@ u01758
+我们在三项多语言基准测试——Global MMLU（GMMLU）<sup>34</sup>、INCLUDE<sup>35</sup> 和 Multi-task Indic Language Understanding Benchmark（MILU）<sup>36</sup>——上评估了 Claude Sonnet 5，以考察模型在一系列语言上的表现。
+
+@@ u01759
+GMMLU 将标准 MMLU 评估扩展到 42 种语言，涵盖从法语和德语等高资源语言到约鲁巴语、伊博语和齐切瓦语等低资源语言。MILU 覆盖 11 种语言——10 种印度语言（孟加拉语、古吉拉特语、印地语、卡纳达语、马拉雅拉姆语、马拉地语、奥里亚语、旁遮普语、泰米尔语和泰卢固语）以及英语——并测试植根文化背景的知识理解能力。INCLUDE 覆盖 44 种语言，其题目取自
+
+@@ u01760
+<sup>36</sup> Verma, S., et al. (2024). MILU: A Multi-task Indic Language Understanding benchmark. arXiv:2411.02538.<a href="https://arxiv.org/abs/2411.02538">https://arxiv.org/abs/2411.02538</a> <sup>35</sup>Romanou, A., et al. (2024). INCLUDE: Evaluating multilingual language understanding with regional knowledge. arXiv:2411.19799.<a href="https://arxiv.org/abs/2411.19799">https://arxiv.org/abs/2411.19799</a> <sup>34</sup>Singh, S., et al. (2024). Global MMLU: Understanding and addressing cultural and linguistic biases in multilingual evaluation. arXiv:2412.03304.<a href="https://arxiv.org/abs/2412.03304">https://arxiv.org/abs/2412.03304</a>
+
+@@ u01764
+8.13.1 GMMLU 结果
+
+@@ u01765
+<b>[图 8.13.1.A] GMMLU 平均准确率。</b>所有 Claude 模型均在 max 推理强度下使用自适应思考。每个模型仅运行了单次试验。
+
+@@ u01768
+8.13.2 MILU 结果
+
+@@ u01769
+<b>[图 8.13.2.A] MILU 平均准确率。</b>所有 Claude 模型均在 max 推理强度下使用自适应思考。得分为 5 次试验的平均值。
+

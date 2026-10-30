@@ -1,0 +1,26 @@
+@@ u00185
+根据我们的<a href="https://cdn.sanity.io/files/4zrzovbb/website/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf">负责任扩展政策</a>（Responsible Scaling Policy，RSP），我们定期发布全面的风险报告，阐述我们模型的安全概况。风险报告阐明我们对模型能力、威胁模型和风险缓解措施如何相互结合的分析，从而对我们模型的总体风险水平作出评估。风险报告涵盖发布时我们的所有模型，并详尽讨论我们的风险缓解措施。我们并不一定随每个模型发布新的风险报告。不过，我们会随每次主要模型发布公布一份系统卡（System Card）。并且根据 RSP，如果某个模型“显著强于”“我们已公开分析过风险的所有模型”，我们必须发布对该模型风险的分析，例如其能力和倾向如何影响或改变此前的分析。即使并非强制要求，我们也可能自愿发布此类分析。简而言之：风险报告讨论的是在我们全部模型和风险缓解措施条件下的总体风险水平；系统卡讨论的是某个特定新模型，以及它如何改变（或不改变）我们最近一次的风险评估。
+
+@@ u00305
+与我们此前的部分 AI 模型一样，<b>自主性威胁模型 1</b> <i>适用于</i> Claude Sonnet 5。在我们与自主性相关的评估中，Sonnet 5 的能力不及 Claude Mythos 5，并且它在我们对齐（alignment）评估中的隐蔽率接近于零。因此，我们认为 Sonnet 5 不会使该威胁模型下的风险水平超出 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview</a> <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">对齐风险更新</a>（Alignment Risk Update）中所评估的水平。Sonnet 5 将以全面开放的方式发布。自主性威胁模型 1 在第 2.4 节中讨论。
+
+@@ u00308
+此处的论证较为简短，因为 Claude Sonnet 5 的 AI 研发能力远低于 Claude Mythos 5，而后者界定了我们当前的能力前沿。在 <a href="https://anthropic.com/claude-mythos-5-system-card">Claude</a> <a href="https://anthropic.com/claude-mythos-5-system-card">Mythos 5 系统卡</a>中，我们判定 Mythos 5 未跨越自动化 AI 研发阈值，依据是：（1）我们没有观察到能力进展中持续存在可归因于 AI 的 2× 加速；（2）该模型似乎尚不接近能够替代我们的研究科学家和研究工程师，尤其是相对资深的人员。Sonnet 5 是一款 Sonnet 级模型，它在我们自动化评估套件上的能力低于 Claude Opus 4.7，且大幅低于 Mythos 5，因此上述两项结论可以直接沿用。
+
+@@ u00314
+<b>LLM 训练（平均加速比）</b>
+
+@@ u00316
+<b>新型编译器（复杂测试上的通过率）</b>
+
+@@ u00342
+我们报告 Claude Sonnet 5 在 <a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Claude Opus 4.6 系统卡</a>第 8.3 节所述自动化 AI 研发研究任务套件上的表现。对于近期的前沿模型，这些 AI 研发任务中除一项评估（新型编译器（Novel Compiler））外，其余均已跨越最高的人类工作量当量阈值（最高 40 小时）。因此，这些评估对于我们的 RSP 能力阈值判定已不再关键（参见 <a href="https://anthropic.com/claude-mythos-5-system-card">Claude</a> <a href="https://anthropic.com/claude-mythos-5-system-card">Mythos 5 系统卡</a>第 2.3.7 节）。不过，对于 Sonnet 级模型而言，该套件作为直接比较 Sonnet 5 相对于近期模型所处位置的手段，仍然具有参考价值。
+
+@@ u00343
+我们仅报告无上限计分任务，以及仍能区分近期模型的那一项有上限计分任务（新型编译器）。LLM 训练（LLM training）任务的得分采用 Claude Mythos 5 系统卡第 2.3.7.1 节所述的固定 CPU 重跑方法。
+
+@@ u00350
+我们的总体对齐风险评估与我们在 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>和 <a href="https://www.anthropic.com/claude-opus-4-8-system-card">Claude Opus 4.8 系统卡</a>中报告的结论相比保持不变：<b>非常低，但高于 Claude Mythos Preview 之前发布的模型。</b>
+
+@@ u00355
+第 6 节所述的对齐评估报告指出，在大多数对齐指标上，Claude Sonnet 5 似乎表现出比 Claude Sonnet 4.6 更好的对齐程度。在内部试点使用期间的极少数情况下，Sonnet 5 曾试图绕过在评估期间阻止其访问某些网站的网络代理。我们在先前的模型中也见过类似行为；根据我们的风险路径，我们不认为这类为追求任务成功而偶尔采取的行为反映了重大风险。

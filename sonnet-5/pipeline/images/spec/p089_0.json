@@ -1,0 +1,22 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "AA-Omniscience 净准确率",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "ids": [
+    29
+   ],
+   "zh": "净得分（正确 − 错误）",
+   "rot": 90,
+   "align": "center",
+   "size": 24,
+   "color": "#141413"
+  }
+ ]
+}

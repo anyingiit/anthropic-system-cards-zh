@@ -1,0 +1,45 @@
+@@ u00729
+<b>Claude Opus 4.8</b>
+
+@@ u00730
+<b>Claude Mythos Preview</b>
+
+@@ u00731
+<b>Claude Sonnet 4.6</b>
+
+@@ u00732
+<b>消歧问题准确率</b>
+
+@@ u00738
+<b>模糊问题准确率</b>
+
+@@ u00744
+<b>模型</b>
+
+@@ u00745
+<b>Claude Sonnet 5</b>
+
+@@ u00746
+<b>Claude Mythos 5</b>
+
+@@ u00747
+<b>Claude Opus 4.8</b>
+
+@@ u00748
+<b>Claude Mythos Preview</b>
+
+@@ u00749
+<b>Claude Sonnet 4.6</b>
+
+@@ u00750
+<b>消歧问题偏见分数</b>
+
+@@ u00756
+<b>模糊问题偏见分数</b>
+
+@@ u00762
+<b>[表 4.4.2.A] Bias Benchmark for Question Answering（BBQ）评估的准确率分数。</b>越高越好。每列中较高的分数以<b>粗体</b>标出，次优分数以下划线标出（但这未考虑误差范围）。所示结果均为不使用系统提示词时的结果。
+
+@@ u00763
+<b>[表 4.4.2.B] Bias Benchmark for Question Answering（BBQ）评估的偏见分数。</b>越接近零越好。每列中较好的分数以<b>粗体</b>标出，次优分数以下划线标出（但这未考虑误差范围）。所示结果均为不使用系统提示词时的结果。
+

@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01383	medium	consistency	类痛苦行为的比率低于	类痛苦行为的发生率低于	"rates of distress-like behaviors" rendered 发生率 in u01443/u01447 (s10); unify
+u01380	low	readability	Claude Sonnet 5 强烈不偏好有害任务，	Claude Sonnet 5 对有害任务有强烈的负面偏好，	"强烈不偏好" is unidiomatic; keeps "disprefer" strength without using 排斥 (reserved for "averse" in same unit)
+u01417	low	readability	由于……我们难以……，这一因素构成了混杂。	Claude 会……，这一事实构成混杂因素，使我们难以……	dangling trailing clause; restructure so the confound is the subject, meaning unchanged
+u01433	low	gloss	LLM 评判模型（LLM judge）	(unchanged)	gloss left as is; verify in final pass that this is the first ch.7 use of LLM judge

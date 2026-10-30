@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u00350	medium	consistency	《…》 around linked document title	title without 《》	Cross-batch: s01 and the rest of the card render linked report/system-card titles without 《》 (e.g. u00309, u00342); unified; in u00352 the 《》 was also split across two <a> tags
+u00352	medium	consistency	《…》 around linked document title	title without 《》	Cross-batch: s01 and the rest of the card render linked report/system-card titles without 《》 (e.g. u00309, u00342); unified; in u00352 the 《》 was also split across two <a> tags
+u00353	medium	consistency	《…》 around linked document title	title without 《》	Cross-batch: s01 and the rest of the card render linked report/system-card titles without 《》 (e.g. u00309, u00342); unified; in u00352 the 《》 was also split across two <a> tags
+u00360	medium	consistency	《…》 around linked document title	title without 《》	Cross-batch: s01 and the rest of the card render linked report/system-card titles without 《》 (e.g. u00309, u00342); unified; in u00352 the 《》 was also split across two <a> tags
+u00362	medium	consistency	《…》 around linked document title	title without 《》	Cross-batch: s01 and the rest of the card render linked report/system-card titles without 《》 (e.g. u00309, u00342); unified; in u00352 the 《》 was also split across two <a> tags
+u00364	medium	consistency	《…》 around linked document title	title without 《》	Cross-batch: s01 and the rest of the card render linked report/system-card titles without 《》 (e.g. u00309, u00342); unified; in u00352 the 《》 was also split across two <a> tags
+u00350	low	gloss	对齐（alignment）; 系统卡（System Card）	(unchanged)	Both terms already glossed earlier in chapter 2 (u00305, u00185); repeat glosses likely misplaced (left for gloss pass)

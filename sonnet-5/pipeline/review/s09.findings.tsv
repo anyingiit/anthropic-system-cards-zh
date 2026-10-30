@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01417	low	readability	我们将这些结果解读为福祉干预与有用性之间纯粹权衡的能力受到一个混杂因素的影响：Claude 会从对用户潜在收益的角度来推理福祉干预	由于 Claude 会从对用户潜在收益的角度来推理福祉干预，我们难以将这些结果单纯解读为福祉干预与有用性之间的权衡，这一因素构成了混杂	"our ability to interpret ... is confounded" calqued as an awkward long noun phrase

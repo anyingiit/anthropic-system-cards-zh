@@ -1,0 +1,45 @@
+@@ u01676
+8.11.5 Toolathlon
+
+@@ u01677
+Toolathlon<sup>30</sup> 是一项智能体基准测试，包含 108 项真实世界工具使用任务，涵盖办公效率、电子商务与运营、数据分析以及网络研究。任务以真实的应用状态作为初始设定，并由基于执行的检查器评分，这些检查器会验证生成的产出物及其副作用。该基准测试提供了 32 个应用中的 604 个工具；任务平均约 20 轮，要求正确选择工具、进行多步骤排序，并给出与检查器要求完全一致的输出。
+
+@@ u01678
+我们在 max 推理强度下使用自适应思考运行了内部运行框架。遵循 Toolathlon 论文的评估方案，我们报告全部 108 项任务上 3 次试验平均的 Pass@1，同时报告 Pass@3（三次试验中至少一次正确）、Pass³（三次试验全部正确）以及每条轨迹的平均轮次。
+
+@@ u01679
+Claude Sonnet 5 的 Pass@1 为 54.3%（三次试验平均）。这使其领先于 Sonnet 级别的模型——Claude Sonnet 4.6（49.4%）和 Claude Sonnet 4.5（41.0%）——但
+
+@@ u01680
+<sup>30</sup> Li, J., et al. (2025). The Tool Decathlon: Benchmarking language agents for diverse, realistic, and long-horizon task execution. arXiv:2510.25726.<a href="https://arxiv.org/abs/2510.25726">https://arxiv.org/abs/2510.25726</a> <sup>29</sup>Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374.<a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+
+@@ u01682
+<b>模型</b>
+
+@@ u01683
+<b>Claude Sonnet 5</b>
+
+@@ u01684
+<b>Claude Fable 5</b>
+
+@@ u01685
+<b>Claude Mythos 5</b>
+
+@@ u01686
+<b>Claude Opus 4.8</b>
+
+@@ u01687
+<b>Claude Opus 4.7</b>
+
+@@ u01688
+<b>Claude Mythos Preview</b>
+
+@@ u01689
+<b>Claude Sonnet 4.6</b>
+
+@@ u01690
+<b>Claude Opus 4.6</b>
+
+@@ u01691
+<b>Claude Sonnet 4.5</b>
+

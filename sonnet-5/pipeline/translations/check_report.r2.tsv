@@ -1,0 +1,11 @@
+rA_01	u00198	MISSING	
+rA_01	u00199	MISSING	
+rA_01	u00202	MISSING	
+rA_01	u00203	MISSING	
+rA_01	u00204	MISSING	
+s04	u00912	NUMBERS	missing {'1': 1} extra {}
+s10	u01547	NUMBERS	missing {'1': 2, '10': 1} extra {'100': 2, '1000': 1}
+s11	u01589	NUMBERS	missing {'1': 1} extra {'100': 1}
+s11	u01597	NUMBERS	missing {'1': 1} extra {'100': 1}
+s11	u01602	NUMBERS	missing {'1': 1} extra {'100': 1}
+s11	u01604	NUMBERS	missing {'10': 1, '1': 1} extra {'1000': 1, '100': 1}

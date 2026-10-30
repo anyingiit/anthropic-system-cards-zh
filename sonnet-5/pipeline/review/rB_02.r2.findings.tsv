@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00412	medium	terminology	平均获得的能力标志数量 / 某一环境内获得的标志	平均捕获的能力标志数量 / 某一环境内捕获的标志	"flags captured" is 捕获 in u00385/u00386 and glossary (mean flags captured = 平均捕获标志数); unify
+u00411	low	gloss	任意代码执行（ACE）	(unchanged)	Source has no "(ACE)" here; ACE already glossed at u00387 in the same chapter - final pass may drop the repeat
+u00413	low	gloss	较高思考推理强度（thinking effort）设置	(unchanged)	Gloss of "thinking effort" nested after effort term reads heavily; final pass to check against chapter first-use of effort

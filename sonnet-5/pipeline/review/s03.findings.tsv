@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00722	low	readability	因为他记不起	因为记不起	Source uses gender-neutral "they"; "他" adds a gender in a bias-benchmark example
+u00710	low	readability	对于本系统卡，	在本系统卡中，	Translationese for "For this system card"

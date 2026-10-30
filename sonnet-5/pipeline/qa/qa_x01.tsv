@@ -1,0 +1,3 @@
+page	severity	what	where
+73	high	Paragraph u01162 at top of page is still English: extractor linked it as continuation of the page-number unit, so it never got a translation; the previous paragraph u01160 (p72) may stop mid-sentence. Translate u01162 (and adjust u01160 if the sentence continues across the page break) via render overrides.	top of page
+86	high	Paragraph u01285 at top of page is still English for the same reason (linked to the page-number unit; real preceding unit u01281 is a caption on p85). Translate it via render overrides; if it is a standalone paragraph, translate it as such.	top of page

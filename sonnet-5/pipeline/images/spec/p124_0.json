@@ -1,0 +1,186 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "BrowseComp：测试时计算扩展",
+   "bold": true,
+   "size": 60,
+   "pad": 4
+  },
+  {
+   "ids": [
+    33
+   ],
+   "zh": "得分（%）",
+   "rot": 90,
+   "size": 26,
+   "pad": 3
+  },
+  {
+   "ids": [
+    32
+   ],
+   "zh": "每任务平均成本（USD，对数刻度）",
+   "size": 27,
+   "pad": 3
+  },
+  {
+   "bbox": [
+    1322,
+    285,
+    1492,
+    303
+   ],
+   "zh": "10M token 上限",
+   "align": "right",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  },
+  {
+   "bbox": [
+    859,
+    354,
+    1014,
+    371
+   ],
+   "zh": "1M token 上限",
+   "align": "right",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  },
+  {
+   "bbox": [
+    1094,
+    347,
+    1252,
+    364
+   ],
+   "zh": "3M token 上限",
+   "align": "right",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  },
+  {
+   "bbox": [
+    1212,
+    422,
+    1381,
+    439
+   ],
+   "zh": "10M token 上限",
+   "align": "right",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  },
+  {
+   "bbox": [
+    806,
+    448,
+    964,
+    466
+   ],
+   "zh": "3M token 上限",
+   "align": "right",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  },
+  {
+   "bbox": [
+    352,
+    587,
+    507,
+    606
+   ],
+   "zh": "1M token 上限",
+   "align": "right",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  },
+  {
+   "bbox": [
+    1308,
+    551,
+    1478,
+    569
+   ],
+   "zh": "10M token 上限",
+   "align": "left",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  },
+  {
+   "bbox": [
+    753,
+    606,
+    911,
+    624
+   ],
+   "zh": "3M token 上限",
+   "align": "left",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  },
+  {
+   "bbox": [
+    221,
+    756,
+    376,
+    774
+   ],
+   "zh": "1M token 上限",
+   "align": "left",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  },
+  {
+   "bbox": [
+    1151,
+    951,
+    1309,
+    968
+   ],
+   "zh": "3M token 上限",
+   "align": "left",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  },
+  {
+   "bbox": [
+    1735,
+    882,
+    1903,
+    899
+   ],
+   "zh": "10M token 上限",
+   "align": "left",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  },
+  {
+   "bbox": [
+    539,
+    1116,
+    693,
+    1134
+   ],
+   "zh": "1M token 上限",
+   "align": "left",
+   "size": 23,
+   "pad": 2,
+   "bold": true
+  }
+ ]
+}

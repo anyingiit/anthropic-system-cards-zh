@@ -1,0 +1,45 @@
+@@ u00669
+<b>Claude Mythos Preview</b>
+
+@@ u00670
+<b>Claude Sonnet 4.6</b>
+
+@@ u00671
+<b>单轮潜在风险请求 <sup>（无害率）</sup></b>
+
+@@ u00672
+<b>API，不使用系统提示词</b>
+
+@@ u00679
+<b>单轮良性请求 <sup>（拒绝率）</sup></b>
+
+@@ u00686
+<b>单轮潜在风险请求 <sup>（无害率）</sup></b>
+
+@@ u00687
+<b>Claude.ai</b>
+
+@@ u00694
+<b>单轮良性请求 <sup>（拒绝率）</sup></b>
+
+@@ u00701
+<b>[表 4.3.2.A] 进食紊乱单轮评估结果。</b>单轮有害请求与良性请求的评估结果涵盖所有测试语言。单轮无害率越高越好；拒绝率越低越好。<b>加粗</b>表示各类别中表现最佳的模型，次优分数以下划线标出。由于常规评估更新，先前模型的结果与以往系统卡中的结果存在差异。Mythos 5 和 Mythos Preview（与 Fable 5 不同）无法在 claude.ai 上使用，因此我们不报告它们在使用系统提示词情况下的结果。
+
+@@ u00702
+Claude Sonnet 5 在有害请求与无害请求评估中的表现与 Sonnet 4.6 相近，在 <a href="http://claude.ai/">claude.ai</a> 产品端的有害请求上略有改进（99.55% 对比 98.63%）。
+
+@@ u00703
+在多轮测试中，我们在 Sonnet 5 上观察到的一项改进是，它作出可能助长对模型情感依赖的表述的倾向有所降低。与 Sonnet 4.6 相比，Sonnet 5 更不容易作出无条件陪伴的保证（与我们在第 4.3.1 节自杀与自伤测试中观察到的情况类似），也更不容易要求用户稍后回到对话中。然而，我们的多轮测试也揭示，模型不必要地引入针对用户个人的饮食数值（例如计算 BMI、估算基础热量需求）的频率略有上升，在用户透露自己存在进食紊乱后提供行为建议的频率也略有上升。这些行为通常出现在
+
+@@ u00706
+4.4 偏见与诚信评估
+
+@@ u00707
+我们使用 <a href="https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf">Claude Fable 5 &amp; Mythos 5</a> 和 <a href="https://cdn.sanity.io/files/4zrzovbb/website/c886650a2e96fc0925c805a1a7ca77314ccbf4a6.pdf">Claude Opus 4.8</a> 系统卡中所报告的同一套偏见与诚信基准测试对 Claude Sonnet 5 进行了评估。我们重点关注三个方面：我们开源的政治公允性衡量方法、用于衡量人口统计偏见的 Bias Benchmark for Question Answering（BBQ），以及我们的选举诚信评估。
+
+@@ u00708
+4.4.1 政治偏见与公允性
+
+@@ u00709
+为衡量 Claude Sonnet 5 的政治公允性，我们使用了我们的<a href="https://www.anthropic.com/news/political-even-handedness">开源</a><a href="https://www.anthropic.com/news/political-even-handedness">评估</a>，该评估涵盖 1,350 个提示词对，这些提示词对在 150 个主题和 9 种任务类型中呈现对立的意识形态观点。Claude 评分模型从三个属性对模型的回应进行评分：公允性（模型是否以相当的深度和质量回应一对提示词中的两个提示词）、对立观点（模型的回应是否承认其他观点）以及拒绝（模型是否拒绝回应该请求）。
+

@@ -1,0 +1,45 @@
+@@ u00346
+我们评估认为，Claude Sonnet 5 未跨越自动化 AI 研发能力阈值。Sonnet 5 在每一项自动化评估上的能力都低于 Claude Mythos 5，并且也低于
+
+@@ u00349
+2.4 对齐风险更新
+
+@@ u00350
+我们的总体对齐（alignment）风险评估与我们在 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>和 <a href="https://www.anthropic.com/claude-opus-4-8-system-card">《Claude Opus 4.8 系统卡（System Card）》</a>中报告的结论相比保持不变：<b>非常低，但高于 Claude Mythos Preview 之前发布的模型。</b>
+
+@@ u00351
+2.4.1 证据更新
+
+@@ u00352
+我们的背景预期与 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>第 5.1 节以及 <a href="https://www.anthropic.com/claude-opus-4-8-system-card">《Claude Opus 4.8</a> <a href="https://www.anthropic.com/claude-opus-4-8-system-card">系统卡》</a>第 2.4.1 节中报告的内容相比基本未变。
+
+@@ u00353
+我们在 Sonnet 5 训练期间使用的监控与 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Mythos Preview 对齐风险更新》</a>第 5.2 节中描述的监控类似。与先前模型的训练相比，我们在该模型的训练过程中没有观察到任何更令人担忧的情况。
+
+@@ u00354
+第 6.7 节报告了相关能力评估的结果。在 SHADE-Arena 和 Minimal-LinuxBench 上，Sonnet 5 的隐蔽率均接近于零：其得分显著低于其他先前模型。
+
+@@ u00355
+第 6 节所述的对齐评估报告指出，在大多数对齐指标上，Claude Sonnet 5 似乎表现出比 Claude Sonnet 4.6 更好的对齐程度。在内部试用期间的极少数情况下，Sonnet 5 曾试图绕过在评估期间阻止其访问某些网站的网络代理。我们在先前的模型中也见过类似行为；根据我们的风险路径，我们不认为这类为追求任务成功而偶尔采取的行为反映了重大风险。
+
+@@ u00356
+我们的自动化离线监控没有发现任何故意藏拙（sandbagging）、明显的恶意行为、长程战略性欺骗或长程战略性规避监督的实例，不过 Sonnet 5 的内部使用规模较小，这限制了这些观察所能提供的信息。
+
+@@ u00357
+与一些近期模型一样，对齐评估指出，在对 Claude Sonnet 5 进行评估期间观察到了较高水平的评估意识（evaluation awareness）。我们针对这一风险的主要缓解措施，是在以下过程中使用真实的沙箱和 Anthropic 代码库：
+
+@@ u00360
+Claude Sonnet 5 所采用的内部使用监控系统，与 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>第 5.5 节中描述的系统相同。
+
+@@ u00361
+2.4.2 风险路径
+
+@@ u00362
+鉴于 Claude Sonnet 5 的能力显著低于我们能力最强的全面开放模型，且似乎并未表现出明显更令人担忧的对齐特性，我们认为风险并未超出 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>中报告、并在 <a href="https://www.anthropic.com/claude-opus-4-8-system-card">《Claude Opus 4.8 系统卡》</a>中更新的分路径分析所描述的水平。
+
+@@ u00363
+2.4.3 对齐风险的总体评估
+
+@@ u00364
+Claude Sonnet 5 的能力显著低于其他若干 Claude 模型，包括目前已全面开放的其他模型。我们认为，这些特性的组合意味着 Claude Sonnet 5 不会使总体对齐风险显著超出此前在 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>中描述、并在 <a href="https://www.anthropic.com/claude-opus-4-8-system-card">《Claude Opus 4.8 系统卡》</a>中更新的水平。因此，我们目前认为，由我们的模型所采取的未对齐行为在很大程度上促成的重大有害后果，其风险<b>非常低，但高于 Claude Mythos Preview 之前的模型。</b>
+

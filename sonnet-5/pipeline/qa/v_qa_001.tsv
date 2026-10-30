@@ -1,0 +1,2 @@
+page	severity	what	where
+10	low	Stray full-width comma at the very start of the first line (continuation from previous page begins with "，涵盖")	top of page, first paragraph line 1

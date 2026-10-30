@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01101	low	readability	但根据我们以滥用和未对齐为重点的自动化行为审计（automated behavioral audit）衡量，仍逊于近期能力更强的模型。	但仍逊于近期能力更强的模型；以上结果均以我们侧重滥用和未对齐的自动化行为审计（automated behavioral audit）衡量。	"as measured by" scopes the whole claim (improvement and comparison), not only the comparison
+u01141	low	readability	少数案例	罕见的案例	"rare instances" better rendered as rare than as a few

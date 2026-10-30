@@ -1,0 +1,9 @@
+id	severity	category	was	now	why
+u00497	medium	consistency	涵盖所有测试语言	所有受测语言	unify caption title pattern with Table 4.1.1.A ("all tested languages")
+u00497	low	consistency	次优分数以下划线标出	次优得分以下划线标出	unify with Table 4.1.1.A caption
+u00497	low	consistency	此前模型的结果	先前模型的结果	"previous models" rendered 先前模型 in u00444/u00471
+u00497	low	consistency	它们在有系统提示词条件下的结果	它们搭配系统提示词时的结果	same sentence rendered 搭配系统提示词时 in u00471
+u00503	low	consistency	此前模型的结果	先前模型的结果	"previous models" rendered 先前模型 in u00444/u00471
+u00503	low	consistency	它们在有系统提示词条件下的结果	它们搭配系统提示词时的结果	same sentence rendered 搭配系统提示词时 in u00471
+u00500	low	consistency	随后我们评估被测模型	随后我们评估受测模型	"tested/evaluated model" rendered 受测模型 in u00448
+u00497	low	gloss	过度拒绝（over-refusal）率	(unchanged)	over-refusal already glossed at u00474 in same chapter; second gloss likely redundant

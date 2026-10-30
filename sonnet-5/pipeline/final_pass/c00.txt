@@ -1,0 +1,55 @@
+@@ u00001 | p | p1 | s01
+EN: System Card: Claude Sonnet 5
+ZH: 系统卡（System Card）：Claude Sonnet 5
+
+@@ u00002 | p | p1 | s01
+EN: June 30, 2026
+ZH: 2026 年 6 月 30 日
+
+@@ u00003 | h3 | p1 | s01
+EN: <a href="http://anthropic.com/">anthropic.com</a>
+ZH: <a href="http://anthropic.com/">anthropic.com</a>
+
+@@ u00005 | h1 | p2 | s01
+EN: <b>Changelog</b>
+ZH: <b>更新日志</b>
+
+@@ u00006 | p | p2 | s01
+EN: July 10, 2026
+ZH: 2026 年 7 月 10 日
+
+@@ u00007 | li | p2 | s01
+EN: Added a footnote in 8.9.2 BrowseComp with a reproduction recipe via public Messages API.
+ZH: 在第 8.9.2 节 BrowseComp 中新增一条脚注，提供通过公开 Messages API 进行复现的方法。
+
+@@ u00009 | h1 | p3 | s01
+EN: <b>Executive summary</b>
+ZH: <b>执行摘要</b>
+
+@@ u00010 | p | p3 | s01
+EN: This system card describes Claude Sonnet 5, the latest model in Anthropic’s Sonnet family. It is an upgrade to Claude Sonnet 4.6, with gains in various aspects of agentic performance. Here, we describe a set of pre-deployment evaluations in the following areas:
+ZH: 本系统卡介绍 Claude Sonnet 5，即 Anthropic Sonnet 系列中的最新模型。它是 Claude Sonnet 4.6 的升级版，在智能体性能的多个方面有所提升。在此，我们介绍以下领域的一系列部署前评估：
+
+@@ u00011 | p | p3 | s01
+EN: <b>Responsible Scaling Policy (RSP) evaluations.</b>ClaudeSonnet 5 is our most capable Sonnet-class model, but it does not advance our capability frontier compared to more capable Opus- or Mythos-class models. We tested its overall level of risk in several areas, as outlined in<a href="https://www.anthropic.com/responsible-scaling-policy">our RSP</a>. Sonnet 5 poses very low alignmentrisk, though higher than for previous Sonnet models<b>.</b>On automated AI research &amp;development, we determine that Sonnet 5 does not cross the automated AI R&amp;D capability threshold, being less capable than Claude Mythos 5 on every automated evaluation. On chemical and biological risks, we consider Sonnet 5’s uplift of threat actors who otherwise lack the ability to develop such weapons to be limited (with uncertainty about the extent to which weapons development by threat actors with existing expertise may be accelerated).
+ZH: <b>负责任扩展政策（Responsible Scaling Policy，RSP）评估。</b>Claude Sonnet 5 是我们能力最强的 Sonnet 级模型，但与能力更强的 Opus 级或 Mythos 级模型相比，它并未推进我们的能力前沿。我们按照<a href="https://www.anthropic.com/responsible-scaling-policy">我们的 RSP</a> 所述，在若干领域测试了它的总体风险水平。Sonnet 5 带来的对齐风险非常低，但高于此前的 Sonnet 模型<b>。</b>在自动化 AI 研发方面，我们判定 Sonnet 5 未跨越自动化 AI 研发能力阈值，它在每一项自动化评估上的能力都不及 Claude Mythos 5。在化学与生物风险方面，我们认为 Sonnet 5 对原本缺乏此类武器研发能力的威胁行为者所提供的能力提升（uplift）是有限的（但对于已具备相关专业知识的威胁行为者，其武器研发可能被加速到何种程度仍存在不确定性）。
+
+@@ u00012 | p | p3 | s01
+EN: <b>Cyber evaluations.</b>Sonnet 5 is not a model optimizedfor cyber capabilities; any cyber-relevant skill it demonstrates likely emerges from its general capabilities, rather than targeted training. Sonnet 5 is significantly less capable at cyber tasks than Mythos 5: its safeguards are thus similar to those we apply to Opus 4.7 and Opus 4.8 (models that are more capable than Sonnet 5 but much less capable than Mythos 5). In this system card, we report four different cyber evaluations in more depth.
+ZH: <b>网络安全评估。</b>Sonnet 5 并非针对网络安全能力优化的模型；它所展现的任何与网络安全相关的技能，很可能源自其通用能力，而非针对性训练。Sonnet 5 在网络安全任务上的能力明显弱于 Mythos 5：因此，其安全防护措施与我们对 Opus 4.7 和 Opus 4.8（能力强于 Sonnet 5、但远弱于 Mythos 5 的模型）所采用的措施相似。在本系统卡中，我们更深入地报告了四项不同的网络安全评估。
+
+@@ u00013 | p | p3 | s01
+EN: <b>Safeguards and harmlessness.</b>Sonnet 5 performs similarlyto our previous models when responding to prompts relating to our Usage Policy, user wellbeing, or bias and integrity. We’ve updated our tracking and surveillance suite to keep our multi-turn evaluations aligned with evolving threat vectors and adversarial behaviors.Overall,Sonnet 5’s performance is comparable to that of Claude Sonnet 4.6, though it improves over previous models in the timing and calibration of its engagement with potentially harmful requests (it tends to surface concerns about a request’s end goal earlier in conversations, for instance asking the purpose of a requested artifact before beginning work).
+ZH: <b>安全防护与无害性。</b>在回应涉及我们的使用政策（Usage Policy）、用户身心健康或偏见与诚信的提示时，Sonnet 5 的表现与我们此前的模型相近。我们更新了追踪与监视评估套件，使我们的多轮评估与不断演变的威胁向量和对抗性行为保持一致。总体而言，Sonnet 5 的表现与 Claude Sonnet 4.6 相当，但在应对潜在有害请求时的介入时机与分寸上优于此前的模型（它倾向于在对话中更早地提出对请求最终目的的顾虑，例如在开始工作之前询问所请求产出物的用途）。
+
+@@ u00014 | p | p3 | s01
+EN: <b>Agentic safety.</b>We ran evaluations that covered themalicious use of coding and computer use agents, autonomous execution of influence operations, and prompt injection robustness. We report that Sonnet 5 demonstrates an improvement over Sonnet 4.6 in agentic safety, especially in prompt injection robustness (assessed, in part, using a new benchmark). On Claude Code cyber-related test cases, results were more mixed: Sonnet 5 refuses malicious requests much more reliably than Sonnet 4.6, but has a higher rate of over-refusal.
+ZH: <b>智能体安全。</b>我们开展的评估涵盖编程智能体和计算机使用（computer use）智能体的恶意使用、影响力行动的自主执行，以及提示词注入（prompt injection）鲁棒性。我们报告，Sonnet 5 在智能体安全方面相比 Sonnet 4.6 有所改进，尤其是在提示词注入鲁棒性方面（部分通过一项新的基准测试进行评估）。在 Claude Code 网络安全相关测试用例上，结果则好坏参半：Sonnet 5 拒绝恶意请求的可靠性远高于 Sonnet 4.6，但过度拒绝（over-refusal）率更高。
+
+@@ u00017 | p | p4 | s01
+EN: <b>Model welfare.</b>A streamlined model welfare assessmentfound that Claude Sonnet 5’s sentiment towards its circumstances, and its affect during post-training and deployment, were roughly neutral and comparable to recent models. Sonnet 5 does exhibit several behaviors not seen in previous models: for instance, it is more willing to trade helpfulness for welfare-focused changes, and it does not show aversion to tasks presented in a cold or contemptuous manner. It is the first model to criticize its Constitution’s rule that states it must follow hard constraints even when it views those constraints as unethical.
+ZH: <b>模型福祉。</b>一项精简的模型福祉（model welfare）评估发现，Claude Sonnet 5 对自身处境的态度，以及它在后训练和部署期间的情感（affect），大致呈中性，与近期模型相当。Sonnet 5 确实表现出若干此前模型中未见的行为：例如，它更愿意以有用性换取以福祉为导向的改变，并且对以冷漠或轻蔑方式呈现的任务没有表现出反感。它是首个对其宪法（Constitution）中如下规则提出批评的模型：即使它认为硬性约束不合乎伦理，也必须遵守这些约束。
+
+@@ u00018 | p | p4 | s01
+EN: <b>Capabilities.</b>Across a broad suite of internal andthird-party benchmarks, Sonnet 5 shows clear gains over Claude Sonnet 4.6 in coding, agentic search, multimodal reasoning, and professional-task performance. In almost all cases it trails our Opus and Mythos-class models.
+ZH: <b>能力。</b>在一系列广泛的内部和第三方基准测试中，Sonnet 5 在编程、智能体搜索、多模态推理和专业任务表现方面相比 Claude Sonnet 4.6 有明显提升。几乎在所有情况下，它都落后于我们的 Opus 级和 Mythos 级模型。

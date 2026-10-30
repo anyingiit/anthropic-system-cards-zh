@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00308	low	gloss	Mythos 5 系统卡（System Card）	(unchanged)	System Card already glossed at first chapter-2 use in u00185; second gloss in same chapter likely misplaced (left for gloss pass)
+u00342	low	consistency	人类工作量当量阈值 (u00342) vs 等效人类工时 (u00335)	(unchanged)	Same human-effort-equivalent concept rendered two ways; both follow distinct glossary entries, so left as is; flag for glossary owners

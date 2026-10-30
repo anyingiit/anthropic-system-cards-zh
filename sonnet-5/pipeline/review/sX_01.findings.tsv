@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u90011	high	omission	(unit absent from batch sX_01; u90009 ends mid-sentence at 'protocols for systemic risk')	（建议与 u90009 合并）FCF 记录了我们当前在各关键风险类别中开展系统性风险评估与缓解的技术与组织规程。FCF 是我们针对适用监管制度的合规框架，涵盖加州《前沿人工智能透明度法案》（TFAIA）和欧盟《人工智能法》的《通用人工智能行为准则》。	Cross-page continuation u90011 (p10) not included in source batch; neither source nor draft contains 'assessment and mitigation across key risk categories' or the TFAIA / EU AI Act sentence. Needs merge into u90009 with ⟦P⟧ or separate translation.
+u90004	low	readability	该爬虫在网站运营者设置的、用于表明是否允许爬取其网站内容的“robots.txt”指令方面，遵循业界标准做法。	对于网站运营者用来表明是否允许爬取其网站内容的“robots.txt”指令，该爬虫遵循业界标准做法。	English word order ('with respect to ... instructions') produced a hard-to-parse modifier chain
+u90009	low	readability	将我们如何履行此类法规所规定义务的方式正式确立下来	正式确立了我们履行此类法规所规定义务的方式	Redundant 如何…的方式 construction

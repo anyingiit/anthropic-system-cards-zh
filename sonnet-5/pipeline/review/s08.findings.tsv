@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01281	low	readability	箭头表示越高（↑）或越低（↓）明显更好的行为	箭头标示发生率越高（↑）或越低（↓）明显越好的行为	'rates' dropped; align with identical captions in earlier batches
+u01296	low	readability	箭头表示越高（↑）或越低（↓）明显更好的行为	箭头标示发生率越高（↑）或越低（↓）明显越好的行为	'rates' dropped; align with identical captions in earlier batches
+u01352	low	readability	并非所有高风险情境都可能有我们可以从中取材的	可能并非所有高风险情境都有可供我们取材的	awkward placement of hedge 'may'
