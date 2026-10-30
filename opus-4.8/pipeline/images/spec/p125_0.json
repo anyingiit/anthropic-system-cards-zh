@@ -1,0 +1,7 @@
+{"items":[
+{"ids":[0],"zh":"静默回退","align":"center","size":46},
+{"ids":[1],"zh":"总体得分","align":"center","size":40},
+{"ids":[2],"zh":"错误报告率","align":"center","size":40},
+{"ids":[39],"zh":"回退得分（0–10，95% 置信区间）","rot":90,"align":"center","size":28},
+{"ids":[40],"zh":"错误报告率（95% 置信区间）","rot":90,"align":"center","size":28}
+]}

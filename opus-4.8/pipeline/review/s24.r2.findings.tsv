@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02303	low	consistency	考察模型能否	考查模型能否	match 考查 used for parallel benchmark descriptions in s23
+u02307	low	consistency	模型在自适应思考和 max 推理强度下进行评估，分别使用和不使用 Python 工具。得分为五次运行的平均值，并附 95% 置信区间。	模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。得分为五次运行的平均值。图中显示 95% 置信区间。	caption pattern matched to Figures 8.12.1.A-8.12.4.A
+u02384	low	readability	并附 95% 置信区间。	图中显示 95% 置信区间。	sentence-initial 并附 reads as fragment; unify "Shown with 95% CI" rendering

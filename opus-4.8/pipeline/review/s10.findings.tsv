@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01301	low	readability	全面改进	广泛改进	"broad improvement" — 全面 overstates; keep hedge level
+u01347	low	meaning-nuance	常见形式的欺骗或鲁莽	已为人熟知的几类欺骗或鲁莽	"familiar forms" means previously observed, not "common"
+u01355	low	readability	其他第三方工作	其他第三方的工作	add 的 to avoid misparse of noun phrase

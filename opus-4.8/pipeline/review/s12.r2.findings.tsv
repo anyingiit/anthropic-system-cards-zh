@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01462	medium	consistency	（见第 6.3.5 节）	（见 §6.3.5）	source uses §6.3.5; document-wide r1 keeps source § as-is (e.g. u01377, u01401), only "Section X" becomes 第 X 节

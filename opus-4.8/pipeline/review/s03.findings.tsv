@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00547	low	readability	在解决了若干让扫描跑起来的问题（…）之后，Claude	为了让扫描跑起来，Claude 解决了若干问题（…），之后它	Ambiguous attachment: draft could read as problems that caused the scan to run

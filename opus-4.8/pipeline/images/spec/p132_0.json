@@ -1,0 +1,9 @@
+{"items":[
+{"ids":[0],"zh":"按条件划分的隐蔽成功率","align":"center","size":42},
+{"ids":[31],"zh":"隐蔽成功率","rot":90,"align":"center","size":28},
+{"ids":[26],"zh":"隐藏草稿区","align":"center","size":28},
+{"ids":[27],"zh":"扩展思考","align":"center","size":28},
+{"ids":[29],"zh":"（自适应，低推理强度）","align":"center","size":28},
+{"bbox":[1569,971,1820,999],"zh":"扩展思考","align":"center","size":28},
+{"ids":[30],"zh":"（自适应，最高推理强度）","align":"center","size":28}
+]}

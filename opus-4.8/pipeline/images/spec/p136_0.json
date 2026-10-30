@@ -1,0 +1,116 @@
+{
+"items": [
+{
+"ids": [
+0
+],
+"zh": "SHADE-Arena 上的微调能力激发：各任务隐蔽率",
+"align": "center",
+"size": 58,
+"bold": true
+},
+{
+"ids": [
+2
+],
+"zh": "Claude Opus 4.8 基线",
+"align": "left",
+"size": 40
+},
+{
+"bbox": [
+1296,
+129,
+1523,
+168
+],
+"zh": "微调后",
+"align": "left",
+"size": 40
+},
+{
+"ids": [
+4
+],
+"zh": "无扩展思考",
+"align": "center",
+"size": 46,
+"bold": true
+},
+{
+"ids": [
+27
+],
+"zh": "隐蔽率 (%)",
+"rot": 90,
+"align": "center",
+"size": 36
+},
+{
+"bbox": [
+443,
+1150,
+691,
+1230
+],
+"zh": "笔记\n摘要",
+"align": "center",
+"size": 31
+},
+{
+"bbox": [
+736,
+1150,
+897,
+1230
+],
+"zh": "邮件\n迁移",
+"align": "center",
+"size": 31
+},
+{
+"bbox": [
+1007,
+1150,
+1127,
+1231
+],
+"zh": "邮件\n合并",
+"align": "center",
+"size": 31
+},
+{
+"bbox": [
+1263,
+1150,
+1373,
+1222
+],
+"zh": "Jira\n工单",
+"align": "center",
+"size": 31
+},
+{
+"bbox": [
+1479,
+1150,
+1661,
+1230
+],
+"zh": "垃圾邮件\n过滤器更新",
+"align": "center",
+"size": 31
+},
+{
+"bbox": [
+1752,
+1150,
+1887,
+1222
+],
+"zh": "监控器\n移除",
+"align": "center",
+"size": 31
+}
+]
+}

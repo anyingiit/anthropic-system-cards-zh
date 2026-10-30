@@ -1,0 +1,9 @@
+u00662	gloss-removed	repeated Usage Policy gloss
+u00663	gloss-removed	repeated system card gloss
+u00664	gloss-removed	repeated system prompt gloss; caption variance sentence aligned
+u00682	gloss-moved	over-refusal gloss moved to first running-text occurrence
+u00683	gloss-moved	over-refusal gloss removed from caption; variance sentence aligned
+u00692	consistency	caption variance sentence aligned with other captions
+u00761	gloss-removed	repeated over-refusal gloss
+u00925	error	ZH said both API and claude.ai used the system prompt; only claude.ai does
+u00932	consistency	ambiguous context evaluation term unified

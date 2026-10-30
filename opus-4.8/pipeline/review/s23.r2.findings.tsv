@@ -1,0 +1,22 @@
+id	severity	category	was	now	why
+u02247	medium	terminology	5M token 总上限（每个智能体 1M token 上限）	500 万 token 总上限（每个智能体 100 万 token 上限）	glossary 1M (tokens) = 100 万; rest of document uses 万 form
+u02247	medium	terminology	10M token 上限	1000 万 token 上限	glossary 1M (tokens) = 100 万; consistent with 1000 万 token used elsewhere
+u02267	medium	terminology	总上限为 1M token	总上限为 100 万 token	glossary 1M (tokens) = 100 万
+u02267	medium	terminology	使用 1M token 总上限	使用 100 万 token 总上限	glossary 1M (tokens) = 100 万
+u02258	medium	consistency	累积分数-延迟曲线和分数-token 曲线	累积得分–延迟曲线和得分–token 曲线	score rendered 得分 across s23/s24 (glossary 得分–延迟); en dash as in u02263
+u02248	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02258	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02259	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02260	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02262	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02274	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02276	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02278	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02281	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02283	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02286	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02289	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02292	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02295	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02298	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)
+u02301	medium	consistency	分数	得分	score: unify to 得分 across s23-s24 (s24 and glossary score-latency entries use 得分)

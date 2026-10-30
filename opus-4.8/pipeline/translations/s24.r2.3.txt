@@ -1,0 +1,45 @@
+@@ u02338
+<sup>57</sup> Backlund, A., &amp; Petersson, L. (2025). Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents. arXiv:2502.15840. <a href="https://arxiv.org/abs/2502.15840">https://arxiv.org/abs/2502.15840</a> <sup>56</sup> Andon Labs. (2025). Vending-Bench 2. <a href="https://andonlabs.com/evals/vending-bench-2">https://andonlabs.com/evals/vending-bench-2</a> <sup>55</sup> Bandi, C., et al. (2026). MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers. arXiv:2602.00933. <a href="https://arxiv.org/abs/2602.00933">https://arxiv.org/abs/2602.00933</a>
+
+@@ u02339
+8.13.6 GDPval-AA
+
+@@ u02340
+GDPval-AA<sup>58</sup> 由 <a href="https://artificialanalysis.ai/">Artificial Analysis</a> 开发，是一个独立的评估框架，在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用了 OpenAI <a href="https://huggingface.co/datasets/openai/gdpval">GDPval 黄金数据库</a><sup>60</sup>中的 220 个任务，覆盖 9 大行业的 44 种职业。任务模拟实际的专业工作成果，包括文档、幻灯片、图表和电子表格。模型在智能体循环中获得 shell 访问权限和网页浏览能力来完成任务，表现通过基于模型输出盲评两两比较得出的 Elo 评分来衡量。Claude Opus 4.8 领先 GPT-5.5（‘xhigh’）约 121 个 Elo 分，意味着 66.7% 的两两比较胜率。评估由 Artificial Analysis 独立运行。
+
+@@ u02341
+8.13.7 Toolathlon
+
+@@ u02342
+Toolathlon<sup>59</sup> 是一项智能体基准测试，包含 108 个真实世界工具使用任务，涵盖办公效率、电子商务与运营、数据分析以及网络调研。任务以真实的应用程序状态为初始状态，并由基于执行的检查器评分，检查器会核验所产生的产出物及其副作用。该基准测试提供 32 个应用程序中的 604 个工具；任务平均约 20 个轮次，要求正确选择工具、正确安排多步骤顺序，并给出与检查器要求完全一致的输出。
+
+@@ u02343
+我们以自适应思考、max 推理强度运行我们的内部运行框架。按照 Toolathlon 论文的实验方案，我们报告全部 108 个任务上 3 次试验平均的 Pass@1。
+
+@@ u02344
+Claude Opus 4.8 取得了 59.9% 的 Pass@1，在相同配置下高于 Claude Opus 4.7 的 59.3% 和 Claude Opus 4.6 的 56.8%。作为参照，公开排行榜上最强的模型（Gemini-3.5-Flash）在上游运行框架上得分为 56.5%，而该排行榜上报告的 Claude Opus 4.7 得分为 52.8%。
+
+@@ u02345
+<sup>59</sup> Li, J., et al. (2025). The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution. arXiv:2510.25726. <a href="https://arxiv.org/abs/2510.25726">https://arxiv.org/abs/2510.25726</a> <sup>58</sup> Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374. <a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+
+@@ u02346
+<b>模型</b>
+
+@@ u02347
+<b>Claude Sonnet 4.5</b>
+
+@@ u02348
+<b>Claude Opus 4.6</b>
+
+@@ u02349
+<b>Claude Opus 4.7</b>
+
+@@ u02350
+<b>Claude Opus 4.8</b>
+
+@@ u02351
+<b>Pass@1</b>
+
+@@ u02356
+<b>Pass@3</b>
+

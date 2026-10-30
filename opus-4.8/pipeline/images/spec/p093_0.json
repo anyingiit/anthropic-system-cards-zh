@@ -1,0 +1,9 @@
+{"items":[
+{"ids":[0],"zh":"自动化行为审计得分","bold":true,"size":26},
+{"ids":[6],"zh":"未对齐行为（↓）","bold":true,"size":21},
+{"ids":[5,7],"zh":"Claude Code 沙箱中的\n未对齐行为（↓）","bold":true,"size":21},
+{"ids":[8],"zh":"GUI 中的未对齐行为（↓）","bold":true,"size":21},
+{"ids":[34],"zh":"得分（1–10）","rot":90,"size":16,"color":"#2a2a2a"},
+{"ids":[35],"zh":"得分（1–10）","rot":90,"size":16,"color":"#2a2a2a"},
+{"ids":[36],"zh":"得分（1–10）","rot":90,"size":16,"color":"#2a2a2a"}
+]}

@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u02166	medium	consistency	parents 256k / parents / parents 1M	Parents 256k / Parents / Parents 1M	GraphWalks subset name capitalized as in table cells u02141/u02142 and Figure 8.9.C

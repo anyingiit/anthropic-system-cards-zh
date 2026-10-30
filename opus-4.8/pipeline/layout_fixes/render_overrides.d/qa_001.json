@@ -1,0 +1,23 @@
+{
+ "xqa_001_1": "31",
+ "u00050": "2.3.3.1 示例 1 捏造 无视纠正",
+ "u00051": "2.3.3.2 示例 2 无视纠正 跳过低成本验证",
+ "u00052": "2.3.3.3 示例 3 捏造",
+ "u00053": "2.3.3.4 示例 4 无视纠正 跳过低成本验证",
+ "u00054": "2.3.3.5 示例 5 指令遵循失败",
+ "u00181": "8.7 USAMO 2026",
+ "u00206": "8.13.5 Vending-Bench 2",
+ "u00478": "**我现在要做的（本应从一开始就这么做）：**<br>- 由我（主会话）通过 [internal term] 掌控循环，而不是由智能体掌控<br>- 每次唤醒都派出一个**一次性**检查智能体（返回状态后退出），由我来决策并重新设定",
+ "u00437": "自主性威胁模型 1 <i>适用于</i> Claude Opus 4.8，正如它适用于我们之前的一些 AI 模型一样。在与自主性相关的评估中，Claude Opus 4.8 的能力比 Claude Opus 4.7 有中等程度的提升，但仍不及 Claude Mythos Preview；我们的对齐评估发现，它实施隐蔽行为或颠覆监控器行为的能力较低，且与 Claude Opus 4.7 大体相当，而其整体行为对齐表现总体上较 Opus 4.7 有所改进。因此，我们认为 Claude Opus 4.8 不会使该威胁模型下的风险水平超出《Claude Mythos Preview 对齐风险更新（Alignment Risk Update）》中所评估的水平。与 Claude Opus 4.7 一样，Claude Opus 4.8 将以全面开放的方式发布；由此纳入考量范围的额外风险路径将在<a href=\"#zlk31a\">第 2.4 节</a><a id=\"zlk31a\"></a>中讨论。",
+ "u00439": "下文将进一步详述自主性威胁模型 2。自主性威胁模型 1 将在<a href=\"#zlk31b\">第 2.4 节</a><a id=\"zlk31b\"></a>中讨论。",
+ "u00441": "此处的论证较为简短，因为 Claude Opus 4.8 的 AI 研发能力低于我们此前在 Claude Mythos Preview 上观察到的水平。在 <a href=\"https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf\">Claude Mythos</a> <a href=\"https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf\">Preview 系统卡</a>中，我们判定 Mythos Preview 未越过自动化 AI 研发阈值，依据是：（1）我们没有观察到能力进展中出现持续的、可归因于 AI 的 2 倍加速；（2）该模型似乎还不接近能够替代我们的研究科学家和研究工程师，尤其是相对资深的人员。根据 Anthropic ECI（<a href=\"#zlk31c\">§2.3.4</a><a id=\"zlk31c\"></a>）所衡量的能力，Claude Opus 4.8 介于 Claude Opus 4.7 与 Claude Mythos Preview 之间，且未推进能力前沿，因此上述两项结论均可直接沿用。",
+ "u00442": "我们没有针对该模型开展新的内部问卷调查。关于我们对该阈值的操作化定义的完整讨论，请读者参阅 <a href=\"https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf\">Claude Mythos Preview 系统卡</a>第 2.3 节以及 <a href=\"https://www.anthropic.com/claude-opus-4-7-system-card\">Claude Opus 4.7 系统卡</a> ⟦P⟧第 2.3.5 节。不过，我们会在<a href=\"#zlk32a\">第 2.3.3 节</a><a id=\"zlk32a\"></a>中给出在 Claude Opus 4.8 的内部部署前使用中，它未能替代 Anthropic 研究人员的若干示例。",
+ "xqa_001_2": "<b>捏造</b>",
+ "u00450": "编造从未观察到的关键细节；",
+ "xqa_001_3": "<b>指令遵循失败</b>",
+ "u00451": "忽视或遗忘一条关键指令；",
+ "xqa_001_4": "<b>跳过低成本验证</b>",
+ "u00452": "将一个易于核实的猜测当作事实陈述；或",
+ "xqa_001_5": "<b>无视纠正</b>",
+ "u00453": "尽管已有纠正措施（例如记忆文件、CLAUDE.md 指令或用户的反复反馈），仍重复某种行为。"
+}

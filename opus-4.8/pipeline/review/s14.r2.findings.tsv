@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01578	low	punctuation	，⟦P⟧将问题	，⟦P⟧ 将问题	Spacing around ⟦P⟧ made consistent with other units
+u01593	medium	consistency	图中给出了 95% 置信区间	图中显示 95% 置信区间	Caption pattern unified across batches
+u01601	medium	consistency	图中给出了 95% 置信区间（Wilson 区间）	图中显示 95% 置信区间（Wilson 区间）	Caption pattern unified across batches
+u01602	low	punctuation	在大约⟦P⟧一半	在大约 ⟦P⟧ 一半	Spacing around ⟦P⟧ made consistent
+u01574	low	gloss	能力激发（elicitation）	(unchanged)	Verify this is the first chapter-6 occurrence of elicitation
+u01588	low	gloss	推理强度（reasoning effort）	(unchanged)	Verify first chapter-6 occurrence; effort may have been glossed earlier in chapter 6

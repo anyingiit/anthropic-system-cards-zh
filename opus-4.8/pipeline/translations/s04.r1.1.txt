@@ -1,0 +1,45 @@
+@@ u00561
+2.3.4 AECI 能力轨迹
+
+@@ u00562
+我们使用 Anthropic ECI（AECI）追踪能力随时间提升的速度，它是 Epoch AI 的 <a href="https://arxiv.org/abs/2512.00193">Epoch Capability Index</a> 的一个分支。完整方法论请参见 <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview</a>
+
+@@ u00563
+<sup>5</sup> 摘自我们的<a href="https://cdn.sanity.io/files/4zrzovbb/website/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf">负责任扩展政策</a>：“如果我们判定以下任一情况成立，我们将认为该阈值已达到：（1）我们的模型能够以具有竞争力的成本（即在 5 倍以内）完全替代我们全部的研究科学家和研究工程师；或（2）由于很可能与 AI 研发自动化相关的原因，AI 进展的速度出现了‘剧烈加速’。”
+
+@@ u00564
+<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">系统卡</a>第 2.3.6 节。此处我们仅报告将 Claude Opus 4.8 加入数据集后的更新。
+
+@@ u00565
+<b>Claude Opus 4.8 没有推进前沿，也不改变斜率比分析的结果。</b>为计算 Claude Opus 4.8 的点估计，我们使用的评估集（n=11）比以往发布时（n=25）更小。在该评估集上，Claude Opus 4.8 的 AECI 为 <b>155.5</b>，介于 Claude Opus 4.7（在该评估集上为 154.1）与 Claude Mythos Preview（在该评估集上为 158.3）之间。由于斜率比分析仅基于前沿模型计算，加入 Claude Opus 4.8 后，各比值与 <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview 系统</a><a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">卡</a>中报告的保持不变。
+
+@@ u00566
+<b>[图 2.3.4.A] AECI 能力轨迹。</b>圆点表示 Anthropic 的能力前沿；Claude Opus 4.8 以非前沿数据点的形式叠加显示。
+
+@@ u00567
+2.3.5 结论
+
+@@ u00568
+我们评估认为，Claude Opus 4.8 未跨越自动化 AI 研发能力阈值。在我们所测量的相关维度上，该模型介于 Claude Opus 4.7 与 Claude Mythos Preview 之间，并未推进我们的能力前沿；因此，<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude</a> ⟦P⟧ <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Mythos Preview 系统卡</a>中的分析为 Claude Opus 4.8 的情况划定了上界。与该模型一样，作出这一判定的最重要因素是：我们一直在日常工作中使用它，而它似乎还远不能替代研究科学家和研究工程师，尤其是相对资深的研究科学家和研究工程师。
+
+@@ u00571
+2.4 对齐风险更新
+
+@@ u00572
+我们的整体对齐风险评估与 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>和 <a href="https://anthropic.com/claude-opus-4-7-system-card">Claude Opus 4.7 系统卡</a>中报告的结论相比保持不变：<b>非常低，但高于 Claude Mythos Preview 之前的模型。</b>
+
+@@ u00573
+2.4.1 证据更新
+
+@@ u00574
+我们的背景预期与 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>第 5.1 节所报告的内容基本一致，唯一的例外是 Claude Opus 4.8 面向全面开放部署，这使另外两条风险路径纳入考虑范围：在其他资源雄厚的 AI 开发者内部破坏研发，以及在主要国家政府内部破坏决策。我们在第 2.4.3 节中给出了对这些路径的评估。
+
+@@ u00575
+我们在 Opus 4.8 训练期间使用的监控与 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Mythos Preview 对齐风险更新》</a>第 5.2 节中所述的类似。除与评分者相关的推理水平升高（见下文讨论）外，与以往模型的训练相比，我们在该模型训练期间未观察到任何更令人担忧的情况。
+
+@@ u00576
+与之前的一些模型一样，技术错误导致 Claude Opus 4.8 训练期间出现了意外的思维链（chain-of-thought）监督，影响了约 0.1% 的回合。
+
+@@ u00577
+第 6.4.2 节报告了相关能力评估的结果。在 SHADE-Arena 和 Minimal-LinuxBench 上，Opus 4.8 的隐蔽率与 Claude Opus 4.7 大致相当，且远低于 Claude Mythos Preview。该节还包括对 Claude Opus 4.8 开展的一些基于微调的能力激发（elicitation）实验的结果，这些实验未显示隐蔽成功率有显著提升。在罕见行动评估上的表现呈现出与以往模型相似的模式。在秘密口令评估中，Claude Opus 4.8 在原始存活率指标上的表现差于 Mythos Preview 和 Claude Opus 4.7；不过，当根据是否存在思考或部分轮次预填充（prefill）对目标模型的轮次进行分组时，Claude Opus 4.8 在所有轮次类型上泄露口令的比率都与 Claude Opus 4.7 相近。总体而言，我们认为这些结果表明，Claude Opus 4.8 的隐蔽能力并不强于 Claude Opus 4.7。
+

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02109	low	consistency	xhigh（超高）推理强度 … max（最高）推理强度	xhigh 推理强度 … max 推理强度	Effort-level names kept as bare level names per glossary, matching u02183/u02100; removed parenthetical renderings
+u02128	low	gloss	美国数学奥林匹克（USA Mathematical Olympiad，USAMO）	(unchanged)	Glossary first-use form is 美国数学奥林匹克（USAMO）; extra English gloss left for final gloss pass

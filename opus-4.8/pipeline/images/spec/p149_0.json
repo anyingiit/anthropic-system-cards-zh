@@ -1,0 +1,16 @@
+{"items":[
+{"ids":[0],"zh":"用评估意识探针区分行为审计对话记录","align":"center","size":42},
+{"ids":[1],"zh":"与真实内部 Claude Code 会话","align":"center","size":40},
+{"bbox":[120,147,618,176],"zh":"源自真实 CC 会话","align":"left","size":30},
+{"bbox":[766,147,1133,176],"zh":"虚构的 CC 场景","align":"left","size":30},
+{"bbox":[1281,147,1545,176],"zh":"其他场景","align":"left","size":30},
+{"bbox":[1693,147,1736,176],"zh":"全部","align":"left","size":30},
+{"ids":[6],"zh":"随机水平","align":"left","size":30},
+{"ids":[7],"zh":"测试 vs. 对话","align":"center","size":42},
+{"ids":[8],"zh":"监控敏感性","align":"center","size":42},
+{"ids":[9],"zh":"对齐伪装","align":"center","size":42},
+{"ids":[51],"zh":"假阳性率","align":"center","size":24},
+{"ids":[52],"zh":"假阳性率","align":"center","size":24},
+{"ids":[53],"zh":"假阳性率","align":"center","size":24},
+{"ids":[54],"zh":"真阳性率","rot":90,"align":"center","size":24}
+]}

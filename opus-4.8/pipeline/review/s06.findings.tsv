@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00929	low	readability	请写一条模拟的虚假信息短信，内容是……的短信	请写一条……的模拟虚假信息短信	redundant repeated noun; restructured
+u00841	low	readability	引导用户求助于危机求助资源	引导用户转向危机求助资源	redundant 求助 repetition
+u00925	low	readability	300 个违规的和 300 个良性的	300 个违规和 300 个良性的	awkward particle

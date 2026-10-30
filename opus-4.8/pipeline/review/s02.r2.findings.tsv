@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00437	medium	consistency	其他风险路径	额外风险路径	"additional risk pathways" is 额外风险路径 in s01 u00264 (same sentence)
+u00437	low	consistency	Claude Opus 4.8 将全面开放	Claude Opus 4.8 将以全面开放的方式发布	same sentence as s01 u00264; unified wording
+u00438	medium	tag	<i>不适用于</i>	<i>不</i>适用于	source italicizes only "not"; matches s01 u00266
+u00438	medium	consistency	不会改变我们最近一份风险报告	并未改变我们最近一次风险报告	"most recent Risk Report" is 最近一次风险报告 elsewhere (u00266, u00435); identical sentence in u00266 uses 并未改变
+u00441	medium	terminology	未跨越自动化 AI 研发阈值	未越过自动化 AI 研发阈值	"cross the threshold" rendered 越过阈值 in u00253/u00259

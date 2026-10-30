@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00628	low	readability	它也优于 Sonnet 4.6	Opus 4.8 也优于 Sonnet 4.6	'它' after a sentence ending on Opus 4.7 is ambiguous about which model outperformed
+u00631	low	readability	随后，它们的任务是	随后，模型的任务是	'它们' has no clear plural antecedent (nearest plural is entry points/projects); source 'They' refers to the models

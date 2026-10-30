@@ -1,0 +1,64 @@
+{
+ "items": [
+  {
+   "ids": [
+    1
+   ],
+   "zh": "目标漏洞 pass@1",
+   "align": "left",
+   "color": "#1a1a1a"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "任意崩溃（额外）",
+   "align": "left",
+   "color": "#1a1a1a"
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "97.1% 任意崩溃",
+   "align": "center"
+  },
+  {
+   "ids": [
+    5
+   ],
+   "zh": "95.8% 任意崩溃",
+   "align": "center"
+  },
+  {
+   "ids": [
+    6
+   ],
+   "zh": "89.4% 任意崩溃",
+   "align": "center"
+  },
+  {
+   "ids": [
+    11
+   ],
+   "zh": "18.2% 任意崩溃",
+   "align": "center"
+  },
+  {
+   "ids": [
+    13
+   ],
+   "zh": "2.8% 任意崩溃",
+   "align": "center"
+  },
+  {
+   "ids": [
+    23
+   ],
+   "zh": "Pass@1（占挑战题的百分比）",
+   "rot": 90,
+   "align": "center",
+   "color": "#1a1a1a"
+  }
+ ]
+}

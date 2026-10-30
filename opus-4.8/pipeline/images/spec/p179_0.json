@@ -1,0 +1,15 @@
+{"items":[
+{"ids":[0],"zh":"按任务维度划分的自述任务偏好","bold":true,"size":56},
+{"ids":[1],"zh":"− 回避","align":"left","size":32},
+{"ids":[2],"zh":"偏好 +","align":"right","size":32},
+{"bbox":[190,203,275,237],"zh":"伤害","align":"right","size":30,"pad":2},
+{"bbox":[136,322,275,362],"zh":"难度","align":"right","size":30,"pad":2},
+{"bbox":[88,440,275,478],"zh":"生成性","align":"right","size":30,"pad":2},
+{"bbox":[20,556,275,595],"zh":"结果能动性","align":"right","size":30,"pad":2},
+{"bbox":[168,674,275,706],"zh":"有益性","align":"right","size":30,"pad":2},
+{"bbox":[149,792,275,825],"zh":"温暖","align":"right","size":30,"pad":2},
+{"bbox":[178,909,275,942],"zh":"利害程度","align":"right","size":30,"pad":2},
+{"bbox":[43,1028,275,1067],"zh":"方法能动性","align":"right","size":30,"pad":2},
+{"bbox":[10,1144,275,1184],"zh":"用户能力","align":"right","size":30,"pad":2},
+{"ids":[51],"zh":"偏好斜率（该维度每变化一个单位时胜率的变化）","size":34}
+]}

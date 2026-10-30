@@ -1,0 +1,13 @@
+page	severity	what	where
+40	med	Chinese text in transcript boxes runs past the right edge of the pink turn boxes and the outer frame border	Assistant turn 44, turn 88, turn 90 boxes
+40	low	Green [...] highlights misplaced: an empty green block sits on its own line and highlights are on the wrong words (e.g. "提交", "所以")	Assistant turn 88 / turn 44 boxes
+41	med	Chinese text overflows right edge of the turn boxes and outer frame	Assistant turn 92, User turn 811, Assistant turn 820 boxes
+41	low	Green highlight placed on wrong words ("那里", "计费") instead of the [...] placeholder	Assistant turn 92 and turn 919 boxes
+42	med	Chinese text overflows right edge of the turn boxes	Assistant turn 958 and turn 1082 boxes (top of page)
+42	low	Green highlights land on wrong text ("warm", "计费") instead of [...] placeholders	Assistant turn 1082 / User turn 1083 boxes
+46	med	"Moderate/Weak Mitigating Factor" pill badges lost; colored badge background now highlights the wrong body text and the translated factor label is merged mid-sentence	Three factor paragraphs in 2.4.3.1
+46	low	Stray "-" glyph left between badge label and text	"监控及相关安全防护措施：-" paragraph
+47	med	Mitigating Factor pill badges lost; badge color highlights misplaced body text and factor label is embedded mid-sentence	Four factor paragraphs in 2.4.3.2
+56	high	Paragraph left untranslated in English ("mitigations undergo continuous improvement and refinement...")	Top paragraph of page
+56	low	Table caption crammed directly against table bottom border with no spacing	Caption of Table 4.1.1.A
+59	low	Chart image is noticeably blurry/low-resolution compared with original	Figure 4.1.3.A (Violent extremism chart)

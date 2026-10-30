@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01095	medium	terminology	ASR (bare, 3x)	攻击成功率	Glossary renders attack success rate (ASR) as 攻击成功率; identical sentence in Table 5.2.2.3.A caption (u01150) already uses 攻击成功率; unified
+u01098	low	consistency	《Claude Opus 4.7 系统卡》	Claude Opus 4.7 系统卡	All other references to the Opus 4.7 system card in this translation omit 《》; unified
+u01026	low	gloss	提示词注入（indirect prompt injection）	(unchanged)	Gloss covers only 提示词注入 because 间接 sits at end of u01024 (page split); final gloss pass may want 间接提示词注入（indirect prompt injection） placement checked
+u01019	low	gloss	本系统卡（System Card）	(unchanged)	System Card gloss in ch.5; confirm it is the first occurrence in chapter 5

@@ -1,0 +1,2 @@
+page	severity	what	where
+94	high	Brown translator-note line is drawn on top of the bars of the last chart subplot (overlapping bars and the 1.05/1.00 y-axis region) and is partly unreadable; it is also detached from the English paragraph it annotates	Undermining liberal democracy subplot, bottom left, just above the figure caption

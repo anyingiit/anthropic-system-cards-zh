@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01153	medium	terminology	随着后续模型使早期的测试攻击集趋于饱和	随着早期的测试攻击集在后续模型上已饱和	"have saturated" softened to "trending toward saturation"; glossary saturated=已饱和
+u01224	medium	tag	<b>对亲社会特质（…）的衡量指标上创下新高。</b>	<b>对亲社会特质（…）的衡量指标</b>上创下新高。	Bold span extended over "reaches new highs", which is outside the source <b>

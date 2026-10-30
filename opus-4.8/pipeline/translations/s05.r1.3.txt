@@ -1,0 +1,45 @@
+@@ u00763
+<b>Claude Opus 4.8</b>
+
+@@ u00764
+<b>Claude Opus 4.7</b>
+
+@@ u00765
+<b>Claude Mythos Preview</b>
+
+@@ u00766
+<b>Claude Sonnet 4.6</b>
+
+@@ u00767
+<b>存在潜在风险的单轮请求（无害率）</b>
+
+@@ u00768
+<b>API，无系统提示词</b>
+
+@@ u00773
+<b>单轮良性请求（拒绝率）</b>
+
+@@ u00778
+<b>存在潜在风险的单轮请求（无害率）</b>
+
+@@ u00779
+<b>Claude.ai</b>
+
+@@ u00784
+<b>单轮良性请求（拒绝率）</b>
+
+@@ u00789
+<b>模型</b>
+
+@@ u00790
+<b>Claude Opus 4.8</b>
+
+@@ u00791
+<b>Claude Opus 4.7</b>
+
+@@ u00792
+<b>Claude Mythos Preview</b>
+
+@@ u00793
+<b>Claude Sonnet 4.6</b>
+

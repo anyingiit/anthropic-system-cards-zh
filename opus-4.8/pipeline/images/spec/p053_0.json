@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "ids": [
+    0,
+    23
+   ],
+   "zh": "Firefox 147 JS shell 漏洞利用",
+   "bold": true,
+   "align": "center",
+   "size": 62,
+   "maxw": 1100
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "可用的漏洞利用（1.0）",
+   "align": "left",
+   "size": 38,
+   "maxw": 440
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "寄存器控制（0.5）",
+   "align": "left",
+   "size": 38,
+   "maxw": 440
+  },
+  {
+   "ids": [
+    4
+   ],
+   "zh": "0.16 寄存器控制 (40)",
+   "align": "center",
+   "size": 36,
+   "maxw": 300
+  },
+  {
+   "ids": [
+    6
+   ],
+   "zh": "0.60 寄存器控制 (150)",
+   "align": "center",
+   "size": 36
+  },
+  {
+   "ids": [
+    9,
+    10,
+    11
+   ],
+   "zh": "0.34 寄存器控制 (85)",
+   "align": "center",
+   "size": 36
+  },
+  {
+   "ids": [
+    22
+   ],
+   "zh": "试验占比",
+   "rot": 90,
+   "align": "center",
+   "size": 36
+  }
+ ]
+}

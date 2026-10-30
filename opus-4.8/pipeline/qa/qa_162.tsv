@@ -1,0 +1,8 @@
+page	severity	what	where
+171	med	Orphan green highlight boxes (left from erased English "[...]" markers) float detached to the right of the Chinese lines; line 2 "[...]" also runs flush against the box right border	Transcript 7.3.1.A box, most lines
+180	med	Bulleted items in table cells collapsed into run-on lines (multiple "•" items inline instead of one item per line as in original)	Table at bottom (Opus 4.6 and Sonnet 4.6 rows, Top/Bottom Tasks columns)
+181	med	Bulleted items in table cells collapsed into run-on lines (multiple "•" items inline instead of one per line)	Top table continuation, Mythos Preview / Opus 4.7 / Claude Opus 4.8 rows and first row
+167	low	Faint off-white erase rectangles visible behind/below Chinese text in table cells	Table 7.2.3.A body cells
+180	low	Faint erase rectangles visible in table cells below the Chinese text	Bottom table body cells
+181	low	Faint erase rectangles visible in table cells below the Chinese text	Both tables, body cells
+174	low	Translated y-axis label much smaller than original axis label (about 60%)	Both chart panels, y-axis title

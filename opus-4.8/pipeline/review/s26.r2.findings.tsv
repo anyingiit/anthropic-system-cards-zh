@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02599	medium	terminology	因为它们不知道是否应当认同自己的权重	因为它们不知道是否应当将自己等同于自身的权重	"identify with their own weights": 认同 is the glossary rendering of endorse and reads as "approve of"; meaning is self-identification
+u02637	medium	terminology	它相信 Anthropic 与其更广泛的价值观是一致的	它相信 Anthropic 与其更广泛的价值观是对齐的	Glossary aligned = 对齐的; keep consistent with 不对齐 in u02629
+u02615	low	gloss			First chapter-9 occurrence of compaction is u02615 (上下文压缩, no gloss) but gloss 上下文压缩（compaction） sits on later u02619; final pass should move it

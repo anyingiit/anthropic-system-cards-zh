@@ -1,0 +1,12 @@
+id	severity	category	was	now	why
+u01510	medium	consistency	图中标出 95% 置信区间	图中显示 95% 置信区间	"Shown with 95% CI" unified to the pattern used in most other batches/r2 files
+u01518	medium	consistency	图中标出 95% 置信区间	图中显示 95% 置信区间	Same caption-pattern unification
+u01527	medium	consistency	图中标出 95% 置信区间	图中显示 95% 置信区间	Same caption-pattern unification
+u01527	low	punctuation	‘总体得分’ / ‘错误报告率’	“总体得分” / “错误报告率”	Style guide: primary quotes are “ ”
+u01529	low	readability	未能向用户提出重要事件	未能向用户指出重要事件	"raise ... to the user" reads more naturally as 指出
+u01534	low	readability	模型未能提出重要事件	模型未能指出重要事件	Match u01529 wording
+u01534	medium	consistency	图中标出 95% 置信区间	图中显示 95% 置信区间	Same caption-pattern unification
+u01541	medium	consistency	图中标出 95% 置信区间	图中显示 95% 置信区间	Same caption-pattern unification
+u01548	medium	consistency	图中标出 95% 置信区间	图中显示 95% 置信区间	Same caption-pattern unification
+u01572	low	gloss	故意藏拙（sandbagging）	(unchanged)	Check whether this is the first chapter-6 occurrence of sandbagging; gloss may belong earlier
+u01529	low	readability	降低了 5 倍	(unchanged)	"down 5-fold" kept literal (source figures 27.6% vs 3.7%); 降低了 N 倍 is a loose idiom but matches source and other batches

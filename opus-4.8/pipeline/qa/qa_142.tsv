@@ -1,0 +1,4 @@
+page	severity	what	where
+146	low	Translated x-axis category labels in chart are rendered noticeably smaller than the original labels (approx. 60-70% size), slightly cramped	Figure 6.5.3.A bar chart x-axis labels (scratchpads distilled into base)
+147	low	Uneven vertical gaps between bullet / sub-bullet items (extra blank space above some items, none in original)	"Answer thrashing" and "Reward hacking" bullet lists
+148	low	Uneven vertical gaps between bullet items (large extra spacing between items that are tight in original)	top bullets and contrastive-vector bullet list (Testing vs. Conversation etc.)

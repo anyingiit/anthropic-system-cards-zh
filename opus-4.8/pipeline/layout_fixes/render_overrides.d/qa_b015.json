@@ -1,0 +1,3 @@
+{
+ "u00264": "自主性威胁模型 1 <i>适用于</i> Claude Opus 4.8，正如它适用于我们之前的部分 AI 模型。Claude Opus 4.8 在与自主性相关的评估中比 Claude Opus 4.7 能力有中等程度的提升，但仍不及 Claude Mythos Preview；我们的对齐（alignment）评估表明，它具有总体上不令人担忧的对齐特性，与 Claude Opus 4.7 相似。因此，我们认为 Claude Opus 4.8 并未使该威胁模型下的风险水平超出<a href=\"https://www.anthropic.com/claude-mythos-preview-risk-report\">《Claude Mythos Preview 对齐风险更新》</a>中所评估的水平。Claude Opus 4.8 与 Claude Opus 4.7 一样，将以全面开放的方式发布；由此纳入考量范围的额外风险路径将在第 2.4 节中讨论。"
+}

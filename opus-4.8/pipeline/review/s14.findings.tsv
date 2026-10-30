@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01594	low	readability	而在监控器看不到模型思维链的设置下则适度更高	而在监控器看不到模型思维链的设置下，Claude Opus 4.8 的隐蔽成功率则适度更高	Subject of "moderately higher" was ambiguous; made explicit
+u01648	low	readability	要么将该值视为相应 2 的幂次的一个分数并与阈值比较	要么将该值视为占相应 2 的幂次的比例并与阈值比较	"fraction of the relevant power of two" rendered literally as 分数; clarified as proportion

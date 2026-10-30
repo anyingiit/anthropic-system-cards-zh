@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00662	low	readability	普通话中文	汉语普通话	"Mandarin Chinese": 普通话中文 reads unnaturally; standard rendering is 汉语普通话 (also applied identically in u00664, u00683)
+u00664	low	readability	普通话中文	汉语普通话	same as u00662, kept consistent across the three language lists
+u00683	low	readability	普通话中文	汉语普通话	same as u00662, kept consistent across the three language lists
+u00695	medium	terminology	定性的模糊情境评估套件	定性的语境模糊评估套件	glossary: ambiguous context evaluations = 语境模糊评估; other opus48 batches (s04-s07) use 语境模糊
+u00683	low	gloss	过度拒绝（over-refusal）率	(unchanged)	first-use gloss splits the compound 过度拒绝率 and comes after the term already appeared unglossed in u00682; final pass should place the gloss at first occurrence

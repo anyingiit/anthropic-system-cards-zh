@@ -1,0 +1,27 @@
+id	type	what
+u01223	gloss-moved	alignment gloss removed from h3 heading
+u01244	gloss-moved	alignment gloss placed at first running-text occurrence
+u01347	gloss-removed	repeated alignment gloss
+u01306	gloss-removed	repeated misalignment gloss
+u01293	gloss-removed	gloss removed from h3 heading (kept in u01294)
+u01294	gloss-removed	repeated System Card gloss
+u01295	gloss-removed	repeated system prompt gloss
+u01295	gloss-removed	repeated scaffold gloss
+u01295	gloss-removed	repeated constitution gloss
+u01390	gloss-removed	repeated prefill gloss
+u01301	gloss-removed	repeated overrefusal gloss
+u01284	gloss-removed	repeated sandbagging gloss
+u01572	gloss-removed	repeated sandbagging gloss
+u01237	gloss-moved	evaluation awareness gloss moved to first occurrence
+u01249	gloss-moved	evaluation awareness gloss moved to u01237
+u01361	gloss-removed	repeated evaluation awareness gloss
+u01265	gloss-moved	gloss moved out of link text
+u01298	gloss-added	Risk Report first occurrence
+u01273	gloss-added	harness first occurrence
+u01220	gloss-added	reinforcement learning first occurrence
+u01480	gloss-added	confidence interval first running-text occurrence
+u01513	gloss-added	chain of thought first occurrence
+u01659	gloss-added	CoT controllability first running-text occurrence
+u01684	gloss-added	SAE gloss with English + abbreviation
+u01728	gloss-added	NLA and activation verbalizer first occurrence
+u01598	consistency	bootstrap rendered 自助法 as in u01396

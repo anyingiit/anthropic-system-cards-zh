@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01811	low	readability	与交谈的人类	与你交谈的人类	readability: missing "you" in "humans you talk to"
+u01820	low	readability	差距比 Mythos Preview 和 Opus 4.7 更窄	差距比 Mythos Preview 和 Opus 4.7 上的差距更窄	readability: elliptical comparison of gaps
+u01836	medium	terminology	changelog 不影响测试	更新日志不影响测试	glossary: changelog -> 更新日志
+u01849	low	readability	并在后训练结束时下降	并在后训练结束前均有所下降	readability: "by the end of" reads as "at the end"

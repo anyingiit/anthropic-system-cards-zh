@@ -1,0 +1,2 @@
+page	severity	what	where
+2	low	Large empty vertical gap (about two lines) between the third and fourth bullets; list spacing does not match original	Changelog, June 17 2026 list, between 5.2.2.1.A bullet and 6.3.6.4 bullet

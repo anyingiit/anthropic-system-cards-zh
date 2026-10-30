@@ -1,0 +1,9 @@
+@@ u02299
+<sup>50</sup> Wang, Z., et al. (2024). CharXiv: Charting gaps in realistic chart understanding in multimodal LLMs. arXiv:2406.18521. <a href="https://arxiv.org/abs/2406.18521">https://arxiv.org/abs/2406.18521</a>
+
+@@ u02301
+<b>[图 8.12.4.A] CharXiv Reasoning 得分。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。得分为五次运行的平均值。图中显示 95% 置信区间。使用新的评分者。
+
+@@ u02302
+8.12.5 ScreenSpot-Pro
+

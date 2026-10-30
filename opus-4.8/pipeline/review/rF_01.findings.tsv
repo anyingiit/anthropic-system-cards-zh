@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02551	medium	terminology	除 Protocol Troubleshooting 外 / 在 Protocol Troubleshooting 中	除实验方案故障排查外 / 在实验方案故障排查任务中	glossary: protocol troubleshooting = 实验方案故障排查; heading 8.16.7 already translated, keep consistent
+u02561	low	readability	将一组突变蛋白质序列	将突变蛋白质序列的一个子集	source says 'a subset of' mutant sequences

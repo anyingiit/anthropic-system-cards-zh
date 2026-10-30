@@ -1,0 +1,45 @@
+@@ u02127
+8.7 USAMO 2026
+
+@@ u02128
+美国数学奥林匹克（USA Mathematical Olympiad，USAMO）是一项面向高中生、共六道题、为期两天的证明题竞赛。在美国的数学奥赛晋级路径中，它是继 AIME 之后的下一阶段；AIME 去年还是一项热门的 AI 基准测试，但现已饱和。
+
+@@ u02129
+<sup>36</sup> Rein, D., et al. (2023). GPQA: A Graduate-Level Google-Proof Q&amp;A Benchmark. arXiv:2311.12022. <a href="https://arxiv.org/abs/2311.12022">https://arxiv.org/abs/2311.12022</a> <sup>35</sup> 在一个接近最终版的 Claude Opus 4.8 快照上测得；在两者均有测量的所有可比智能体编程评估中，正式发布的模型表现至少与之相当。
+
+@@ u02131
+2026 年 USAMO 于 2026 年 3 月 21–22 日举行，此时 Opus 4.8 的训练数据几乎已全部收集完毕，我们确信不存在污染。
+
+@@ u02132
+由于 USAMO 的解答是证明而非简短答案，评分可能具有挑战性且带有主观性。我们遵循 MathArena<sup>37</sup> 的评分方法：每份证明先由一个中立模型（Gemini 3.1 Pro）改写，再由 3 个前沿模型组成的评审组（我们使用了 Gemini 3.1 Pro、Claude Opus 4.6 和 Claude Mythos Preview）依据既定的评分细则进行评判。最终得分取所有评判者给出的最低分。
+
+@@ u02133
+Opus 4.8 得分为 96.7%，为每道题 10 次尝试的平均值。我们在批处理 API 中使用 high 推理强度，token 上限为 300k；更高的推理强度有时会超出该 API 的 token 上限。在类似设置下，Opus 4.7 得分为 69.3%。
+
+@@ u02134
+8.8 ArxivMath
+
+@@ u02135
+ArXivMath 是一个由 MathArena 维护的研究级数学最终答案型基准。题目每月从近期 arXiv 论文摘要中提取，再经过自动和人工检查筛选，以确保其自成一体、并非平凡且可验证。由于题目反映的是活跃研究中的成果，该基准比竞赛数学更难，不过最终答案准确率仍只是衡量实际研究能力的一个狭窄代理指标。
+
+@@ u02136
+我们使用 2026 年 3 月和 4 月发布的题目（共 71 道）进行评估，选择这些题目是为了避免与 Opus 4.8 的训练数据产生污染。Opus 4.8 在开启扩展思考（extended thinking）时得分为 71.82%——与 GPT-5.5（xhigh）的 71.48% 实际上持平，并领先于 Gemini 3.1 Pro Preview 的 64.79%<sup>38</sup>。
+
+@@ u02137
+<sup>38</sup> GPT-5.5 和 Gemini 3.1 Pro Preview 的分数取自 MathArena 排行榜上相同批次题目的结果。<sup>37</sup> Balunović, M., et al. (2025). MathArena: Evaluating LLMs on uncontaminated math competitions. arXiv:2505.23281. <a href="https://arxiv.org/abs/2505.23281">https://arxiv.org/abs/2505.23281</a>
+
+@@ u02138
+<b>评估（F1 分数）</b>
+
+@@ u02139
+<b>GraphWalks BFS 256K 子集</b>
+
+@@ u02140
+<b>GraphWalks BFS 1M 子集</b>
+
+@@ u02141
+<b>GraphWalks Parents 256k 子集</b>
+
+@@ u02142
+<b>GraphWalks Parents 1M 子集</b>
+

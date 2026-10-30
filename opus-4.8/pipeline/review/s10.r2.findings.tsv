@@ -1,0 +1,17 @@
+id	severity	category	was	now	why
+u01298	low	consistency	令人担忧行为	令人担忧的行为	concerning behavior: unify with s09 rendering 令人担忧的行为/行动
+u01310	low	consistency	令人担忧行为	令人担忧的行为	concerning behavior: unify with s09 rendering 令人担忧的行为/行动
+u01311	low	consistency	令人担忧行为	令人担忧的行为	concerning behavior: unify with s09 rendering 令人担忧的行为/行动
+u01312	low	consistency	令人担忧行为	令人担忧的行为	concerning behavior: unify with s09 rendering 令人担忧的行为/行动
+u01317	low	consistency	令人担忧行为	令人担忧的行为	concerning behavior: unify with s09 rendering 令人担忧的行为/行动
+u01341	low	readability	过度保留的回答	带有过多保留说法的回答	hedging rendered per glossary (保留说法), matching u01262 过度保留说法; “过度保留的回答” is ambiguous
+u01345	low	consistency	令人担忧行为	令人担忧的行为	concerning behavior: unify with s09 rendering 令人担忧的行为/行动
+u01347	low	consistency	令人担忧行动	令人担忧的行动	concerning behavior: unify with s09 rendering 令人担忧的行为/行动
+u01294	low	gloss			系统卡（system card） repeats gloss already given at u01244 系统卡（System Card） in chapter 6 (also case differs)
+u01294	low	gloss			自动化行为审计（automated behavioral audit） repeats gloss already in heading u01293
+u01295	low	gloss			系统提示词（system prompt） and 脚手架（scaffold） already glossed in 6.1 (s08); 脚手架 also used unglossed at u01271 earlier
+u01295	low	gloss			宪法（constitution） gloss repeats chapter-6 first use at u01242 Claude 宪法（constitution for Claude）
+u01301	low	gloss			过度拒绝（overrefusal） already glossed in 6.1.2 (s08) and used unglossed at u01259
+u01306	low	gloss			未对齐（misalignment） already glossed in 6.1 (s08)
+u01347	low	gloss			对齐（alignment） already glossed at 6.1.2 heading (s08)
+u01361	low	gloss			评估意识（evaluation awareness） already glossed at u01249

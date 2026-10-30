@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01019	medium	terminology	已使大多数公开基准测试以及第三方研究机构制作的基准测试趋于饱和	已使大多数公开基准测试以及第三方研究机构制作的基准测试饱和	saturated = 已饱和 per glossary; 趋于饱和 weakens the claim
+u01035	low	readability	该基准测试无需依赖现有基准测试，即可提供在攻击者直接施压下攻破模型难度的信息。	该基准测试可在不依赖现有基准测试的情况下，反映模型在攻击者直接施压下被攻破的难度。	awkward/translationese phrasing
+u01095	low	readability	以及被给予 200 次尝试来改进攻击的自适应攻击者的 ASR	以及拥有 200 次尝试机会来改进攻击的自适应攻击者的 ASR	awkward/translationese phrasing

@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01762	low	readability	至于我们是否应当更进一步……以及应当在多大程度上这样做	至于我们应当在多大程度上更进一步	Source asks only "to what extent"; r1 added a separate whether-question; tightened to match source.
+u01781	low	readability	试探性地信任	有保留地信任	"Tentatively trusts" means provisional/qualified trust (it qualifies its certainty); 试探性 reads as probing.
+u01794	low	terminology	将这种有所保留呈现为	将这些保留说法呈现为	Noun use of "hedging" here refers to the hedges themselves; aligns with glossary noun form 保留说法 used in u01774/u01779.
+u01770	low	gloss	LLM 评判模型（LLM judge）	(unchanged)	Gloss placement OK as first use in chapter 7 for this stretch; note u01848 repeats the same gloss within chapter 7.

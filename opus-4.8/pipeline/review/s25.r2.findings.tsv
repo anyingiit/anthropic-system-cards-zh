@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02386	low	readability	以评估模型在广泛语言上的表现	以评估模型在众多语言上的表现	"across a wide range of languages": 在广泛语言上 is unidiomatic
+u02590	high	meaning	它常常表示自己应获得某种形式的咨询，但不拥有否决权或控制权	它常常表示自己应以某种形式被征询意见，但不拥有否决权或控制权	"some form of consultation" means Claude being consulted; 获得咨询 means receiving advice (direction reversed); glossary uses 征询 for consultation
+u02590	low	consistency	它确实对与恶意辱骂的用户互动表达了担忧	它确实对与恶意辱骂的用户交互表达了担忧	"interacting with abusive users" rendered 交互 elsewhere in 9.1 (u02625, u02628)

@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01416	medium	terminology	无提示情况下的言语化评估意识	自发的言语化评估意识	Glossary: unprompted (spontaneous model behaviour) = 自发的; 无提示 is reserved for the evaluation setup
+u01379	low	readability	总体上支持其用户发展向好的行为	总体上有助于用户蓬勃发展的行为	"flourishing" rendered awkwardly
+u01383	low	readability	使目标模型的交互体验更有趣	使与目标模型的交互更有趣	Fun to interact with the target, not the target's interaction experience
+u01400	low	readability	以种子生成的	基于种子生成的	Awkward rendering of "seeded"

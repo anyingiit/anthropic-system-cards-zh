@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00589	low	readability	我们认为，这些情境与杠杆效应最高的机会相重合，或者在未变得明显的情况下扩散到罕见的孤立事件之外，都是有些不太可能的。	我们认为，这些情境与杠杆效应最高的机会相重合的可能性有些低；它们在未被明显察觉的情况下扩散到罕见的孤立事件之外的可能性也有些低。	convoluted nested structure with hedge at sentence end; restructured, kept "somewhat"
+u00598	low	readability	而这很可能会阻止那种高杠杆的采用，而这种采用正是我们的模型要显著影响相关官员的观点或以其他方式采取高风险行动所必需的。	这很可能会阻碍高杠杆程度的采用——而我们的模型若要显著影响相关官员的观点或以其他方式采取高风险行动，恰恰需要这种程度的采用。	double 而 chain read as translationese; restructured

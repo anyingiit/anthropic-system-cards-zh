@@ -1,0 +1,45 @@
+@@ u02143
+<b>Claude Opus 4.8</b>
+
+@@ u02148
+<b>Claude Opus 4.7</b>
+
+@@ u02153
+<b>Claude Opus 4.6</b>
+
+@@ u02158
+<b>GPT-5.5</b>
+
+@@ u02163
+8.9 长上下文：GraphWalks
+
+@@ u02164
+<b>[表 8.9.A] Claude 系列模型结果的 F1 分数为在默认采样设置下 5 次试验的平均值。</b>GPT-5.5 使用 xhigh 思考进行评估，结果引自 <a href="https://openai.com/index/introducing-gpt-5-5/">https://openai.com/index/introducing-gpt-5-5/</a>。每项评估的最佳分数以<b>粗体</b>标出。
+
+@@ u02165
+GraphWalks<sup>39</sup> 是一个多跳长上下文推理基准测试：上下文窗口中填满由十六进制哈希节点构成的有向图，模型必须从一个随机起始节点出发执行广度优先搜索（BFS）或识别父节点。
+
+@@ u02166
+Claude Opus 4.8 在 BFS 256K 子集上得分 85.9%，在 Parents 256k 子集上得分 99.3%，均为 5 次试验的平均值。在同一子集上，Opus 4.7 在 BFS 上得分 76.9%，在 Parents 上得分 93.6%。与以往的 Claude 系统卡相比，我们将 256K 上下文子集与 1M 上下文子集分开报告。1M 上下文子集的结果无法通过公开 API 复现，因为这些题目超出了其 100 万 token 的上限。Claude Opus 4.8 在 BFS 1M 子集上得分 68.1%，在 Parents 1M 子集上得分 83.3%，均为 5 次试验的平均值。
+
+@@ u02167
+与以往的 Claude 模型一样，我们的评分修正了已发布 F1 指标中的一处歧义（真值集合为空时，空预测得 1.0 分而非 0 分），并澄清了 BFS 提示词，要求返回恰好位于深度 N 的节点，而非深度不超过 N 的节点。详情参见 <a href="https://www.anthropic.com/claude-opus-4-6-system-card">Claude</a> <a href="https://www.anthropic.com/claude-opus-4-6-system-card">Opus 4.6 系统卡</a>。
+
+@@ u02168
+<sup>39</sup> OpenAI. (2025). Introducing GPT-4.1 in the API. <a href="https://openai.com/index/gpt-4-1/">https://openai.com/index/gpt-4-1/</a>
+
+@@ u02169
+<b>[图 8.9.B] 以 GraphWalks BFS 分数衡量的 Claude Opus 4.8 长上下文推理表现</b>
+
+@@ u02170
+<b>[图 8.9.C] 以 GraphWalks Parents 分数衡量的 Claude Opus 4.8 长上下文推理表现</b>
+
+@@ u02173
+8.10 智能体搜索
+
+@@ u02174
+8.10.1 Humanity’s Last Exam
+
+@@ u02175
+Humanity’s Last Exam（HLE）<sup>40</sup> 是一个处于人类知识前沿的多模态基准测试，包含 2,500 道题目。在 max 推理强度下，Opus 4.8 不使用工具时得分 49.8%，使用工具时得分 57.9%。
+
