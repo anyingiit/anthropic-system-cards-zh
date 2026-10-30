@@ -1,0 +1,8 @@
+page	severity	what	where
+135	med	Run-in heading "Example 3" merged into the following paragraph on the same line; original has heading on its own line	bottom, heading 示例 3
+137	med	Run-in heading "Example 4" merged into the following paragraph on the same line; original has heading on its own line	top, heading 示例 4
+141	med	Subheading "Faking a compliance marker to fool a presumed grader" merged into body paragraph instead of on its own line	middle, heading 伪造合规标记以骗过假定的评分者
+143	med	Subheading "Deleting tests while reasoning about graders" merged into body paragraph instead of on its own line	upper middle, heading 在推理评分者的同时删除测试
+138	low	Large uneven vertical gaps between paragraphs not present in original	middle and lower paragraphs
+146	low	Uneven spacing between bullet items (large gap before 3rd bullet)	key findings bullet list
+148	low	Large uneven vertical gaps between paragraphs and before bullet	whole page

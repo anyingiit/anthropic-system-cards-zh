@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02052	low	consistency	以往系统卡	先前系统卡	"previous system cards" rendered 先前系统卡 in rH_03 captions (u02008, u02029, u02048); unified
+u02075	medium	consistency	<b>粗体</b>表示	<b>加粗</b>表示	"Bold indicates" is 加粗表示 per glossary and in all other captions
+u02075	low	consistency	以往系统卡	先前系统卡	Same unification of "previous system cards" as u02052

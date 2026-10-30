@@ -1,0 +1,30 @@
+u00650	gloss-moved	alignment gloss to first occurrence; constitution gloss moved out of link text
+u00682	gloss-moved	reinforcement learning gloss moved here (first occurrence)
+u00685	gloss-added	computer use
+u00702	gloss-moved	Alignment Risk Update gloss moved out of link text
+u00709	gloss-removed	reinforcement learning repeat gloss (moved to u00682)
+u00737	gloss-moved	prompt injection gloss to first occurrence in unit
+u00744	gloss-added	answer thrashing
+u00756	gloss-moved	System Card gloss moved here (first occurrence)
+u00758	gloss-added	confidence interval
+u00762	gloss-added	force-push
+u00808	gloss-added	operator
+u00858	gloss-moved	helpful-only gloss moved here (first occurrence)
+u00888	gloss-added	rollout
+u00891	gloss-moved	chain-of-thought gloss moved here (first occurrence)
+u00955	gloss-removed	prefill repeat gloss
+u01011	gloss-removed	extended thinking repeat gloss
+u01012	gloss-removed	reinforcement learning repeat gloss
+u01015	gloss-removed	System Card repeat gloss (moved to u00756)
+u01023	gloss-removed	sandbagging repeat gloss
+u01024	gloss-removed	helpful-only repeat gloss (moved to u00858)
+u01032	gloss-removed	scaffold repeat gloss
+u01048	gloss-removed	alignment repeat gloss
+u01050	gloss-removed	chain-of-thought repeat gloss
+u01062	gloss-removed	helpful-only version repeat gloss
+u01063	gloss-removed	chain of thought repeat English gloss; kept source abbreviation CoT
+u01122	consistency	untranslated System Card in link text -> 系统卡
+u01152	gloss-added	fallback
+u01167	gloss-added	affect
+u01231	consistency	untranslated System Card in link text -> 系统卡
+u01247	gloss-removed	grader awareness repeat gloss

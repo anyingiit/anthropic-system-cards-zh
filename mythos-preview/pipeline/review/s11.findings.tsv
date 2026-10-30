@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01039	low	readability	该模型的推理	Claude Mythos Preview 的推理	"The model" refers to Mythos Preview; "该模型" right after the trained models is ambiguous

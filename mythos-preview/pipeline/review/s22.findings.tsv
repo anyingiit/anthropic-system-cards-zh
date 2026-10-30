@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01681	low	omission	（基线规格下为 68.3%）	（高于基线规格下的 68.3%）	"up from" direction not conveyed
+u01687	low	omission	57 个学科	57 个学术学科	"academic" dropped

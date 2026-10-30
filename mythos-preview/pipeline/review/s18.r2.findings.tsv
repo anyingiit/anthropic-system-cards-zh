@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01376	low	consistency	（5.8.2）	（第 5.8.2 节）	Cross-reference pattern per style guide (第 X 节)
+u01404	medium	terminology	包装方式 (x6)	表述方式	"framing" of preference prompts: unify with s19 welfare framings (glossary neutral/advocate framing 中性表述/倡导式表述); 包装方式 is the glossary sense for harmful-request framing
+u01423	medium	terminology	正式偏好包装方式	正式偏好表述方式	Same framing unification

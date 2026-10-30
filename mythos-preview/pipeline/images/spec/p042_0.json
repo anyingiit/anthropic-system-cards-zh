@@ -1,0 +1,33 @@
+{
+"items": [
+{
+"ids": [
+0
+],
+"zh": "Anthropic ECI 基准测试构成",
+"align": "center"
+},
+{
+"bbox": [
+114,
+88,
+670,
+113
+],
+"zh": "Claude Mythos Preview 已观测的基准测试",
+"align": "left",
+"size": 21
+},
+{
+"bbox": [
+114,
+121,
+397,
+142
+],
+"zh": "IRT 拟合中的全部基准测试",
+"align": "left",
+"size": 21
+}
+]
+}

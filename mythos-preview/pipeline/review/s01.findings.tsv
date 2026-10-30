@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00012	low	readability	所反映的是<i>更早</i>模型的能力	反映的将是<i>更早</i>模型的能力	conditional "would reflect" in reported argument made explicit
+u00058	low	readability	我们测量了哪些内容	我们测量了什么	match style guide heading example
+u00066	low	meaning-precision	生物风险评估结果	生物风险结果	source says "Biological risk results"; avoid added word and collision with 2.2.4 heading

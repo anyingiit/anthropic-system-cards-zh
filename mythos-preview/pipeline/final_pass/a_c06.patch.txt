@@ -1,0 +1,15 @@
+@@ u01557
+我们首先讨论与我们所使用的若干评估基准测试相关的污染问题。随后，我们提供一张汇总表，在多项评估上将 Claude Mythos Preview 与其他 Anthropic 模型及第三方模型进行比较，之后是各项评估的说明和方法细节。对于同样曾在 Claude Opus 4.6 上运行过的评估，我们沿用<a href="https://www.anthropic.com/claude-opus-4-6-system-card">其系统卡</a>中的说明，并注明任何变更。
+
+@@ u01615
+MMMU-Pro 是我们通常会在本系统卡（System Card）中（具体而言，在下文第 6.11 节中）报告的一项基准测试。与 CharXiv Reasoning 类似，MMMU-Pro 由来自广泛传播的公开材料的内容构成——例如大学考试、教科书和测验网站——这些内容难以从训练语料中完全去污染。
+
+@@ u01669
+<b>[表 6.3.A] 能力评估总览。</b>除非另有说明，Claude Mythos Preview 的所有结果均采用以下标准配置：自适应思考，max 推理强度，默认采样设置（temperature、top_p），取 5 次试验的平均值。上下文窗口大小因评估而异，且不超过 100 万 token。每行中的最佳得分以<b>粗体</b>标出。竞品数据取自各开发方公开发布的系统卡或基准测试排行榜。早期 Claude 模型的评估细节参见 <a href="https://www.anthropic.com/claude-opus-4-6-system-card">Claude Opus 4.6 系统卡</a>。*对于 Terminal-Bench 2.0，OpenAI 的报告得分使用了专门的运行框架（harness），因此该行中各模型之间的比较并不精确。其他所有得分均使用 Terminus-2 运行框架。
+
+@@ u01689
+美国数学奥林匹克（USA Mathematical Olympiad，USAMO）是面向高中生的证明题竞赛，共六道题，分两天进行。在美国的数学奥林匹克赛制中，它是继美国数学邀请赛（American Invitational Mathematics Examination，AIME）之后的下一级比赛；美国数学邀请赛去年曾是一个热门的 AI 基准测试，但现已饱和。2026 年 USAMO 于 2026 年 3 月 21–22 日举行，晚于 Claude Mythos Preview 的训练数据截止日期。
+
+@@ u01676
+所有 SWE-bench 变体均采用标准配置（见表 6.3.A），采样结果中包含思考块。关于我们的记忆筛查，参见第 6.2 节。
+

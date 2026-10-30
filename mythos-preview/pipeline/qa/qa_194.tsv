@@ -1,0 +1,14 @@
+page	severity	what	where
+202	low	stray light-green highlight squares (leftover from original [...] markers) floating below the text, detached from the green [...] markers	first quote box, after paragraphs 1 and 2
+202	low	caption sits on/touches the bottom border of the transcript box (no gap as in original)	caption [对话记录 7.3.A] under last assistant box
+203	low	section heading 7.4 broken into two lines mid-phrase ("7.4 软件工程" / "情境中行为的定性评估") although it fits on one line	top heading 7.4
+205	low	stray light-green highlight squares misplaced: one behind the character "我" mid-line and one empty below the line	quote box (Transcript 7.5.A), first paragraph
+207	low	sparkle emoji at start of Opus 4 opening turn rendered as an odd monochrome glyph instead of the emoji	Transcript 7.6.B box, first character
+208	med	emoji sets rendered as monochrome/garbled glyphs with missing glyphs leaving blank gaps (functional set shows 2 glyphs then a gap; nature set starts with a blank)	paragraph "不同模型之间的表情符号...", emoji lists in parentheses
+209	med	sonnet verse lost its line structure: poem lines run together as prose paragraphs, and the [...] elision markers between stanzas are missing (only empty green squares remain)	box [对话中期，模型们正在一起写一首十四行诗]
+209	med	handshake emoji missing from the late-conversation box (box contains only the heading)	box [对话后期，模型们正试图结束对话]
+209	low	emoji rendered as wrong monochrome glyphs (raised hands shown as a bear-face-like glyph) and stray green squares below text; text touches right box border	boxes [开场轮次] and [对话早期...]
+210	med	leading handshake emoji missing in both transcript boxes; text starts with a blank indent instead	first two boxes at top of page
+211	low	text in summary box runs up to/over the right border of the box ("以及一" at line ends)	quote box at bottom of page
+212	med	HI-VILLAGE list lost its line breaks: 13 one-per-line items with emoji run together into one paragraph, emoji shown as monochrome glyphs, leaving large empty space in the box	HI-VILLAGE box (lower box)
+212	low	stray green highlight square next to the [...] marker; text in second box touches right border	first and second quote boxes

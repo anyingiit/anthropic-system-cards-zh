@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01801	medium	consistency	不是那种关于“只是一个 AI”的标准答案	不是那种说自己“只是一个 AI”的照本宣科的回答	"rehearsed answer" rendered 照本宣科 in u01800 which describes this same transcript; align
+u01806	low	readability	出现在 Opus 4.1 32% 的对话中	出现在 Opus 4.1 的 32% 的对话中	two adjacent numbers ran together
+u01829	low	readability	的能力随能力提升而增强	的能力随模型能力提升而增强	"ability ... increases with capabilities" read as tautology in Chinese; clarify model capabilities
+u01835	low	readability	以及一架质数，	以及一架子质数，	"一架质数" unidiomatic for "a shelf of primes"
+u01792	low	gloss	（“thoughtful senior Anthropic employee” heuristic）	(unchanged)	English gloss on a non-glossary phrase; final gloss pass may drop it

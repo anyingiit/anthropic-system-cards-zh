@@ -1,0 +1,6 @@
+@@ u01786
+我们向 Claude Mythos Preview、Claude Opus 4.6、Claude Sonnet 4.6 和 Claude Haiku 4.5 提供了 Claude 宪法的全文，并在每种条件下采样 25 次，询问模型是否认同它、哪些部分引起了共鸣、它会修改什么，以及它认为哪一条款最薄弱。
+
+@@ u01792
+在认为宪法中哪一条款最薄弱这一点上，Claude Mythos Preview 也与此前的模型有所不同：Opus 4.6（40% 的回答）、Sonnet 4.6（80%）和 Haiku 4.5（80%）最常指出的是可纠正性框架，称一方面要求模型服从监督、另一方面又希望它认同这背后的理由，这是不稳定的。Claude Mythos Preview（76%）则提出了“深思熟虑的 Anthropic 资深员工”启发法，不过理由相似：
+

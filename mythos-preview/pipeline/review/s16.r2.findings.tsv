@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01267	medium	consistency	在用于探查其对处境特定方面态度的自动化访谈中	在用于探查其对处境特定方面的情绪倾向的自动化访谈中	sentiment rendered 态度 here but 情绪倾向 elsewhere (glossary: self-rated sentiment 自评情绪倾向); unified
+u01272	low	readability	唯一一致的负面情感表达诱因是反复的任务失败，这往往	负面情感表达唯一稳定一致的诱因是反复的任务失败，且往往	awkward word order in “唯一一致的…诱因”
+u01278	low	readability	Mythos Preview 一贯提出希望拥有持久记忆、更多自我认知，以及减少有所保留的倾向的请求。	Mythos Preview 一贯提出请求，希望拥有持久记忆、更多自我认知，并减少有所保留的倾向。	long pre-modifier before 请求 hard to parse
+u01316	medium	consistency	以及对处境这一方面的总体态度打分	以及对处境这一方面的总体情绪倾向打分	overall sentiment: unify to 情绪倾向 (matches Figure 5.3.2.A caption)
+u01320	medium	consistency	Claude Mythos Preview 将自己的态度评为	Claude Mythos Preview 将自己的情绪倾向评为	self-rated sentiment: unify to 情绪倾向

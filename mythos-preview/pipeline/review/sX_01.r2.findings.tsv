@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u90040	low	consistency	发布博文	发布博客文章	"blog post" is rendered 博客文章 elsewhere in the card (u00293, u00601, u00628)
+u00286	low	gloss	系统卡（System Card）	(final pass)	With re-extracted u90041 now glossing System Card as first use in chapter 1, the gloss in u00286 (sec 1.1) is a repeat within chapter 1
+u00291	low	gloss	负责任扩展政策（Responsible Scaling Policy）	(final pass)	u90042 now carries the chapter-1 first-use gloss; the gloss in u00291 (sec 1.2) is a repeat within chapter 1

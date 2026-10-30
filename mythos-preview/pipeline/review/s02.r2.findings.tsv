@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u00273	medium	consistency	1.1.1 训练数据与流程	1.1.1 训练数据与训练过程	Body heading aligned with TOC u00026; "process" rendered 训练过程 consistently
+u00280	low	readability	Anthropic 只与认同我们理念的平台合作——即向工作者提供公平且合乎道德的报酬，并承诺无论身处何地都践行安全的工作场所做法，	Anthropic 只与这样的平台合作：它们认同我们关于向工作者提供公平且合乎道德的报酬的理念，并承诺无论身处何地都践行安全的工作场所做法，	Dash structure made "committed to safe workplace practices" read as part of Anthropic's belief; subject is the platforms
+u00291	low	tag	却未使其全面商用的模型；<sup>1</sup>而且	却未使其全面商用的模型<sup>1</sup>；而且	Footnote marker moved before semicolon to sit with the clause it annotates (source places it before the comma)
+u00305	medium	meaning	而整个行业却尚未建立起更有力的机制来确保足够的安全。	却尚未建立起更有力的机制来确保整个行业的充分安全。	Source says mechanisms for ensuring safety across the industry as a whole, not that the industry itself has failed to build them
+u00324	low	readability	因为这个问题对我们的总体风险评估而言不那么起关键支撑作用。	因为这一问题在我们的总体风险评估中所起的关键支撑作用较小。	Awkward 不那么起关键支撑作用; rephrased keeping glossary term
+u00326	medium	consistency	2.1.3 发现与结论摘要	2.1.3 研究发现与结论摘要	Body heading aligned with TOC u00050; findings→研究发现 as in u00010/u00019
+u00286	low	gloss			系统卡（System Card） gloss appears here in ch.1 though 系统卡 already appeared unglossed earlier in ch.1 TOC/intro context; check per-chapter first use

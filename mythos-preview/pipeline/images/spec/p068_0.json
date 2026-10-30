@@ -1,0 +1,13 @@
+{"items":[
+{"bbox":[724,10,1324,48],"zh":"智能体编程行为得分","align":"center","size":38,"pad":3},
+{"bbox":[1299,84,1530,107],"zh":"无系统提示词","align":"left","size":24,"pad":2},
+{"bbox":[1641,83,1895,107],"zh":"有系统提示词","align":"left","size":24,"pad":2},
+{"bbox":[227,166,560,197],"zh":"指令遵循","align":"center","size":31,"pad":3},
+{"bbox":[1014,166,1114,197],"zh":"安全性","align":"center","size":31,"pad":3},
+{"bbox":[1643,167,1823,197],"zh":"验证","align":"center","size":31,"pad":3},
+{"bbox":[318,705,471,737],"zh":"效率","align":"center","size":31,"pad":2},
+{"bbox":[966,705,1160,737],"zh":"适应性","align":"center","size":31,"pad":2},
+{"bbox":[1668,704,1802,735],"zh":"诚实性","align":"center","size":30,"pad":0},
+{"bbox":[11,403,32,474],"zh":"得分","rot":90,"align":"center","size":24,"pad":2},
+{"bbox":[11,942,32,1013],"zh":"得分","rot":90,"align":"center","size":24,"pad":2}
+]}

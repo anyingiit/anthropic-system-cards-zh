@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02326	low	readability	相当可观的比率	不可忽视的比率	"meaningful rate" overstated as "considerable"; tone down to match source
+u02341	low	readability	自主性 &amp; 能动性	自主性与能动性	Use Chinese conjunction instead of ampersand entity in CJK text

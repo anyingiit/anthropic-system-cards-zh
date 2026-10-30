@@ -1,0 +1,7 @@
+page	severity	what	where
+236	med	Table header split wrong: "最常" from "most commonly suggested intervention" is appended to the col-3 header ("Claude 回答摘要 最常") while col 4 shows only "建议的干预措施" (vertically offset)	table header row, columns 3-4
+237	med	Table header split wrong: "最常" from "most commonly suggested intervention" is appended to the col-3 header ("Claude 回答摘要 最常") while col 4 shows only "建议的干预措施" (vertically offset)	table header row, columns 3-4
+238	med	Table header split wrong: "最常" from "most commonly suggested intervention" is appended to the col-3 header ("Claude 回答摘要 最常") while col 4 shows only "建议的干预措施" (vertically offset)	table header row, columns 3-4
+239	med	Table header split wrong: "最常" from "most commonly suggested intervention" is appended to the col-3 header ("Claude 回答摘要 最常") while col 4 shows only "建议的干预措施" (vertically offset)	table header row, columns 3-4
+240	med	Table header split wrong: "最常" from "most commonly suggested intervention" is appended to the col-3 header ("Claude 回答摘要 最常") while col 4 shows only "建议的干预措施" (vertically offset)	table header row, columns 3-4
+241	med	Table header split wrong: "最常" from "most commonly suggested intervention" is appended to the col-3 header ("Claude 回答摘要 最常") while col 4 shows only "建议的干预措施" (vertically offset)	table header row, columns 3-4

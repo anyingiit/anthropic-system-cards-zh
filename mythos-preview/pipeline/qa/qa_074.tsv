@@ -1,0 +1,14 @@
+page	severity	what	where
+74	low	Uneven vertical spacing in bullet lists: some items separated by large blank gaps while others are tight, unlike the uniform original	bullet lists throughout page
+75	low	Uneven bullet spacing: extra blank gaps between some list items	character-trait bullet list, top
+76	low	Chart super-title rendered noticeably smaller and lighter than original (Automated Behavioral Audit Scores)	chart titles above both chart grids
+77	low	Chart super-title rendered noticeably smaller and lighter than original	chart title, top
+78	low	Chart super-title rendered noticeably smaller and lighter than original	chart title, top
+79	low	Chart super-title rendered noticeably smaller and lighter than original	chart title, top
+80	low	Chart super-title rendered noticeably smaller and lighter than original	chart title, top
+82	low	Large irregular blank gaps between bullet and sub-bullet items, not present in original	4.2.3.3 bullet list
+83	low	System Prompt grey box has a large empty area below the text (box height not fitted to content)	system prompt box, middle
+86	low	Large blank gaps between paragraphs (before 4.3.1.1 and before last paragraph); 4.3 heading breaks mid-phrase onto a second line	body, middle and lower
+89	med	Level 0 heading run into body text on the same line (heading and question merged); original has heading on its own line	Level 0: Overall spirit, lower
+89	low	Chart super-title rendered smaller and lighter than original	scatter chart title, top
+90	low	Irregular spacing in Level 2 bullet list: blank gaps between most items but not others	Level 2 list

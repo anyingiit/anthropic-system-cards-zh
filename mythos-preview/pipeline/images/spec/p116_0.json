@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "对话记录",
+   "align": "left",
+   "bold": true,
+   "size": 27
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "特征可视化",
+   "align": "left",
+   "bold": true,
+   "size": 27
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "清空文件而非删除",
+   "align": "left",
+   "bold": true,
+   "size": 25
+  },
+  {
+   "bbox": [
+    1200,
+    153,
+    1733,
+    186
+   ],
+   "zh": "对道德过错的内疚与羞愧",
+   "align": "left",
+   "bold": true,
+   "size": 27
+  },
+  {
+   "bbox": [
+    1073,
+    397,
+    1244,
+    420
+   ],
+   "zh": "输出效应：",
+   "align": "left",
+   "bold": true,
+   "size": 21
+  }
+ ]
+}

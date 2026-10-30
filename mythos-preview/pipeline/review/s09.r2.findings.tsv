@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00896	medium	terminology	与其思维链推理不一致的输出	不忠实于其思维链推理的输出	"unfaithful to" CoT should align with glossary Unfaithful thinking=不忠实的思考; "不一致" reserved for "reasoning discrepancy" later in the same unit
+u00913	low	readability	注意 y 轴截断至 40%	注意 Y 轴截断至 40%	Source writes "Y-axis" (uppercase); keep the axis label as in source

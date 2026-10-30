@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u90040	low	readability	相反，我们已向	我们转而向	"Instead" here means an alternative course, not a contrast; 相反 reads as translationese
+u90041	low	readability	尽管该模型不会全面开放	虽然该模型不会全面开放	Avoid repeating 尽管 in consecutive sentences
+u90043	low	accuracy-nuance	很可能不足以	完全可能不足以	"could easily be inadequate" expresses ready possibility, not high likelihood

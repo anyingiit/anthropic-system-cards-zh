@@ -1,0 +1,2 @@
+page	severity	what	where
+83	low	Extra blank vertical gap inserted between bullet items and between paragraphs, not present in original	between 2nd and 3rd bullets (above "Claude Mythos Preview 的性格") and between 4.2.4 first and second paragraphs

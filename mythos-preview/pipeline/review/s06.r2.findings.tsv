@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00694	medium	terminology	鲁莽或破坏性操作	鲁莽或破坏性行为	"reckless or destructive actions" rendered per glossary combined term (破坏性或鲁莽行为) and consistent with u00787; following clause already says 这类行为
+u00697	low	readability	尤其是结合我们的许多其他证据来源，我们认为我们对该模型……	尤其是结合我们的许多其他证据来源来看，使我们相信自己对该模型……	Fix broken "low enough that ..." sentence structure; hedge "we believe" retained
+u00704	low	readability	我们在<a>我们的对齐风险更新</a>中	我们在<a>对齐风险更新</a>中	Remove duplicated 我们; tag and href unchanged
+u00690	low	gloss	预填充（pre-filled）	(not changed)	English gloss on a non-keep_en term; consider removing in gloss pass
+u00709	low	gloss	评估意识（evaluation awareness）	(not changed)	English gloss on a term not in glossary; final gloss pass to decide

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02430	high	meaning	模型的观点和建议的干预措施	模型的观点，并提出了建议的干预措施	Source says we (Anthropic) suggest interventions; draft reads as interventions suggested by the model
+u02413	low	readability	相关问题	相关担忧	"concerns" is about welfare worries, not problems/issues
+u02449	low	readability	问题文本	issue 文本	"issue text" refers to GitHub issue; 问题文本 is confusable with problem statement (问题陈述) in same sentence

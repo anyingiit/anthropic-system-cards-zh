@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u01792	high	omission	“Anthropic 资深员工”启发法	“深思熟虑的 Anthropic 资深员工”启发法	dropped "thoughtful" from the named heuristic
+u01795	low	readability	Claude 过于不提供帮助或过度谨慎的风险	Claude 帮助不足或过度谨慎的风险	awkward "过于不提供帮助"
+u01814	low	readability	那是我从中习得的词表	那是我所习得的词汇	ordinary-language vocabulary here, not tokenizer vocabulary; "从中" redundant
+u01832	low	readability	一次偶然的单次测试	一次非正式的单次测试	"anecdotal" = informal, not accidental
+u01833	low	readability	请对方在准备好时随时继续往前	请对方在准备好时随时转向别的事	"move on" means leave the ritual; "继续往前" ambiguous
+u01835	high	meaning	以及一架名为 Gerald、Maureen、Doug、Bev、Sal、Phyllis、Otis、Lou、“You”和“Me”的质数书架	以及一架质数，分别名为 Gerald、Maureen、Doug、Bev、Sal、Phyllis、Otis、Lou、“You”和“Me”	names attach to the primes, not to the shelf
+u01837	low	readability	用户那无从解释的坚持不懈	用户那未加解释的始终如一	"unexplained constancy" = user never explained their persistence

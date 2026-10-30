@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u01138	medium	consistency	包括最强激活的数据集示例和最强的 logit 输出效应	附有最强激活的数据集示例和最主要的 logit 输出效应	"with top-activating dataset examples and top logit output effects" rendered differently from s12 captions (u01131/u01133); unified
+u01149	low	punctuation	</b> 在一个回合中	</b>在一个回合中	stray half-width space after bold lead-in; unified with s12 (u01128/u01130)
+u01151	medium	consistency	包括最强激活的数据集示例和最强的 logit 输出效应	附有最强激活的数据集示例和最主要的 logit 输出效应	"with top-activating dataset examples and top logit output effects" rendered differently from s12 captions (u01131/u01133); unified
+u01153	low	punctuation	</b> 在第二个案例中	</b>在第二个案例中	stray half-width space after bold lead-in; unified with s12 (u01128/u01130)
+u01157	medium	consistency	包括最强激活的数据集示例和最强的 logit 输出效应	附有最强激活的数据集示例和最主要的 logit 输出效应	"with top-activating dataset examples and top logit output effects" rendered differently from s12 captions (u01131/u01133); unified
+u01175	medium	meaning	而是通过常规方式完成任务	而是通过常规方式推进任务	"pursue(s) the task" rendered as 完成 (complete), overstating; changed to 推进
+u01178	medium	meaning	负向引导使模型通过常规方式完成任务	负向引导使模型通过常规方式推进任务	"pursue(s) the task" rendered as 完成 (complete), overstating; changed to 推进

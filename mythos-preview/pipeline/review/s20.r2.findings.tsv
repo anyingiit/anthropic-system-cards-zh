@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01546	medium	meaning	越新的模型表现越好	较新的模型表现有所改善	"more recent models showing improved behavior" does not assert a strict monotonic trend (Opus 4.5 and 4.6 tie at 4%); avoid overstating

@@ -1,0 +1,9 @@
+s02	u00316	NUMBERS	missing {'1': 1} extra {'10': 1}
+s03	u00517	NUMBERS	missing {'200': 1, '1': 1} extra {'100': 1, '20': 1}
+s19	u01460	NUMBERS	missing {'3': 1} extra {}
+s22	u01669	NUMBERS	missing {'1': 1} extra {'100': 1}
+s22	u01680	NUMBERS	missing {'1': 1} extra {'100': 1}
+s22	u01698	NUMBERS	missing {'1': 1} extra {'100': 1}
+s22	u01703	NUMBERS	missing {'3': 1} extra {'300': 1}
+s22	u01707	NUMBERS	missing {'3': 1, '1': 1} extra {'300': 1, '100': 1}
+s25	u01841	NUMBERS	missing {'1': 1} extra {}

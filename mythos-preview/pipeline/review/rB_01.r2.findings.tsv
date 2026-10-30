@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00613	low	punctuation	一个 “think” 工具	一个“think”工具	No half-width space next to full-width quotes
+u00601	low	gloss	智能体运行框架（agentic harness）	(unchanged)	harness is keep_en=first; gloss here on agentic harness, and u00628 (rB_02) glosses harness again — final pass should keep only one in ch.3
+u00612	low	gloss	夺旗赛（Capture-the-Flag，CTF）	(unchanged)	First ch.3 use of capture-the-flag; u00639 (rB_02) repeats the gloss

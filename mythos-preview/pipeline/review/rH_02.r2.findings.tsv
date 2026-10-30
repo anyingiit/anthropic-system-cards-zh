@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01955	low	readability	在 Claude Mythos Preview 上，不同语言之间总体无害回应率观察到的⟦P⟧差异很小。	对于 Claude Mythos Preview，我们观察到不同语言之间总体无害回应率的⟦P⟧差异很小。	Awkward "rate observed differences" word order; restructured so "observed" modifies the differences, matching source; ⟦P⟧ kept once
+u02007	medium	consistency	；越低越好	；数值越低越好	Align with parallel captions u01953/u01954 (数值越高越好) in the same table series
+u02007	low	gloss	过度拒绝（over-refusal）率	(unchanged)	Gloss splits the compound "过度拒绝率"; final gloss pass may prefer first use elsewhere or 过度拒绝率（over-refusal rate）

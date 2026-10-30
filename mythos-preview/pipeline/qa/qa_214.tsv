@@ -1,0 +1,14 @@
+page	severity	what	where
+214	med	Section heading "Slack 摘录" runs into the body paragraph on the same line instead of being a separate bold heading	top of page, intro paragraph
+214	med	"Slack 用户" and "模型" lines merged into one line in every quote box (line break lost)	all five quote boxes
+214	med	Stray empty green highlight rectangle below text (orphaned highlight from erased [mythos preview] tag)	third quote box (workaholism), lower right
+214	low	Green highlight misplaced: covers "三角锦旗的事。感觉" instead of "[codename]"; extra highlight extends past bracketed text	last quote box
+215	med	"Slack 用户" and "模型" lines merged into one line; green highlight extends over "模型:" label	both quote box headers
+216	low	Text runs to/over the right edge of the box border	lines 1-2 of paragraph 1 and line 2 of paragraph 2
+217	med	"Slack 用户" and "模型:" merged on one line; green highlight spans past the bracket over "模型:"	protein sequence poem box header
+217	low	Text touches/overruns the right border of the box	paragraph starting "是的，他说", line 3
+218	med	Bulleted list of residue pairs (K1<->E5 ... K5<->E1) collapsed into one run-on paragraph; list markers/line breaks lost, leaving a large empty gap below	top box, first paragraph
+220	high	Language column headers misplaced: "中文 法语" crammed into one cell, French column header empty, so labels misalign with data	Table 8.1.1.1.B header row
+221	high	Language column headers misplaced: "中文 法语" crammed into one cell, French column header empty, so labels misalign with data	Table 8.1.1.2.B header row
+228	high	Column headers of BBQ accuracy table crammed into first data column at tiny size; third column header empty	Table 8.2.2.A header row
+230	med	Header text and row labels rendered much smaller than the original (approx. 60% or less), visibly cramped	Table 8.3.1.1.A header "恶意（%）（拒绝率）" and model-name cells

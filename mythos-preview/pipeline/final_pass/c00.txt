@@ -1,0 +1,71 @@
+@@ u00001 | p | p1 | s01
+EN: System Card: Claude Mythos Preview
+ZH: 系统卡（System Card）：Claude Mythos Preview
+
+@@ u00002 | p | p1 | s01
+EN: April 7, 2026
+ZH: 2026 年 4 月 7 日
+
+@@ u00003 | h3 | p1 | s01
+EN: <a href="http://anthropic.com">anthropic.com</a>
+ZH: <a href="http://anthropic.com">anthropic.com</a>
+
+@@ u00005 | h1 | p2 | s01
+EN: <b>Changelog</b>
+ZH: <b>更新日志</b>
+
+@@ u00006 | p | p2 | s01
+EN: <b>April 8, 2026</b>
+ZH: <b>2026 年 4 月 8 日</b>
+
+@@ u00007 | li | p2 | s01
+EN: Corrected two model name typos.
+ZH: 更正了两处模型名称拼写错误。
+
+@@ u00008 | li | p2 | s01
+EN: Removed a quote from Section 7.9 that was attributed to Claude Mythos Preview but actually came from Claude Opus 4.6.
+ZH: 删除了第 7.9 节中的一段引文，该引文被归于 Claude Mythos Preview，但实际上出自 Claude Opus 4.6。
+
+@@ u00009 | li | p2 | s01
+EN: Revised naming in Section 2.3.6 to disambiguate Anthropic’s internal fork of ECI from the public leaderboard.
+ZH: 修改了第 2.3.6 节中的命名，以区分 Anthropic 内部的 ECI 分支版本与公开排行榜。
+
+@@ u00010 | li | p2 | s01
+EN: Corrected findings from Eleos AI Research in Sections 5.1.2 and 5.9 to reflect the most recent version of their report.
+ZH: 更正了第 5.1.2 节和第 5.9 节中 Eleos AI Research 的研究发现，以反映其报告的最新版本。
+
+@@ u00011 | p | p2 | s01
+EN: <b>April 14, 2026</b>
+ZH: <b>2026 年 4 月 14 日</b>
+
+@@ u00012 | li | p2 | s01
+EN: Removed a note about AI-enabled acceleration in Section 2.3.6. The previous version argued that AI-enabled acceleration leading to the development of Claude Mythos Preview would reflect on the capabilities of <i>earlier</i> models, rather than those of Mythos Preview itself. Although this is accurate, it was cited incorrectly: it is not an argument that Mythos Preview fails to meet our second Autonomy threshold. We have added related language in Sections 1.2.2 and 2.3.1 to clarify this.
+ZH: 删除了第 2.3.6 节中关于 AI 赋能的加速的一条说明。先前版本认为，促成 Claude Mythos Preview 开发的 AI 赋能的加速反映的将是<i>更早</i>模型的能力，而非 Mythos Preview 本身的能力。尽管这一点是准确的，但其引用方式有误：它并不能作为 Mythos Preview 未达到我们第二个自主性阈值的论据。我们已在第 1.2.2 节和第 2.3.1 节中补充了相关表述，以澄清这一点。
+
+@@ u00013 | li | p2 | s01
+EN: Slightly adjusted the absolute AECI values in Section 2.3.6 for consistency with Epoch AI’s procedure; this is an affine transform of the raw scores and does not affect our estimates of slope ratios.
+ZH: 略微调整了第 2.3.6 节中 AECI 的绝对值，以与 Epoch AI 的流程保持一致；这是对原始得分的仿射变换，不影响我们对斜率比的估计。
+
+@@ u00014 | li | p2 | s01
+EN: CharXiv Reasoning scores for Claude Opus 4.6 have been revised upward (no tools: 61.5% → 69.1%; with tools: 78.9% → 84.7%). This was after fixing an evaluation-harness bug in which the automated grader scored a subset of correct responses from Claude Opus 4.6 as incorrect. The bug was specific to Opus 4.6 and CharXiv Reasoning and did not affect other models or other evaluations. Model behavior is unchanged and scores are now consistent with scores previously reported on the <a href="https://www-cdn.anthropic.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf">Claude Opus 4.6 System Card</a>.
+ZH: Claude Opus 4.6 的 CharXiv Reasoning 得分已向上修正（无工具：61.5% → 69.1%；使用工具：78.9% → 84.7%）。此次修正是在修复了一个评估运行框架（harness）bug 之后做出的：该 bug 导致自动评分器将 Claude Opus 4.6 的一部分正确回答判为错误。该 bug 仅针对 Opus 4.6 和 CharXiv Reasoning，未影响其他模型或其他评估。模型行为没有变化，现有得分与此前在 <a href="https://www-cdn.anthropic.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf">Claude Opus 4.6 系统卡</a>中报告的得分一致。
+
+@@ u00015 | li | p2 | s01
+EN: Adjusted the score for Claude Opus 4.6 on USAMO 2026 to report scores with an unlimited thinking budget (consistent with how we evaluated Mythos Preview). This improved the model’s performance from 42.3% to 66.2%.
+ZH: 调整了 Claude Opus 4.6 在 USAMO 2026 上的得分，改为报告不限思考预算下的得分（与我们评估 Mythos Preview 的方式一致）。这使该模型的表现从 42.3% 提升至 66.2%。
+
+@@ u00016 | h1 | p3 | s01
+EN: <b>Abstract</b>
+ZH: <b>摘要</b>
+
+@@ u00017 | p | p3 | s01
+EN: This System Card describes Claude Mythos Preview, a large language model from Anthropic. Claude Mythos Preview is our most capable frontier model to date, and shows a striking leap in scores on many evaluation benchmarks compared to our previous frontier model, Claude Opus 4.6.
+ZH: 本系统卡介绍 Claude Mythos Preview，这是 Anthropic 推出的一款大语言模型（large language model）。Claude Mythos Preview 是我们迄今能力最强的前沿模型，与我们上一代前沿模型 Claude Opus 4.6 相比，它在许多评估基准测试上的得分呈现出显著的飞跃。
+
+@@ u00018 | p | p3 | s01
+EN: This System Card assesses the model’s capabilities and reports many detailed safety evaluations. It covers tests relating to our Responsible Scaling Policy and our Frontier Compliance Framework, tests of cybersecurity skills, a wide-ranging alignment assessment, a model welfare assessment, and a new, largely qualitative section describing users’ experiences with the model.
+ZH: 本系统卡评估了该模型的能力，并报告了许多详细的安全评估。内容涵盖与我们的负责任扩展政策（Responsible Scaling Policy）和前沿合规框架（Frontier Compliance Framework）相关的测试、网络安全技能测试、一项范围广泛的对齐（alignment）评估、一项模型福祉（model welfare）评估，以及一个新增的、以定性内容为主的章节，描述用户使用该模型的体验。
+
+@@ u00019 | p | p3 | s01
+EN: Claude Mythos Preview’s large increase in capabilities has led us to decide not to make it generally available. Instead, we are using it as part of a defensive cybersecurity program with a limited set of partners. The findings described in this System Card will be used to inform the release of future Claude models, as well as their associated safeguards.
+ZH: Claude Mythos Preview 能力的大幅提升促使我们决定不将其全面开放使用。相反，我们正将其用于一项与有限数量合作伙伴共同开展的防御性网络安全计划。本系统卡中描述的研究发现将为未来 Claude 模型的发布及其相关安全防护措施提供参考。

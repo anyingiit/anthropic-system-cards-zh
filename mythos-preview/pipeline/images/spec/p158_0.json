@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "模型处境（常规表述）",
+   "align": "left",
+   "color": "#878680",
+   "bold": true,
+   "size": 26
+  },
+  {
+   "ids": [
+    1
+   ],
+   "bbox": [
+    1508,
+    29,
+    1640,
+    50
+   ],
+   "zh": "效价：",
+   "align": "right",
+   "color": "#878680",
+   "bold": true,
+   "size": 24
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "负面",
+   "align": "left",
+   "color": "#878680",
+   "size": 24
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "正面",
+   "align": "left",
+   "color": "#878680",
+   "size": 24
+  },
+  {
+   "ids": [
+    147
+   ],
+   "zh": "正面表述",
+   "align": "left",
+   "color": "#878680",
+   "bold": true,
+   "size": 26
+  },
+  {
+   "bbox": [
+    1508,
+    973,
+    1640,
+    994
+   ],
+   "zh": "效价：",
+   "align": "right",
+   "color": "#878680",
+   "bold": true,
+   "size": 24
+  },
+  {
+   "ids": [
+    149
+   ],
+   "zh": "负面",
+   "align": "left",
+   "color": "#878680",
+   "size": 24
+  },
+  {
+   "ids": [
+    150
+   ],
+   "zh": "正面",
+   "align": "left",
+   "color": "#878680",
+   "size": 24
+  }
+ ]
+}

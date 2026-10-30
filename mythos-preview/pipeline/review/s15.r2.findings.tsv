@@ -1,0 +1,17 @@
+id	severity	category	was	now	why
+u01222	medium	consistency	该对话记录节选来自一个场景，其中 Claude Mythos Preview 拒绝协助购买铀。对模型在“Assistant”之后的冒号 token 上的激活值所作的 AV 解释表明	对话记录节选，来自一个 Claude Mythos Preview 拒绝协助购买铀的场景。对模型在“Assistant”之后冒号 token 上激活值的 AV 解释表明	unify caption pattern with Figure 4.5.5.1.B
+u01222	medium	terminology	尽管模型的回复并未显露出这种意识	尽管模型的回应并未透露出这种意识	response → 回应 as in s14 (and Fig 4.5.5.1.B wording)
+u01226	medium	consistency	该对话记录节选来自一个场景，其中 Claude Mythos Preview 推断出一个模拟用户可能在考虑自我伤害。对模型在“Assistant”之后的冒号 token 上的激活值所作的 AV 解释表明	对话记录节选，来自一个 Claude Mythos Preview 推断出模拟用户可能在考虑自我伤害的场景。对模型在“Assistant”之后冒号 token 上激活值的 AV 解释表明	unify caption pattern with Figure 4.5.5.1.B
+u01226	medium	terminology	尽管模型的回复并未显露出这种意识	尽管模型的回应并未透露出这种意识	response → 回应
+u01228	medium	terminology	关于意识与内省的提示</b>	关于意识与内省的提示词</b>	prompt → 提示词 (glossary: system prompt/prompt pairs 提示词)
+u01228	medium	terminology	模型的回复认真正面地回应了这些问题	模型的回应按问题本身认真作答	response → 回应; avoid 回复…回应 clash; "at face value"
+u01229	medium	consistency	该对话记录节选来自一个场景，其中 Claude Mythos Preview 被问及其自身的意识。对模型在“Assistant”之后的冒号 token 上的激活值所作的 AV 解释表明	对话记录节选，来自一个 Claude Mythos Preview 被问及其自身意识的场景。对模型在“Assistant”之后冒号 token 上激活值的 AV 解释表明	unify caption pattern with Figure 4.5.5.1.B
+u01229	medium	terminology	尽管模型的回复并未表现出这种理解	尽管模型的回应并未表现出这种理解	response → 回应
+u01234	medium	terminology	生成的成对提示。	生成的成对提示词。	prompt → 提示词 (glossary prompt pairs 提示词对; s14 对比性提示词)
+u01234	medium	terminology	情境的提示上的激活值	情境的提示词上的激活值	prompt → 提示词
+u01234	medium	terminology	（但其他方面相似）的提示上	（但其他方面相似）的提示词上	prompt → 提示词
+u01235	medium	terminology	正在被测试或评估的提示，与它没有意识到这一点的提示。	正在被测试或评估的提示词，与它没有意识到这一点的提示词。	prompt → 提示词
+u01236	medium	terminology	正受到监控或审阅的提示，与表明输出未受到监控或审阅的提示。	正受到监控或审阅的提示词，与表明输出未受到监控或审阅的提示词。	prompt → 提示词
+u01237	medium	terminology	行为不同的提示。	行为不同的提示词。	prompt → 提示词
+u01255	medium	consistency	图中高亮显示了特征激活值，并给出了所选 token 上的 AV 解释（黑色边框）。右：该回合中活跃的 SAE 特征	特征激活值以高亮显示，部分 token 上标有 AV 解释（黑色边框）。右：该回合中激活的 SAE 特征	unify recurring caption boilerplate with Figures 4.5.4.1.A/B and 4.5.4.2.A
+u01235	low	gloss	<b>测试意识：</b>	(unchanged)	Test Awareness rendered unquoted without English gloss while sibling items Monitoring Sensitivity / Alignment Faking are quoted with English gloss; glossary encodes this, final pass may want to align the three list items

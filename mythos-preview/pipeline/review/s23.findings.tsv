@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01768	low	readability	包括在它看起来颇为投入的对话中，以及在通常不会被认为令人不快的话题上	包括在它看起来颇为投入、话题也通常不会被认为令人不快的对话中	source describes one set of conversations (engaged-in, on non-unpleasant topics); draft split into two separate conditions
+u01775	low	readability	7.4 对行为的定性评估：软件工程	7.4 软件工程	heading is split across two units; restructure so the two lines read as one heading
+u01776	low	readability	情境	情境中行为的定性评估	continuation of split heading 7.4

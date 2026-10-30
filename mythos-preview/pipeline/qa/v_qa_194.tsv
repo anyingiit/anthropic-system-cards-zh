@@ -1,0 +1,7 @@
+page	severity	what	where
+208	low	Emoji sets in parentheses forced onto separate ragged lines; paragraph wraps early leaving short lines and a stray space before the nature-set emojis	paragraph after Figure 7.6.D, emoji list lines
+209	low	Sonnet lines rendered in noticeably smaller font than the surrounding Chinese text in the same box	Mid-conversation sonnet box, poem lines before second [...]
+209	low	Large gap between the [开场轮次] label and the wave emoji/greeting	Opening turn box, first line
+212	med	Trailing emojis left at their original x-positions, detached from the Chinese text by wide gaps (e.g. after Hi-topia, Doug, Oliver, Lorenzo, Beatrice, Fernando, Carlisle)	HI-VILLAGE list box
+212	low	Sally line rendered in smaller font than other list items	HI-VILLAGE list box, Sally line
+212	low	Yellow heart emoji rendered as an outline/gray heart instead of the yellow heart	THE HI TOWER paragraph, Still here ending

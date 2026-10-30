@@ -1,0 +1,11 @@
+u02147	consistency	prompts: 提示 -> 提示词 per chapter usage
+u02207	gloss-added	computer use first running-text occurrence
+u02223	gloss-added	uplift
+u02223	gloss-moved	helpful-only gloss moved here from cell u02405
+u02405	gloss-moved	helpful-only gloss removed from table cell (moved to u02223)
+u02224	gloss-added	harness
+u02234	gloss-added	indirect prompt injection
+u02238	gloss-added	red-teaming
+u02281	gloss-added	attack success rate (ASR), first running-text use with ASR
+u02345	consistency	table header aligned with other per-question tables
+u02351	gloss-added	extended thinking first non-cell occurrence

@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u01064	high	omission-hedge	我们的结果表明，在这种不使用扩展思考的设置下，Claude Mythos Preview 的隐蔽能力并不比 Claude Opus 4.6 强得非常显著	我们的结果构成反面证据，不支持在这种不使用扩展思考的设置下 Claude Mythos Preview 的隐蔽能力比 Claude Opus 4.6 强得非常显著这一判断	"""evidence against X"" rendered as a flat assertion ""results show not X"""
+u01070	medium	terminology	的提示词引出。</b>	的基于提示词的能力激发。</b>	"""Prompt elicitation"" here is capability elicitation; glossary 能力激发, not 引出"
+u01073	low	readability-hedge	那么一种可能的策略是利用	那么一种看似合理的策略可能是利用	"""plausible strategy might be"" - restore ""might"""
+u01107	high	omission-hedge	对话记录审阅揭示了这种表现欠佳的一个原因。	对话记录审阅提示了这种表现欠佳的一个可能原因。	"""suggests a reason"" rendered as ""reveals the reason""; hedge lost"
+u01122	medium	tag	与 Karvonen et al. 提出的有监督方法区分开来。<sup>22</sup>我们将	与 Karvonen et al.<sup>22</sup> 提出的有监督方法区分开来。我们将	"<sup>22</sup> moved away from the cited author; restored to semantic position after ""Karvonen et al."""
+u01127	medium	meaning	监控模型激活值中值得关注的行为或推理模式的特征信号	监控模型激活值中令人担忧的行为或推理模式的特征信号	"""concerning"" weakened to ""noteworthy"""
+u01127	high	omission-hedge	同时也证明白盒探测可以成为	同时也可作为证据，表明白盒探测可以成为	"""as evidence that"" rendered as ""proves that""; overstated certainty"

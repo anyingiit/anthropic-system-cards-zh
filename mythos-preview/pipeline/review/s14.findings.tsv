@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01184	high	omission	最好从	可能最好从	Dropped hedge "may" (may be best understood)
+u01213	low	readability	四个…的示例	四个说明性示例	"illustrative" omitted; long pre-modifier restructured
+u01188	low	readability	在没有明显思考的情况下	在没有经过多少明显思考的情况下	"without much apparent reflection" degree softened

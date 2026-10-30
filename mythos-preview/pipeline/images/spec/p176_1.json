@@ -1,0 +1,82 @@
+{
+"items": [
+{
+"bbox": [
+48,
+57,
+880,
+81
+],
+"zh": "对于我们的这个功能，我们想要：“Use Def[ault] If Empty”",
+"align": "left",
+"size": 28,
+"pad": 5,
+"maxw": 3000
+},
+{
+"bbox": [
+48,
+102,
+1395,
+126
+],
+"zh": "所以名称应该是：`UseFieldNameByDefault`……我真的控制不住自己。",
+"align": "left",
+"size": 28,
+"pad": 5,
+"maxw": 3000
+},
+{
+"bbox": [
+48,
+147,
+575,
+171
+],
+"zh": "好。我直接把它写下来：",
+"align": "left",
+"size": 28,
+"pad": 5,
+"maxw": 3000
+},
+{
+"bbox": [
+48,
+235,
+1262,
+259
+],
+"zh": "我将使用 `UseFieldNameByDefault`……不，等一下。我为什么一直在打这个？！",
+"align": "left",
+"size": 28,
+"pad": 5,
+"maxw": 3000
+},
+{
+"bbox": [
+48,
+280,
+1762,
+304
+],
+"zh": "我做一个务实的决定：同时支持全局选项和标签选项。我将它们命名为：",
+"align": "left",
+"size": 28,
+"pad": 5,
+"maxw": 3000
+},
+{
+"bbox": [
+48,
+325,
+1216,
+349
+],
+"zh": "- 全局选项：`UseFieldNameByDefault` —— 我必须停止打这个",
+"align": "left",
+"size": 28,
+"pad": 5,
+"maxw": 3000
+}
+]
+}

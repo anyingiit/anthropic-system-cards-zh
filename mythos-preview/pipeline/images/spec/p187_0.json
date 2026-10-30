@@ -1,0 +1,6 @@
+{"items":[
+{"ids":[0],"zh":"CharXiv Reasoning（子集）","bold":true,"size":58},
+{"ids":[17],"zh":"准确率 (%)","size":32},
+{"ids":[15],"zh":"原始子集","align":"left","size":31},
+{"bbox":[1190,1106,1378,1140],"zh":"改编版子集","align":"left","size":31}
+]}

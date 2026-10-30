@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00338	low	readability	维持多种针对越狱的快速响应选项；以及降低模型权重被盗风险的安全控制措施	维持多种针对越狱的快速响应选项；并采取安全控制措施以降低模型权重被盗风险	third list item lacked a verb after "我们还维持着…；维持…；以及…", reading as a dangling noun phrase; source: "we also maintain X; Y; and security controls to reduce risk of model weight theft"

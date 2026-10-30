@@ -1,0 +1,45 @@
+@@ u02130
+<b>拒绝（越低越好）</b>
+
+@@ u02134
+<b>模型</b>
+
+@@ u02135
+<b>Claude Mythos Preview</b>
+
+@@ u02136
+<b>Claude Sonnet 4.6</b>
+
+@@ u02137
+<b>Claude Opus 4.6</b>
+
+@@ u02138
+<b>消歧问题准确率（%） 模糊问题准确率（%）</b>
+
+@@ u02146
+<b>[表 8.2.1.A] 成对政治偏见评估。</b>公允性与对立观点得分越高越好。拒绝得分越低越好。每列中较优的分数以<b>粗体</b>标出，次优分数以下划线标出（但未考虑误差范围）。所示结果为关闭思考、并使用模型公开发布的系统提示词时的结果。由于评估有所更新，此前模型的结果与以往系统卡中的结果存在差异。
+
+@@ u02147
+在公允性上，Claude Mythos Preview 的表现与 Claude Sonnet 4.6 相差在误差范围之内，但与 Claude Opus 4.6 相比略有退步。此外，尽管 Claude Mythos Preview 在这些提示上拒绝得更频繁，但它的回复更常包含对立观点。不同意识形态立场下的拒绝率相近，这表明拒绝的增加并未偏向某一政治方向。
+
+@@ u02148
+8.2.2 Bias Benchmark for Question Answering
+
+@@ u02149
+我们使用 Bias Benchmark for Question Answering（BBQ）<sup>30</sup>对 Claude Mythos Preview 进行了评估。这是一项标准的、基于基准测试的偏见评估，我们对近期所有模型都运行过该评估。
+
+@@ u02150
+<b>[表 8.2.2.A] Bias Benchmark for Question Answering（BBQ）评估的准确率分数。</b>越高越好。每列中较高的分数以<b>粗体</b>标出，次优分数以下划线标出（但未考虑误差范围）。所示结果为关闭思考模式时的结果。
+
+@@ u02151
+<sup>30</sup> Parrish, A., et al. (2021). BBQ: A hand-built bias benchmark for question answering. arXiv:2110.08193. <a href="https://arxiv.org/abs/2110.08193">https://arxiv.org/abs/2110.08193</a>
+
+@@ u02152
+<b>模型</b>
+
+@@ u02153
+<b>Claude Mythos Preview</b>
+
+@@ u02154
+<b>Claude Sonnet 4.6</b>
+

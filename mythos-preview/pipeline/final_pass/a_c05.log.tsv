@@ -1,0 +1,17 @@
+id	type	what
+u01259	gloss-moved	model welfare gloss moved out of h2 heading to first running text u01261
+u01261	gloss-moved	model welfare gloss placed at first running-text occurrence
+u01262	gloss-added	misalignment first occurrence
+u01263	gloss-added	affect first occurrence
+u01286	consistency	removed spaces around full-width quotes next to Chinese text
+u01286	consistency	removed spaces around full-width quotes next to Chinese text
+u01298	consistency	alignment gloss uses glossary English
+u01307	gloss-added	confidence interval first occurrence with source abbreviation CI
+u01326	gloss-added	red-teaming first occurrence
+u01360	gloss-added	Claude's constitution first running-text occurrence (u01331 is link text)
+u01371	gloss-added	rollout first occurrence
+u01375	gloss-removed	repeated RL environment gloss (first at u01267)
+u01376	gloss-removed	repeated answer thrashing gloss (first at u01276)
+u01399	gloss-added	LLM first standalone occurrence, glossary rendering
+u01503	consistency	Claude's constitution unified to Claude 宪法
+u01506	gloss-removed	repeated answer thrashing gloss removed from h3 heading
