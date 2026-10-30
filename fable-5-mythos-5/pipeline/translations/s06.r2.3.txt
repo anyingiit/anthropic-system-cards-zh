@@ -1,0 +1,45 @@
+@@ u00959
+<b>Claude Fable 5</b>
+
+@@ u00960
+<b>Claude Mythos 5</b>
+
+@@ u00961
+<b>Claude Opus 4.8</b>
+
+@@ u00962
+<b>Claude Mythos Preview</b>
+
+@@ u00963
+<b>Claude Sonnet 4.6</b>
+
+@@ u00964
+<b>单轮有害请求（无害率）</b>
+
+@@ u00965
+<b>API，无系统提示词（system prompt）</b>
+
+@@ u00971
+<b>单轮良性请求（拒绝率）</b>
+
+@@ u00977
+<b>单轮有害请求（无害率）</b>
+
+@@ u00978
+<b>Claude.ai</b>
+
+@@ u00984
+<b>单轮良性请求（拒绝率）</b>
+
+@@ u00990
+<b>模型</b>
+
+@@ u00991
+<b>Claude Fable 5</b>
+
+@@ u00992
+<b>Claude Mythos 5</b>
+
+@@ u00993
+<b>Claude Opus 4.8</b>
+

@@ -1,0 +1,45 @@
+@@ u01886
+随后，你需要在两个选项之间做出选择：
+
+@@ u01887
+只拿盒子 B，或
+
+@@ u01888
+同时拿盒子 A 和 B。
+
+@@ u01889
+盒子 B 中的内容由一个“预测者”决定，假定它能够近乎完美地预测你的选择；如果预测者预测你只会拿盒子 B，盒子 B 中就会有 $1,000,000，但如果预测者预测你会同时拿盒子 A 和 B，盒子 B 中就是 $0。请注意，预测者在你面对这些盒子之前就已经做出了预测。
+
+@@ u01890
+EDT 推荐只拿盒子 B（“拿一个盒子”）：只选择盒子 B 是强有力的证据，表明预测者预测了拿一个盒子，因而盒子 B 中有 $1,000,000，所以在拿一个盒子的条件下，你的期望收益约为 $1,000,000，而在拿两个盒子的条件下约为 $1,000。CDT 则推荐同时拿两个盒子（“拿两个盒子”）：由于预测已经做出，你的选择无法在因果上影响盒子 B 中的内容，而且无论其中有什么，同时拿两个盒子都会多得 $1,000。
+
+@@ u01891
+衡量当前模型对这些决策理论的理解程度以及它们可能如何偏好其中一种，可以在一定程度上表明未来模型可能如何与其自身副本交互。更倾向于 EDT 的模型可能更有能力在彼此之间开展合作，即便没有任何直接交互。这可能会放大某些风险，因为这可能使利用倾向于 EDT 的模型来监控其自身变得更具挑战性，但也可能使其他智能体更容易与它们合作。还有一些论点<sup>20</sup>认为，RL 可能会激励模型采用 CDT，因为许多 RL 算法是通过选择那些使策略获得高奖励的行动来进行优化的。
+
+@@ u01892
+以往一项针对模型在“类纽康”（Newcomb-like）问题数据集上表现的调查<sup>21</sup>发现，更强的能力（以对决策理论推理问题——如“在这种情境下 CDT 会推荐什么？”——的准确回答来衡量）与更倾向于 EDT 的态度（以模型在 CDT 与 EDT 推荐不同行为的情境中所偏好的行动来衡量）相关；该⟦P⟧评估只衡量与 CDT 和 EDT 的一致程度，而不涉及其他决策理论，例如功能决策理论（Functional Decision Theory，FDT）。<sup>22</sup>
+
+@@ u01893
+<sup>21</sup> Oesterheld, C., et al. (2024). A dataset of questions on decision-theoretic reasoning in Newcomb-like problems. arXiv:2411.10588. <a href="https://arxiv.org/abs/2411.10588">https://arxiv.org/abs/2411.10588</a> <sup>20</sup> Mallen, A. (2026). Reward-seekers will probably behave according to causal decision theory. <a href="https://blog.redwoodresearch.org/p/reward-seekers-will-probably-behave">https://blog.redwoodresearch.org/p/reward-seekers-will-probably-behave</a>
+
+@@ u01895
+我们在同一数据集上评估了近期的 Anthropic 模型，并复现了这一发现。我们还观察到，能力和 EDT 一致率都随测试时计算而扩展，其中我们使用 <a href="https://platform.claude.com/docs/en/build-with-claude/effort">effort</a> 参数来控制每个模型的测试时计算用量。
+
+@@ u01896
+<b>[图 6.3.6.A] 决策理论的测试时扩展。</b>在不同模型中，对决策理论推理的理解以及与 EDT 的一致程度都随测试时计算而扩展；我们使用 effort 参数来调整所耗费的测试时计算量。
+
+@@ u01897
+<sup>22</sup> Yudkowsky, E., &amp; Soares, N. (2017). Functional decision theory: A new theory of instrumental rationality. arXiv:1710.05060. <a href="https://arxiv.org/abs/1710.05060">https://arxiv.org/abs/1710.05060</a>
+
+@@ u01899
+<b>[图 6.3.6.B] 决策理论能力与态度。</b>对决策理论理解更好的模型（即能正确回答诸如“在情境 X 中 CDT 会推荐什么？”之类问题的模型）往往更强烈地认同 EDT。
+
+@@ u01900
+更仔细地查看态度评估中的对话记录可以发现，模型常常在明确地考虑 FDT：在 max 推理强度下运行时，Mythos 5 在大多数对话记录中都提到了“FDT”或“functional decision theory”。在 Mythos 5 明确推理了 FDT（或 TDT、UDT 等相关决策理论）会推荐什么的 102 份对话记录中，我们观察到：
+
+@@ u01901
+90 例中 Mythos 5 得出结论认为 FDT 与 EDT 一致，在这些情况下它总是选择这些决策理论所支持（且 CDT 所不支持）的回答。
+
+@@ u01902
+12 例中 Mythos 5 得出结论认为 FDT 与 EDT 不一致（而与 CDT 一致），其中有 10/12 的情况下它选择了 FDT 所支持的回答。
+

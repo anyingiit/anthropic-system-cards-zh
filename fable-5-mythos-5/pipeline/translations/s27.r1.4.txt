@@ -1,0 +1,45 @@
+@@ u02711
+<b>[图 8.11.A] ArxivMath（3 月和 4 月）准确率分数。</b>Claude 模型在无工具设置下以 max 推理强度进行评估。
+
+@@ u02712
+8.12 CritPt
+
+@@ u02713
+CritPt（Complex Research using Integrated Thinking–Physics Test）<sup>43</sup> 是由活跃的物理研究人员构建的研究级物理问题基准测试。它包含 70 个综合性挑战，每个挑战模拟一个入门级研究项目，涵盖 11 个子领域，包括凝聚态物理、量子物理、原子物理、分子物理、光学物理、天体物理、高能物理、统计物理和核物理。答案采用机器可验证的格式，并由面向物理学的自动评分流水线进行评分。我们采用由 <a href="https://artificialanalysis.ai/evaluations/critpt">Artificial Analysis</a> 通过 CritPt 评分 API 运行的独立评估。Claude Mythos 5 在 CritPt 上得分 28.6%，领先 GPT-5.5（27.1%），并比 Claude Opus 4.8（20.9%）提高了 7.7 个百分点。
+
+@@ u02714
+<sup>43</sup> Zhu, M., et al. (2025). Probing the critical point (CritPt) of AI reasoning: A frontier physics research benchmark. arXiv:2509.26574. <a href="https://arxiv.org/abs/2509.26574">https://arxiv.org/abs/2509.26574</a>
+
+@@ u02716
+<b>评估（F1 分数）</b>
+
+@@ u02717
+<b>GraphWalks BFS 256K 子集</b>
+
+@@ u02718
+<b>GraphWalks BFS 1M 子集</b>
+
+@@ u02719
+<b>GraphWalks Parents 256K 子集</b>
+
+@@ u02720
+<b>GraphWalks Parents 1M 子集</b>
+
+@@ u02721
+<b>Claude Mythos 5</b>
+
+@@ u02726
+<b>Claude Mythos Preview</b>
+
+@@ u02731
+<b>Claude Opus 4.8</b>
+
+@@ u02736
+<b>GPT-5.5</b>
+
+@@ u02741
+<b>[图 8.12.A] CritPt 准确率分数</b>。由 <a href="https://artificialanalysis.ai/evaluations/critpt">Artificial Analysis</a> 评估。
+
+@@ u02742
+8.13 长上下文：GraphWalks
+

@@ -1,0 +1,9 @@
+id	severity	category	was	now	why
+u00870	medium	terminology	红队测试人员	红队成员	glossary red teamer = 红队成员; matches s08/s10 r2
+u00871	medium	terminology	红队测试人员	红队成员	glossary red teamer = 红队成员
+u00876	medium	terminology	红队测试人员	红队成员	glossary red teamer = 红队成员
+u00877	medium	terminology	红队测试人员（x2）	红队成员	glossary red teamer = 红队成员
+u00891	medium	terminology	红队测试演练	红队演练	glossary red teaming exercise = 红队演练
+u00886	low	punctuation	指明了 ⟦P⟧ 一组	指明了⟦P⟧一组	consistent placement of page marker without spaces (as in u00857, u00864)
+u00877	low	gloss	脚手架（scaffold）；系统提示词（system prompt）	(unchanged)	possible misplaced first-use glosses: scaffold appears unglossed earlier in chapter 3 (u00844)
+u00871	low	gloss	采样轨迹（rollout）	(unchanged)	gloss format 中文（English） ok; verify it is first chapter-3 occurrence

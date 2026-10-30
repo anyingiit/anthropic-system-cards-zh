@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02833	medium	terminology	最高推理强度	max 推理强度	"maximum effort" is the max effort level; glossary renders it max 推理强度
+u02838	medium	terminology	同伴智能体	对等智能体	glossary: peer agent = 对等智能体; keep consistent with u02835
+u02873	low	readability	弄反了	调换了	"swapped" means exchanged positions, not reversed

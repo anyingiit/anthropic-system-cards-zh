@@ -1,0 +1,3 @@
+page	severity	what	where
+84	med	Both column headers ("Disambiguated accuracy (%)" and "Ambiguous accuracy (%)") squeezed into the middle header cell in tiny font; third header cell left empty, so the Ambiguous column has no header	Table 4.4.2.A header row
+88	low	Middle column header "Malicious (%) (refusal rate)" rendered noticeably smaller than the neighbouring header cells	Table 5.1.1.A header row

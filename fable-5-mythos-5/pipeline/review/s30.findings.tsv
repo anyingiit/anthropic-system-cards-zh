@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u02919	low	readability	任一单一图像维度最大 1,568px	任一图像维度最大 1,568px	redundant 任一单一
+u02919	low	readability	任一单一图像维度最大 2,576px	任一图像维度最大 2,576px	redundant 任一单一
+u02927	low	readability	并以提取出的文本形式提供在沙箱化的环境中	并在沙箱化的环境中以提取出的文本形式提供	awkward word order
+u02937	low	readability	并由一个基于模型的评分者（Claude Opus 4.8）表达每次偏好。结果显示，在与 Claude Sonnet 4.6 的比较中，Fable/Mythos 5 在 90% 的比较中被偏好；与 Claude Opus 4.8 相比为 74%；与 Claude Mythos Preview 相比为 64%。	每次偏好均由一个基于模型的评分者（Claude Opus 4.8）给出。结果显示，Fable/Mythos 5 相对 Claude Sonnet 4.6 在 90% 的比较中被偏好，相对 Claude Opus 4.8 为 74%，相对 Claude Mythos Preview 为 64%。	redundant repetition of 比较; clumsy structure
+u02938	low	readability	<b>[图 8.17.3.1.A] 该评估的评分者更偏好 Claude Fable 5</b>：在 74% 的两两比较中，其优于 Claude Opus 4.8。	<b>[图 8.17.3.1.A] 该评估的评分者偏好 Claude Fable 5</b>，在 74% 的两两比较中更偏好它而非 Claude Opus 4.8。	其优于 asserts superiority; source says grader preferred
+u02951	low	readability	任务涉及在类生产环境的 MCP 服务器环境中进行多次工具调用	任务涉及在接近生产环境的多个 MCP 服务器环境中进行多次工具调用	awkward 类生产环境的…环境 repetition; across environments plural

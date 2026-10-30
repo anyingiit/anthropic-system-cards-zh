@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00759	medium	terminology	隐秘能力	隐蔽能力	glossary: covert capability = 隐蔽能力
+u00752	low	readability	任何明确的、具有欺骗性或高度出人意料且并非…的行动	任何明确实例，表明模型采取了具有欺骗性或高度出人意料、且并非…的行动	stacked attributives hard to parse
+u00764	low	readability	风险的类似情形同样适用	相关风险类似的风险同样存在	awkward rendering of "risks analogous to those ... apply"
+u00765	low	readability	这些情境与…相重叠，或…之外，这两种情况都有些不太可能	这些情境有些不太可能与…相重叠，也有些不太可能…之外	English-order clause stacking; hedge kept

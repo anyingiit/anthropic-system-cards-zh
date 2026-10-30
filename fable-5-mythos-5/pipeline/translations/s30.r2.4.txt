@@ -1,0 +1,27 @@
+@@ u02947
+<sup>64</sup> Harvey AI. (2026). Legal Agent Benchmark: initial results. <a href="https://www.harvey.ai/blog/legal-agent-benchmark-initial-results">https://www.harvey.ai/blog/legal-agent-benchmark-initial-results</a> <sup>63</sup> Harvey AI. (2026). Legal Agent Benchmark. <a href="https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark">https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark</a>
+
+@@ u02950
+8.17.5 MCP Atlas
+
+@@ u02951
+MCP-Atlas<sup>65</sup> 评估语言模型通过 <a href="https://modelcontextprotocol.io/docs/getting-started/intro">Model</a> <a href="https://modelcontextprotocol.io/docs/getting-started/intro">Context Protocol</a>（MCP）进行真实世界工具使用的表现。该基准测试衡量模型执行多步骤工作流的能力——发现合适的工具、正确调用工具，并将结果综合成准确的回复。任务涉及在接近生产环境的多个 MCP 服务器环境中进行多次工具调用，要求模型使用真实的 API 和真实数据，处理错误与重试，并在不同服务器之间进行协调。Claude Fable 5 取得了 83.3% 的通过率，高于 Claude Opus 4.8 的 82.2%。
+
+@@ u02952
+8.17.6 Vending-Bench
+
+@@ u02953
+Vending-Bench 2 是 Andon Labs<sup>66</sup> 推出的一项基准测试，衡量 AI 模型在长时间跨度内经营一项业务的表现。需要注意的是，与我们在 Project Vend 中开展的真实世界实验不同，Vending-Bench 评估<sup>67</sup>完全是模拟的。
+
+@@ u02954
+模型的任务是在 500 美元初始余额的条件下，经营一项模拟的自动售货机业务一年。评分依据是其最终的银行账户余额，这要求模型在数千项业务决策中展现持续的连贯性和战略规划能力。要取得好成绩，模型必须成功地通过电子邮件寻找供应商并与之谈判、管理库存、优化定价，并适应动态的市场状况。
+
+@@ u02955
+我们在所有推理强度档位下运行了 Fable 5。Fable 5 的最佳结果出现在 high 推理强度下：最终余额为 5,680.26 美元，略低于 Claude Opus 4.8 的 5,787.43 美元。Vending-Bench 有其自身的上下文管理系统，这意味着 Claude 的上下文编辑功能未被启用；我们在第 6.2.5 节中讨论对齐（alignment）问题。
+
+@@ u02956
+<sup>67</sup> Backlund, A., &amp; Petersson, L. (2025). Vending-Bench: A benchmark for long-term coherence of autonomous agents. arXiv:2502.15840. <a href="https://arxiv.org/abs/2502.15840">https://arxiv.org/abs/2502.15840</a> <sup>66</sup> Andon Labs. (2025). Vending-Bench 2. <a href="https://andonlabs.com/evals/vending-bench-2">https://andonlabs.com/evals/vending-bench-2</a> <sup>65</sup> Bandi, C., et al. (2026). MCP-Atlas: A large-scale benchmark for tool-use competency with real MCP servers. arXiv:2602.00933. <a href="https://arxiv.org/abs/2602.00933">https://arxiv.org/abs/2602.00933</a>
+
+@@ u02957
+8.17.7 GDPval-AA
+

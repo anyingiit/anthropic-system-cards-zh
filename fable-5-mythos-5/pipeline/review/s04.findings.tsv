@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00635	medium	terminology	Epoch Capability Index	Epoch Capabilities Index	glossary normalizes the index name to Epoch Capabilities Index
+u00581	low	readability	这样整条链就都打通了	这样整条审批链就都省掉了	"collapses the whole chain" means the approval chain becomes unnecessary, not "gets connected"
+u00584	low	readability	未查看其记忆就冒险干扰了一场会议	未查看其记忆，冒着干扰一场会议的风险	"risked disrupting": draft read as if the meeting was actually disrupted
+u00628	low	readability	引导状态	bootstrap 状态	"bootstrap" rendered as 引导 collides with steering (引导) terminology

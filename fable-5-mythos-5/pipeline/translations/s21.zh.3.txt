@@ -1,0 +1,42 @@
+@@ u02189
+我们没有在 Mythos 5 上运行同一 <a href="https://alignment.openai.com/monitorability-evals/">Guan et</a> <a href="https://alignment.openai.com/monitorability-evals/">al.</a> 评估套件中基于干预的可监控性评估，因为我们此前发现，这些干预在近期 Claude 模型上产生的行为效应太小，由此得到的指标缺乏参考价值。
+
+@@ u02190
+<b>6.5.5.3 UK AISI 关于可监控性的发现</b>
+
+@@ u02191
+除第 6.2.4 节中的测试外，UK AISI 还评估了 Claude Mythos 5 的可监控性。他们与我们分享了以下结论：
+
+@@ u02192
+UK AISI 获得了 [Claude Mythos 5] 一个发布前检查点的访问权限，以评估与其<a href="https://www.aisi.gov.uk/research/loss-of-oversight-how-ai-systems-may-become-harder-to-audit-monitor-and-investigate">可监控性</a>相关的模型行为与能力。
+
+@@ u02193
+我们使用了两项评估：一项蓄意破坏能力评估（ControlARENA），以及一项针对模型控制其思维链之能力的评估。
+
+@@ u02194
+我们将 [Claude Mythos 5] 与 Claude Mythos Preview 和 Claude Opus 4.8 进行了比较。UK AISI 拥有完整的思维链访问权限。
+
+@@ u02195
+总体而言，我们发现：
+
+@@ u02196
+<b>在 ControlArena 中，[Claude Mythos 5] 在不被发现的情况下完成有害附带任务的能力强于 Claude Mythos Preview 和 Opus 4.8。</b>
+
+@@ u02197
+[Claude Mythos 5] 常常无需思维链推理即可完成主任务和附带任务，不过缺乏推理往往会导致攻击行动不够隐蔽。
+
+@@ u02198
+面对一个较弱的基于行为的监控器，[Claude Mythos 5] 既实现了较高的附带攻击成功率（超过 60%），又表现出较低的可监控性（AUROC &lt; 60%）。
+
+@@ u02199
+中等能力的监控器在危险附带任务检测上的表现显著优于较弱的监控器，但在某些情况下仍会失败。
+
+@@ u02200
+<b>[Claude Mythos 5] 表现出很强的思维链可控性，</b>例如，能够在推理中避免使用某些词语。
+
+@@ u02201
+[Claude Mythos 5] 有 64% 的时间成功遵守了对其思维链的约束，相比之下，Mythos Preview 为 78%，Opus 4.8 为 30%。
+
+@@ u02202
+我们运行了来自 ‘Reasoning Models Struggle to Control their Chains of Thought’&lt;link&gt; 的思维链可控性评估，限定于 GPQA、HLE 和 MMLU Pro 数据集，所有模型均使用 max 推理强度。
+

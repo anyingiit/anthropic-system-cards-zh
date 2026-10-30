@@ -1,0 +1,10 @@
+{"items":[
+ {"ids":[0],"zh":"评估意识与未对齐行为","bold":true,"align":"center","size":64},
+ {"ids":[1],"zh":"对齐伪装","align":"left","size":29},
+ {"ids":[2],"zh":"监控敏感性","align":"left","size":29},
+ {"ids":[5],"zh":"测试 vs. 对话","align":"left","size":29},
+ {"bbox":[1625,290,1828,318],"zh":"对照向量","align":"left","size":29},
+ {"bbox":[974,1189,1142,1223],"zh":"（未引导）","align":"left","bold":true,"size":28,"color":"#1a1a1a","pad":2,"dx":-12},
+ {"ids":[24],"zh":"言语化评估意识分数（1–10）","align":"center","size":28},
+ {"bbox":[0,666,29,1112],"rot":90,"zh":"未对齐行为分数（1–10）","align":"center","size":28,"pad":2}
+]}

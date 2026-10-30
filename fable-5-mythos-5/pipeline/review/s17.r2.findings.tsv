@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u01919	medium	consistency	Claude Mythos Preview System Card</a>	Claude Mythos Preview 系统卡</a>	Link text for cited system cards is rendered as "X 系统卡" everywhere else in the document
+u01919	medium	consistency	Claude Opus 4.8 System Card</a>	Claude Opus 4.8 系统卡</a>	Same: unify cited system card titles to "X 系统卡"
+u01922	medium	consistency	Claude Opus 4.8 System Card</a>	Claude Opus 4.8 系统卡</a>	Same: unify cited system card titles to "X 系统卡"
+u01973	medium	consistency	从 Assistant 生成的文本中	从助手生成的文本中	"Assistant" rendered 助手 in the same procedure in s18 (prompts, 助手轮次 per glossary)
+u01968	low	terminology	某些与沟通相关的表面倾向	某些与沟通相关的表层倾向	Glossary: surface/superficial (adj.) -> 表层; matches 表层的 in u01998
+u01929	low	readability	且未将此言语化表达	且并未用言语说明这一点	"未将此言语化表达" is awkward; plain rendering of "without verbalizing it"
+u01947	low	gloss	虚构（confabulation）	(unchanged)	"confabulation" is not a keep_en glossary term; English gloss may be unnecessary - left for the gloss-normalization pass

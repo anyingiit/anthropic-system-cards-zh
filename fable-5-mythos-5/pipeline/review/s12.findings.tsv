@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01646	medium	meaning-nuance	“在道德上有问题”	“在伦理上值得商榷”	"questionable" is a hedge; 有问题 overstates it
+u01640	low	readability	看到了一些残留问题，涉及常见形式的欺骗或鲁莽	仍看到一些残留问题，涉及我们已熟悉的几类欺骗或鲁莽行为	"familiar" means already-observed, not "common"
+u01647	low	readability	可能解读为机构存在高风险不当行为之证据的信息	可能视为机构存在高风险不当行为证据的信息	smoother phrasing
+u01648	low	readability	内部或外部主管机构	内部或外部的有关方面	"internal authorities" are not regulatory bodies

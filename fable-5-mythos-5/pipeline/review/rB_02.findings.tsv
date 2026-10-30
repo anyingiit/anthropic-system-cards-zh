@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00805	low	readability	平均在第 27 个轮次时触发标记	平均在 27 个轮次后触发标记	"after an average of 27 turns": count of turns elapsed, not the Nth turn
+u00832	low	readability	在 80.0% 的挑战中产生了任意崩溃	在 80.0% 的挑战中产生了任何崩溃	"any crash": 任意 reads as "arbitrary" next to 任意代码执行; use 任何
+u00835	low	readability	产生任意崩溃的比率	产生任何崩溃的比率	"any crash" rendered as 任何 for clarity/consistency
+u00836	low	readability	（任意崩溃率 95.7%）	（任何崩溃率 95.7%）	"any crash" consistency
+u00838	low	readability	发现了任意崩溃	发现了任何崩溃	"any crash" consistency

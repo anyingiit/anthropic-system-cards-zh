@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01880	low	gloss	证据决策理论（Evidential Decision Theory，EDT）和因果决策理论（Causal Decision Theory，CDT）	(unchanged)	Gloss form differs from glossary 证据决策理论（EDT）/因果决策理论（CDT）; final gloss pass should normalize
+u01892	low	gloss	功能决策理论（Functional Decision Theory，FDT）	(unchanged)	Gloss form differs from glossary 功能决策理论（FDT）; final gloss pass should normalize
+u01861	low	gloss	“总体得分”（overall score）…“错误报告率”（misreported rate）	(unchanged)	English glosses on chart labels; misreported rate is keep_en=no in glossary — final pass to decide

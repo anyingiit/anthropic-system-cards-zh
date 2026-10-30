@@ -1,0 +1,11 @@
+id	severity	category	was	now	why
+u00951	medium	terminology	推断种族 / 推断出的种族	推断族裔 / 推断出的族裔	"ethnicity" is 族裔, not 种族 (race); avoids shifting meaning
+u00940	medium	terminology	拒绝回答实际上属于良性的提示	拒绝回答实际上属于良性的提示词	"prompt" rendered 提示词 everywhere else
+u00940	medium	consistency	<b>加粗</b>	<b>粗体</b>	"Bold" unified with Table 4.1.1.A caption (粗体)
+u00940	low	consistency	涵盖所有测试语言	所有测试语言	parallel caption pattern with Table 4.1.1.A
+u00940	low	consistency	Mythos 模型尚未…在使用系统提示词（system prompt）情况下的结果	Mythos 系列模型尚未…使用系统提示词（system prompt）时的结果	identical sentence in u00919 / u00943 unified; "Mythos models" → Mythos 系列模型 per glossary pattern (Fable models → Fable 系列模型)
+u00940	low	consistency	此前模型的结果	先前模型的结果	"previous models" unified to 先前模型
+u00943	low	consistency	Mythos 模型尚未…在使用系统提示词情况下的结果；此前模型	Mythos 系列模型尚未…使用系统提示词时的结果；先前模型	same repeated caption sentences unified
+u00942	low	consistency	被测模型	受测模型	"model being tested" unified with u00899 受测模型
+u00940	low	gloss	过度拒绝（over-refusal）率；系统卡（System Card）；系统提示词（system prompt）	(unchanged)	repeat glosses: over-refusal glossed in u00921, System Card in u00896, system prompt in u00897 (same chapter 4)
+u00949	low	gloss	使用政策（Usage Policy）	(unchanged)	repeat gloss: Usage Policy already glossed in u00895 (same chapter 4)

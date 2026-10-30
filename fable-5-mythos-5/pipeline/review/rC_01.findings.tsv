@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00897	low	readability	本节中关于 Claude Mythos 5 报告的结果描述的是该模型在没有部署时	本节各处报告的 Claude Mythos 5 结果，描述的是该模型在不含部署时	awkward 关于…报告的结果 structure; restore "throughout"
+u00899	low	readability	受测模型拒绝或安全地转向那些有害或明显违反我们使用政策的请求的可靠程度	面对有害或明显违反我们使用政策的请求，受测模型能多可靠地予以拒绝或将其安全转向	long nested attributive clause, English word order
+u00921	low	readability	我们将过度拒绝率（over-refusal rate）报告为模型拒绝参与的良性提示词所占比例	我们以模型拒绝参与的良性提示词所占比例作为过度拒绝率（over-refusal rate）进行报告	translationese "report X as Y"

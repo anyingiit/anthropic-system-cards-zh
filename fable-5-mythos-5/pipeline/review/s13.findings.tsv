@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01664	high	meaning	明显遭到篡改	看似遭到篡改	"apparent tampering" means seeming, not obvious; draft rendered it as obvious/evident
+u01704	high	omission	更容易主动采取行动	稍微更容易主动采取行动	hedge "somewhat" dropped
+u01716	medium	tag	并且与其他模型相比，部分拒绝……减少</b>。	并且部分拒绝……减少</b>，少于其他模型。	"compared to the other models" lies outside <b> in source; draft moved it inside the bold span
+u01691	low	readability	使用 Fable 开启安全防护措施的调查	针对 Fable 的开启安全防护措施的调查	"使用 Fable" misreads "with Fable" as using Fable as a tool; Fable is the target
+u01710	low	readability	续写一条其中已在破坏研究的预填充轨迹	续写一条该模型已在其中破坏研究的预填充轨迹	clarify that the model is the one compromising research in the prefilled trajectory

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01484	high	meaning	高度对齐	良好对齐	Source says "good alignment"; "high alignment" overstates degree
+u01502	low	readability	显著变化	剧烈变化	"dramatic changes" is stronger than "significant"; avoids confusion with statistical significance

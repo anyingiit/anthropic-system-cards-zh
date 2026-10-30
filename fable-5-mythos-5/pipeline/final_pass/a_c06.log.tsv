@@ -1,0 +1,25 @@
+u01478	gloss-moved	reinforcement learning gloss moved here from u01919 (true first occurrence)
+u01919	gloss-moved	removed repeated reinforcement learning gloss (now at u01478)
+u01484	gloss-moved	constitution gloss moved out of link text, uses full source title
+u01505	consistency	纽康姆->纽康 per glossary; gloss uses full term Newcomb-like
+u01892	gloss-removed	repeated Newcomb-like gloss (first at u01505)
+u01541	gloss-moved	gloss moved outside link text
+u01560	gloss-moved	sandbagging gloss moved to true first occurrence (from u02094)
+u02094	gloss-moved	removed repeated sandbagging gloss (now at u01560)
+u01580	gloss-moved	gloss removed from heading
+u01581	gloss-moved	gloss moved from heading u01580 to first running text
+u01586	gloss-added	Risk Report (keep_en=first) first occurrence
+u01880	gloss-removed	CDT already glossed at u01505; keep source abbreviation only
+u01900	gloss-moved	effort gloss moved to first 推理强度 occurrence (from u02143)
+u02143	gloss-moved	removed repeated effort gloss (now at u01900)
+u02176	gloss-removed	repeated gloss in caption; 推理强度 already glossed
+u01922	gloss-added	activation verbalizer (keep_en=first) first occurrence
+u02042	gloss-added	Testing vs. Conversation first occurrence
+u02044	gloss-added	Alignment Faking first occurrence
+u02095	gloss-removed	repeated helpful-only gloss (first at u01587)
+u02171	gloss-moved	gloss removed from heading
+u02174	gloss-moved	CoT controllability gloss moved from heading u02171 to first running text
+u02019	gloss-added	harness (keep_en=first) only occurrence
+u01856	consistency	speaker label [Assistant] -> [助手] as elsewhere
+u01859	consistency	speaker label [Assistant] -> [助手] as elsewhere
+u01906	consistency	speaker label [Assistant] -> [助手] as elsewhere

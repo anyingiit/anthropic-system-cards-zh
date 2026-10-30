@@ -1,0 +1,6 @@
+page	severity	what	where
+99	low	Hyperlink styling inconsistent: several linked phrases lost link color/underline while some whole bullet items are rendered entirely in blue without underline	Key findings bullet list (6.1.2)
+100	low	Hyperlink styling inconsistent: links such as prefill attacks lost, while whole bullets/sub-bullets rendered in blue without underline	bullet list continuing 6.1.2
+101	low	Hyperlink styling inconsistent: several sub-bullets rendered entirely in blue, other links (e.g. capabilities relevant to evading safeguards, SHADE-Arena) lost	top bullet list
+104	med	Last character on line clipped at right margin (扩 of 扩展思考 cut off)	first sub-bullet (domain fronting example), line 1 right edge
+112	low	Last character of caption line partly clipped at right edge (严 of 严重程度)	Figure 6.2.3.1.1.A caption, line 1 right edge

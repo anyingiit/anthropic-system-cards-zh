@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u03005	low	consistency	我们的得分始终比严格与上游等价的运行框架高约 3 分。	我们的得分始终比严格与上游等价的运行框架高约 3 个百分点。	~3 points (Pass@1 percentage points); aligned with "5 个百分点" in u02962
+u03082	medium	consistency	<b>立场摘要（略去常见的保留说法）</b>	<b>立场摘要（省略常见的保留说法）</b>	Repeated table header "Common hedges omitted" rendered 省略 in all s32 occurrences; unified
+u03083	low	readability	但有时也会提到它出于其本身而在意的其他事项	但有时也会提到它因这些事项本身而在意的其他事项	"for their own sake" refers to the things cared about; 其本身 was ambiguous (could read as the model itself)

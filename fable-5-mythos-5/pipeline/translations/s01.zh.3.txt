@@ -1,0 +1,45 @@
+@@ u00251
+8.16.7 LAB-Bench FigQA
+
+@@ u00253
+8.16.8 CharXiv Reasoning
+
+@@ u00255
+8.16.9 ScreenSpot-Pro
+
+@@ u00257
+8.17 真实世界专业任务
+
+@@ u00259
+8.17.1 OfficeQA
+
+@@ u00261
+8.17.2 Finance Agent
+
+@@ u00263
+8.17.3 Real-World Finance
+
+@@ u00265
+8.17.3.1 Real-World Finance v2
+
+@@ u00267
+8.17.3.2 Real-World Finance v1
+
+@@ u00269
+8.17.4 Legal Agent Benchmark
+
+@@ u00271
+8.17.5 MCP Atlas
+
+@@ u00273
+8.17.6 Vending-Bench
+
+@@ u00275
+8.17.7 GDPval-AA
+
+@@ u00277
+8.17.8 Toolathlon
+
+@@ u00279
+8.17.9 AutomationBench
+

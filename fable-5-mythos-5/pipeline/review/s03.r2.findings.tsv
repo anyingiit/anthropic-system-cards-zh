@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00526	medium	consistency	一个接近最终版本的 886 次日常使用的样本	一个接近最终版的版本的 886 次日常使用样本	"nearly-final version" aligned with glossary near-final=接近最终版的 and with s04 u00608 rendering
+u00576	low	readability	署为该人类	署为人类用户	"该人类" reads awkwardly; the human here is the user (cf. u00579)

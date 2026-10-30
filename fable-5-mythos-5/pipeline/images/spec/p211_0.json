@@ -1,0 +1,35 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "UKAISI 提示词模板下思维链可控性",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "与推理长度的关系",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    19
+   ],
+   "zh": "平均思维链长度（字符数，对数刻度）",
+   "align": "center"
+  },
+  {
+   "ids": [
+    20
+   ],
+   "zh": "可控性（%）",
+   "rot": 90,
+   "align": "center"
+  }
+ ]
+}

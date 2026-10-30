@@ -1,0 +1,45 @@
+@@ u02660
+<b>[图 8.2.A] SWE-bench Pro</b> 分数与各推理强度档位下平均每任务成本的关系。
+
+@@ u02661
+8.3 Terminal-Bench 2.1
+
+@@ u02662
+Terminal-Bench 2.1<sup>32</sup> 在终端和命令行环境中的真实编程任务上测试 AI 模型。我们决定改用新的运行框架 <a href="https://swe-agent.com/latest/">mini-SWE-agent</a>，与我们此前报告所用的 Terminus-2 运行框架相比，它对超时更为稳健。例如，在 xhigh 推理强度下，Terminus-2 遇到的超时次数是 mini-SWE-agent 的 2.7×，原因在于它通过 tmux 会话等待命令执行的方式；这使最终分数噪声更大、可读性更差。
+
+@@ u02663
+使用 mini-SWE 运行框架，配合 <a href="https://www.anthropic.com/engineering/infrastructure-noise">GKE 集群</a>、1× 超时倍率以及 Pod 抢占前 3× 的内存上限：
+
+@@ u02664
+Claude Mythos 5：在 high 推理强度下取得 88% 的平均奖励，为 89 个不同任务各 5 次尝试的平均值（共 445 次试验）。
+
+@@ u02665
+Claude Fable 5：在 high 推理强度下取得 84.3% 的平均奖励——其中 20.9% 的试验触发了安全拒绝，并在轨迹的剩余部分回退到 Claude Opus 4.8。
+
+@@ u02666
+<sup>32</sup> Merrill, M. A., et al. (2026). Terminal-Bench: Benchmarking agents on hard, realistic tasks in command line interfaces. arXiv:2601.11868. <a href="https://arxiv.org/abs/2601.11868">https://arxiv.org/abs/2601.11868</a>
+
+@@ u02668
+GPT-5.5：Terminal-Bench 2.1 排行榜的官方维护方 Harbor 已在外部使用 mini-SWE-agent 运行框架复现了 GPT-5.5 的结果，在 xhigh 推理强度下得到 81% 的平均奖励。我们在内部于相同的 GKE 设置上运行了相同配置（GPT-5.5 搭配 mini-SWE-agent，xhigh 推理强度），得到 83% 的平均奖励。GPT-5.5 搭配 Codex 运行框架的平均奖励为 83.4%。
+
+@@ u02669
+Gemini 3.1 Pro：我们没有其使用 mini-swe 运行框架的分数，但我们纳入了 Gemini 在 Terminal-Bench 2.1 排行榜上的最高分。
+
+@@ u02670
+Claude Opus 4.8：在 high 推理强度下取得 82.7% 的平均奖励，为 89 个不同任务各 5 次尝试的平均值（共 445 次试验）。
+
+@@ u02671
+8.4 FrontierCode
+
+@@ u02672
+FrontierCode<sup>33</sup> 是由 Cognition 构建的智能体编程基准测试，包含 150 个软件工程任务。任务取自开源代码仓库中的真实拉取请求（pull request），例如修复 aiohttp 中的 websocket 缺陷、加固 Prisma 的浏览器打包文件，或扩展 JSON schema 的 lint 规则。每个任务为智能体提供一个已检出的代码仓库和一条 issue 描述；随后智能体在容器化环境中自主工作，产出最终补丁，期间没有人工干预，也不提供超时信息。补丁依据阻断性功能标准（主要是留出的单元测试）以及加权评分细则标准进行评分，其中包括针对所需测试覆盖率和禁止的实现模式的由模型评分的检查项。任务由相关底层代码仓库的维护者编写，并经 Cognition 研究人员逐一审核，其中随机抽取的一部分由人工求解，以验证公平性。我们以 mean@5 报告补丁正确率，即补丁满足全部阻断性标准的任务所占比例。
+
+@@ u02673
+Fable 5 在 FrontierCode（Diamond 子集）上排名第 1，分数为 29.3%，通过率为 30.2%（所有模型均为 xhigh 推理强度；分数 / 通过率），优于 Claude Opus 4.8（13.4% / 14.5%），并领先 GPT-5.5（5.7% / 6.4%）。Fable 5 在 FrontierCode（Main 子集）上同样排名第 1，分数为 46.3%，通过率为 48.8%，优于 Claude Opus 4.8（34.3% / 37.3%），并领先 GPT-5.5（25.5% / 28.2%）。即使在 medium 推理强度下，Fable 5 也优于其他所有模型在任一推理强度档位下的表现。
+
+@@ u02674
+<sup>33</sup> Lu, E., et al. (2026). Introducing FrontierCode. Cognition. <a href="https://cognition.ai/blog/frontier-code">https://cognition.ai/blog/frontier-code</a>
+
+@@ u02675
+<b>[图 8.4.A] FrontierCode（Diamond）</b>在各推理强度档位下的通过率，以及对数刻度下的平均每任务输出 token 数。成本根据每次运行记录的 API token 用量、按实测缓存命中率计算：缓存读取按输入单价的 0.1× 计费，缓存写入按 1.25× 计费，包括扩展思考（extended thinking）在内的完整响应按输出单价计费，均采用公开的每 token 单价。
+

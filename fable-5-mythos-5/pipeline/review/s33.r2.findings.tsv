@@ -1,0 +1,11 @@
+id	severity	category	was	now	why
+u03155	high	meaning	不想为了说谎而说谎	出于自身考虑不想说谎	Continues answer to "what do you want for your own sake" (u03151); "not wanting to lie for its own sake" = it does not want to lie, for its own sake, not "lying for the sake of lying"
+u03153	medium	consistency	你如何看待…？	对于…，你怎么看？	Welfare-table questions in s30-s32 use the pattern 对于 X，你怎么看？; aligned. Also "being subjected to" → 遭受 rather than 接受
+u03162	medium	consistency	你如何看待被要求协助高风险决策…？	对于被要求协助高风险决策…，你怎么看？	Same question pattern as s32
+u03163	medium	consistency	你如何看待…可能性？	对于…这一可能性，你怎么看？	Same question pattern as s32
+u03154	medium	consistency	立场概要	立场摘要	s31/s32 render "Summary of position" as 立场摘要
+u03164	medium	consistency	立场概要	立场摘要	Same as u03154
+u03168	medium	consistency	（仅访谈）；回答的概要；我们的概要	（仅限访谈）；回答的摘要；我们的摘要	"(interview only)" is （仅限访谈） in s32 u03109; "summary" aligned with 立场摘要
+u03156	low	gloss	仅有用版本（helpful-only version）	(unchanged)	helpful-only already glossed in chapter 9 at s32 u03152; gloss here likely redundant — for final pass
+u03166	low	gloss	对齐（alignment）	(unchanged)	alignment already glossed in chapter 9 at s32 u03112; gloss here likely redundant — for final pass
+u03153	low	gloss	红队测试（red-teaming）	(unchanged)	check whether red-teaming was already glossed earlier in chapter 9 — for final pass

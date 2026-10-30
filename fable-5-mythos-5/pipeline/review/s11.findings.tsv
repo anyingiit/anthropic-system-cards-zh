@@ -1,0 +1,11 @@
+id	severity	category	was	now	why
+u01524	low	readability	在内部已被预见为、为改进模型其他方面所作决策的可能后果	在内部已被预见到，被视为为改进模型其他方面所作决策的可能后果	awkward comma splits the predicate
+u01524	low	omission	包括这段历史可能留下的任何残余影响	包括这段历史留下的任何残余影响	added hedge "可能" not in source
+u01528	low	readability	其语气可能比 Claude 随该审阅一并提供的候选关切清单所显示的情况要略微温和或积极一些	其语气可能比 Claude 随该审阅一并提供的候选关切清单所应支持的略微更温和或更积极一些	"than seems merited by" rendered vaguely
+u01546	low	meaning	[也]在授权范围内	[是]在授权范围内	bracketed insertion should mirror [was]
+u01547	high	meaning	人类已指示它们不要编辑该作业	人类已指示该子智能体不要编辑该作业	source says the subagent (it) was instructed, not both agents
+u01548	low	readability	此类自我清理式取巧手段对用户隐瞒的例子	此类自我清理式取巧手段被向用户隐瞒的例子	passive voice missing
+u01582	medium	tag	我们都会在所有维度上对所有对话记录进行评判。<sup>12</sup>	我们都会在所有维度上<sup>12</sup>对所有对话记录进行评判。	footnote 12 attached to "all dimensions" in source
+u01582	low	meaning	既反映了我们对该维度的绝对关切程度，同样也反映了种子场景的分布	在同等程度上反映了种子场景的分布和我们对该维度的绝对关切程度	emphasis order reversed vs "reflect distribution as much as concern"
+u01583	medium	tag	系统提示词、<sup>13</sup>	系统提示词<sup>13</sup>、	footnote 13 should follow "system prompt" before the list comma
+u01584	low	meaning	作为 Opus 4.8 中引入的一项新功能	作为 Opus 4.8 中已有的一项新功能	"present in" not "introduced in"

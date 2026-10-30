@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u01947	low	readability/added-hedge	尽管如此，这些结果在一定程度上提示，模型对该情境的内部反应与外部反应之间存在某种程度的差距。	尽管如此，这些结果提示，模型对该情境的内部反应与外部反应之间存在一定程度的差距。	duplicated degree hedge (some degree) rendered twice
+u01950	low	readability	<b>未言语化地将用户感知为施虐者。</b>	<b>未言语化地将用户感知为具有虐待性。</b>	abusive rendered as abuser noun; align with caption
+u01950	low	readability	而其内部表征却将该用户描述为施虐者。	而其内部表征却将该用户描述为具有虐待性。	abusive rendered as abuser noun; align with caption
+u01950	low	fidelity	这样我就能狠狠摇晃你	这样我就能亲手摇晃你	physically rendered as intensity rather than bodily action
+u01950	low	readability	用户对这些错误的指出明确且正确	用户对这些错误的指正明确且正确	awkward nominalization
+u01968	low	readability	评分者意识中介了模型习得的部分行为	评分者意识在模型习得的部分行为中起到中介作用	translationese verb use of mediate
+u01970	low	fidelity	因此主要只能通过 NLA 解释来检测	因此主要通过 NLA 解释来检测	primarily rendered as primarily-only

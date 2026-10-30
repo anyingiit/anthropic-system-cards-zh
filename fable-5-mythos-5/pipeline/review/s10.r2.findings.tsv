@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01470	low	readability	从 29.7% 的尝试降至 6.5%	（按尝试计）从 29.7% 降至 6.5%	Awkward split of "of attempts"; align with the 按尝试计 pattern used in u01405
+u01480	low	gloss	对齐（alignment）	(unchanged)	First-use gloss of alignment sits in u01480, but 对齐 already appears earlier in chapter 6 (u01472 heading, u01475, u01476); final gloss pass should move it

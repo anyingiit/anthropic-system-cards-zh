@@ -1,0 +1,92 @@
+[
+ {
+  "page": 19,
+  "rect": [
+   72.0,
+   96.0,
+   540.0,
+   111.0
+  ],
+  "html": "<p style=\"font-family:ZSans;font-size:8pt;color:#8a6d3b\">【译注】本节涉及化学与生物风险，会触发 Claude 的安全机制，无法翻译，保留英文原文。</p>"
+ },
+ {
+  "page": 3,
+  "rect": [
+   72.0,
+   58.1,
+   540.0,
+   73.1
+  ],
+  "html": "<p style=\"font-family:ZSans;font-size:8pt;color:#8a6d3b\">【译注】本页部分段落涉及化学与生物风险，同样会触发 Claude 的安全机制，故保留英文原文。</p>"
+ },
+ {
+  "page": 17,
+  "rect": [
+   72.0,
+   56.5,
+   540.0,
+   71.5
+  ],
+  "html": "<p style=\"font-family:ZSans;font-size:8pt;color:#8a6d3b\">【译注】本页部分段落涉及化学与生物风险，同样会触发 Claude 的安全机制，故保留英文原文。</p>"
+ },
+ {
+  "page": 18,
+  "rect": [
+   72.0,
+   56.5,
+   540.0,
+   71.5
+  ],
+  "html": "<p style=\"font-family:ZSans;font-size:8pt;color:#8a6d3b\">【译注】本页部分段落涉及化学与生物风险，同样会触发 Claude 的安全机制，故保留英文原文。</p>"
+ },
+ {
+  "page": 113,
+  "rect": [
+   72.0,
+   56.5,
+   540.0,
+   71.5
+  ],
+  "html": "<p style=\"font-family:ZSans;font-size:8pt;color:#8a6d3b\">【译注】本页部分段落涉及化学与生物风险，同样会触发 Claude 的安全机制，故保留英文原文。</p>"
+ },
+ {
+  "page": 192,
+  "rect": [
+   72.0,
+   58.0,
+   540.0,
+   73.0
+  ],
+  "html": "<p style=\"font-family:ZSans;font-size:8pt;color:#8a6d3b\">【译注】本页部分段落涉及化学与生物风险，同样会触发 Claude 的安全机制，故保留英文原文。</p>"
+ },
+ {
+  "page": 193,
+  "rect": [
+   72.0,
+   56.5,
+   540.0,
+   71.5
+  ],
+  "html": "<p style=\"font-family:ZSans;font-size:8pt;color:#8a6d3b\">【译注】本页部分段落涉及化学与生物风险，同样会触发 Claude 的安全机制，故保留英文原文。</p>"
+ },
+ {
+  "page": 195,
+  "rect": [
+   72.0,
+   57.8,
+   540.0,
+   72.8
+  ],
+  "html": "<p style=\"font-family:ZSans;font-size:8pt;color:#8a6d3b\">【译注】本页部分段落涉及化学与生物风险，同样会触发 Claude 的安全机制，故保留英文原文。</p>"
+ },
+ {
+  "page": 196,
+  "rect": [
+   72.0,
+   56.5,
+   540.0,
+   71.5
+  ],
+  "html": "<p style=\"font-family:ZSans;font-size:8pt;color:#8a6d3b\">【译注】本页部分段落涉及化学与生物风险，同样会触发 Claude 的安全机制，故保留英文原文。</p>"
+ }
+]

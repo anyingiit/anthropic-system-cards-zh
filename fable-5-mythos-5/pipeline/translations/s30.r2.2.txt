@@ -1,0 +1,45 @@
+@@ u02914
+<sup>61</sup> Wang, Z., et al. (2024). CharXiv [Code repository]. GitHub. <a href="https://github.com/princeton-nlp/CharXiv">https://github.com/princeton-nlp/CharXiv</a>
+
+@@ u02916
+<b>[图 8.16.8.A] CharXiv Reasoning 分数。</b>Gemini 3.5 Flash 在不使用工具的条件下评估。Claude 模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。Claude 模型的分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02917
+8.16.9 ScreenSpot-Pro
+
+@@ u02918
+ScreenSpot-Pro<sup>62</sup> 是一项 GUI 定位基准测试，用于检验模型能否根据自然语言指令，在专业桌面应用程序的高分辨率截图中精确定位特定的用户界面元素。该基准测试包含 1,581 个由专家标注的任务，涵盖三种操作系统上的 23 个专业应用程序（包括 IDE、CAD 软件和创意工具），其目标元素平均占屏幕面积不到 0.1%。
+
+@@ u02919
+图像及相应的真值会被缩放，以适配每个模型所支持的最大图像分辨率<b>。</b>对于 Claude Mythos Preview，我们将图像缩放至任一图像维度最大 1,568px，且最多 1,568 个 token。对于 Claude Mythos 5，我们将图像缩放至任一图像维度最大 2,576px，且最多 4,784 个 token。
+
+@@ u02920
+此前，我们会在提示词中包含输入图像的尺寸，并对图像进行右下方填充。在评估 Claude Mythos 5 时，我们注意到少数情况下，模型在其文件系统中看到完全相同但分辨率不同的图像时会产生混淆。我们修改了评估提示词，改为注明未填充的输入图像尺寸。为确保公平比较，我们使用新的提示词格式重新评估了所有先前的模型。
+
+@@ u02921
+在所有运行中（无论是否使用 Python 工具），模型均启用自适应思考和 max 推理强度。使用 Python 工具时，我们为模型提供一个容器（其中包含该图像文件并安装了标准 Python 库）以及一个图像裁剪工具。我们在全部 1,581 条指令上评估模型，并对五次运行的得分取平均。
+
+@@ u02922
+在 ScreenSpot-Pro 上，Claude Mythos 5 不使用工具时得分为 87.3%，使用工具时得分为 90.7%。Claude Mythos Preview 的相应得分分别为 79.3% 和 93.0%。
+
+@@ u02923
+<sup>62</sup> Li, K., et al. (2025). ScreenSpot-Pro: GUI grounding for professional high-resolution computer use. arXiv:2504.07981. <a href="https://arxiv.org/abs/2504.07981">https://arxiv.org/abs/2504.07981</a>
+
+@@ u02924
+<b>[图 8.16.9.A] ScreenSpot-Pro 分数。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02925
+8.17 真实世界专业任务
+
+@@ u02926
+8.17.1 OfficeQA
+
+@@ u02927
+OfficeQA 是 Databricks 发布的一项公开基准测试，评估模型在大量历史美国《财政部公报》（U.S. Treasury Bulletin）文档语料上进行端到端有据推理的能力：模型必须在整个语料中定位相关表格，并基于这些表格进行精确的数值推理。我们以智能体方式进行评估，相关文档已预先选定，并在沙箱化的环境中以提取出的文本形式提供；OfficeQA Pro 是其中难度更高的 133 题子集，推荐用于评估前沿模型。
+
+@@ u02928
+使用我们内部的智能体运行框架，Claude Mythos 5 在 OfficeQA 上取得 79%，在 OfficeQA Pro 上取得 67.1%（精确匹配评分，五次试验的平均值，在包括安全防护分类器在内的生产服务配置下评估），与 Claude Opus 4.8 相当（在相同运行框架和评分方式下分别为 77.6% 和 66.2%）。
+
+@@ u02929
+在 Databricks 自行开展的 OfficeQA Pro 评估中（与我们的评估不同，该评估利用模型的视觉能力将文档作为图像读取，而非读取提取出的文本），Claude Fable 5 以 57.9% 达到最先进水平，领先于 GPT-5.5（52.6%）和 Claude Opus 4.8（48.1%）。
+

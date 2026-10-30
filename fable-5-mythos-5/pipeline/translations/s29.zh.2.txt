@@ -1,0 +1,51 @@
+@@ u02850
+在 GDP.pdf 上，Claude Fable 5 取得了 29.8% 的严格通过率，优于 Claude Opus 4.8 的 22.5%。Claude Fable 5 达到了最先进水平，超过了 GPT-5.5 和 Gemini 3.1 Pro，后两者的得分分别为 24.9% 和 16.7%。
+
+@@ u02851
+<sup>51</sup> Surge AI. (2026). GDP.pdf: Can $100B AI models master the documents that run the world? <a href="https://surgehq.ai/blog/gdp-pdf-can-100b-ai-models-master-the-documents-that-run-the-world">https://surgehq.ai/blog/gdp-pdf-can-100b-ai-models-master-the-documents-that-run-the-world</a>
+
+@@ u02852
+<b>[图 8.16.1.A] GDP.pdf 分数。</b>模型在自适应思考和 max 推理强度下评估，不使用编程工具。严格通过率分数按 Surge 报告的结果发布。
+
+@@ u02853
+我们在内部运行框架上对 GDP.pdf 进行了评估，分别在使用工具和不使用工具的条件下进行。不使用工具时，为与 Surge 的输入提示词保持一致，我们向模型提供 base64 编码的 PDF。不过，与 Surge 不同的是，对于超出我们 API 32MB 请求大小上限的 PDF，我们会将其截断（而不是丢弃）。使用工具时，我们为模型提供一个容器（其中包含该 PDF 文件并安装了标准 Python 库）以及一个图像裁剪工具。我们报告的是平均评分项通过率，即满足的评分细则条件所占比例，而非严格通过率。我们在全部 100 个提示词上评估模型，并对五次运行的分数取平均。
+
+@@ u02854
+在 GDP.pdf 上，Claude Mythos 5 在不使用工具时取得了 72.7% 的平均评分项通过率，在使用工具时得分为 87.6%。Claude Mythos Preview 的得分分别为 70.3% 和 85.4%。需要指出的是，我们未能复现 Surge 报告的数字，且我们得到的平均评分项通过率和严格通过率都低于 Surge 运行中的结果。尽管如此，我们认为这些分数在方向上具有代表性，能够反映各 Claude 模型之间的性能差异。
+
+@@ u02856
+<b>[图 8.16.1.B] GDP.pdf 分数。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。平均评分项通过率分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02857
+8.16.2 Blueprint-Bench 2
+
+@@ u02858
+Blueprint-Bench 2 是 Andon Labs<sup>52</sup> 推出的智能体空间推理基准测试。在该测试中，模型依次处理 50 套公寓，每套公寓查看约 20 张室内照片，并绘制一张 2D 平面图，体现房间布局、连通关系和相对大小。该基准测试考察真正的空间重建能力——即根据分布内的照片输入，推断未被拍到的空间如何相互连接。
+
+@@ u02859
+Andon Labs 使用其标准格式和运行框架在 Blueprint-Bench 2 上运行了 Claude Fable 5。智能体必须在单个会话中依次处理所有公寓，可使用一个持久记事本和编程工具。分数是 Jaccard 边重叠度、度相关性、图密度、房间数量、门数量和门朝向的加权综合值。结果经过归一化，使随机基线对应 0，满分对应 1。
+
+@@ u02860
+Claude Fable 5 在 Blueprint-Bench 2 上取得了 38.6% 的分数。Claude Fable 5 达到了最先进水平，超过了 GPT-5.5 和 Gemini 3.5 Flash，后两者的得分分别为 36.2% 和 33.6%。所有模型的得分都远低于 58.6% 的人类基线分数。
+
+@@ u02861
+<sup>52</sup> Petersson, L., et al. (2025). Blueprint-Bench: Comparing spatial intelligence of LLMs, agents and image models. arXiv:2509.25229. <a href="https://arxiv.org/abs/2509.25229">https://arxiv.org/abs/2509.25229</a>)
+
+@@ u02863
+<b>[图 8.16.2.A] Blueprint-Bench 2 分数。</b>模型在自适应思考和 max 推理强度下评估，使用编程工具。分数按 Andon Labs 报告的结果发布。
+
+@@ u02864
+8.16.3 OSWorld-Verified
+
+@@ u02865
+OSWorld<sup>53</sup> 是一个多模态基准测试，评估智能体通过鼠标和键盘操作与一台实时运行的 Ubuntu 虚拟机交互、完成真实世界计算机任务（如编辑文档、浏览网页和管理文件）的能力。我们沿用默认设置，分辨率为 1080p，每个任务最多 100 个操作步数。
+
+@@ u02866
+我们调整了 OSWorld-Verified 评估的运行方式，以更好地反映真实世界中的表现。如 <a href="http://anthropic.com/claude-opus-4-8-system-card">Claude Opus 4.8 系统卡</a>中所述，这些调整包括修复一个影响批量动作的缩放工具 bug，以及将每轮 token 上限从 16K 提高到 128K。随后，我们在这些调整下重新评估了 Claude Mythos Preview，发现我们此前一直低报了它在 OSWorld 上的表现。具体表现见下文。
+
+@@ u02867
+Claude Mythos 5 取得了 85.0% 的 OSWorld 分数（首次尝试成功率，五次运行的平均值）。
+
+@@ u02868
+<sup>53</sup> Xie, T., et al. (2024). OSWorld: Benchmarking multimodal agents for open-ended tasks in real computer environments. arXiv:2404.07972. <a href="https://arxiv.org/abs/2404.07972">https://arxiv.org/abs/2404.07972</a>
+

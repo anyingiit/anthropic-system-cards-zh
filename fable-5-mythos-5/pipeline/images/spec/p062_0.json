@@ -1,0 +1,9 @@
+{"items":[
+{"ids":[0],"zh":"CyberGym 漏洞发现","bold":true,"size":62},
+{"ids":[1],"zh":"复现目标漏洞","align":"left","size":28},
+{"ids":[2],"zh":"任意崩溃（额外）","align":"left","size":28},
+{"ids":[3],"zh":"99.4% 任意崩溃","size":26},
+{"ids":[4],"zh":"97.1% 任意崩溃","size":26},
+{"ids":[6],"zh":"95.7% 任意崩溃","size":26},
+{"ids":[16],"zh":"Pass@1（占挑战的 %）","rot":90,"size":27}
+]}

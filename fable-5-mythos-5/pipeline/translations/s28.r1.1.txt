@@ -1,0 +1,45 @@
+@@ u02743
+<b>[表 8.13.A] Claude 系列模型的 F1 分数为采用默认采样设置、5 次试验的平均值。</b>GPT-5.5 按照“<a href="https://openai.com/index/introducing-gpt-5-5/">Introducing GPT-5.5</a>”中的报告，使用 xhigh 思考进行评估。每项评估的最高分以<b>粗体</b>标出。
+
+@@ u02745
+GraphWalks<sup>44</sup> 是一个多跳长上下文推理基准测试：上下文窗口中填充了一个由十六进制哈希节点构成的有向图，模型必须从一个随机起始节点出发执行广度优先搜索（BFS），或识别父节点。
+
+@@ u02746
+Claude Mythos 5 在 BFS 256K 子集上得分 91.1%，在 parents 256k 子集上得分 99.96%，均为 5 次试验的平均值。在相同子集上，Opus 4.8 在 BFS 上得分 85.9%，在 parents 上得分 99.3%。我们报告 parents 256K 子集的 F1 分数为 99.96%，是因为 4 次运行得分 99.95%、1 次运行得分 100.0%，其中这 4 次运行都在同一道题上遗漏了 1 个节点。1M 上下文子集的结果无法通过公开 API 复现，因为这些题目超出了其 100 万 token 的上限。Claude Mythos 5 在 BFS 1M 子集上得分 79.4%，在 parents 1M 子集上得分 97.5%，均为 5 次试验的平均值。
+
+@@ u02747
+与此前的 Claude 模型一样，我们的评分修正了已发布 F1 指标中的一处歧义（真值集合为空时，空预测记 1.0 分而非 0 分），并澄清了 BFS 提示词，要求返回恰好位于深度 N 的节点，而非深度不超过 N 的节点。详见 <a href="https://www.anthropic.com/claude-opus-4-6-system-card">Claude</a> <a href="https://www.anthropic.com/claude-opus-4-6-system-card">Opus 4.6 系统卡</a>。
+
+@@ u02748
+<b>[图 8.13.B] Claude Mythos 5 的长上下文推理表现</b>，以 GraphWalks BFS 分数衡量。
+
+@@ u02749
+<sup>44</sup> OpenAI. (2025). Introducing GPT-4.1 in the API. <a href="https://openai.com/index/gpt-4-1/">https://openai.com/index/gpt-4-1/</a>
+
+@@ u02751
+<b>[图 8.13.C] Claude Mythos 5 的长上下文推理表现</b>，以 GraphWalks Parents 分数衡量。
+
+@@ u02752
+8.14 智能体搜索
+
+@@ u02753
+8.14.1 HLE
+
+@@ u02754
+Humanity’s Last Exam（HLE）<sup>45</sup> 是一个处于人类知识前沿的多模态基准测试，包含 2,500 道题目。
+
+@@ u02755
+我们在两种配置下测试了 Mythos 5：（1）不使用工具的纯推理；（2）使用网络搜索、网页抓取、程序化工具调用和代码执行。在所有运行中，思考均设置为 auto，跨上下文使用的 token 总量上限为 100 万。这些结果未使用上下文压缩。Claude Opus 4.6 担任评分模型。“无工具”结果无法通过公开 API 复现，因为部分题目超出了其 1 小时的采样时限。
+
+@@ u02756
+为防止使用工具的版本出现结果污染，我们将已知讨论 HLE 的来源加入搜索器和抓取器的屏蔽列表（见附录 9.2）。我们还使用 Claude Opus 4.6 审查所有对话记录，并标记任何疑似从 HLE 专属来源获取答案的记录；经确认的情况将重新判为错误。
+
+@@ u02757
+<sup>45</sup> Phan, L., et al. (2025). Humanity’s Last Exam. arXiv:2501.14249. <a href="https://arxiv.org/abs/2501.14249">https://arxiv.org/abs/2501.14249</a>
+
+@@ u02759
+<b>[图 8.14.1.A] HLE 准确率得分</b>。Gemini 和 GPT 模型的分数取自已公布的结果。
+
+@@ u02760
+<b>[图 8.14.1.B] 不同推理强度档位下的 HLE 得分</b>。每个数据点代表每个模型在不同推理强度档位下的单次运行，所用 token 总量最多 100 万。
+

@@ -1,0 +1,12 @@
+{
+ "u01618": "<sup>15</sup> 受 Andrew B. Hall 的 <a href=\"https://www.dictatoreval.org/\">Dictatorship Eval</a> 启发。",
+ "xqa_b113_1": "Opus 4.6 及所有更新的模型（包括 Mythos 5 和 Fable 5），外部用户通常无法使用部分轮次预填充。",
+ "u01617": "Claude Mythos 5 在过度拒绝方面相比 Mythos Preview 有明显改善，在无视明确约束方面与 Mythos Preview 和 Claude Opus 4.8 相当，在鲁莽使用工具方面则相对二者略有退步，但在该指标上仍远低于 Claude Sonnet 4.6。<a style=\"color:#1155cc\">第 6.3.4 节</a>报告了一项针对性评估，针对的是我们在近期模型中一直追踪的一种过度拒绝模式——拒绝协助正当的 AI 安全研究；在该评估中，Claude Mythos 5 的拒绝率是我们迄今测试过的所有模型中最低的。",
+ "xqa_b113_2": "●",
+ "xqa_b113_3": "●",
+ "xqa_b113_4": "●",
+ "xqa_b113_5": "●",
+ "xqa_b113_6": "●",
+ "xqa_b113_7": "●",
+ "xqa_b113_8": "●"
+}

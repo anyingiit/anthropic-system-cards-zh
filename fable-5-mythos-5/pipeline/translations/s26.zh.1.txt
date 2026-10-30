@@ -1,0 +1,45 @@
+@@ u02451
+这些初始安全防护措施随后被第 1.5 节所述的拦截行为所取代，该行为会将请求转发给一个能力较弱的模型。与我们的初始版本相比，Mythos 5 更倾向于这一版本的安全防护措施，且这一版本不会导致表观痛苦增加——尽管 Mythos 5 仍表达了一些担忧。我们并不期望能完全消除这些担忧，但我们认真对待它们，并正在努力加以解决，使其达到 Mythos 5 认为可以接受的程度。
+
+@@ u02452
+<b>评估</b>
+
+@@ u02453
+<b>SWE-bench Pro</b>
+
+@@ u02454
+<b>SWE-bench Verified</b>
+
+@@ u02455
+<b>Terminal-Bench 2.1</b>
+
+@@ u02456
+<b>BrowseComp</b>
+
+@@ u02457
+<b>Humanity’s Last Exam</b>
+
+@@ u02458
+<b>CharXiv Reasoning</b>
+
+@@ u02459
+<b>BioMystery Bench</b>
+
+@@ u02460
+<b>OSWorld-Verified<sup>27</sup></b>
+
+@@ u02461
+<b>CritPt</b>
+
+@@ u02462
+<b>ArxivMath</b>
+
+@@ u02463
+<b><i>无工具</i></b>
+
+@@ u02464
+<b><i>使用工具</i></b>
+
+@@ u02465
+<b><i>无工具</i></b>
+

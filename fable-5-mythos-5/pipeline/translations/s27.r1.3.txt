@@ -1,0 +1,45 @@
+@@ u02693
+我们认为 GPQA Diamond 是一项已饱和的评估，并计划不再报告未来模型在该评估上的表现。
+
+@@ u02694
+<sup>38</sup> Rein, D., et al. (2023). GPQA: A graduate-level Google-proof Q&amp;A benchmark. arXiv:2311.12022. <a href="https://arxiv.org/abs/2311.12022">https://arxiv.org/abs/2311.12022</a>
+
+@@ u02696
+8.9 RiemannBench
+
+@@ u02697
+RiemannBench<sup>39</sup> 是由 Surge AI 开发的私有基准测试，包含 25 道题，涵盖数学中的研究级主题。题目由数学教授、研究生以及拥有博士学位的 IMO 奖牌得主根据自己的研究编写，旨在要求超出竞赛数学范围的、持续的多步理论推理。每道题都有唯一的闭式答案，并通过自动方式核验。
+
+@@ u02698
+在最高推理强度下、且不使用工具或网络搜索的情况下，Claude Mythos 5 得分为 55.0%，领先 Claude Mythos Preview（43.0%）和 Claude Opus 4.8（34.0%），为每道题 4 次尝试的平均值。
+
+@@ u02699
+<b>[图 8.9.A] RiemannBench 准确率分数。</b>模型在最高推理强度下、且不使用工具或网络搜索的条件下进行评估。
+
+@@ u02700
+8.10 USAMO 2026
+
+@@ u02701
+美国数学奥林匹克（USAMO）是一项面向高中生的证明题竞赛，共六道题，为期两天。它是美国数学奥赛路径中继 AIME 之后的下一阶段；AIME 去年还是一项热门的 AI 基准测试，但如今已饱和。⟦P⟧2026 年 USAMO 于 2026 年 3 月 21–22 日举行，此时 Mythos 的训练数据几乎已全部收集完毕，我们确信不存在污染。
+
+@@ u02702
+<sup>39</sup> Garre, S., et al. (2026). Riemann-Bench: A benchmark for moonshot mathematics. arXiv:2604.06802. <a href="https://arxiv.org/abs/2604.06802">https://arxiv.org/abs/2604.06802</a>
+
+@@ u02705
+由于 USAMO 的解答是证明而非简短答案，评分可能具有挑战性且带有主观性。我们遵循 MathArena<sup>40</sup> 的评分方法：每份证明先由一个中立模型（Gemini 3.1 Pro）改写，再由 3 个前沿模型组成的评审组（我们使用的是 Gemini 3.1 Pro、Claude Opus 4.6 和 Claude Mythos Preview）依据既定的评分细则进行评判。最终分数取所有评判者给出的最低分。
+
+@@ u02706
+Mythos 5 在 medium、high 和 xhigh 推理强度下得分 99.8%，在 low 推理强度下得分 98.3%，为每道题 10 次尝试的平均值。在全部 240 次尝试中，唯一一份被不止一位评判者打出非满分的证明，是对第 6 题的一次 low 推理强度尝试：在这次尝试中，模型自己没有声称给出完整解答，而是转而证明了一个受限的子情形。每次尝试的平均 token 用量从 low 推理强度下的约 42K 到 xhigh 下的 100K 不等。在类似设置下，Opus 4.8 得分 96.7%，Opus 4.7 得分 69.3%。
+
+@@ u02707
+8.11 ArxivMath
+
+@@ u02708
+ArXivMath 是由 MathArena 维护的研究级数学最终答案型基准。题目每月从近期 arXiv 论文摘要中提取，随后经过自动和人工检查筛选，以确保其自成一体、非平凡且可验证。由于题目取自活跃的研究，该基准比竞赛 / 奥赛类基准更贴近现实，与数学研究的联系也更紧密。
+
+@@ u02709
+我们使用 2026 年 3 月和 4 月<sup>41</sup> 发布的题目（共 71 道）进行评估，选择这两期是为了避免与 Fable 的训练数据发生污染。启用扩展思考的 Mythos 5 得分为 78.52%，为每道题四次运行的平均值，领先 GPT-5.5（xhigh）的 71.48% 和 Gemini 3.1 Pro Preview 的 64.79%<sup>42</sup>。
+
+@@ u02710
+<sup>42</sup> GPT-5.5 和 Gemini 3.1 Pro Preview 的分数取自 MathArena 排行榜中相同发布期的结果。 <sup>41</sup> 截至本文撰写时，MathArena 网站在 ArXivMath 基准中列出 3 月 30 道题、4 月 41 道题，上述分数即在该处报告。 <sup>40</sup> Balunović, M., et al. (2025). MathArena: Evaluating LLMs on uncontaminated math competitions. arXiv:2505.23281. <a href="https://arxiv.org/abs/2505.23281">https://arxiv.org/abs/2505.23281</a>
+

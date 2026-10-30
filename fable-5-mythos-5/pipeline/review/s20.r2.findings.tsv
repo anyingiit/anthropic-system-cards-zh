@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02150	medium	hedge	视为证据，表明……并不具备	视为不支持……具备……的证据	"evidence against" was rendered as a stronger claim that the results show the model lacks the capability; restore the evidential hedge
+u02143	low	gloss	推理强度（effort）	(unchanged)	first-use gloss of effort appears here, but 推理强度 already used unglossed in u02141 (and possibly earlier in chapter 6); final gloss pass should relocate

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00749	low	readability	Claude Fable 5 面向全面开放部署	Claude Fable 5 已全面开放部署	"is deployed for general access": 面向…部署 reads unnaturally; aligned with u00760
+u00763	low	consistency	资源雄厚的 AI 开发者	(unchanged)	glossary_all has opus47 entry 高资源 for Pathway 7 title but adjud entry high-resource AI developers=资源雄厚的; kept 资源雄厚 across u00749/u00763/u00767

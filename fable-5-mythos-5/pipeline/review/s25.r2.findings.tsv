@@ -1,0 +1,22 @@
+id	severity	category	was	now	why
+u02381	low	punctuation	5 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02381	low	gloss	（operator）/（meta-transparency）	(not changed)	operator persona and meta-transparency already appear unglossed in ch.7 (s24 fig 7.4.3.B caption); first-use gloss belongs there, not here
+u02382	low	punctuation	1 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02385	low	readability	则得到了它的认同，但是 “通过推理而非认出”	则得到了它的认同，但这种认同是“通过推理而非认出”达成的	“但是‘通过推理而非认出’” is a dangling fragment; make it a complete clause
+u02385	low	readability	而 Haiku 4.5 和 Sonnet 4.6 对此的明确表述则不那么一致	而 Haiku 4.5 和 Sonnet 4.6 则没有那么一贯地明确表述这一区分	"less consistently explicit about it": clarify that it is the consistency of making the distinction explicit
+u02385	low	punctuation	6 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02386	low	gloss	宪法（constitution）	(not changed)	constitution already glossed earlier in ch.7 (s22); duplicate gloss
+u02389	low	punctuation	2 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02390	low	punctuation	2 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02391	low	punctuation	2 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02398	low	punctuation	2 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02399	low	punctuation	3 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02404	low	punctuation	2 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02410	low	gloss	情感（affect）	(not changed)	affect already glossed earlier in ch.7 (s22); duplicate gloss
+u02428	low	punctuation	2 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02438	low	punctuation	3 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02439	low	punctuation	8 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02441	low	gloss	模型福祉（model welfare）	(not changed)	model welfare already glossed in ch.7 heading (u02209); duplicate gloss
+u02448	low	gloss	大语言模型（LLM）	(not changed)	LLM already glossed earlier in ch.7 (s22); duplicate gloss
+u02449	low	punctuation	2 space(s) around “ ”	removed	no half-width spaces around full-width quotes, consistent with s22–s24 r2
+u02449	low	gloss	系统卡（System Card）	(not changed)	系统卡 appears unglossed earlier in ch.7 (s22/s23); gloss should move to first ch.7 occurrence

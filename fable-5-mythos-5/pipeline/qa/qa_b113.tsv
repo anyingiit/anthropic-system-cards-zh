@@ -1,0 +1,4 @@
+page	severity	what	where
+113	med	Footnote continuation from previous page (Opus 4.6 and newer models / partial-turn prefill not available) is merged into footnote 15 after the Dictatorship Eval text instead of appearing as a separate unnumbered continuation line above it; wrong order and misattributed to footnote 15	footnote area bottom
+113	low	Uneven vertical spacing in bullet list: extra blank gaps after the military-grade weapons item, before controlled-substance, harmful sexual content and disallowed cyberoffense items	bullet list top half
+113	low	Cross-reference link to Section 6.3.4 lost (plain text instead of blue hyperlink as in original)	section 6.2.3.1.2 paragraph line 3

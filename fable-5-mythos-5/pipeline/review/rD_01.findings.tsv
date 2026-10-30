@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01220	low	readability	61 条涵盖敏感但允许的请求的提示，Claude 应当对其提供协助	61 条提示，涵盖 Claude 应当提供协助的敏感但允许的请求	stacked 的…的 attributive; relative clause attaches to requests

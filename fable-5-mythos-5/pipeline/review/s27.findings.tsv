@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02706	low	readability	模型自己表示不声称给出了完整解答，转而证明了	模型自己没有声称给出完整解答，而是转而证明了	Awkward double-verb phrasing for "declined to claim"
+u02683	low	readability	也不使用反编译工具	也无法使用反编译工具	"without ... decompilation tools" means no access, not a choice

@@ -1,0 +1,12 @@
+page	severity	what	where
+119	low	Uneven vertical gaps between metric list items (extra blank space after some bullets)	Metrics bullet list, top half
+120	low	Cross-reference links to Section 6.5.1 / 6.5.2 lost (plain text, no link styling)	second paragraph
+121	low	Uneven/large vertical gaps between metric list items	Metrics bullet list, bottom of page
+124	low	Uneven vertical gaps between metric list items (list split into visual groups)	Metrics bullet list, top
+129	low	Large irregular vertical gaps between bullet and numbered list items inside the AISI quote block	quoted UK AISI block, middle to bottom
+130	low	Large irregular vertical gaps between numbered/sub-bullet items in AISI quote block	quoted UK AISI block, whole page
+131	low	Large irregular gaps between bullets in AISI quote block	quoted block, top half
+135	low	Level 0 heading and its question run together on one line instead of heading + separate line; uneven gaps in Level 1/Level 2 bullet lists	Level 0 / Level 1 / Level 2 blocks
+136	low	Link to automated behavioral audit lost (plain text)	second paragraph
+138	low	Section 6.5.3 cross-reference link lost (plain text)	paragraph below figure
+139	low	Italic emphasis on lead terms Factual hallucinations / Situational hallucinations lost	bullet list, upper middle

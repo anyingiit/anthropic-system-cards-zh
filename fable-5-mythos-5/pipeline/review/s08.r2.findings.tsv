@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01304	medium	terminology	专家红队测试人员	专家红队成员	"red-teamers" is a person term; glossary "red teamer" = 红队成员 (红队测试 reserved for red-teaming, glossed first at u01314)
+u01215	low	readability	与部署时的安全防护措施无关	独立于部署时的安全防护措施	"independent of" was readable as "unrelated to"
+u01308	low	gloss	攻击成功率（attack success rate, ASR）	(unchanged)	Gloss adds abbreviation ASR not in source text; glossary entry is "attack success rate (ASR)"; final gloss pass should decide format
+u01301	low	gloss	正式发布（generally-available）模型	(unchanged)	Glossary "generally available model" is keep_en=no, so this gloss is likely unnecessary

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01733	low	consistency	6.2.5 Andon Labs 的外部测试	6.2.5 来自 Andon Labs 的外部测试	Match parallel heading 6.2.4 来自英国人工智能安全研究所的外部测试 (same English pattern External testing from X)
+u01742	medium	terminology	来诱发破坏性行为	来引出破坏性行为	elicit (behaviors) = 引出 per glossary; consistent with 引出滥用 in s13 u01693
