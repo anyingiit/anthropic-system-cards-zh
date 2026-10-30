@@ -1,0 +1,6 @@
+page	severity	what	where
+141	low	Leftover pale shaded highlight rectangles (erased-text residue) below the last paragraph line	bottom of page, below paragraph ending "即 Claude 在评判需要"
+147	med	Green highlight boxes for "[...]" markers are detached from the text and float to the right/below the "[...]" instead of covering it	Transcript 7.5.1.C box, all five [...] markers
+148	med	Emoji rendered as monochrome/black substitute glyphs (trophy and frustrated-face emoji) instead of colour emoji as in original	Transcript 7.5.1.D box, first two lines
+148	low	Green highlight box for "[...]" detached, floating far right of the marker	Transcript 7.5.1.D box, last line
+159	low	Footnote marker 16 misplaced to start of next sentence ("16除 Claude Opus 5") instead of after "MathArena 排行榜"	Figure 8.8.A caption

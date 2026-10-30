@@ -1,0 +1,4 @@
+{"items":[
+ {"ids":[0],"zh":"INCLUDE 平均准确率","align":"center","bold":true,"size":54},
+ {"ids":[20],"zh":"准确率（%）","rot":90,"align":"center","size":26,"pad":1}
+]}

@@ -1,0 +1,4 @@
+page	severity	what	where
+6	high	TOC entry text missing: line shows only page number 11 with blank title (original "1.1. Training data and process")	TOC, second line under 1.1 模型训练与特性
+6	med	TOC entry missing page number (29) and followed by an empty gap line	TOC entry 2.3.1.1 Claude Opus 5 如何影响或改变...
+33	med	Table cell text shrunk to ~65% of normal size and cramped over three lines	Table 2.3.5.A, row label 四足机器人强化学习 (Quadruped RL)

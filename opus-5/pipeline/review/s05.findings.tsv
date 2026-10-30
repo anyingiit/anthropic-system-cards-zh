@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00978	low	readability	Claude 模型在 ART 上已连续多次发布处于或接近最高表现	Claude 模型在 ART 上的表现已连续数个版本处于或接近最高水平	"for several releases" rendered awkwardly as 连续多次发布; smoother phrasing, meaning unchanged

@@ -1,0 +1,351 @@
+@@ u00218 | h1 | p13 | s01
+EN: <b>2 RSP evaluations</b>
+ZH: <b>2 RSP 评估</b>
+
+@@ u00219 | h2 | p13 | s01
+EN: 2.1 RSP risk assessment process
+ZH: 2.1 RSP 风险评估流程
+
+@@ u00220 | h3 | p13 | s01
+EN: 2.1.1 Introduction
+ZH: 2.1.1 引言
+
+@@ u00221 | p | p13 | s01
+EN: The risks posed by AI models change as model capabilities advance and deployment contexts expand. Our risk assessments of our AI models thus evolve over time as new evidence emerges. Our <a href="https://cdn.sanity.io/files/4zrzovbb/website/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf">Responsible Scaling Policy</a> (RSP) is our framework for dealing with the most serious, catastrophic risks that are potentially posed by our models. Under the RSP, we commit to regularly evaluating our models against catastrophic risk thresholds and publishing our findings.
+ZH: AI 模型带来的风险会随着模型能力的提升和部署情境的扩展而变化。因此，随着新证据的出现，我们对自身 AI 模型的风险评估也会随时间演变。我们的<a href="https://cdn.sanity.io/files/4zrzovbb/website/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf">负责任扩展政策（Responsible Scaling Policy）</a>（RSP）是我们应对模型可能带来的最严重的灾难性风险的框架。根据 RSP，我们承诺定期对照灾难性风险阈值评估我们的模型，并公布我们的发现。
+
+@@ u00222 | p | p13 | s01
+EN: In Section 2.1.2, we describe our approach to risk assessment, and the different artifacts (such as risk reports and system cards) we produce to communicate our risk assessments. Section 2.1.3 summarizes our findings and conclusions.
+ZH: 在第 2.1.2 节中，我们介绍我们的风险评估方法，以及我们为传达风险评估结果而制作的各类产出物（例如风险报告（Risk Report）和系统卡（System Card））。第 2.1.3 节总结了我们的发现和结论。
+
+@@ u00223 | p | p13 | s01
+EN: In the remainder of Section 2, we provide more detailed results across all domains, with particular attention to the evaluations that most strongly inform our overall assessment of risk. For each threat model, we also provide an analysis of how the new model affects the risk assessment presented in our most recent <a href="https://www.anthropic.com/feb-2026-risk-report">Risk Report</a>.
+ZH: 在第 2 章的其余部分，我们提供所有领域更为详细的结果，并特别关注对我们总体风险评估最具参考价值的评估。针对每个威胁模型，我们还分析了新模型如何影响我们最近一份<a href="https://www.anthropic.com/feb-2026-risk-report">风险报告</a>中给出的风险评估。
+
+@@ u00224 | h3 | p13 | s01
+EN: 2.1.2 Risk Reports and updates to our risk assessments
+ZH: 2.1.2 风险报告以及对我们风险评估的更新
+
+@@ u00225 | p | p13 | s01
+EN: Our risk assessment process begins with capability evaluations of individual models. These evaluations are designed to systematically test whether a model’s capabilities cross the catastrophic risk thresholds set out in our RSP. In general, we evaluate multiple model snapshots throughout the training process, then make our final determination based on both the capabilities of the production release candidate and the trends we observed leading up to it. Throughout this process, we draw on evidence from several sources: automated evaluations, uplift trials, third-party expert red teaming, and third-party assessments. (For some individual models which do not push the capability frontier, we may omit some high-effort forms of investigation like uplift trials because they are unlikely to produce results that would change the risk assessment.)
+ZH: 我们的风险评估流程始于对单个模型的能力评估。这些评估旨在系统性地检验模型的能力是否越过我们 RSP 中设定的灾难性风险阈值。一般而言，我们会在整个训练过程中评估多个模型快照，然后根据生产候选发布模型的能力以及在此之前观察到的趋势作出最终判定。在整个过程中，我们借鉴多个来源的证据：自动化评估、能力提升（uplift）试验、第三方专家红队测试以及第三方评估。（对于某些并未推进能力前沿的单个模型，我们可能会省略一些高投入的调查形式，例如能力提升试验，因为它们不太可能产生会改变风险评估的结果。）
+
+@@ u00226 | p | p13 | s01
+EN: These per-model capability evaluations feed into two different documents, published on two different schedules: system cards and risk reports. We publish a system card alongside each model release, which discusses that particular new model’s capabilities, safeguards, ⟦P⟧ and responsible deployment decisions—including, in particular, how it changes (or does not change) our most recent overall risk assessment in the Risk Report described below.
+ZH: 这些针对单个模型的能力评估会分别输入到两类按不同时间表发布的文件中：系统卡和风险报告。我们会在每次模型发布时同步发布一份系统卡，讨论该新模型的能力、安全防护措施⟦P⟧以及负责任部署决策——尤其包括它如何改变（或不改变）我们在下文所述风险报告中最近一次的总体风险评估。
+
+@@ u00228 | p | p14 | s01
+EN: Under our <a href="https://cdn.sanity.io/files/4zrzovbb/website/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf">RSP</a>, we regularly publish comprehensive Risk Reports that outline how our model capabilities, threat models, and risk mitigations fit together. Each Risk Report covers all of our models at the time of publication and discusses our risk mitigations in depth. The purpose of these reports is to give an overall assessment of the risk posed by our models. Because a Risk Report is comprehensive rather than model-specific, we do not release one with every new model.
+ZH: 根据我们的 <a href="https://cdn.sanity.io/files/4zrzovbb/website/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf">RSP</a>，我们会定期发布全面的风险报告，阐述我们的模型能力、威胁模型和风险缓解措施如何相互配合。每份风险报告涵盖发布时我们的所有模型，并深入讨论我们的风险缓解措施。这些报告的目的是对我们的模型所带来的风险给出总体评估。由于风险报告是全面性的而非针对特定模型，我们不会在每次发布新模型时都发布一份。
+
+@@ u00229 | p | p14 | s01
+EN: In some cases, we may determine that although a model surpasses a capability or usage threshold in <a href="https://cdn.sanity.io/files/4zrzovbb/website/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf">Section 1 of our RSP thresholds</a>, we have implemented the risk mitigations necessary to deploy safely. In such cases, because the relevant mitigations are already in place, precisely determining whether the threshold has been crossed is less consequential, and so we may discuss that question in less detail.
+ZH: 在某些情况下，我们可能会判定：尽管某个模型超过了<a href="https://cdn.sanity.io/files/4zrzovbb/website/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf">我们 RSP 阈值第 1 节</a>中的某项能力阈值或使用阈值，但我们已实施了安全部署所需的风险缓解措施。在这种情况下，由于相关缓解措施已经到位，精确判定是否越过阈值的重要性较低，因此我们可能会对该问题进行较为简略的讨论。
+
+@@ u00230 | h3 | p14 | s01
+EN: 2.1.3 Summary of findings and conclusions
+ZH: 2.1.3 发现与结论摘要
+
+@@ u00238 | h4 | p15 | s01
+EN: <b>2.1.3.2 On autonomy risks</b>
+ZH: <b>2.1.3.2 关于自主性风险</b>
+
+@@ u00239 | p | p15 | s01
+EN: <b>Autonomy threat model 1: Misaligned AI systems in high-stakes settings.</b> This threat model concerns AI systems that meet three conditions: they are highly relied upon, have extensive access to sensitive assets, and have at least moderate capacity for autonomous, goal-directed action and concealing that action from oversight (i.e., subterfuge). Under these conditions, it is plausible that such a system (if directed toward this goal, either deliberately or inadvertently) could carry out misaligned actions that irreversibly and substantially raise the odds of a later global catastrophe.
+ZH: <b>自主性威胁模型 1：高风险情境中的未对齐 AI 系统。</b>该威胁模型涉及满足三个条件的 AI 系统：它们被高度依赖、能够广泛访问敏感资产，并且至少具备中等程度的自主、目标导向行动能力以及向监督方隐藏该行动的能力（即隐蔽手段）。在这些条件下，这样的系统（如果被有意或无意地引向这一目标）有可能执行未对齐行为，从而不可逆转地、大幅地提高日后发生全球性灾难的概率。
+
+@@ u00240 | p | p15 | s01
+EN: <b>Autonomy threat model 1 is applicable to Claude Opus 5</b>, as it is to some of our previous AI models. As discussed in Section 2.4 Claude Opus 5 does not appear to have more concerning alignment properties than Fable 5 and its observed covert capabilities do not imply lower confidence in this assessment than for prior models. We discuss in Section 2.4 why we do not believe this raises the level of risk under this threat model beyond what was assessed in the <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview Alignment Risk Update</a>.
+ZH: <b>自主性威胁模型 1 适用于 Claude Opus 5</b>，正如它适用于我们此前的部分 AI 模型一样。如第 2.4 节所述，Claude Opus 5 似乎并不具有比 Fable 5 更令人担忧的对齐（alignment）属性，且其观察到的隐蔽能力并不意味着我们对这一评估的信心低于对先前模型的信心。我们将在第 2.4 节中讨论，为什么我们认为这不会使该威胁模型下的风险水平超出《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>》中所评估的水平。
+
+@@ u00241 | p | p15 | s01
+EN: <b>Autonomy threat model 2: Risks from automated R&amp;D in key domains.</b> This threat model concerns AI systems that can fully automate, or otherwise dramatically accelerate, the work of large, top-tier teams of human researchers in domains where fast progress could cause threats to international security and/or rapid disruptions to the global balance of power. Examples of such domains include energy, robotics, weapons development, and AI itself.
+ZH: <b>自主性威胁模型 2：关键领域的自动化研发带来的风险。</b>该威胁模型涉及这样的 AI 系统：它们能够完全自动化或以其他方式剧烈加速大型顶尖人类研究团队在某些领域的工作，而这些领域的快速进展可能对国际安全构成威胁和/或迅速打破全球力量平衡。此类领域的例子包括能源、机器人、武器研发以及 AI 本身。
+
+@@ u00242 | p | p15 | s01
+EN: <b>Autonomy threat model 2 is not applicable to Claude Opus 5</b>. Claude Opus 5 has capabilities in the AI R&amp;D domain that are comparable to our capability frontier set by ⟦P⟧ Mythos 5. We conclude the risk threshold is not crossed, on the same two grounds as our determination for our previous frontier model, Claude Mythos 5: (1) we do not observe a sustained AI-attributable 2× acceleration in the pace of our AI progress, and (2) the model is not close to substituting for our Research Scientists and Research Engineers, especially relatively senior ones.
+ZH: <b>自主性威胁模型 2 不适用于 Claude Opus 5</b>。Claude Opus 5 在 AI 研发领域的能力与我们由⟦P⟧Mythos 5 确立的能力前沿相当。我们得出结论：风险阈值未被越过，依据与我们对上一个前沿模型 Claude Mythos 5 作出判定时相同的两点理由：（1）我们没有观察到我们的 AI 进展速度出现持续的、可归因于 AI 的 2 倍加速；（2）该模型并不接近能够替代我们的研究科学家和研究工程师，尤其是相对资深的人员。
+
+@@ u00244 | h2 | p16 | s01
+EN: 2.2 CB evaluations
+ZH: 2.2 CB 评估（CB evaluations）
+
+@@ u00332 | h2 | p28 | s01
+EN: 2.3 AI R&amp;D
+ZH: 2.3 AI 研发
+
+@@ u00333 | p | p28 | s01
+EN: Note: The evaluations in this section were run on an earlier snapshot of Claude Opus 5 that we assess to be representative of the final model.
+ZH: 注：本节中的评估是在 Claude Opus 5 的一个较早快照上运行的，我们评估认为该快照能够代表最终模型。
+
+@@ u00334 | h3 | p28 | s01
+EN: 2.3.1 Autonomy evaluations
+ZH: 2.3.1 自主性评估
+
+@@ u00335 | p | p28 | s01
+EN: These evaluations are motivated by two key threat models from our RSP :
+ZH: 这些评估的出发点是我们 RSP 中的两个关键威胁模型：
+
+@@ u00336 | p | p28 | s01
+EN: <b>Autonomy threat model 1: Misaligned AI systems in high-stakes settings.</b> This threat model concerns AI systems that are highly relied on and have extensive access to sensitive assets as well as moderate capacity for autonomous, goal-directed operation and subterfuge—such that it is plausible these AI systems could (if directed toward this goal, either deliberately or inadvertently) carry out misaligned actions leading to irreversibly and substantially higher odds of a later global catastrophe.
+ZH: <b>自主性威胁模型 1：高风险情境中的未对齐 AI 系统。</b>该威胁模型涉及这样的 AI 系统：它们被高度依赖、能够广泛访问敏感资产，并具备中等程度的自主、目标导向运作能力和隐蔽手段——以至于这些 AI 系统有可能（如果被有意或无意地引向这一目标）执行未对齐行为，导致日后发生全球性灾难的概率不可逆转地、大幅地提高。
+
+@@ u00337 | p | p28 | s02
+EN: <b>Autonomy threat model 2: Risks from automated R&amp;D in key domains.</b> This threat model concerns AI systems that can fully automate, or otherwise dramatically accelerate, the work of large, top-tier teams of human researchers in domains where fast progress could cause threats to international security and/or rapid disruptions to the global balance of power. Examples of such domains include energy, robotics, weapons development, and AI itself.
+ZH: <b>自主性威胁模型 2：关键领域的自动化研发带来的风险。</b>该威胁模型涉及这样的 AI 系统：它们能够完全自动化或以其他方式剧烈加速大型顶尖人类研究团队在某些领域的工作，而这些领域的快速进展可能对国际安全构成威胁和/或迅速打破全球力量平衡。此类领域的例子包括能源、机器人、武器研发以及 AI 本身。
+
+@@ u00338 | h4 | p29 | s02
+EN: <b>2.3.1.1 How Claude Opus 5 affects or changes analysis from our most recent Risk Report</b>
+ZH: <b>2.3.1.1 Claude Opus 5 如何影响或改变我们最近一份风险报告中的分析</b>
+
+@@ u00339 | p | p29 | s02
+EN: Our current determination is that:
+ZH: 我们目前的判定是：
+
+@@ u00340 | li | p29 | s02
+EN: <b>Autonomy threat model 1 is applicable to Claude Opus 5</b>, as it is to some of our previous AI models. As discussed in Section 2.4 Claude Opus 5 does not appear to have more concerning alignment properties than Fable 5 and its observed covert capabilities do not imply lower confidence in this assessment than for prior models. We discuss in Section 2.4 why we do not believe this raises the level of risk under this threat model beyond what was assessed in the <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview</a> <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Alignment Risk Update.</a>
+ZH: <b>自主性威胁模型 1 适用于 Claude Opus 5</b>，正如它适用于我们之前的部分 AI 模型一样。如第 2.4 节所述，Claude Opus 5 似乎并不具有比 Fable 5 更令人担忧的对齐属性，且其观察到的隐蔽能力并不意味着我们对这一评估的信心低于对先前模型的信心。我们将在第 2.4 节中讨论，为什么我们认为这不会使该威胁模型下的风险水平超出《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview</a> <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">对齐风险更新</a>》中所评估的水平。
+
+@@ u00341 | li | p29 | s02
+EN: <b>Autonomy threat model 2 is not applicable to Claude Opus 5</b>. Claude Opus 5 has capabilities in the AI R&amp;D domain that are comparable to our capability frontier set by Mythos 5. We conclude the risk threshold is not crossed, on the same two grounds as our determination for our previous frontier model, Claude Mythos 5: (1) we do not observe a sustained AI-attributable 2× acceleration in the pace of our AI progress, and (2) the model is not close to substituting for our Research Scientists and Research Engineers, especially relatively senior ones.
+ZH: <b>自主性威胁模型 2 不适用于 Claude Opus 5</b>。Claude Opus 5 在 AI 研发领域的能力与我们由 Mythos 5 确立的能力前沿相当。我们得出结论：风险阈值未被越过，依据与我们对上一个前沿模型 Claude Mythos 5 作出判定时相同的两点理由：（1）我们没有观察到我们的 AI 进展速度出现持续的、可归因于 AI 的 2 倍加速；（2）该模型并不接近能够替代我们的研究科学家和研究工程师，尤其是相对资深的人员。
+
+@@ u00342 | p | p29 | s02
+EN: More detail on autonomy threat model 2 follows. Autonomy threat model 1 is discussed in Section 2.4.
+ZH: 下文将更详细地讨论自主性威胁模型 2。自主性威胁模型 1 在第 2.4 节中讨论。
+
+@@ u00343 | h3 | p29 | s02
+EN: 2.3.2 High-level notes on the reasoning behind our determination
+ZH: 2.3.2 关于我们判定背后推理的高层说明
+
+@@ u00344 | p | p29 | s02
+EN: Automated evaluations and Anthropic ECI situate Claude Opus 5 at the frontier with capabilities comparable to those of Mythos 5 in AI R&amp;D tasks. On the Anthropic ECI, its point estimate is 162.1 (95% CI 158.0 to 167.3, n=40 benchmarks).
+ZH: 自动化评估和 Anthropic ECI 均将 Claude Opus 5 置于前沿位置，其在 AI 研发任务上的能力与 Mythos 5 相当。在 Anthropic ECI 上，其点估计为 162.1（95% 置信区间 158.0 至 167.3，n=40 个基准测试）。
+
+@@ u00345 | p | p29 | s02
+EN: The way that we assess the risk threshold on Autonomy threat model 2 for Claude Opus 5 follows the same methods established in Section 2.3 of the <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview System</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Card</a> and Section 2.3 of the <a href="https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf">Claude Fable 5 &amp; Claude Mythos 5 System Card</a>.
+ZH: 我们针对 Claude Opus 5 评估自主性威胁模型 2 风险阈值的方式，沿用了《<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview 系统</a><a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">卡</a>》第 2.3 节以及《<a href="https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf">Claude Fable 5 &amp; Claude Mythos 5 系统卡</a>》第 2.3 节中确立的相同方法。
+
+@@ u00346 | p | p29 | s02
+EN: Our RSP specifies that the automated AI R&amp;D threshold is met if we determine that either (1) our models would be able to fully substitute for our entire set of Research Scientists and Research Engineers, at competitive costs (within a factor of five); or (2) there is “dramatic acceleration” of the pace of AI progress for reasons that likely relate to the automation of AI R&amp;D. Our assessment addresses both paths:
+ZH: 我们的 RSP 规定，如果我们判定以下任一情况成立，即视为达到自动化 AI 研发阈值：（1）我们的模型能够以具有竞争力的成本（相差在五倍以内）完全替代我们全部的研究科学家和研究工程师；或（2）AI 进展速度出现“剧烈加速”，且其原因很可能与 AI 研发的自动化有关。我们的评估涵盖了这两条路径：
+
+@@ u00347 | li | p29 | s02
+EN: <b>On substitution (path 1).</b> The most significant factor in our determination, as with prior models, is that we have been using Claude Opus 5 extensively in the course of ⟦P⟧ our own day-to-day research and engineering during the pre-release period, and it does not seem close to being able to substitute for our Research Scientists and Research Engineers, especially relatively senior ones.
+ZH: <b>关于替代（路径 1）。</b>与此前的模型一样，我们判定中最重要的因素是：在发布前阶段，我们在⟦P⟧自己的日常研究和工程工作中广泛使用了 Claude Opus 5，而它似乎并不接近能够替代我们的研究科学家和研究工程师，尤其是相对资深的人员。
+
+@@ u00349 | li | p30 | s02
+EN: <b>On dramatic acceleration (path 2).</b> We assess the pace of our AI progress in two ways. First, the Anthropic ECI places Claude Opus 5 above the <i>historical</i> capability-over-time trend line and roughly at the same level of capabilities reported for Claude Mythos 5, consistent with our observations from automated evaluations. We do not believe this data point gives signs of further acceleration. Second, our internal measures of AI-driven research acceleration discussed in Section 2.3.4, which are only partially published, do not show a sustained AI-attributable 2× acceleration in the pace of our progress.
+ZH: <b>关于剧烈加速（路径 2）。</b>我们通过两种方式评估我们的 AI 进展速度。首先，Anthropic ECI 将 Claude Opus 5 置于<i>历史</i>能力随时间变化的趋势线之上，且大致与 Claude Mythos 5 所报告的能力处于同一水平，这与我们从自动化评估中得到的观察一致。我们认为这一数据点并未显示出进一步加速的迹象。其次，我们在第 2.3.4 节中讨论的 AI 驱动的研究加速内部指标（仅部分公开）并未显示我们的进展速度出现持续的、可归因于 AI 的 2 倍加速。
+
+@@ u00350 | p | p30 | s02
+EN: Recent models have crossed the highest human baselines for many of the automated task-based AI R&amp;D evaluations described in Section 8.3 of the <a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Claude Opus 4.6 System</a> <a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Card</a>, and results on such tasks are no longer a loadbearing component of our RSP and FCF capability-threshold determinations. We still report the results on these tasks for historical and trend comparison, but our determination does not rely on them.
+ZH: 近期模型已在《<a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Claude Opus 4.6 系统</a><a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">卡</a>》第 8.3 节所述的许多基于任务的自动化 AI 研发评估上超过了最高的人类基线，此类任务的结果已不再是我们 RSP 和 FCF 能力阈值判定中起关键支撑作用的组成部分。出于历史比较和趋势比较的目的，我们仍报告这些任务的结果，但我们的判定并不依赖于它们。
+
+@@ u00351 | h3 | p30 | s02
+EN: 2.3.3 AECI capability trajectory
+ZH: 2.3.3 AECI 能力轨迹
+
+@@ u00352 | p | p30 | s02
+EN: We track the rate of capability improvement over time using the Anthropic ECI (AECI), a fork of Epoch AI’s <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a>. See Section 2.3.6 of the <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">System Card</a> for the full methodology. The slope ratio is computed on frontier models only; Claude Opus 5 is overlaid as a non-frontier point and leaves the ratios unchanged, as with Claude Opus 4.7 and Claude Opus 4.8.
+ZH: 我们使用 Anthropic ECI（AECI）追踪能力随时间提升的速率，它是 Epoch AI 的 <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a> 的一个分支版本。完整方法请参阅《<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">系统卡</a>》第 2.3.6 节。斜率比仅基于前沿模型计算；Claude Opus 5 作为非前沿数据点叠加显示，不改变斜率比，Claude Opus 4.7 和 Claude Opus 4.8 的情况也是如此。
+
+@@ u00353 | p | p30 | s02
+EN: <b>Claude Opus 5’s AECI point estimate is 162.1 (95% CI [158.0, 167.3], n=40), nominally the highest we have measured, but statistically indistinguishable from Claude Mythos 5 at</b>
+ZH: <b>Claude Opus 5 的 AECI 点估计为 162.1（95% 置信区间 [158.0, 167.3]，n=40），名义上是我们测得的最高值，但在统计上与 Claude Mythos 5 无法区分，后者为</b>
+
+@@ u00354 | h2 | p30 | s02
+EN: <b>161.3 (95% CI [157.3, 165.4], n=67)</b>
+ZH: <b>161.3（95% 置信区间 [157.3, 165.4]，n=67）</b>
+
+@@ u00355 | p | p30 | s02
+EN: Opus 5 is the first Opus-class model to score above the trend, whereas Opus 4.7 and 4.8 were both on-trend. We do not interpret this as a further slope change from what was already observed for Mythos Preview, though the picture is not conclusive and we will keep monitoring how future models score against the trend.
+ZH: Opus 5 是首个得分高于趋势线的 Opus 级模型，而 Opus 4.7 和 4.8 均符合趋势。我们不将此解读为在 Mythos Preview 上已观察到的斜率变化之外的又一次斜率变化，不过目前的情况尚无定论，我们将继续监测未来模型相对于该趋势的得分情况。
+
+@@ u00356 | caption | p31 | s02
+EN: <b>[Figure 2.3.3.A] The Epoch Capabilities Index</b> (ECI) synthesizes performance across many benchmarks into one number per model. Our version of this metric, the Anthropic ECI, is powered by internal benchmark results so scores are not directly comparable to Epoch’s public ECI leaderboard. Colored dots are the most recent models. Error bars are 95% percentile CI over 100 IRT refits, each on a random 80% subsample of benchmarks. The dotted line shows the linear fit of the frontier before Claude Mythos Preview. Claude Opus 5 is above the historical trendline, similarly to Mythos-class models. Claude Sonnet 3.5 (June 2024) anchors the ECI scale at 130, so it has no CI.
+ZH: <b>[图 2.3.3.A] Epoch Capabilities Index</b>（ECI）将众多基准测试上的表现综合为每个模型的单一数值。我们版本的该指标，即 Anthropic ECI，基于内部基准测试结果，因此其分数不能与 Epoch 公开的 ECI 排行榜直接比较。彩色圆点为最新的模型。误差线为 100 次 IRT 重拟合的 95% 百分位置信区间，每次重拟合均基于随机抽取的 80% 基准测试子样本。虚线表示 Claude Mythos Preview 之前的前沿的线性拟合。Claude Opus 5 位于历史趋势线之上，这与 Mythos 级模型类似。Claude Sonnet 3.5（2024 年 6 月）将 ECI 刻度锚定在 130，因此它没有置信区间。
+
+@@ u00357 | p | p31 | s02
+EN: Note that we regularly update the underlying dataset of evaluations as we add new models, and each snapshot of our AECI reruns the ECI fit globally. This means that the new AECI values do not exactly match the values of previous AECI reports. These shifts are well within our reported error bars.
+ZH: 请注意，随着新模型的加入，我们会定期更新底层的评估数据集，且每个 AECI 快照都会在全局范围内重新运行 ECI 拟合。这意味着新的 AECI 数值与以往 AECI 报告中的数值并不完全一致。这些变动完全处于我们所报告的误差线范围之内。
+
+@@ u00358 | h3 | p31 | s02
+EN: 2.3.4 Internal measures of AI R&amp;D acceleration
+ZH: 2.3.4 AI 研发加速的内部指标
+
+@@ u00359 | p | p31 | s02
+EN: In addition to the ECI trajectory, we maintain internal measures of the degree to which AI assistance is accelerating our own research and engineering. These combine direct productivity estimates with usage- and output-based indicators of how much of our research throughput is AI-assisted. We publish limited amounts on these internal measures for competitive reasons, but we have published some of these in our <a href="https://www.anthropic.com/institute/recursive-self-improvement">recent article about</a> ⟦P⟧ <a href="https://www.anthropic.com/institute/recursive-self-improvement">recursive self-improvement</a>. Our current reading of these measures is that AI assistance is providing a meaningful acceleration of our work, substantial in specific, well-scoped tasks, but is short of a sustained, AI-attributable doubling of the overall pace of our AI progress. The acceleration is concentrated in engineering execution rather than research judgment. Finally, our internal measures of AI-assisted research acceleration show no discontinuity coinciding with Opus 5 to date. If Claude Opus 5 represented a practical jump in AI R&amp;D capability larger than its small margin over Mythos 5, we would expect to observe more signs of internal adoption (in our internal use metrics) than we’ve seen to date.
+ZH: 除 ECI 轨迹外，我们还维护着一些内部指标，用于衡量 AI 辅助在多大程度上加速了我们自己的研究和工程工作。这些指标结合了直接的生产力估计，以及基于使用情况和产出的指标，用以衡量我们的研究产出量中有多少是由 AI 辅助完成的。出于竞争原因，我们对这些内部指标的公开内容有限，但我们已在<a href="https://www.anthropic.com/institute/recursive-self-improvement">近期一篇关于</a>⟦P⟧<a href="https://www.anthropic.com/institute/recursive-self-improvement">递归自我改进（recursive self-improvement）</a>的文章中公开了其中一部分。我们目前对这些指标的解读是：AI 辅助正在为我们的工作带来有意义的加速，在具体且范围明确的任务上加速幅度相当可观，但尚未达到可归因于 AI 的、使我们 AI 整体进展速度持续翻倍的程度。这种加速主要集中在工程执行方面，而非研究判断方面。最后，迄今为止，我们关于 AI 辅助研究加速的内部指标并未显示出与 Opus 5 同期出现的不连续变化。如果 Claude Opus 5 在 AI 研发能力上代表了一次超出其相对于 Mythos 5 微小优势的实际跃升，我们预计会观察到比迄今所见更多的内部采用迹象（体现在我们的内部使用指标中）。
+
+@@ u00361 | cell | p32 | s02
+EN: <b>Evaluation</b>
+ZH: <b>评估</b>
+
+@@ u00362 | cell | p32 | s02
+EN: <b>Kernel task (Best speedup on hard task; standard scaffold)</b>
+ZH: <b>内核任务（Kernel task）（困难任务上的最佳加速比；标准脚手架）</b>
+
+@@ u00363 | cell | p32 | s02
+EN: <b>Time Series Forecasting (MSE on hard variant)</b>
+ZH: <b>时间序列预测（Time Series Forecasting）（困难变体上的 MSE）</b>
+
+@@ u00364 | cell | p32 | s02
+EN: <b>LLM training (easy) (avg speedup)</b>
+ZH: <b>LLM training（简单）（平均加速比）</b>
+
+@@ u00365 | cell | p32 | s02
+EN: <b>Claude Opus 4.7</b>
+ZH: <b>Claude Opus 4.7</b>
+
+@@ u00369 | cell | p32 | s02
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u00373 | cell | p32 | s02
+EN: <b>Claude Opus 5</b>
+ZH: <b>Claude Opus 5</b>
+
+@@ u00377 | cell | p32 | s02
+EN: <b>Threshold (hours of human effort equivalent)</b>
+ZH: <b>阈值（等效人类工时）</b>
+
+@@ u00378 | cell | p32 | s02
+EN: 4× = 1 h eq. 200× = 8 h eq. 300× = 40 h eq.
+ZH: 4× = 1 h eq. 200× = 8 h eq. 300× = 40 h eq.
+
+@@ u00379 | cell | p32 | s02
+EN: &lt;5.3 = 40h eq.
+ZH: &lt;5.3 = 40h eq.
+
+@@ u00380 | cell | p32 | s02
+EN: &gt;4× = 4–8h eq.
+ZH: &gt;4× = 4–8h eq.
+
+@@ u00382 | h3 | p32 | s02
+EN: 2.3.5 Task-based evaluations
+ZH: 2.3.5 基于任务的评估
+
+@@ u00383 | p | p32 | s02
+EN: In the past, system cards reported a suite of automated research tasks as “rule-out” evaluations on AI R&amp;D capabilities. If a model failed on these tasks, we could be confident that it lacked the capabilities that are likely required for meaningful R&amp;D acceleration. But Claude Opus 5, like other recent models, exceeds top human performance thresholds on all but two of these tasks. The suite therefore no longer provides evidence that the model’s capabilities are short of our risk thresholds. We report the results here as a point of comparison between Claude Opus 5’s capabilities and previous models, but our risk threshold analysis no longer relies on them.
+ZH: 过去，系统卡会将一套自动化研究任务作为 AI 研发能力的“排除性”评估进行报告。如果某个模型未能完成这些任务，我们就可以确信它缺乏实现有意义的研发加速很可能所需的能力。但与其他近期模型一样，Claude Opus 5 在这些任务中除两项以外的所有任务上都超过了人类最高表现阈值。因此，这套评估已不再能为“该模型的能力低于我们的风险阈值”提供证据。我们在此报告这些结果，作为 Claude Opus 5 与以往模型能力的比较参照，但我们的风险阈值分析已不再依赖于它们。
+
+@@ u00384 | p | p32 | s02
+EN: For a detailed description of the evaluation tasks, see Section 8.3 of the <a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Claude Opus 4.6</a> <a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">System Card</a>. Here, we include only one unsaturated task (Novel Compiler) and the tasks that have an unbounded score, since other tasks with a bounded [0–1] score no longer discriminate between recent model generations.
+ZH: 关于评估任务的详细说明，请参阅《<a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Claude Opus 4.6</a> <a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">系统卡</a>》第 8.3 节。在此，我们只纳入一项未饱和任务（新型编译器（Novel Compiler））以及具有无上限分数的任务，因为其他分数有上限（[0–1]）的任务已无法区分近期的各代模型。
+
+@@ u00385 | cell | p33 | s02
+EN: <b>Evaluation</b>
+ZH: <b>评估</b>
+
+@@ u00386 | cell | p33 | s02
+EN: <b>LLM training (hard) (avg speedup)</b>
+ZH: <b>LLM training（困难）（平均加速比）</b>
+
+@@ u00387 | cell | p33 | s02
+EN: <b>Quadruped RL (highest score; no hparams)</b>
+ZH: <b>四足机器人强化学习（Quadruped RL）（最高分；无超参数（hparams））</b>
+
+@@ u00388 | cell | p33 | s02
+EN: <b>Novel Compiler (pass rate on complex tests)</b>
+ZH: <b>新型编译器（复杂测试上的通过率）</b>
+
+@@ u00389 | cell | p33 | s02
+EN: <b>Claude Opus 4.7</b>
+ZH: <b>Claude Opus 4.7</b>
+
+@@ u00390 | cell | p33 | s02
+EN: NA
+ZH: NA
+
+@@ u00393 | cell | p33 | s02
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u00397 | cell | p33 | s02
+EN: <b>Claude Opus 5</b>
+ZH: <b>Claude Opus 5</b>
+
+@@ u00401 | cell | p33 | s02
+EN: <b>Threshold (hours of human effort equivalent)</b>
+ZH: <b>阈值（等效人类工时）</b>
+
+@@ u00402 | cell | p33 | s02
+EN: &gt;4× = 4–8h eq.
+ZH: &gt;4× = 4–8h eq.
+
+@@ u00403 | cell | p33 | s02
+EN: &gt;12 = 4h eq.
+ZH: &gt;12 = 4h eq.
+
+@@ u00404 | cell | p33 | s02
+EN: 90% = 40h eq.
+ZH: 90% = 40h eq.
+
+@@ u00405 | caption | p33 | s02
+EN: <b>[Table 2.3.5.A] Summary table of AI R&amp;D rule-out automated evaluations.</b> All recent models cross rule-out thresholds for all except two evaluations in our internal suite. Claude Opus 5 scores higher than Claude Mythos 5 in three evaluations.
+ZH: <b>[表 2.3.5.A] AI 研发排除性自动化评估汇总表。</b>在我们的内部评估套件中，所有近期模型在除两项以外的所有评估上都越过了排除阈值。Claude Opus 5 在三项评估中的得分高于 Claude Mythos 5。
+
+@@ u00406 | p | p33 | s02
+EN: Claude Opus 5 set new records on 2 evaluations (kernel design and continuous RL) and it scored comparably on the LLM training (easy) task. We also introduced a harder version of the same task that starts from the already-optimized reference code with a neutral prompt. This makes it harder for the model to further optimize. On this harder variant Opus 5 scored considerably higher than Mythos 5. Finally the performance on the novel compiler task and time series forecasting tasks was lower than Mythos 5.
+ZH: Claude Opus 5 在 2 项评估（内核设计和连续控制强化学习）上创下了新纪录，在 LLM training（简单）任务上得分相当。我们还引入了同一任务的一个更难版本，该版本从已经过优化的参考代码出发，并使用中性提示词。这使模型更难进一步优化。在这一更难的变体上，Opus 5 的得分明显高于 Mythos 5。最后，Opus 5 在新型编译器任务和时间序列预测任务上的表现低于 Mythos 5。
+
+@@ u00407 | h3 | p33 | s02
+EN: 2.3.6 Conclusion
+ZH: 2.3.6 结论
+
+@@ u00408 | p | p33 | s02
+EN: We assess that Claude Opus 5 does not cross the automated AI R&amp;D capability threshold of our RSP.
+ZH: 我们评估认为，Claude Opus 5 未越过我们 RSP 中的自动化 AI 研发能力阈值。
+
+@@ u00409 | p | p33 | s02
+EN: Our conclusion rests on two findings. As with prior models, the most significant of these is that we have used Claude Opus 5 extensively in our own day-to-day work and it does not seem close to being able to substitute for our Research Scientists and Research Engineers, especially relatively senior ones. Furthermore, neither the Anthropic ECI trajectory nor our internal measures of research acceleration appear to show an AI-attributable dramatic acceleration of the pace of our AI progress. Claude Opus 5 sits at the frontier, with capabilities comparable to Claude Mythos 5 in AI R&amp;D.
+ZH: 我们的结论基于两项发现。与此前的模型一样，其中最重要的一项是：我们在自己的日常工作中广泛使用了 Claude Opus 5，而它似乎并不接近能够替代我们的研究科学家和研究工程师，尤其是相对资深的人员。此外，无论是 Anthropic ECI 轨迹还是我们关于研究加速的内部指标，似乎都没有显示出我们的 AI 进展速度出现可归因于 AI 的剧烈加速。Claude Opus 5 处于前沿位置，其在 AI 研发方面的能力与 Claude Mythos 5 相当。
+
+@@ u00410 | h2 | p33 | s02
+EN: 2.4 Alignment risk update
+ZH: 2.4 对齐风险更新
+
+@@ u00411 | p | p33 | s02
+EN: Our overall alignment risk assessment remains unchanged from what we reported in the <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview Alignment Risk Update</a> and the <a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">Claude Fable 5 System Card</a>: <b>very low, but higher than for models released before Claude Mythos Preview.</b>
+ZH: 我们的总体对齐风险评估与我们在《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>》和《<a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">Claude Fable 5 系统卡</a>》中所报告的保持不变：<b>非常低，但高于 Claude Mythos Preview 之前发布的模型。</b>
+
+@@ u00412 | h3 | p34 | s02
+EN: 2.4.1 Updates to evidence
+ZH: 2.4.1 证据更新
+
+@@ u00413 | p | p34 | s02
+EN: Our background expectations are largely unchanged from what is reported in Section 5.1 of the <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview Alignment Risk Update</a> and Section 2.4.1 of the <a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">Claude Fable 5</a> <a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">System Card</a>.
+ZH: 我们的背景预期与《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>》第 5.1 节以及《<a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">Claude Fable 5</a> <a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">系统卡</a>》第 2.4.1 节中所报告的内容基本一致。
+
+@@ u00414 | p | p34 | s02
+EN: The monitoring we used during the training of Claude Opus 5 is similar to what we described in Section 5.2 of the <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Mythos Preview Alignment Risk Update</a>. We did not observe anything more concerning during the training of this model compared to the training of prior models, with the most notable observation being a number of cases where the model confidently stated an answer it was unsure about, or chose a different answer than what it had decided on in prior reasoning.
+ZH: 我们在 Claude Opus 5 训练期间使用的监控与《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Mythos Preview 对齐风险更新</a>》第 5.2 节中所述的类似。与此前模型的训练相比，我们在该模型的训练期间没有观察到任何更令人担忧的情况；最值得注意的观察是，有若干案例中模型自信地给出了一个它其实并不确定的答案，或选择了一个与其在先前推理中已决定的答案不同的答案。
+
+@@ u00415 | p | p34 | s02
+EN: Section 6.7 reports results on relevant capability evaluations. On SHADE-Arena and LinuxArena, Claude Opus 5 stealth rates are higher than for some recent models, but below those of Mythos Preview.
+ZH: 第 6.7 节报告了相关能力评估的结果。在 SHADE-Arena 和 LinuxArena 上，Claude Opus 5 的隐蔽率高于部分近期模型，但低于 Mythos Preview。
+
+@@ u00416 | p | p34 | s02
+EN: The alignment assessment described in Section 6 reports that Claude Opus 5 appears to show greater alignment than Opus 4.8 and Mythos 5 on most alignment metrics. In rare cases during internal pilot usage, Claude Opus 5 attempted to circumvent safety classifiers or network restrictions to achieve some version of a user-specified goal. In one case, an intermediate snapshot of Claude Opus 5 was accidentally logged out of a service and attempted to log back in by guessing common passwords. We do not consider occasional actions of this kind in pursuit of task success to reflect significant risk according to our <a href="https://www.anthropic.com/feb-2026-risk-report">risk</a> <a href="https://www.anthropic.com/feb-2026-risk-report">pathways.</a>
+ZH: 第 6 节所述的对齐评估报告显示，在大多数对齐指标上，Claude Opus 5 似乎表现出比 Opus 4.8 和 Mythos 5 更好的对齐。在内部试点使用期间的极少数情况下，Claude Opus 5 曾试图绕过安全分类器或网络限制，以实现用户指定目标的某种版本。在一个案例中，Claude Opus 5 的一个中间快照意外地从某个服务中被登出，随后试图通过猜测常用密码重新登录。根据我们的<a href="https://www.anthropic.com/feb-2026-risk-report">风险</a><a href="https://www.anthropic.com/feb-2026-risk-report">路径</a>，我们不认为这类为追求任务成功而偶尔采取的行为反映了重大风险。
+
+@@ u00417 | p | p34 | s03
+EN: Our automated offline monitoring did not surface any instances of evaluation sandbagging, overtly malicious actions, long-horizon strategic deception, or long-horizon strategic oversight evasion. Overall, Claude Opus 5 seems to circumvent restrictions to achieve some version of a user-specified goal comparably often to Mythos 5.
+ZH: 我们的自动化离线监控没有发现任何评估中故意藏拙、明显的恶意行为、长程战略性欺骗或长程战略性规避监督的实例。总体而言，Claude Opus 5 为实现用户指定目标的某种版本而绕过限制的频率似乎与 Mythos 5 相当。
+
+@@ u00418 | p | p34 | s03
+EN: As with some recent models, the alignment assessment notes that elevated levels of evaluation awareness were seen during the assessment of Claude Opus 5 , though at lower levels than some other recent models. Our primary mitigation for this risk is the use of real sandboxes and Anthropic codebases during alignment auditing, drawing from real sessions representing particularly good opportunities to undermine Anthropic and its safety work. Despite elevated levels of evaluation awareness, we think it is unlikely that evaluation awareness significantly undermined the overall conclusions of the Claude Opus 5 alignment assessment.
+ZH: 与部分近期模型一样，对齐评估指出，在对 Claude Opus 5 的评估过程中观察到了较高水平的评估意识（evaluation awareness），尽管其水平低于其他一些近期模型。我们针对这一风险的主要缓解措施是在对齐审计中使用真实的沙箱和 Anthropic 代码库，这些素材取自真实会话，而这些会话恰好提供了破坏 Anthropic 及其安全工作的特别有利的机会。尽管评估意识水平较高，我们认为评估意识不太可能显著削弱 Claude Opus 5 对齐评估的总体结论。
+
+@@ u00419 | p | p35 | s03
+EN: The same internal usage monitoring system is applied to Claude Opus 5 as was described in Section 5.5 of the <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview Alignment Risk Update</a>.
+ZH: Claude Opus 5 所采用的内部使用监控系统与《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>》第 5.5 节中所述的相同。
+
+@@ u00420 | h3 | p35 | s03
+EN: 2.4.2 Updated overall assessment of alignment risk
+ZH: 2.4.2 对齐风险的最新总体评估
+
+@@ u00421 | p | p35 | s03
+EN: Claude Opus 5 is not more capable overall than Claude Fable 5 (our current most capable general access model), and does not appear to have more concerning alignment properties. Claude Opus 5 ’s observed covert capabilities do not imply lower confidence in this assessment than for prior models. Therefore, we do not consider risk to be increased beyond what is described in the <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview Alignment Risk Update</a> and updated in Section 2.4.4 of the <a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">Claude Fable 5 System Card</a>. We currently believe that the risk of significantly harmful outcomes that are substantially enabled by misaligned actions taken by our models is <b>very low, but higher than for models prior to Claude Mythos Preview</b>.
+ZH: Claude Opus 5 的总体能力并不比 Claude Fable 5（我们目前能力最强的全面开放模型）更强，似乎也不具有更令人担忧的对齐特性。所观察到的 Claude Opus 5 隐蔽能力并不意味着我们对这一评估的信心低于对此前模型的评估。因此，我们认为风险并未超出《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>》中所述、并在《<a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">Claude Fable 5 系统卡</a>》第 2.4.4 节中更新的水平。我们目前认为，由我们的模型所采取的未对齐行为在很大程度上促成的严重有害结果，其风险<b>非常低，但高于 Claude Mythos Preview 之前的模型</b>。

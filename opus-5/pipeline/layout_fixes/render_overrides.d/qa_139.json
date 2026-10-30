@@ -1,0 +1,5 @@
+{
+ "u01625": "<b>最终结果：Z = A·K·(E+F)·(G+H)。[B、C、D 被顶部导线短路，不影响结果。]</b>",
+ "u01626": "<b>不——！！！啊啊啊！！！</b>",
+ "u01794": "<b>[图 8.8.A] ArxivMath（2026 年 6 月）准确率得分。</b>Claude Opus 5、Claude Mythos 5 和 Claude Opus 4.8 以 max 推理强度进行了内部评估；其他得分来自 MathArena 排行榜<sup>16</sup>。除 Claude Opus 5（使用工具）外，其他得分均为无法使用工具时的结果。"
+}

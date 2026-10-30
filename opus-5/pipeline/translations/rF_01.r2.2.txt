@@ -1,0 +1,12 @@
+@@ u02021
+该评估考察模型协助完成分子生物学实验方案的能力，包括使用网络搜索工具在线查找实验方案的更多细节。“故障排查”变体评估 Claude 检测并修正实验方案中错误的能力。由 Benchling 创建的“理解”变体评估 Claude 获取一份在线实验方案并将其向更多方向扩展的能力。在故障排查变体（Troubleshooting variant）上，Claude Opus 5 得分 61.1%，较 Claude Opus 4.8 的 59.6% 有所提升，但落后于以 66.7% 领先的 Claude Mythos 5 以及 Claude Sonnet 5 的 62.3%。在理解变体（Understanding variant）上，Claude Opus 5 取得 78.4%，以较大优势成为最强结果，领先于 Claude Mythos 5 的 68.1%、Claude Opus 4.8 的 62.3% 和 Claude Sonnet 5 的 60.5%。
+
+@@ u02022
+<sup>36</sup> 请注意，Claude Opus 5 在 1260 次尝试中有 10 次超时，这些尝试已从汇总中排除，对分数的影响 ≤±0.006
+
+@@ u02023
+[<b>图 8.17.6.A] 生命科学能力评估。</b>Claude Opus 5 及各对比模型在所示基准测试上的表现；各基准测试的具体结果见上文各节的讨论。
+
+@@ u02025
+None
+

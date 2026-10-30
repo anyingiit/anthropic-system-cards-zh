@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01662	medium	terminology	FrontierCode 1.1 (Main)	FrontierCode 1.1（Main）	glossary form uses full-width parentheses
+u01638	low	readability	我们看到一些类簇，其中用户对 Claude 变得辱骂，带有高度的愤怒和脏话	我们观察到若干类簇，其中用户对 Claude 出言辱骂，表现出强烈的愤怒并大量使用脏话	translationese; unnatural verb phrasing
+u01754	low	readability	自适应思考（adaptive thinking）、max 推理强度（effort）、	max 推理强度（effort）下的自适应思考（adaptive thinking）、	source says adaptive thinking AT max effort; list split read as separate settings

@@ -1,0 +1,21 @@
+id	severity	category	was	now	why
+u00713	medium	consistency	API，不带系统提示词	API，不使用系统提示词	table label rendered 不使用系统提示词 in s03; unify
+u00741	medium	consistency	API，不带系统提示词	API，不使用系统提示词	table label unify with s03
+u00727	medium	consistency	单轮有害请求与良性请求的评估结果涵盖	单轮有害与良性请求评估结果涵盖	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00727	medium	consistency	<b>粗体</b>表示各类别中表现最好的模型	<b>加粗</b>表示各类别中表现最佳的模型	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00727	medium	consistency	此前模型的结果与以往系统卡中的数据存在差异	先前模型的结果与以往系统卡中的结果存在差异	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00727	medium	consistency	因此我们不报告其带系统提示词的结果	因此我们不报告其使用系统提示词时的结果	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00728	medium	consistency	<b>粗体</b>表示各类别中表现最好的模型	<b>加粗</b>表示各类别中表现最佳的模型	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00729	medium	consistency	此前模型的结果与以往系统卡中的数据存在差异	先前模型的结果与以往系统卡中的结果存在差异	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00729	medium	consistency	因此我们不报告其带系统提示词的结果	因此我们不报告其使用系统提示词时的结果	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00769	medium	consistency	单轮有害请求与良性请求的评估结果涵盖	单轮有害与良性请求评估结果涵盖	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00769	medium	consistency	<b>粗体</b>表示各类别中表现最好的模型	<b>加粗</b>表示各类别中表现最佳的模型	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00769	medium	consistency	此前模型的结果与以往系统卡中的数据存在差异	先前模型的结果与以往系统卡中的结果存在差异	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00769	medium	consistency	因此我们不报告其带系统提示词的结果	因此我们不报告其使用系统提示词时的结果	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00779	medium	consistency	此前模型的结果与以往系统卡中的数据存在差异	先前模型的结果与以往系统卡中的结果存在差异	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00781	medium	consistency	此前模型的结果与以往系统卡中的数据存在差异	先前模型的结果与以往系统卡中的结果存在差异	standard caption sentences unified with s03 table captions (u00663/u00664)
+u00732	low	consistency	不带系统提示词的公开 API	不使用系统提示词的公开 API	without a system prompt unified to 不使用系统提示词
+u00778	low	consistency	不带系统提示词的核心模型	不使用系统提示词的核心模型	without a system prompt unified to 不使用系统提示词
+u00784	low	consistency	不带系统提示词的核心模型	不使用系统提示词的核心模型	without a system prompt unified to 不使用系统提示词
+u00774	medium	consistency	与 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf">Claude Sonnet 5 系统卡</a>中	与《<a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf">Claude Sonnet 5 系统卡</a>》中	document titles take 《》 elsewhere (u00419/u00421/u00550)
+u00792	low	readability	因为他们记不住	因为记不住	singular they rendered 他们 reads as plural; pronoun unnecessary

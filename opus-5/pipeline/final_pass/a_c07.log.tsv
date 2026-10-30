@@ -1,0 +1,15 @@
+id	type	what
+u01459	gloss-moved	model welfare gloss moved from h2 heading to first running-text use (u01652)
+u01652	gloss-moved	model welfare gloss placed here (first non-heading use)
+u01468	consistency	gloss English per glossary casing
+u01508	gloss-removed	repeated System Card gloss
+u01496	gloss-removed	repeated moral patient gloss
+u01614	gloss-removed	repeated affect gloss
+u01567	gloss-removed	repeated LLM judge gloss
+u01494	gloss-removed	feature steering is keep_en=no
+u01505	gloss-added	full glossary English with abbreviation at first RL use
+u01570	gloss-added	operator first use
+u01642	gloss-added	automated behavioral audit first body use
+u01652	gloss-added	bootstrap confidence interval first use
+u01613	consistency	RL rendered 强化学习 elsewhere in chapter
+u01640	consistency	mildly positive = 略偏正面 elsewhere

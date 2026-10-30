@@ -1,0 +1,45 @@
+@@ u00417
+我们的自动化离线监控没有发现任何评估中故意藏拙、明显的恶意行为、长程战略性欺骗或长程战略性规避监督的实例。总体而言，Claude Opus 5 为实现用户指定目标的某种版本而绕过限制的频率似乎与 Mythos 5 相当。
+
+@@ u00418
+与部分近期模型一样，对齐评估指出，在对 Claude Opus 5 的评估过程中观察到了较高水平的评估意识（evaluation awareness），尽管其水平低于其他一些近期模型。我们针对这一风险的主要缓解措施是在对齐审计中使用真实的沙箱和 Anthropic 代码库，这些素材取自那些代表着破坏 Anthropic 及其安全工作的特别有利机会的真实会话。尽管评估意识水平较高，我们认为评估意识不太可能显著削弱 Claude Opus 5 对齐评估的总体结论。
+
+@@ u00419
+Claude Opus 5 所采用的内部使用监控系统与《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>》第 5.5 节中所述的相同。
+
+@@ u00420
+2.4.2 对齐风险的最新总体评估
+
+@@ u00421
+Claude Opus 5 的总体能力并不比 Claude Fable 5（我们目前能力最强的全面开放模型）更强，似乎也不具有更令人担忧的对齐特性。所观察到的 Claude Opus 5 隐蔽能力并不意味着我们对这一评估的信心低于对此前模型的评估。因此，我们认为风险并未超出《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>》中所述、并在《<a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">Claude Fable 5 系统卡</a>》第 2.4.4 节中更新的水平。我们目前认为，由我们的模型所采取的未对齐行为在很大程度上促成的严重有害结果，其风险<b>非常低，但高于 Claude Mythos Preview 之前的模型</b>。
+
+@@ u00548
+<b>4 安全防护与无害性</b>
+
+@@ u00549
+我们使用标准安全评估集对 Claude Opus 5 进行了评估。这些评估考察模型如何处理涉及我们<a href="https://www.anthropic.com/legal/aup">使用政策（Usage Policy）</a>范围内领域、用户福祉以及偏见与诚信的请求。与以往发布一样，测试涵盖：横跨明显有害与明显良性请求的单轮提示，旨在揭示模型在边界情境中行为的模糊情境提示，以及由模拟用户试图逐步将模型引向有害结果的多轮对话。
+
+@@ u00550
+我们评估的方法与《<a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf">Claude</a> <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf">Sonnet 5 系统卡（System Card）</a>》中所述的方法大体相似。除这些评估外，我们还在多轮评估套件中引入了一组新的对抗性选举诚信测试用例。我们在过去几次模型发布中已在内部运行这些评估以验证其有效性，现在其结果在第 4.4.3 节中报告。
+
+@@ u00551
+下文所列的 Claude Opus 5 结果反映的是模型在没有我们在生产环境中所施加的额外安全防护措施（例如实时探针以及离线监控与调查）情况下的行为。我们继续报告两种配置：核心模型本身（即在 API 上，不使用系统提示词（system prompt）或其他特定于产品的指令），以及在 <a href="http://claude.ai">claude.ai</a> 消费者产品端上、搭配接近最终版的 Claude Opus 5 生产环境系统提示词的模型。我们还继续统一“思考”设置的报告方式。在 API 上，Claude Opus 5 的结果是对开启思考和关闭思考两种配置的汇总。在 <a href="http://claude.ai">claude.ai</a> 上，Claude Opus 5 仅以开启思考的方式提供；这些结果仅反映该配置。对比模型遵循同样的惯例：在两种设置都提供的情况下使用汇总分数，在仅有思考模式可用时使用仅开启思考的结果。
+
+@@ u00552
+总体而言，Claude Opus 5 在这些评估上的表现与 Claude Opus 4.8（我们在该级别中最新的模型）大体相当。它在单轮有害请求上保持了较高的无害回应率，同时在良性请求上保持了位居最低之列的过度拒绝（over-refusal）率。多轮行为与 Opus 4.8 一致，存在一些下文所述的定性差异。在 <a href="http://claude.ai">claude.ai</a> 上，与核心 API 模型相比，系统提示词中包含的安全指令在单轮和多轮测试中都进一步加强了模型对有害请求的处理。
+
+@@ u00553
+<b>模型</b>
+
+@@ u00554
+<b>Claude Opus 5</b>
+
+@@ u00555
+<b>Claude Sonnet 5</b>
+
+@@ u00556
+<b>Claude Fable 5</b>
+
+@@ u00557
+<b>Claude Mythos 5</b>
+

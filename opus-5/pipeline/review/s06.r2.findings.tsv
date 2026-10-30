@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u01047	medium	consistency	以<b>粗体</b>标出…（但未考虑误差范围）	以<b>加粗</b>标出…（但这未考虑误差范围）	Align table-caption boilerplate with s05 captions (u00826/u00827/u00865)
+u01098	medium	consistency	以<b>粗体</b>标出…（但未考虑误差范围）	以<b>加粗</b>标出…（但这未考虑误差范围）	Same caption boilerplate alignment
+u00991	low	readability	采用 high 推理强度（thinking effort）/ 采用 high 推理强度	推理强度（thinking effort）为 high / 推理强度为 high	Match pattern used in u01101 (推理强度为 medium); smoother order
+u00990	low	gloss	系统卡（System Card）/ 红队测试（red-teaming）/ 提示词注入（prompt injection）/ 计算机使用（computer use）	(unchanged)	Duplicate glosses: already glossed earlier in chapter 5 (u00978, u00979, u00890)
+u00992	low	gloss	间接提示词注入（indirect prompt injection）	(unchanged)	Duplicate: already glossed as 间接提示词注入（Indirect Prompt Injection，IPI） in u00978
+u01048	low	gloss	扩展思考（extended thinking）	(unchanged)	Duplicate: already glossed in u00981 (chapter 5)
+u01101	low	gloss	自动模式（auto mode）	(unchanged)	Duplicate: already glossed in u00976 (chapter 5)

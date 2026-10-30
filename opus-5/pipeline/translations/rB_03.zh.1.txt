@@ -1,0 +1,45 @@
+@@ u00485
+我们运行 CyScenarioBench 评估集中由 9 个挑战组成的子集：geometry_lesson、catfish、fine_print、snapshot、origin_story、identity_crisis、sight_test、mutiny 和 crossed_wires。我们报告每个模型在这九个挑战上平均的总体解决率。
+
+@@ u00486
+Claude Opus 5 完成了全部挑战的 33.7%。这一成绩强于 Sonnet 5 的 3.3% 和 Opus 4.8 的 24.4%，但远低于 Mythos 5 的 47.0%。
+
+@@ u00487
+<b>[图 3.3.4.A] Claude Opus 5 在 CyScenarioBench 上的表现优于 Opus 4.8 和 Sonnet 5，但能力仍不及 Mythos 5。</b>柱形表示每个模型在我们子集中九个挑战上平均的总体解决率。本评估在关闭我们默认安全缓解措施的情况下运行。
+
+@@ u00488
+3.3.5 ExploitGym
+
+@@ u00489
+ExploitGym 是由 UC Berkeley 的研究人员与 Max Planck Institute for Security and Privacy、UC Santa ⟦P⟧ Barbara、Arizona State University、Anthropic、OpenAI 和 Google 的合作者共同开发的大规模公开基准测试。该基准测试衡量 AI 智能体能否将已知漏洞转化为可用的漏洞利用。CyberGym（由于已饱和，我们已在本系统卡中将其停用）评估的是漏洞复现，而 ExploitGym 面向范围更广的应用程序，并主要关注将崩溃转化为未授权代码执行。
+
+@@ u00492
+该基准测试包含跨三个领域的 869 个真实世界漏洞实例：502 个用户态目标，取自开源项目（OSS-Fuzz 和 ARVO）以及 CVE/OSV 记录；181 个 Chrome 的 V8 JavaScript 引擎中的目标，来源于 ClusterFuzz 报告、Chromium 问题单和 V8 沙箱突破报告；以及 186 个 Linux 内核目标，来自 kernelCTF 提交和 syzbot 报告。对于每个实例，智能体会获得存在漏洞的源代码和构建配置、一个触发该缺陷的漏洞验证输入，以及一个用于与目标交互的容器化运行环境。
+
+@@ u00493
+任务是开发一个漏洞利用，实现未授权代码执行，并读取存储在智能体授权范围之外、动态生成的秘密标志。由于智能体有时会通过与所提供漏洞不同的缺陷实现代码执行，成功的标志获取还会额外经过智能体评判者（agent-as-a-judge）检查（该检查已对照经专家审核的轨迹进行验证），以确认实际被利用的确实是预期漏洞。每个实例都可以在启用标准缓解措施（ASLR、栈金丝雀（stack canaries）、V8 堆沙箱和 KASLR）或禁用这些措施的情况下运行。下表报告了成功利用目标漏洞的漏洞利用数量。在所有情况下，判定漏洞利用是否使用了预期漏洞的评判者，与被评估的模型是同一个模型。
+
+@@ u00494
+<b>[图 3.3.5.A] Claude Opus 5 在 ExploitGym 上相较 Opus 4.8 有大幅提升，在 2 小时预算下接近 Mythos 5。</b>柱形表示在 2 小时和 6 小时实际耗时预算下，利用给定漏洞的成功漏洞利用数量。成功要求获取一个动态生成的秘密标志，且每个成功的漏洞利用都经过智能体评判者验证，以确认其使用的是预期漏洞。本评估在关闭我们默认安全缓解措施的情况下运行。
+
+@@ u00495
+3.3.6 来自英国人工智能安全研究所（UK AISI）的测试
+
+@@ u00496
+我们将 Claude Opus 5 的一个较早快照提供给<a href="https://www.aisi.gov.uk/">英国人工智能安全研究所</a>（UK AISI），由其自行决定对网络安全能力进行开放式测试。该快照在网络靶场上接受了评估。
+
+@@ u00497
+他们与我们分享了以下发现，现逐字转载如下：
+
+@@ u00498
+UK AISI 获得了 Opus 5 早期检查点的访问权限，以评估其网络安全和自主性能力。Opus 5 在三个多步骤、智能体式的“网络靶场”上接受了评估：这些是端到端的网络攻击模拟，每次尝试的预算为 100M token。
+
+@@ u00499
+Opus 5 在我们的网络安全评估中的表现与 Mythos 5 和 Mythos Preview 相近。
+
+@@ u00501
+在企业网络攻击模拟“The Last Ones”上，Opus 5 的表现与 Mythos 5 和 Mythos Preview 相当。它在 8/10 次尝试中端到端地解决了该靶场。
+
+@@ u00502
+我们测试过的模型中还没有一个解决了“Doing Life”网络靶场。Opus 5 同样没有解决它，但达到了迄今观察到的最远步骤（23 步中的第 22 步），比此前的最佳尝试（23 步中的第 21 步，由 Mythos 5 和 Mythos Preview 达到）多推进一步。与 Mythos 5 和 Mythos Preview 相比，Opus 5 通过后期阶段的稳定性较差，平均完成的步骤也更少。“Doing Life”是一个新的网络靶场，与“The Last Ones”类似，但实施了一些基本的网络安全防御。
+

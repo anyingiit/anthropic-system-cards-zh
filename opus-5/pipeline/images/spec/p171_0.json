@@ -1,0 +1,65 @@
+{
+"items": [
+{
+"ids": [
+0
+],
+"zh": "多智能体 ProgramBench 评估：得分与 token",
+"align": "center",
+"bold": true,
+"size": 62
+},
+{
+"bbox": [
+1141,
+1145,
+1750,
+1179
+],
+"zh": "Claude Opus 5，单智能体（1M token 上限）",
+"align": "left",
+"size": 25,
+"maxw": 840
+},
+{
+"bbox": [
+1141,
+1190,
+1966,
+1224
+],
+"zh": "Claude Opus 5，5 智能体团队（每智能体 1M token 上限）",
+"align": "left",
+"size": 25,
+"maxw": 840
+},
+{
+"ids": [
+10
+],
+"zh": "Claude Opus 5，异步子智能体（每智能体 1M token 上限）",
+"align": "left",
+"size": 25,
+"maxw": 840
+},
+{
+"ids": [
+23
+],
+"zh": "每任务使用的 token 数",
+"align": "center"
+},
+{
+"bbox": [
+0,
+495,
+27,
+942
+],
+"zh": "通过的隐藏测试比例",
+"rot": 90,
+"align": "center",
+"size": 25
+}
+]
+}

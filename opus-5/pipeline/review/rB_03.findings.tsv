@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00506	medium	terminology	运营技术（operational technology）	运营技术（OT）	Glossary renders operational technology as 运营技术（OT）
+u00507	low	hedge	可能会提升	很可能会提升	"would likely" is stronger than bare 可能; restore hedge strength
+u00492	low	readability	181 个 Chrome 的 V8 JavaScript 引擎中的目标	Chrome 的 V8 JavaScript 引擎中的 181 个目标	Awkward quantifier placement

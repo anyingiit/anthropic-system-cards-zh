@@ -1,0 +1,2 @@
+page	severity	what	where
+108	low	Excessive uneven vertical gaps between list items and sub-items (blank space ~1-2 lines) compared with the compact original list	numbered results list, items 1, 1-o, 2, 2a

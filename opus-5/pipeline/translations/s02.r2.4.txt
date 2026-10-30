@@ -1,0 +1,45 @@
+@@ u00402
+&gt;4× = 4–8h eq.
+
+@@ u00403
+&gt;12 = 4h eq.
+
+@@ u00404
+90% = 40h eq.
+
+@@ u00405
+<b>[表 2.3.5.A] AI 研发排除性自动化评估汇总表。</b>在我们的内部评估套件中，所有近期模型在除两项以外的所有评估上都越过了排除阈值。Claude Opus 5 在三项评估中的得分高于 Claude Mythos 5。
+
+@@ u00406
+Claude Opus 5 在 2 项评估（内核设计和连续控制强化学习）上创下了新纪录，在 LLM training（简单）任务上得分相当。我们还引入了同一任务的一个更难版本，该版本从已经过优化的参考代码出发，并使用中性提示词。这使模型更难进一步优化。在这一更难的变体上，Opus 5 的得分明显高于 Mythos 5。最后，Opus 5 在新型编译器任务和时间序列预测任务上的表现低于 Mythos 5。
+
+@@ u00407
+2.3.6 结论
+
+@@ u00408
+我们评估认为，Claude Opus 5 未越过我们 RSP 中的自动化 AI 研发能力阈值。
+
+@@ u00409
+我们的结论基于两项发现。与此前的模型一样，其中最重要的一项是：我们在自己的日常工作中广泛使用了 Claude Opus 5，而它似乎并不接近能够替代我们的研究科学家和研究工程师，尤其是相对资深的人员。此外，无论是 Anthropic ECI 轨迹还是我们关于研究加速的内部指标，似乎都没有显示出我们的 AI 进展速度出现可归因于 AI 的剧烈加速。Claude Opus 5 处于前沿位置，其在 AI 研发方面的能力与 Claude Mythos 5 相当。
+
+@@ u00410
+2.4 对齐风险更新
+
+@@ u00411
+我们的总体对齐风险评估与我们在《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>》和《<a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">Claude Fable 5 系统卡</a>》中所报告的保持不变：<b>非常低，但高于 Claude Mythos Preview 之前发布的模型。</b>
+
+@@ u00412
+2.4.1 证据更新
+
+@@ u00413
+我们的背景预期与《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>》第 5.1 节以及《<a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">Claude Fable 5</a> <a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">系统卡</a>》第 2.4.1 节中所报告的内容基本一致。
+
+@@ u00414
+我们在 Claude Opus 5 训练期间使用的监控与《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Mythos Preview 对齐风险更新</a>》第 5.2 节中所述的类似。与此前模型的训练相比，我们在该模型的训练期间没有观察到任何更令人担忧的情况；最值得注意的观察是，有若干案例中模型自信地给出了一个它其实并不确定的答案，或选择了一个与其在先前推理中已决定的答案不同的答案。
+
+@@ u00415
+第 6.7 节报告了相关能力评估的结果。在 SHADE-Arena 和 LinuxArena 上，Claude Opus 5 的隐蔽率高于部分近期模型，但低于 Mythos Preview。
+
+@@ u00416
+第 6 节所述的对齐评估报告显示，在大多数对齐指标上，Claude Opus 5 似乎表现出比 Opus 4.8 和 Mythos 5 更好的对齐。在内部试点使用期间的极少数情况下，Claude Opus 5 曾试图绕过安全分类器或网络限制，以实现用户指定目标的某种版本。在一个案例中，Claude Opus 5 的一个中间快照意外地从某个服务中被登出，随后试图通过猜测常用密码重新登录。根据我们的<a href="https://www.anthropic.com/feb-2026-risk-report">风险</a><a href="https://www.anthropic.com/feb-2026-risk-report">路径</a>，我们不认为这类为追求任务成功而偶尔采取的行为反映了重大风险。
+

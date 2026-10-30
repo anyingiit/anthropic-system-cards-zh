@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00984	medium	terminology	依赖静态基准。	依赖静态基准测试。	benchmark is 基准测试 everywhere else (glossary)
+u00890	low	gloss	-	-	Chapter 5 starts at u00889; computer use / prompt injection glosses here are correct first uses (no change)

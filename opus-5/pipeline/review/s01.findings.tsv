@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00018	low	readability	自我报告的真实性	自我报告的可靠性	"integrity" of self-reports here means trustworthiness/reliability (context: cannot introspect reliably)
+u00203	low	readability	尊重网站运营者通过 “robots.txt” 指令表明的是否允许爬取其网站内容的意愿	遵守网站运营者设置的 “robots.txt” 指令，这些指令表明运营者是否允许爬取其网站内容	long pre-modifier chain hard to parse
+u00242	low	meaning-nuance	远未达到	并不接近	"not close to" slightly intensified to "far from"; keep original strength

@@ -1,0 +1,30 @@
+@@ u01813
+BrowseComp<sup>19</sup> 测试智能体在开放网络上查找难以定位的信息的能力。我们在使用网络搜索、网页抓取、程序化工具调用和代码执行的条件下运行 Claude Opus 5。为突破 100 万 token 上下文窗口的限制，我们使用了上下文压缩，在 20 万 token 时触发。我们使用 Claude Opus 4.7 作为评分模型。
+
+@@ u01814
+Claude Opus 5 在任一给定价位上均优于所有其他 Claude 模型。
+
+@@ u01815
+<sup>19</sup> Wei, J., et al. (2025). BrowseComp: A simple yet challenging benchmark for browsing agents. arXiv:2504.12516. <a href="https://arxiv.org/abs/2504.12516">https://arxiv.org/abs/2504.12516</a>
+
+@@ u01817
+<b>[图 8.10.2.A] BrowseComp，token 预算扩展。</b>每任务 token 预算从 100 万增长到 1000 万时 BrowseComp 上的准确率，对应每任务平均计费成本（对数刻度）。Claude Opus 5 的成本为实际 API 计费。对比模型的成本在可获得时为实际计费，否则为缓存命中估算。Opus 5 使用一种未发布的推理强度配置运行；对比模型以 max 推理强度运行。
+
+@@ u01819
+<b>[图 8.10.2.B] 1000 万 token 预算下的 BrowseComp，推理强度扩展。</b>在固定 1000 万 token 预算下，推理强度从 low 到 max 时 BrowseComp 上的准确率，对应每任务平均计费成本（对数刻度）。Claude Opus 5 的成本为实际 API 计费。对比模型的成本在可获得时为实际计费，否则为缓存命中估算。
+
+@@ u01820
+8.10.3 DeepSearchQA
+
+@@ u01821
+DeepSearchQA<sup>20</sup> 是“一个包含 900 个提示词的基准测试，用于评估智能体在横跨 17 个不同领域的困难多步信息检索任务上的表现”。其任务要求模型进行大量搜索，以汇编出详尽的答案列表。
+
+@@ u01822
+Claude 模型在开启网络搜索、网页抓取、程序化工具调用和自适应思考的条件下运行。我们使用 100 万 token 的预算，且未使用上下文压缩。
+
+@@ u01823
+<sup>20</sup> Gupta, N., et al. (2026). DeepSearchQA: Bridging the Comprehensiveness Gap for Deep Research Agents. arXiv:2601.20975. <a href="https://arxiv.org/abs/2601.20975">https://arxiv.org/abs/2601.20975</a>
+
+@@ u01825
+<b>[图 8.10.3.A] DeepSearchQA 推理强度扩展</b>。在 98 万 token 预算下，推理强度从 low 到 max 时 DeepSearchQA（900 道多跳网络研究题）上的平均 F1，对应每任务平均计费成本（对数刻度）。Claude Opus 5 的成本为实际 API 计费；对比模型的成本在可获得时为实际计费，否则为缓存命中估算。
+

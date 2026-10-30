@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01256	low	readability	同时也与 Opus 4.8 和 Sonnet 5 保持在噪声范围内	且与 Opus 4.8 和 Sonnet 5 的差异也在噪声范围内	Clarify that the comparison with Opus 4.8 and Sonnet 5 is a within-noise difference

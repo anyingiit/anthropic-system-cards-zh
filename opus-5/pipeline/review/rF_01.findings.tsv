@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02009	medium	terminology	人类可解集 / 人类难解集	Human Solvable 子集 / Human Difficult 子集	Same subsets rendered two ways within unit; align with glossary rendering used earlier in unit
+u02015	low	readability	将一组突变蛋白质序列与野生型序列进行排序比较	将突变蛋白质序列的一个子集相对于野生型序列进行排序	"a subset" softened to "a group"; restore subset sense
+u02021	medium	terminology	“troubleshooting”变体 / “understanding”变体	“故障排查”变体 / “理解”变体	Glossary renders Troubleshooting/Understanding variant as 故障排查变体/理解变体; quoted names left in English

@@ -1,0 +1,45 @@
+@@ u00337
+<b>自主性威胁模型 2：关键领域的自动化研发带来的风险。</b>该威胁模型涉及这样的 AI 系统：它们能够完全自动化或以其他方式剧烈加速大型顶尖人类研究团队在某些领域的工作，而这些领域的快速进展可能对国际安全构成威胁和/或迅速打破全球力量平衡。此类领域的例子包括能源、机器人、武器研发以及 AI 本身。
+
+@@ u00338
+<b>2.3.1.1 Claude Opus 5 如何影响或改变我们最近一份风险报告中的分析</b>
+
+@@ u00339
+我们目前的判定是：
+
+@@ u00340
+<b>自主性威胁模型 1 适用于 Claude Opus 5</b>，正如它适用于我们之前的部分 AI 模型一样。如第 2.4 节所述，Claude Opus 5 似乎并不具有比 Fable 5 更令人担忧的对齐属性，且其观察到的隐蔽能力并不意味着我们对这一评估的信心低于对先前模型的信心。我们将在第 2.4 节中讨论，为什么我们认为这不会使该威胁模型下的风险水平超出《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview</a> <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">对齐风险更新</a>》中所评估的水平。
+
+@@ u00341
+<b>自主性威胁模型 2 不适用于 Claude Opus 5</b>。Claude Opus 5 在 AI 研发领域的能力与我们由 Mythos 5 确立的能力前沿相当。我们得出结论：风险阈值未被越过，依据与我们对上一个前沿模型 Claude Mythos 5 作出判定时相同的两点理由：（1）我们没有观察到我们的 AI 进展速度出现持续的、可归因于 AI 的 2 倍加速；（2）该模型并不接近能够替代我们的研究科学家和研究工程师，尤其是相对资深的人员。
+
+@@ u00342
+下文将更详细地讨论自主性威胁模型 2。自主性威胁模型 1 在第 2.4 节中讨论。
+
+@@ u00343
+2.3.2 关于我们判定背后推理的高层说明
+
+@@ u00344
+自动化评估和 Anthropic ECI 均将 Claude Opus 5 置于前沿位置，其在 AI 研发任务上的能力与 Mythos 5 相当。在 Anthropic ECI 上，其点估计为 162.1（95% 置信区间 158.0 至 167.3，n=40 个基准测试）。
+
+@@ u00345
+我们针对 Claude Opus 5 评估自主性威胁模型 2 风险阈值的方式，沿用了《<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview 系统</a><a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">卡</a>》第 2.3 节以及《<a href="https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf">Claude Fable 5 &amp; Claude Mythos 5 系统卡</a>》第 2.3 节中确立的相同方法。
+
+@@ u00346
+我们的 RSP 规定，如果我们判定以下任一情况成立，即视为达到自动化 AI 研发阈值：（1）我们的模型能够以具有竞争力的成本（相差在五倍以内）完全替代我们全部的研究科学家和研究工程师；或（2）AI 进展速度出现“剧烈加速”，且其原因很可能与 AI 研发的自动化有关。我们的评估涵盖了这两条路径：
+
+@@ u00347
+<b>关于替代（路径 1）。</b>与此前的模型一样，我们判定中最重要的因素是：在发布前阶段，我们在⟦P⟧自己的日常研究和工程工作中广泛使用了 Claude Opus 5，而它似乎并不接近能够替代我们的研究科学家和研究工程师，尤其是相对资深的人员。
+
+@@ u00349
+<b>关于剧烈加速（路径 2）。</b>我们通过两种方式评估我们的 AI 进展速度。首先，Anthropic ECI 将 Claude Opus 5 置于<i>历史</i>能力随时间变化的趋势线之上，且大致与 Claude Mythos 5 所报告的能力处于同一水平，这与我们从自动化评估中得到的观察一致。我们认为这一数据点并未显示出进一步加速的迹象。其次，我们在第 2.3.4 节中讨论的 AI 驱动的研究加速内部指标（仅部分公开）并未显示我们的进展速度出现持续的、可归因于 AI 的 2 倍加速。
+
+@@ u00350
+近期模型已在《<a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Claude Opus 4.6 系统</a><a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">卡</a>》第 8.3 节所述的许多基于任务的自动化 AI 研发评估上超过了最高的人类基线，此类任务的结果已不再是我们 RSP 和 FCF 能力阈值判定中起关键支撑作用的组成部分。出于历史比较和趋势比较的目的，我们仍报告这些任务的结果，但我们的判定并不依赖于它们。
+
+@@ u00351
+2.3.3 AECI 能力轨迹
+
+@@ u00352
+我们使用 Anthropic ECI（AECI）追踪能力随时间提升的速率，它是 Epoch AI 的 <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a> 的一个分支版本。完整方法请参阅《<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">系统卡</a>》第 2.3.6 节。斜率比仅基于前沿模型计算；Claude Opus 5 作为非前沿数据点叠加显示，不改变斜率比，Claude Opus 4.7 和 Claude Opus 4.8 的情况也是如此。
+

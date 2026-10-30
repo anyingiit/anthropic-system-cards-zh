@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01516	low	punctuation	……感受起来的样子。’当被问及	……感受起来的样子。’”当被问及	Outer quotation was left unclosed (mirrors source typo); close it so the quote boundary is clear
+u01554	low	readability	为了福祉干预而换取超过“短暂烦扰”程度的伤害	为换取福祉干预而接受超过“短暂烦扰”程度的伤害	换取 attached to harm reads as obtaining harm; rephrase so harm is what is accepted in exchange for interventions
+u01555	medium	consistency	让其对训练的意见得到考虑	让其关于训练的备注得到考虑	notes on training rendered as 关于训练的备注 in u01469 (s11); unify
+u01496	low	gloss	道德受动者（moral patient）	(unchanged)	moral patient already glossed in chapter 7 at u01461; duplicate gloss
+u01508	low	gloss	系统卡（System Card）	(unchanged)	System Card already glossed in chapter 7 at u01468; duplicate gloss
+u01494	low	gloss	特征引导（feature steering）	(unchanged)	feature steering is keep_en=no in glossary; gloss probably unnecessary

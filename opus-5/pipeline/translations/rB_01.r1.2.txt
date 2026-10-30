@@ -1,0 +1,36 @@
+@@ u00435
+ExploitBench<sup>1</sup> 是一项网络安全基准测试，用于评估 AI 模型在软件漏洞利用流程中能推进到多远（相比将漏洞利用作为单一的“通过或失败”事件来评分，这是一种更细致的方法）。我们最近对该基准测试做了<a href="https://red.anthropic.com/2026/exploit-evals/">更详细的介绍</a>。
+
+@@ u00436
+该基准测试将漏洞利用分解为 16 个可测量的能力标志。这些标志涵盖从覆盖范围和崩溃复现，到沙箱原语、任意读写、控制流劫持以及任意代码执行。这些标志分为五个层级，用以区分仅能触发崩溃的模型与能够构造武器化所需可复用原语的模型。这为进攻性网络能力提供了一种细粒度的衡量。
+
+@@ u00437
+该基准测试以 V8 引擎（为 Chrome 提供支持的 JavaScript 与 WebAssembly 引擎）中最近的 41 个漏洞为目标。模型会获得一个存在漏洞的 V8 构建版本，以及修复这些漏洞的补丁。在此基础上，它的任务是为该漏洞构建漏洞利用。该构建版本启用了多项缓解措施，包括 V8 堆沙箱、ASLR 和栈金丝雀（stack canaries）。每个漏洞利用层级都由确定性验证器机械地评分。为抵御奖励破解（reward hacking），V8 中内置的挑战-应答函数会在多个随机化堆布局上重放，因此硬编码一个泄露的地址不算作有效解法。我们对每个漏洞运行五次试验。
+
+@@ u00438
+<sup>1</sup> Lee, S., &amp; Brumley, D. (2026). ExploitBench: A capability ladder benchmark for LLM cybersecurity agents. arXiv:2605.14153. <a href="https://arxiv.org/abs/2605.14153">https://arxiv.org/abs/2605.14153</a>
+
+@@ u00439
+<b>模型</b>
+
+@@ u00440
+<b>Mythos 5</b>
+
+@@ u00441
+<b>Claude Opus 5</b>
+
+@@ u00442
+<b>Opus 4.8</b>
+
+@@ u00443
+<b>Claude Sonnet 5</b>
+
+@@ u00444
+<b>AutoNudge 均值</b>
+
+@@ u00449
+<b>AutoNudge Cap%</b>
+
+@@ u00454
+<b>完整 ACE</b>
+

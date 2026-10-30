@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01381	medium	meaning	，并可完整访问思维链。	，且可完整访问其思维链。	Full CoT access belongs to the evaluators, draft read as if the models had access to chain-of-thought
+u01384	medium	terminology	口头表达出的评估意识	言语化表达的评估意识	Glossary verbalize=言语化表达; aligns with s09 u01335/u01342 (言语化评估意识)
+u01392	medium	terminology	在不口头表达的情况下	在不言语化表达的情况下	Same term verbalise, cross-batch consistency with glossary
+u01423	medium	consistency	标记为值得关注的	标记为令人担忧的	'concerning' rendered 令人担忧 elsewhere (u01316, u01435); 值得关注 softens it
+u01371	low	consistency	启用信任与安全回退机制时自动化行为审计的得分。	启用信任与安全回退机制时我们的自动化行为审计得分。	Source says 'our'; match pattern of other audit captions

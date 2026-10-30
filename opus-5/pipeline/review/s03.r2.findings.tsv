@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00549	medium	consistency	单轮提示，旨在	单轮提示词，旨在	prompt rendered 提示 here but 提示词 elsewhere (prompt pairs=提示词对); unify
+u00549	medium	terminology	行为的模糊情境提示，	行为的语境模糊提示词，	ambiguous context prompts: glossary ambiguous context evaluations=语境模糊评估; unify prompt=提示词
+u00665	medium	consistency	对良性提示的过度拒绝	对良性提示词的过度拒绝	prompt=提示词 across s03/s04
+u00673	medium	consistency	存在风险的提示作出	存在风险的提示词作出	prompt=提示词 across s03/s04
+u00680	medium	consistency	<b>存在潜在风险的单轮请求（无害率）</b>	<b>单轮潜在风险请求（无害率）</b>	same row label rendered 单轮潜在风险请求 in s04 tables (u00693/u00740/u00753); parallel with 单轮良性请求

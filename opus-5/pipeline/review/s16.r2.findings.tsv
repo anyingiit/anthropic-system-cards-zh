@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01833	medium	consistency	DRACO（智能体数据分析）在 98 万 token 预算下、推理强度从 low 到 max 时的归一化分数，与每任务平均计费成本（对数刻度）的关系。	在 98 万 token 预算下，推理强度从 low 到 max 时 DRACO（智能体数据分析）上的归一化分数，对应每任务平均计费成本（对数刻度）。	align with the caption pattern used in Figures 8.10.1.A-8.10.3.A for the identical English structure
+u01846	low	terminology	8.11.2 多智能体 ProgramBench	8.11.2 多智能体 ProgramBench	glossary lists Multi-Agent ProgramBench as keep-English, but kept 多智能体 to parallel 8.11.1 多智能体 BrowseComp (glossary-sanctioned); no change
+u01848	low	reference	图 8.10.2.A 和图 8.10.2.B	图 8.10.2.A 和图 8.10.2.B	source cross-reference appears to mean Figures 8.11.2.A/B; kept as in source

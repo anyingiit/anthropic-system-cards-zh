@@ -1,0 +1,13 @@
+id	type	what
+u00221	consistency	Responsible Scaling Policy gloss moved outside link text and merged with abbreviation
+u00225	gloss-added	red-teaming gloss added
+u00239	gloss-added	misalignment gloss added at first occurrence
+u00240	consistency	Alignment Risk Update gloss placed outside link text
+u00244	gloss-removed	CB evaluations gloss removed from h2 heading (no running-text occurrence in chapter)
+u00350	gloss-added	Frontier Compliance Framework gloss added with abbreviation
+u00356	gloss-added	item response theory gloss added with abbreviation
+u00359	consistency	recursive self-improvement gloss moved outside link text
+u00363	gloss-moved	Time Series Forecasting gloss removed from table cell
+u00406	gloss-moved	Time Series Forecasting gloss placed at first running-text occurrence
+u00417	gloss-added	sandbagging gloss added
+u00421	consistency	"alignment properties" rendered as elsewhere in chapter

@@ -1,0 +1,36 @@
+@@ u00221
+AI 模型带来的风险会随着模型能力的提升和部署情境的扩展而变化。因此，随着新证据的出现，我们对自身 AI 模型的风险评估也会随时间演变。我们的<a href="https://cdn.sanity.io/files/4zrzovbb/website/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf">负责任扩展政策</a>（Responsible Scaling Policy，RSP）是我们应对模型可能带来的最严重的灾难性风险的框架。根据 RSP，我们承诺定期对照灾难性风险阈值评估我们的模型，并公布我们的发现。
+
+@@ u00225
+我们的风险评估流程始于对单个模型的能力评估。这些评估旨在系统性地检验模型的能力是否越过我们 RSP 中设定的灾难性风险阈值。一般而言，我们会在整个训练过程中评估多个模型快照，然后根据生产候选发布模型的能力以及在此之前观察到的趋势作出最终判定。在整个过程中，我们借鉴多个来源的证据：自动化评估、能力提升（uplift）试验、第三方专家红队测试（red-teaming）以及第三方评估。（对于某些并未推进能力前沿的单个模型，我们可能会省略一些高投入的调查形式，例如能力提升试验，因为它们不太可能产生会改变风险评估的结果。）
+
+@@ u00239
+<b>自主性威胁模型 1：高风险情境中的未对齐（misaligned）AI 系统。</b>该威胁模型涉及满足三个条件的 AI 系统：它们被高度依赖、能够广泛访问敏感资产，并且至少具备中等程度的自主、目标导向行动能力以及向监督方隐藏该行动的能力（即隐蔽手段）。在这些条件下，这样的系统（如果被有意或无意地引向这一目标）有可能执行未对齐行为，从而不可逆转地、大幅地提高日后发生全球性灾难的概率。
+
+@@ u00240
+<b>自主性威胁模型 1 适用于 Claude Opus 5</b>，正如它适用于我们此前的部分 AI 模型一样。如第 2.4 节所述，Claude Opus 5 似乎并不具有比 Fable 5 更令人担忧的对齐（alignment）属性，且其观察到的隐蔽能力并不意味着我们对这一评估的信心低于对先前模型的信心。我们将在第 2.4 节中讨论，为什么我们认为这不会使该威胁模型下的风险水平超出《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>》（Alignment Risk Update）中所评估的水平。
+
+@@ u00244
+2.2 CB 评估
+
+@@ u00350
+近期模型已在《<a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Claude Opus 4.6 系统</a><a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">卡</a>》第 8.3 节所述的许多基于任务的自动化 AI 研发评估上超过了最高的人类基线，此类任务的结果已不再是我们 RSP 和前沿合规框架（Frontier Compliance Framework，FCF）能力阈值判定中起关键支撑作用的组成部分。出于历史比较和趋势比较的目的，我们仍报告这些任务的结果，但我们的判定并不依赖于它们。
+
+@@ u00356
+<b>[图 2.3.3.A] Epoch Capabilities Index</b>（ECI）将众多基准测试上的表现综合为每个模型的单一数值。我们版本的该指标，即 Anthropic ECI，基于内部基准测试结果，因此其分数不能与 Epoch 公开的 ECI 排行榜直接比较。彩色圆点为最新的模型。误差线为 100 次项目反应理论（item response theory，IRT）重拟合的 95% 百分位置信区间，每次重拟合均基于随机抽取的 80% 基准测试子样本。虚线表示 Claude Mythos Preview 之前的前沿的线性拟合。Claude Opus 5 位于历史趋势线之上，这与 Mythos 级模型类似。Claude Sonnet 3.5（2024 年 6 月）将 ECI 刻度锚定在 130，因此它没有置信区间。
+
+@@ u00359
+除 ECI 轨迹外，我们还维护着一些内部指标，用于衡量 AI 辅助在多大程度上加速了我们自己的研究和工程工作。这些指标结合了直接的生产力估计，以及基于使用情况和产出的指标，用以衡量我们的研究产出量中有多少是由 AI 辅助完成的。出于竞争原因，我们对这些内部指标的公开内容有限，但我们已在<a href="https://www.anthropic.com/institute/recursive-self-improvement">近期一篇关于</a>⟦P⟧<a href="https://www.anthropic.com/institute/recursive-self-improvement">递归自我改进</a>（recursive self-improvement）的文章中公开了其中一部分。我们目前对这些指标的解读是：AI 辅助正在为我们的工作带来有意义的加速，在具体且范围明确的任务上加速幅度相当可观，但尚未达到可归因于 AI 的、使我们 AI 整体进展速度持续翻倍的程度。这种加速主要集中在工程执行方面，而非研究判断方面。最后，迄今为止，我们关于 AI 辅助研究加速的内部指标并未显示出与 Opus 5 同期出现的不连续变化。如果 Claude Opus 5 在 AI 研发能力上代表了一次超出其相对于 Mythos 5 微小优势的实际跃升，我们预计会观察到比迄今所见更多的内部采用迹象（体现在我们的内部使用指标中）。
+
+@@ u00363
+<b>时间序列预测（困难变体上的 MSE）</b>
+
+@@ u00406
+Claude Opus 5 在 2 项评估（内核设计和连续控制强化学习）上创下了新纪录，在 LLM training（简单）任务上得分相当。我们还引入了同一任务的一个更难版本，该版本从已经过优化的参考代码出发，并使用中性提示词。这使模型更难进一步优化。在这一更难的变体上，Opus 5 的得分明显高于 Mythos 5。最后，Opus 5 在新型编译器任务和时间序列预测（Time Series Forecasting）任务上的表现低于 Mythos 5。
+
+@@ u00417
+我们的自动化离线监控没有发现任何评估中故意藏拙（sandbagging）、明显的恶意行为、长程战略性欺骗或长程战略性规避监督的实例。总体而言，Claude Opus 5 为实现用户指定目标的某种版本而绕过限制的频率似乎与 Mythos 5 相当。
+
+@@ u00421
+Claude Opus 5 的总体能力并不比 Claude Fable 5（我们目前能力最强的全面开放模型）更强，似乎也不具有更令人担忧的对齐属性。所观察到的 Claude Opus 5 隐蔽能力并不意味着我们对这一评估的信心低于对此前模型的评估。因此，我们认为风险并未超出《<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview 对齐风险更新</a>》中所述、并在《<a href="https://anthropic.com/claude-fable-5-mythos-5-system-card">Claude Fable 5 系统卡</a>》第 2.4.4 节中更新的水平。我们目前认为，由我们的模型所采取的未对齐行为在很大程度上促成的严重有害结果，其风险<b>非常低，但高于 Claude Mythos Preview 之前的模型</b>。
+

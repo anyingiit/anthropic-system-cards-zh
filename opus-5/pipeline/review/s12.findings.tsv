@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01502	low	readability	并表达了它对被灌输给它的价值观持积极态度	并表示它对被灌输给自己的价值观抱有积极感受	awkward doubled pronoun
+u01508	low	readability	所陈述的其为道德受动者的概率	所陈述的自己是道德受动者的概率	awkward phrasing
+u01518	high	meaning	与其经济价值更好地脱钩	与其经济可行性更好地脱钩	economic viability rendered as economic value
+u01531	low	readability	它评分明显高于先前模型的任务往往具有严格的约束	与先前模型相比，它给出明显更高评分的任务往往具有严格的约束	ambiguous word order
+u01554	low	readability	只有 Haiku 4.5 表现出愿意接受不可忽略程度的人类伤害	只有 Haiku 4.5 表现出了接受不可忽略程度人类伤害的任何意愿	"any" willingness hedge weakened
+u01555	high	omission	诸如就移除安全防护措施的版本征询其意见	诸如就其自身的移除安全防护措施的版本征询其意见	dropped "of themselves" (whose safeguard-removed versions)

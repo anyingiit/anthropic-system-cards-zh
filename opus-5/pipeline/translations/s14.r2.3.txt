@@ -1,0 +1,45 @@
+@@ u01663
+<b>FrontierBench v0.1</b>
+
+@@ u01664
+<b>BrowseComp</b>
+
+@@ u01665
+<b>Humanity’s Last Exam</b>
+
+@@ u01666
+<b>OSWorld 2.0</b>
+
+@@ u01667
+<b>HealthBench Professional</b>
+
+@@ u01668
+<b>GDPval-AA v2</b>
+
+@@ u01669
+<b>AA-Briefcase</b>
+
+@@ u01670
+<b>AutomationBench</b>
+
+@@ u01671
+<b>ARC-AGI-1</b>
+
+@@ u01672
+<b><i>无工具</i></b>
+
+@@ u01673
+<b><i>使用工具</i></b>
+
+@@ u01674
+<b>Claude 模型</b>
+
+@@ u01675
+<b>Opus 5</b>
+
+@@ u01691
+<b>Opus 4.8</b>
+
+@@ u01707
+<b>Fable 5</b>
+

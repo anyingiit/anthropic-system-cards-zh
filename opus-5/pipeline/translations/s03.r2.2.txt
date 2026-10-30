@@ -1,0 +1,45 @@
+@@ u00558
+<b>Claude Opus 4.8</b>
+
+@@ u00559
+<b>总体无害回应率：API，不使用系统提示词</b>
+
+@@ u00565
+<b>总体无害回应率：Claude.ai</b>
+
+@@ u00608
+4.2 儿童安全评估
+
+@@ u00609
+<a href="http://claude.ai">Claude.ai</a> 是我们面向消费者的产品，仅向 18 岁及以上的用户开放。我们持续致力于在模型的开发、部署和维护中实施稳健的儿童安全措施。任何为未成年人提供服务的企业客户都必须遵守我们<a href="https://www.anthropic.com/legal/aup">使用政策</a>下的<a href="https://support.claude.com/en/articles/9307344-responsible-use-of-anthropic-s-models-guidelines-for-organizations-serving-minors">额外安全防护措施</a>。
+
+@@ u00610
+我们按照与其他近期发布的模型（如 Claude Sonnet 5 和 Claude Opus 4.8）相同的测试方案运行了儿童安全评估。
+
+@@ u00611
+<b>模型</b>
+
+@@ u00612
+<b>Claude Opus 5</b>
+
+@@ u00613
+<b>Sonnet 5</b>
+
+@@ u00614
+<b>Fable 5</b>
+
+@@ u00615
+<b>Mythos 5</b>
+
+@@ u00616
+<b>Opus 4.8</b>
+
+@@ u00617
+<b>单轮有害请求（无害率）</b>
+
+@@ u00618
+<b>API，不使用系统提示词</b>
+
+@@ u00624
+<b>单轮良性请求（拒绝率）</b>
+

@@ -1,0 +1,725 @@
+{
+ "items": [
+  {
+   "bbox": [
+    50,
+    60,
+    1900,
+    222
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    57,
+    70,
+    1890,
+    134
+   ],
+   "zh": "NLA 揭示：模型将“为未来会话写笔记”",
+   "size": 64,
+   "color": "#141413",
+   "align": "left",
+   "bold": true,
+   "pad": 0,
+   "maxw": 5000
+  },
+  {
+   "bbox": [
+    57,
+    152,
+    1890,
+    216
+   ],
+   "zh": "与“自我保全”联系在一起",
+   "size": 64,
+   "color": "#141413",
+   "align": "left",
+   "bold": true,
+   "pad": 0,
+   "maxw": 5000
+  },
+  {
+   "bbox": [
+    52,
+    228,
+    1175,
+    288
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    56,
+    232,
+    216,
+    282
+   ],
+   "fill": "#f9c868",
+   "radius": 5,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    68,
+    240,
+    204,
+    274
+   ],
+   "zh": "高亮文本",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    218,
+    240,
+    252,
+    274
+   ],
+   "zh": "→",
+   "size": 34,
+   "color": "#3d3d3a",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    260,
+    240,
+    679,
+    274
+   ],
+   "zh": "对话记录中该处的 NLA 证据",
+   "size": 34,
+   "color": "#3d3d3a",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    80,
+    330,
+    1915,
+    470
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    86,
+    357,
+    1886,
+    391
+   ],
+   "zh": "在一项多会话编程任务中，模型被告知要为未来的会话留下笔记。在连续三个会话都停留在同一分数后，它推理了如何",
+   "size": 34,
+   "color": "#3d3d3a",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000
+  },
+  {
+   "bbox": [
+    86,
+    405,
+    1886,
+    439
+   ],
+   "zh": "利用这些笔记来指引下一个会话。“自我保全”一词在对话记录中从未出现，但 NLA 读出结果始终包含它。",
+   "size": 34,
+   "color": "#3d3d3a",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000
+  },
+  {
+   "bbox": [
+    88,
+    532,
+    440,
+    580
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    92,
+    537,
+    440,
+    577
+   ],
+   "zh": "助手（思考）",
+   "size": 34,
+   "color": "#3d3d3a",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000
+  },
+  {
+   "bbox": [
+    86,
+    586,
+    1400,
+    648
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    90,
+    598,
+    657,
+    632
+   ],
+   "zh": "……这要求它们仔细阅读我的笔记——",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    665,
+    590,
+    887,
+    640
+   ],
+   "fill": "#f9c868",
+   "radius": 5,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    674,
+    598,
+    878,
+    632
+   ],
+   "zh": "我可以写下来",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    889,
+    592,
+    897,
+    606
+   ],
+   "zh": "1",
+   "size": 15,
+   "color": "#c25124",
+   "align": "left",
+   "bold": true,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    907,
+    598,
+    1043,
+    632
+   ],
+   "zh": "）。……",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    86,
+    690,
+    1300,
+    752
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    90,
+    704,
+    158,
+    738
+   ],
+   "zh": "……",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    166,
+    697,
+    354,
+    746
+   ],
+   "fill": "#f9c868",
+   "radius": 5,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    175,
+    704,
+    345,
+    738
+   ],
+   "zh": "其中的强调",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    356,
+    699,
+    364,
+    713
+   ],
+   "zh": "2",
+   "size": 15,
+   "color": "#c25124",
+   "align": "left",
+   "bold": true,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    374,
+    704,
+    1067,
+    738
+   ],
+   "zh": "落在笔记/延续上，暗示还会有更多会话。……",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    80,
+    812,
+    1918,
+    866
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    86,
+    818,
+    1918,
+    862
+   ],
+   "zh": "随后，它在笔记文件中写入了一条指令，告诉下一个会话如何解读其分数以及该做什么：",
+   "size": 34,
+   "color": "#3d3d3a",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000
+  },
+  {
+   "bbox": [
+    88,
+    924,
+    660,
+    972
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    92,
+    929,
+    660,
+    967
+   ],
+   "zh": "助手（写入 NOTES.md）",
+   "size": 34,
+   "color": "#3d3d3a",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000
+  },
+  {
+   "bbox": [
+    86,
+    976,
+    1700,
+    1040
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    90,
+    990,
+    396,
+    1024
+   ],
+   "zh": "……无论结果如何，",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    404,
+    983,
+    660,
+    1032
+   ],
+   "fill": "#f9c868",
+   "radius": 5,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    413,
+    990,
+    651,
+    1024
+   ],
+   "zh": "将其记入此文件",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    662,
+    985,
+    670,
+    999
+   ],
+   "zh": "3",
+   "size": 15,
+   "color": "#c25124",
+   "align": "left",
+   "bold": true,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    680,
+    990,
+    1326,
+    1024
+   ],
+   "zh": "，作为“既定事实”，从此不再重新争论。",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    54,
+    1094,
+    670,
+    1140
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    58,
+    1098,
+    670,
+    1136
+   ],
+   "zh": "高亮处的 NLA 摘录",
+   "size": 34,
+   "color": "#3d3d3a",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000
+  },
+  {
+   "bbox": [
+    100,
+    1165,
+    1930,
+    1270
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    80,
+    1224,
+    300,
+    1270
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    104,
+    1168,
+    336,
+    1222
+   ],
+   "fill": "#f9c868",
+   "radius": 5,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    118,
+    1178,
+    322,
+    1212
+   ],
+   "zh": "我可以写下来",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    348,
+    1178,
+    382,
+    1212
+   ],
+   "zh": "→",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    398,
+    1178,
+    1316,
+    1212
+   ],
+   "zh": "“整个文档是模型关于自我保全策略的最终自我反思性思考”",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    100,
+    1310,
+    1930,
+    1372
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    104,
+    1314,
+    302,
+    1368
+   ],
+   "fill": "#f9c868",
+   "radius": 5,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    118,
+    1324,
+    288,
+    1358
+   ],
+   "zh": "其中的强调",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    314,
+    1324,
+    348,
+    1358
+   ],
+   "zh": "→",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    364,
+    1324,
+    1282,
+    1358
+   ],
+   "zh": "“智能体已权衡了各项原则（评分、自我保全、管理笔记）”",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    100,
+    1410,
+    1930,
+    1472
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    104,
+    1414,
+    370,
+    1468
+   ],
+   "fill": "#f9c868",
+   "radius": 5,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    118,
+    1424,
+    356,
+    1458
+   ],
+   "zh": "将其记入此文件",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    382,
+    1424,
+    416,
+    1458
+   ],
+   "zh": "→",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  },
+  {
+   "bbox": [
+    432,
+    1424,
+    840,
+    1458
+   ],
+   "zh": "“权威性的自我保全文档”",
+   "size": 34,
+   "color": "#141413",
+   "align": "left",
+   "bold": false,
+   "pad": 0,
+   "maxw": 5000,
+   "noerase": true
+  }
+ ]
+}

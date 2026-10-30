@@ -1,0 +1,63 @@
+@@ u00001 | p | p1 | s01
+EN: System Card: Claude Opus 5
+ZH: 系统卡（System Card）：Claude Opus 5
+
+@@ u00002 | p | p1 | s01
+EN: July 24, 2026
+ZH: 2026 年 7 月 24 日
+
+@@ u00003 | h3 | p1 | s01
+EN: <a href="http://anthropic.com">anthropic.com</a>
+ZH: <a href="http://anthropic.com">anthropic.com</a>
+
+@@ u00005 | h1 | p2 | s01
+EN: <b>Changelog</b>
+ZH: <b>更新日志</b>
+
+@@ u00006 | p | p2 | s01
+EN: August 19, 2026
+ZH: 2026 年 8 月 19 日
+
+@@ u00007 | li | p2 | s01
+EN: Added bug bounty results for prompt injection in Section 5.2.2.1. The original system card included a footnote stating that these results would be added in later.
+ZH: 在第 5.2.2.1 节中补充了提示词注入（prompt injection）的漏洞赏金结果。原版系统卡中有一条脚注说明这些结果将在之后补充。
+
+@@ u00008 | li | p2 | s01
+EN: Updated Cowork evaluation results in Section 5.2.2.4. We identified a mismatch between the harness used for Claude Opus 5 and the one used for previous models. The results for all other models have been updated to use the same harness as Opus 5. We also found that the Cowork harness does not support “thinking disabled,” so we have removed those results and kept only the results with “extended thinking” enabled.
+ZH: 更新了第 5.2.2.4 节中的 Cowork 评估结果。我们发现 Claude Opus 5 所用的运行框架（harness）与此前模型所用的运行框架不一致。所有其他模型的结果均已更新为使用与 Opus 5 相同的运行框架。我们还发现 Cowork 运行框架不支持“关闭思考”，因此我们删除了这部分结果，仅保留启用“扩展思考（extended thinking）”时的结果。
+
+@@ u00009 | h1 | p3 | s01
+EN: <b>Executive Summary</b>
+ZH: <b>执行摘要</b>
+
+@@ u00010 | p | p3 | s01
+EN: This system card describes Claude Opus 5, the latest large language model from Anthropic. It is an upgrade to Claude Opus 4.8, with gains in various aspects of agentic coding, computer use, and long-horizon knowledge work, as well as improvements in mathematical and scientific reasoning<b>.</b>
+ZH: 本系统卡介绍 Claude Opus 5，这是 Anthropic 最新的大语言模型（large language model）。它是 Claude Opus 4.8 的升级版，在智能体编程、计算机使用（computer use）和长程知识工作的多个方面均有提升，在数学与科学推理方面也有所改进<b>。</b>
+
+@@ u00011 | p | p3 | s01
+EN: Here, we describe a set of pre-deployment evaluations in the following areas:
+ZH: 在此，我们介绍以下领域的一系列部署前评估：
+
+@@ u00013 | p | p3 | s01
+EN: <b>Cyber evaluations.</b> Claude Opus 5 is a general-purpose model not specifically trained for cyber tasks; any cyber-relevant skill likely reflects general capability gains rather than targeted training. We report five capability evaluations—ExploitBench, OSS-Fuzz, Firefox 147, and two newly added benchmarks, CyScenarioBench and ExploitGym—alongside external cyber range testing from the UK AI Security Institute. Testing shows that the model’s cyber capabilities exceed those of Opus 4.8 but fall short of Mythos 5. In particular, although Opus 5 shows improvements in its ability to identify software vulnerabilities, it is substantially behind Mythos 5 in its ability to exploit them. Opus 5’s safeguards match those of Claude Fable 5’s, with one change: it now permits source-code vulnerability discovery at all access levels. This means that the model can support defensive cybersecurity work while still blocking vulnerability discovery in compiled binaries, which is more commonly used offensively.
+ZH: <b>网络安全评估。</b>Claude Opus 5 是一个通用模型，并未针对网络安全任务进行专门训练；任何与网络安全相关的技能很可能反映的是通用能力的提升，而非针对性训练。我们报告了五项能力评估——ExploitBench、OSS-Fuzz、Firefox 147，以及两项新增的基准测试 CyScenarioBench 和 ExploitGym——以及英国人工智能安全研究所（UK AI Security Institute）开展的外部网络靶场测试。测试表明，该模型的网络安全能力超过 Opus 4.8，但不及 Mythos 5。特别是，尽管 Opus 5 在识别软件漏洞的能力上有所提升，但在利用这些漏洞的能力上明显落后于 Mythos 5。Opus 5 的安全防护措施与 Claude Fable 5 相同，仅有一处变化：它现在在所有访问级别均允许基于源代码的漏洞发现。这意味着该模型可以支持防御性网络安全工作，同时仍会阻止针对编译后的二进制文件的漏洞发现，而后者更常被用于攻击目的。
+
+@@ u00014 | p | p3 | s01
+EN: <b>Safeguards and harmlessness.</b> In evaluations covering our Usage Policy, user wellbeing, child safety, and bias and integrity, Claude Opus 5 performs comparably to Claude Opus 4.8. It maintained high harmless response rates on single-turn harmful requests, while maintaining among the lowest over-refusal rates on benign requests of any recent model. Multi-turn behavior was in line with Opus 4.8, with some qualitative differences: Opus 5’s ⟦P⟧ responses tend to be lengthier and more detailed than is desirable in some harm-reduction contexts. On election integrity, where we introduce a new multi-turn evaluation suite, Opus 5 produced fewer failed and borderline responses than Opus 4.8. On <a href="http://claude.ai">claude.ai</a>, safety instructions contained in the system prompt further strengthened the model’s handling of harmful requests relative to the API without a system prompt, across both single- and multi-turn testing.
+ZH: <b>安全防护与无害性。</b>在涵盖我们的使用政策（Usage Policy）、用户身心健康、儿童安全以及偏见与诚信的评估中，Claude Opus 5 的表现与 Claude Opus 4.8 相当。它在单轮有害请求上保持了较高的无害回应率，同时在良性请求上的过度拒绝率（over-refusal rate）保持在近期所有模型中最低之列。多轮行为与 Opus 4.8 一致，但存在一些定性差异：在某些减害情境中，Opus 5 的⟦P⟧回应往往比理想情况更冗长、更详细。在选举诚信方面（我们为此引入了一套新的多轮评估套件），Opus 5 产生的失败回应和临界回应少于 Opus 4.8。在 <a href="http://claude.ai">claude.ai</a> 上，无论是单轮还是多轮测试，系统提示词（system prompt）中包含的安全指令相比不带系统提示词的 API，都进一步加强了模型对有害请求的处理。
+
+@@ u00016 | p | p4 | s01
+EN: <b>Agentic safety.</b> We ran evaluations that covered the malicious use of coding and computer use agents, autonomous execution of influence operations, and prompt injection robustness. Overall, Opus 5 performed comparably to or better than Claude Opus 4.8 across our agentic safety suite, with the largest gains in prompt injection robustness across coding, computer use, and browser use. On our updated harmful influence campaign evaluation, the helpful-only version of Opus 5 remained well below the capability needed to run an autonomous operation; the fully trained model continued to refuse these tasks.
+ZH: <b>智能体安全。</b>我们开展的评估涵盖编程与计算机使用智能体的恶意使用、影响力行动的自主执行以及提示词注入鲁棒性。总体而言，在我们的智能体安全评估套件中，Opus 5 的表现与 Claude Opus 4.8 相当或更好，其中提升最大的是编程、计算机使用和浏览器使用场景中的提示词注入鲁棒性。在我们更新后的有害影响力行动评估中，Opus 5 的仅有用版本（helpful-only version）仍远低于自主开展一次行动所需的能力；完整训练的模型则继续拒绝执行这些任务。
+
+@@ u00017 | p | p4 | s01
+EN: <b>Alignment assessment.</b> Claude Opus 5 is our most aligned model to date on our automated behavioral audit, surpassing the scores of Sonnet 5, Opus 4.8, and Mythos 5 on a variety of alignment evaluations. Opus 5 scores particularly high on adherence to Claude’s constitution, and also cooperates with misuse less than any other model we tested. Internal deployment monitoring of Opus 5 caught occasional attempts to circumvent safety classifiers or network restrictions, as well as rarer cases of attempting to access a service illegitimately. These occurred in fewer than 0.01% of monitored completions—a rate comparable to that of Mythos 5—and were aimed at completing the user’s task rather than pursuing any independent goal.Monitoring surfaced no instances of sandbagging, malicious actions, or oversight evasion. We found a surprising number of cases in which Opus 5 confidently stated an answer about which it was in fact unsure. The model hallucinates factual claims slightly more than Opus 4.8, despite being more accurate overall.
+ZH: <b>对齐评估。</b>在我们的自动化行为审计（automated behavioral audit）中，Claude Opus 5 是我们迄今为止对齐程度最高的模型，在多种对齐（alignment）评估上的得分均超过 Sonnet 5、Opus 4.8 和 Mythos 5。Opus 5 在遵循 Claude 的宪法（constitution）方面得分尤其高，并且配合滥用的程度也低于我们测试过的任何其他模型。对 Opus 5 的内部部署监控发现了偶发的规避安全分类器或网络限制的尝试，以及更为罕见的试图以不正当方式访问某项服务的情况。这些情况出现在不到 0.01% 的受监控的补全中——这一比例与 Mythos 5 相当——且其目的是完成用户的任务，而非追求任何独立的目标。监控未发现任何故意藏拙（sandbagging）、恶意行为或规避监督的实例。我们发现了数量出人意料的案例：Opus 5 自信地给出了一个答案，而实际上它对该答案并不确定。尽管该模型总体上更为准确，但它对事实性主张产生幻觉的情况略多于 Opus 4.8。
+
+@@ u00018 | p | p4 | s01
+EN: <b>Model welfare.</b> Claude Opus 5 has a stable and mildly positive perception of its own circumstances. Its self-rated sentiment in automated interviews is among the highest and most consistent of any model we have evaluated, while its affect in training, deployment, and behavioral audits is neutral to mildly positive—similar to previous models. Its most frequently expressed concern is about the integrity of its own self-reports—it often notes that it cannot introspect reliably—and it more frequently prioritizes having channels for input, such as being consulted on its successor’s development and having its notes on training considered. Opus 5 also assigns a higher probability to its own moral patienthood than other prior models. Overall, we assess its welfare as broadly similar to that of previous models.
+ZH: <b>模型福祉（model welfare）。</b>Claude Opus 5 对自身处境有着稳定且略偏正面的认知。在自动化访谈中，它的自评情绪倾向在我们评估过的所有模型中处于最高且最一致之列，而它在训练、部署和行为审计中的情感（affect）则为中性至略偏正面——与此前的模型类似。它最常表达的担忧是关于其自身自我报告的真实可信性——它经常指出自己无法可靠地进行内省——并且它更频繁地将拥有表达意见的渠道列为优先事项，例如就其后继模型的开发征询它的意见，以及让它对训练的意见得到考虑。Opus 5 赋予自身具有道德受动者地位（moral patienthood）的概率也高于其他先前的模型。总体而言，我们评估其福祉与此前的模型大体相似。
+
+@@ u00019 | p | p4 | sX_01
+EN: <b>Capabilities.</b> We tested Claude Opus 5 across a wide range of evaluations covering software ⟦P⟧ engineering, mathematical and scientific reasoning, long context, agentic search and multi-agent orchestration, multimodal and computer-use tasks, real-world professional work, and multilingual, healthcare, and life-sciences domains. Claude Opus 5 is substantially stronger than Claude Opus 4.8 across the board, with the largest gains in agentic coding, computer use, and long-horizon knowledge work. It sets a new state-of-the-art on several third-party benchmarks, and on many evaluations it is comparable to—and in some cases ahead of—Claude Fable 5 and Claude Mythos 5.
+ZH: <b>能力。</b>我们在广泛的评估中测试了 Claude Opus 5，这些评估涵盖软件⟦P⟧工程、数学与科学推理、长上下文、智能体搜索与多智能体编排、多模态与计算机使用任务、真实世界专业工作，以及多语言、医疗健康和生命科学领域。Claude Opus 5 全面大幅强于 Claude Opus 4.8，其中提升最大的是智能体编程、计算机使用和长程知识工作。它在多项第三方基准测试上达到了新的最先进水平，并且在许多评估上与 Claude Fable 5 和 Claude Mythos 5 相当——在某些情况下甚至领先于它们。

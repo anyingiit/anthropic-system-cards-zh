@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01871	medium	terminology	K 线图	K 线图（蜡烛图）	glossary renders candlestick chart as K 线图（蜡烛图）
+u01832	low	meaning-nuance	改用	则是用	"instead" contrasts with the file protocol; 改用 wrongly implies earlier evals switched to tags
+u01864	low	readability	但不能反映其绝对性能	而非绝对性能	closer to source "relative, but not absolute"; avoids overstating

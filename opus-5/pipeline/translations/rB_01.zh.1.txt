@@ -1,0 +1,39 @@
+@@ u00422
+<b>3 网络安全</b>
+
+@@ u00423
+3.1 引言
+
+@@ u00424
+Claude Opus 5 是一款通用模型，并未针对网络安全能力进行优化。我们没有刻意在网络安全任务上训练 Claude Opus 5；它所展现的任何与网络安全相关的技能，很可能来自能力的整体提升，而非针对性训练。我们的测试表明，Claude Opus 5 的网络安全能力总体上强于 Opus 4.8，但不及 Mythos 5。
+
+@@ u00425
+下面，我们报告 Claude Opus 5 在我们曾用于 Sonnet 5 和 Mythos 5 系统卡的部分评估上的表现：ExploitBench、OSS-Fuzz 和 Firefox 147。我们还新增了一些评估：CyScenarioBench 和 ExploitGym。请注意，我们已不再使用 CyberGym 作为评估，因为我们认为它已饱和（即表现最好的模型可以取得满分或接近满分的成绩，使其不再能有效检验能力）。
+
+@@ u00426
+3.2 缓解措施
+
+@@ u00427
+鉴于 Claude Opus 5 展现出强于 Opus 4.8 的能力，并且在某些情况下接近 Mythos 5 的能力，我们面向默认用户的网络安全防护措施将与适用于 Fable 5 的安全防护措施类似。
+
+@@ u00428
+我们分两个阶段防止有害的网络安全使用。首先，由一个探针检查 Claude 的内部激活值，对所有流量进行筛查。其次，探针会将其标记的任何流量升级转交给一个经过训练的 LLM 分类器（一个单独的模型，它会结合初始探针的判定，决定是否应拦截某段对话）。
+
+@@ u00429
+这一方法以<a href="https://www.anthropic.com/research/next-generation-constitutional-classifiers">宪法分类器（constitutional classifiers）</a>为蓝本。我们在一个违规网络安全交互数据集上训练了网络安全分类器，该数据集经过扩充，以更准确地模拟我们最为担心的特定类型越狱。在此基础上，我们利用内部自动化红队智能体生成的攻击，迭代扩充分类器的训练数据。我们让训练数据偏重于运行时间较长的智能体任务，因为这类任务可能导致大范围滥用。
+
+@@ u00430
+这些拦截旨在防止可能有害的进攻性网络使用，其中包括被视为两用的活动（即可能具有进攻<i>或</i>防御用途的活动）。
+
+@@ u00431
+我们<a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">此前讨论过</a>的 Fable 网络安全分类器同样适用于 Claude Opus 5，但有一个值得注意的例外：对于 Claude Opus 5，我们解除了对源代码漏洞挖掘的拦截，以帮助我们的编程客户开发更安全的代码。
+
+@@ u00432
+如果您是网络安全防御者，并且在使用 Claude Opus 5 时遇到拦截，我们还通过<a href="https://claude.com/form/cyber-use-case">网络安全验证计划（Cyber Verification Program）</a>提供豁免，该计划将解除拦截，以支持漏洞赏金挖掘以及漏洞研究与验证等活动。企业客户也可以申请加入网络安全验证计划，以解除缓解措施，从而支持渗透测试。
+
+@@ u00433
+3.3 能力评估
+
+@@ u00434
+3.3.1 Exploit Bench
+

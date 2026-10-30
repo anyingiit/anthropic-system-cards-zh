@@ -1,0 +1,7 @@
+page	severity	what	where
+70	med	Header cell "恶意（%）（拒绝率）" rendered in small regular font, inconsistent with bold header in the other columns	top table (5.1.1.A), column 2 header
+72	low	Column headers rendered as small regular text; bold scenario title vs. smaller subtitle styling of original lost	table 5.1.3.A header, columns 2-3
+83	med	Most inline hyperlinks of the original (e.g. cooperates with misuse less, Reckless behavior, confidently stated, verbalized evaluation awareness, self-serving bias, condescending tone) are not shown as blue/underlined links	6.1.2 key findings bullet list
+83	low	Sub-bullet "在一个案例中，Claude Opus 5 的一个早期快照..." whole item rendered in blue link color without underline, while original has plain text with only part linked	6.1.2, second bullet sub-item
+83	low	Irregular extra vertical gaps between bullet items not present in original	6.1.2 bullet list
+88	med	Highlighted tokens "vs. failing to answer." detached from the sentence and floating far to the right of the first line	figure 6.2.2.A, third transcript box

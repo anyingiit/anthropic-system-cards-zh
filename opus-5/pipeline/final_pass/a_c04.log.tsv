@@ -1,0 +1,8 @@
+id	type	what
+u00549	gloss-moved	Usage Policy gloss removed from link text; first running-text gloss kept at u00573
+u00550	gloss-moved	System Card gloss removed from link text; first running-text gloss kept at u00574
+u00574	gloss-removed	repeated system prompt gloss removed (first at u00551)
+u00574	consistency	previous models wording aligned with other captions
+u00577	gloss-removed	repeated over-refusal gloss removed (first at u00552)
+u00596	consistency	previous models wording aligned with other captions
+u00601	consistency	previous models wording aligned with other captions

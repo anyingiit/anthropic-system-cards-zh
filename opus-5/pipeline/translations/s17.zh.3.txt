@@ -1,0 +1,45 @@
+@@ u01921
+8.13.4 GDPval-AA
+
+@@ u01922
+GDPval-AA v2 由 <a href="https://artificialanalysis.ai/">Artificial Analysis</a> 开发，是一个独立的评估框架，用于在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用了 OpenAI 的 <a href="https://huggingface.co/datasets/openai/gdpval">GDPval 黄金数据库</a><sup>29</sup>中的 220 个任务，涵盖 9 个主要行业的 44 种职业。任务模拟实际的专业工作成果，包括文档、幻灯片、图表和电子表格。模型在智能体循环中获得 shell 访问权限和网页浏览能力来解决任务，其表现通过对模型输出进行盲评两两比较得出的 ELO 评分来衡量。Claude Opus 5 占据了排行榜前两名：<code>max</code> 推理强度下 ELO 为 1861，<code>xhigh</code> 下为 1827。<code>xhigh</code> 设置仍优于其他所有模型，同时比 <code>max</code> 少用 25% 的输出 token。评估由 Artificial Analysis 独立运行。
+
+@@ u01923
+8.13.5 AA-Briefcase
+
+@@ u01924
+<a href="https://artificialanalysis.ai/articles/aa-briefcase">AA-Briefcase</a> 由 Artificial Analysis 开发，是一个新的基准测试，面向由行业专家构建的复杂项目中的长程知识工作。模型需要完成为期数周的项目，其中包含许多相互关联的任务和数千个输入源文件；评分结合了评分细则打分以及由前沿模型评审团进行的成对评判，以衡量可验证的任务成功率、分析质量和呈现质量。Claude Opus 5 占据了排行榜前三名：<code>max</code> 推理强度下 ELO 为 1720，<code>xhigh</code> 下为 1693，<code>high</code> 下为 1606。<code>xhigh</code>/<code>high</code> 设置仍优于其他所有模型，同时比 <code>max</code> 分别少用 15%/33% 的输出 token。评估由 Artificial Analysis 独立运行。
+
+@@ u01925
+8.13.6 Toolathlon Verified
+
+@@ u01926
+Toolathlon 是一个智能体基准测试，包含 108 个真实世界工具使用任务，涵盖办公生产力、电子商务与运营、数据分析以及网络调研。任务以真实的应用状态为初始设定，并由基于执行的检查器评分，这些检查器会核验生成的产出物及其副作用。该基准测试在 32 个应用中提供了 600 多个工具，任务要求在长程中正确选择工具、进行多步骤编排，并给出与检查器要求完全一致的输出——在我们的运行中，轨迹平均约为 20–26 个助手轮次。我们针对 Toolathlon-Verified 进行了评估，这是作者的最终版本（2026 年 6 月），其中任务提示词、标准答案和评估器均经过人工审核并定稿，并公开了八个模型的参考轨迹以供外部验证。
+
+@@ u01927
+<sup>29</sup> Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374. <a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+
+@@ u01928
+<b>模型</b>
+
+@@ u01929
+<b>Claude Opus 5</b>
+
+@@ u01930
+<b>Claude Mythos 5</b>
+
+@@ u01931
+<b>Claude Opus 4.8</b>
+
+@@ u01932
+<b>Claude Sonnet 5</b>
+
+@@ u01933
+<b>Pass@1</b>
+
+@@ u01938
+<b>Pass@3</b>
+
+@@ u01943
+<b>Pass³</b>
+

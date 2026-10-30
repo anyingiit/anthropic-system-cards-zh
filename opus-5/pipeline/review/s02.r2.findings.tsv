@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u00337	medium	consistency	关键领域中自动化研发…关注的是这样一类	关键领域的自动化研发…涉及这样的	Identical English to u00241; translation unified (glossary term)
+u00340	low	consistency	对齐特性…我们在第 2.4 节中讨论了为何	对齐属性…我们将在第 2.4 节中讨论，为什么	Identical English to u00240; translation unified
+u00341	medium	consistency	与 Mythos 5 所确立的能力前沿相当；该风险阈值未被跨越；(1)	与我们由 Mythos 5 确立的能力前沿相当；风险阈值未被越过；（1）	Restored dropped "our"; cross threshold=越过 across batches; full-width parentheses; unified with u00242
+u00346	low	punctuation	(1) / (2)	（1）/（2）	Full-width parentheses per style guide, consistent with u00242
+u00405	low	consistency	跨越了排除阈值	越过了排除阈值	"cross threshold" rendered 越过 throughout (u00225, u00229, u00242)
+u00408	low	consistency	未跨越	未越过	"cross threshold" rendered 越过 throughout

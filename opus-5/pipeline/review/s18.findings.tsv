@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01974	low	readability	所报告的结果使用的是一个半私有评估集中的游戏。	所报告的结果基于一个由游戏组成的半私有评估集。	awkward rendering of "a semi-private evaluation set of games"
+u01994	low	readability	并测试植根文化背景的知识的理解能力	并考察对植根文化背景的知识的理解	stacked 的 phrase hard to parse

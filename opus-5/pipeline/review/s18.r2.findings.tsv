@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01978	low	accuracy	关于 Claude Opus 5 如何完成该任务的分析	关于 Claude Opus 5 如何处理该任务的分析	'approached the task' means how it tackled the task, not how it completed it
+u01978	low	accuracy	计算出每个棋子的目标位置	计算出每个部件的目标位置	'piece' is a generic puzzle piece; 棋子 (chess/board piece) adds an unstated image
+u01978	low	gloss	LLM 评判模型（LLM judge）	LLM 评判模型（LLM judge）	NOT CHANGED: gloss likely redundant in chapter 8 (LLM-as-Judge already glossed at u01919); leave for final gloss pass

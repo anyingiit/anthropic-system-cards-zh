@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00537	high	omission	模拟一名红队成员	模拟一名人类红队成员	"human" in "simulate a human redteamer" dropped
+u00512	low	readability	更常见于进攻性技术	更常是一种进攻性技术	"is more commonly an offensive technique": draft reads as "more common in offensive techniques"
+u00538	low	readability	攻击者在一个可访问助手模型端点的会话中派生。	攻击者被派生到一个可访问助手模型端点的会话中。	"spawns in a session" rendered awkwardly; clarify attacker is spawned into the session

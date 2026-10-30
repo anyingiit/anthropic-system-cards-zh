@@ -1,0 +1,2 @@
+page	severity	what	where
+120	low	Uneven vertical spacing: large blank gaps after intro paragraph and between first and second bullet (shorter Chinese text leaves original line slots empty)	section 6.6.2 bullet list, upper-middle of page

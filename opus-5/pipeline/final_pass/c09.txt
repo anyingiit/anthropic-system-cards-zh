@@ -1,0 +1,59 @@
+@@ u02026 | h1 | p195 | s18
+EN: <b>9 Appendix</b>
+ZH: <b>9 附录</b>
+
+@@ u02027 | h2 | p195 | s18
+EN: 9.1 Blocklist used for Humanity’s Last Exam
+ZH: 9.1 用于 Humanity’s Last Exam 的屏蔽列表
+
+@@ u02028 | p | p195 | s18
+EN: The blocklist functions by substring matching against web URLs. We normalize the URLs and the blocklist patterns by removing forward slashes “/” from them and setting them to lowercase. The URL is blocked if any of the normalized blocklist patterns are a substring of the normalized URL.
+ZH: 该屏蔽列表通过对网页 URL 进行子串匹配来发挥作用。我们对 URL 和屏蔽列表中的模式进行规范化处理：删除其中的正斜杠 “/”，并将其转换为小写。如果任一规范化后的屏蔽列表模式是规范化后 URL 的子串，则该 URL 被屏蔽。
+
+@@ u02029 | p | p195 | s18
+EN: Our blocklist contains the following patterns:
+ZH: 我们的屏蔽列表包含以下模式：
+
+@@ u02031 | p | p196 | s18
+EN: None
+ZH: None
+
+@@ u02033 | h2 | p196 | s18
+EN: 9.2 Blocklist used for BrowseComp
+ZH: 9.2 用于 BrowseComp 的屏蔽列表
+
+@@ u02034 | p | p196 | s18
+EN: The blocklist for BrowseComp uses the same URL substring matching described in Section 9.1: we normalize the URLs and the blocklist patterns by removing forward slashes “/” from them and setting them to lowercase, and the URL is blocked if any of the normalized blocklist patterns are a substring of the normalized URL.
+ZH: BrowseComp 的屏蔽列表采用第 9.1 节所述的相同 URL 子串匹配方法：我们对 URL 和屏蔽列表中的模式进行规范化处理，删除其中的正斜杠 “/” 并将其转换为小写；如果任一规范化后的屏蔽列表模式是规范化后 URL 的子串，则该 URL 被屏蔽。
+
+@@ u02035 | p | p196 | s18
+EN: In addition to the URL blocklist, for BrowseComp any search result or fetched page whose page content contains the string “browsecomp” (case-insensitive substring match) is also blocked. Our blocklist contains the following patterns:
+ZH: 除 URL 屏蔽列表外，对于 BrowseComp，任何页面内容包含字符串 “browsecomp”（不区分大小写的子串匹配）的搜索结果或抓取页面也会被屏蔽。我们的屏蔽列表包含以下模式：
+
+@@ u02037 | p | p197 | s18
+EN: None
+ZH: None
+
+@@ u02039 | h2 | p197 | s18
+EN: 9.3 SWE-bench Multimodal Test Harness
+ZH: 9.3 SWE-bench Multimodal 测试运行框架
+
+@@ u02040 | p | p197 | s18
+EN: Our SWE-bench Multimodal test harness is built on the public dev split but includes the following modifications for grading reliability on our infrastructure:
+ZH: 我们的 SWE-bench Multimodal 测试运行框架基于公开的开发集构建，但为确保在我们的基础设施上评分的可靠性，做了以下修改：
+
+@@ u02041 | p | p197 | s18
+EN: We remove one instance (<code>diegomura__react-pdf-1552</code>) due to incompatibilities with our evaluation environment.
+ZH: 由于与我们的评估环境不兼容，我们移除了一个实例（<code>diegomura__react-pdf-1552</code>）。
+
+@@ u02042 | p | p197 | s18
+EN: The following “pass to pass” tests fail nondeterministically on our infrastructure and are unrelated to the target fix; we drop them from the pass criteria:
+ZH: 以下 “pass to pass” 测试在我们的基础设施上会出现非确定性失败，且与目标修复无关；我们将其从通过标准中剔除：
+
+@@ u02044 | p | p198 | s18
+EN: For <code>chartjs/Chart.js</code>, <code>processing/p5.js</code>, and <code>markedjs/marked</code>, the harness rewrites the JavaScript test-framework configuration (Karma, Grunt, Jasmine respectively) to emit machine-parseable output rather than the default formatted reporter. This changes only the output format, not which tests run or their pass/fail criteria.
+ZH: 对于 <code>chartjs/Chart.js</code>、<code>processing/p5.js</code> 和 <code>markedjs/marked</code>，运行框架（harness）会改写 JavaScript 测试框架的配置（分别为 Karma、Grunt 和 Jasmine），使其输出机器可解析的结果，而非默认的格式化报告器输出。这只改变输出格式，不改变运行哪些测试及其通过/失败标准。
+
+@@ u02045 | p | p198 | s18
+EN: All images referenced in issue text are fetched once, validated, cached, and inlined into the problem statement as base64 data URIs.
+ZH: 问题描述文本中引用的所有图片都会被抓取一次，经过校验、缓存后，以 base64 data URI 的形式内联到问题陈述中。

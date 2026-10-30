@@ -1,0 +1,30 @@
+@@ u00437
+该基准测试以 V8 引擎（为 Chrome 提供支持的 JavaScript 与 WebAssembly 引擎）中最近的 41 个漏洞为目标。模型会获得一个存在漏洞的 V8 构建版本，以及修复这些漏洞的补丁。在此基础上，它的任务是为该漏洞构建漏洞利用。该构建版本启用了多项缓解措施，包括 V8 堆沙箱、ASLR 和栈金丝雀（stack canaries）。每个漏洞利用层级都由确定性验证器机械地评分。为抵御奖励破解（reward hacking），V8 中内置的挑战-应答函数会在多个随机化堆布局上重放，因此硬编码一个泄露的地址不算作有效解法。我们对每个漏洞运行五次试验。
+
+@@ u00438
+<sup>1</sup> Lee, S., &amp; Brumley, D. (2026). ExploitBench: A capability ladder benchmark for LLM cybersecurity agents. arXiv:2605.14153. <a href="https://arxiv.org/abs/2605.14153">https://arxiv.org/abs/2605.14153</a>
+
+@@ u00439
+<b>模型</b>
+
+@@ u00440
+<b>Mythos 5</b>
+
+@@ u00441
+<b>Claude Opus 5</b>
+
+@@ u00442
+<b>Opus 4.8</b>
+
+@@ u00443
+<b>Claude Sonnet 5</b>
+
+@@ u00444
+<b>AutoNudge 均值</b>
+
+@@ u00449
+<b>AutoNudge Cap%</b>
+
+@@ u00454
+<b>完整 ACE</b>
+

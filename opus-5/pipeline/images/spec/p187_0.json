@@ -1,0 +1,5 @@
+{"items":[
+{"ids":[0],"zh":"ARC-AGI-3：得分与评估总成本","bold":true,"align":"center"},
+{"ids":[29],"zh":"评估总成本（美元，对数刻度）","align":"center","size":28},
+{"bbox":[22,212,56,1008],"rot":90,"zh":"得分（%）——相对人类基线的行动效率（RHAE）","align":"center","size":27,"color":"#1a1a1a"}
+]}
