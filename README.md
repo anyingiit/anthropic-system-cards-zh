@@ -15,4 +15,8 @@
 | Claude Opus 4.7 System Card | 2026 年 4 月 16 日 | [`opus-4.7/`](opus-4.7/) | PDF · HTML · MD | 由 Claude Opus 5.5 翻译；2.2 节保留英文，附自译资源包，详见该目录的 README |
 | Claude Mythos Preview System Card | 2026 年 4 月 7 日 | [`mythos-preview/`](mythos-preview/) | PDF · HTML · MD | 由 Claude Opus 5.5 翻译；2.2 节保留英文，附自译资源包，详见该目录的 README |
 
+## 检查
+
+`npm ci && npm test` 在 Chromium（≈Chrome）和 WebKit（≈Safari）里、电脑和手机宽度下渲染每份译文 HTML，检查文字有没有互相压住（`shared-pipeline/checks/`）。字体固定用仓库里的文件，结果不随机器变；改动译文时 CI（`.github/workflows/check.yml`）自动运行。
+
 译文仅供参考，如与英文原版有出入，以英文原版为准。英文原版 PDF 不收录在本仓库中，请从 Anthropic 官方渠道获取。
