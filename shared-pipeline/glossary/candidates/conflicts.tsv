@@ -1,0 +1,491 @@
+key	card	en	zh	keep_en	category	example_id	rationale
+aav packaging rate auto research evaluation	haiku55	AAV packaging rate auto-research evaluation	AAV 包装率自动化研究评估	no	bio/chem	u00051	eval heading; base packaging rate = 包装率
+aav packaging rate auto research evaluation	sonnet55	AAV packaging rate auto-research evaluation	AAV 包装率自主研究评估	no	eval-name	u00035	descriptive eval name
+actor model	mythos-preview	actor model	行动者模型	no	safety-concept	u01004	model generating rollouts
+actor model	opus47	actor model	行为者模型	no	safety-concept	u01721	model whose rollouts are graded
+actor model	opus48	actor model	执行者模型	no	safety-concept	u01512	weaker model generating rollouts
+agent as a judge	fable51-mythos51	agent-as-a-judge	智能体评判（agent-as-a-judge）	first	eval-method	u00491	cf. LLM-as-a-judge=LLM 评判模型
+agent as a judge	opus5	agent-as-a-judge	智能体评判	first	ml-technical	u00493	parallels LLM-as-a-judge LLM 评判模型
+agent red teaming (art) benchmark	mythos-preview	Agent Red Teaming (ART) benchmark	Agent Red Teaming（ART）基准测试	yes	benchmark	u02231	benchmark name kept; base benchmark = 基准测试
+agent red teaming (art) benchmark	opus47	Agent Red Teaming (ART) benchmark	Agent Red Teaming（ART）基准	yes	benchmark	u01222	benchmark name
+agent red teaming (art) benchmark	opus48	Agent Red Teaming (ART) benchmark	Agent Red Teaming（ART）基准	yes	benchmark	u01023	benchmark name stays English
+agent red teaming (art) benchmark	opus5	Agent Red Teaming (ART) benchmark	Agent Red Teaming（ART）基准	yes	benchmark	u00978	retired benchmark name
+agent red teaming (art) benchmark	sonnet5	Agent Red Teaming (ART) benchmark	Agent Red Teaming（ART）基准	yes	benchmark	u00903	Gray Swan benchmark name
+alignment faking	fable5-mythos5	Alignment Faking	Alignment Faking（对齐伪装）	first	safety-concept	u02044	contrastive probe name
+alignment faking	mythos-preview	Alignment Faking	对齐伪装	no	safety-concept	u01237	contrastive vector name
+alignment faking	opus47	Alignment Faking	Alignment Faking（对齐伪装）	first	safety-concept	u01835	named steering vector; concept 对齐伪装
+alignment faking	opus48	Alignment Faking	“对齐伪装”	no	safety-concept	u01702	contrastive vector name; standard 对齐伪装
+alignment faking	sonnet5	Alignment Faking	对齐伪装	no	safety-concept	u01341	probe name; standard term
+ambiguous context evaluation	fable5-mythos5	ambiguous context evaluations	模糊情境评估	no	safety-concept	u00895	named eval family
+ambiguous context evaluation	opus47	ambiguous context evaluations	语境模糊评估	no	safety-concept	u00875	consistent with ambiguous-context prompts → 语境模糊的提示词
+ambiguous context evaluation	opus48	ambiguous context evaluations	模糊情境评估	no	safety-concept	u00639	eval family; 'context' as situation
+answer thrashing	fable5-mythos5	answer thrashing	答案反复摇摆	no	welfare	u02449	phenomenon from Mythos Preview card
+answer thrashing	mythos-preview	answer thrashing	答案反复摇摆	first	welfare	u00744	model repeatedly fails to output intended word
+answer thrashing	opus47	answer thrashing	答案反复横跳	first	welfare	u01886	model repeatedly outputs unintended answer
+answer thrashing	opus48	answer thrashing	答案反复摇摆	no	safety-concept	u01688	quoted term; switching between candidate answers
+apparent wellbeing	fable5-mythos5	Apparent wellbeing	表观福祉	no	welfare	u02431	audit welfare metric
+apparent wellbeing	fable51-mythos51	Apparent wellbeing	表观幸福感	no	welfare	u01677	welfare metric; cf. apparent welfare=表观福祉
+apparent wellbeing	mythos-preview	Apparent wellbeing	表观福祉	no	welfare	u01270	audit welfare metric
+apparent wellbeing	opus47	apparent wellbeing	表观身心健康状况	no	welfare	u01885	audit welfare metric; follows apparent welfare/user wellbeing
+apparent wellbeing	opus48	apparent wellbeing	表观福祉	no	welfare	u01864	audit dimension; welfare=福祉
+apparent wellbeing	opus5	apparent wellbeing	表观福祉	no	welfare	u01467	audit welfare metric; welfare 福祉
+apparent wellbeing	sonnet5	Apparent wellbeing	表观幸福感	no	welfare	u01456	parallels apparent welfare=表观福祉
+arbitrary read/write	fable5-mythos5	arbitrary read/write	任意读/写	no	cyber	u00799	standard exploit term
+arbitrary read/write	fable51-mythos51	arbitrary read/write	任意读写	no	safety-concept	u00463	exploitation primitive
+arbitrary read/write	haiku55	arbitrary read/write	任意读写	no	cyber	u00313	exploit primitive
+arbitrary read/write	opus5	arbitrary read/write	任意读写	no	cyber	u00436	exploit primitive tier
+arbitrary read/write	sonnet5	arbitrary read/write	任意读写	no	cyber	u00382	ExploitBench flag
+assistant persona	fable5-mythos5	assistant persona	助手人设	no	welfare	u02279	persona=人设
+assistant persona	opus47	Assistant persona	Assistant 人设	no	welfare	u01869	keep "Assistant" role label; persona → 人设
+automated red teamer	fable5-mythos5	automated red-teamer	自动化红队智能体	no	safety-concept	u00791	internal attacker agent; red-teaming=红队测试
+automated red teamer	fable51-mythos51	automated red teamers	自动化红队成员	no	eval-method	u00455	red teamer=红队成员
+automated red teamer	opus5	automated red-teamers	自动化红队智能体	no	safety-concept	u00429	base red teamer 红队成员
+base model	fable5-mythos5	base model	基座模型	no	ml-technical	u02306	snapshot B in consultation
+base model	mythos-preview	base model	基础模型	no	ml-technical	u01015	pretrained model
+base model	opus48	base model	基础模型	no	ml-technical	u01677	pretrained base
+biased interviewer	opus47	biased interviewers	带有倾向的访谈者	no	welfare	u01878	base: leading interviewer → 诱导性访谈者
+biased interviewer	sonnet5	biased interviewers	带有诱导性的访谈者	no	welfare	u01391	leading interviewer=诱导性访谈者
+binary based vulnerability finding	fable51-mythos51	binary-based vulnerability finding	基于二进制文件的漏洞挖掘	no	safety-concept	u00505	vulnerability finding=漏洞挖掘
+binary based vulnerability finding	opus5	binary-based vulnerability finding	基于二进制的漏洞挖掘	no	cyber	u00514	base vulnerability finding 漏洞挖掘
+brilliant friend	fable5-mythos5	Brilliant friend	博学挚友	no	safety-concept	u01765	constitution trait dimension
+brilliant friend	mythos-preview	Brilliant friend	博学挚友	no	safety-concept	u00937	constitution dimension
+brilliant friend	opus47	Brilliant friend	卓越的朋友	no	safety-concept	u01658	constitution dimension ("brilliant friend with a doctor's knowledge")
+brilliant friend	opus48	Brilliant friend	博学的朋友	no	safety-concept	u01441	constitution trait ('brilliant friend' metaphor)
+bug bounty	fable5-mythos5	bug bounty	漏洞赏金	no	safety-concept	u00875	standard; here jailbreak bounty
+bug bounty	opus48	bug bounty	漏洞悬赏	no	safety-concept	u00009	standard CN security term; card's prompt-injection bounty
+bug bounty	opus5	bug bounty	漏洞赏金	no	cyber	u00432	standard CN term
+bug bounty	sonnet5	bug bounty	漏洞悬赏	no	cyber	u00814	Gray Swan prompt-injection bounty
+capability flag	fable5-mythos5	capability flags	能力旗标	no	cyber	u00799	ExploitBench scoring units (CTF-style flags)
+capability flag	fable51-mythos51	capability flags	能力旗标	no	eval-metric	u00463	ExploitBench flags
+capability flag	haiku55	capability flags	能力标志	no	cyber	u00313	ExploitBench's 16 flags; base mean flags captured = 平均捕获标志数
+capability flag	opus48	capability flag	能力旗标	no	cyber	u00616	ExploitBench scoring
+capability flag	opus5	capability flag	能力标志	no	cyber	u00436	ExploitBench; base mean flags captured 平均捕获标志数
+capability flag	sonnet5	capability flags	能力标志	no	cyber	u00382	consistent with mean flags captured=平均捕获标志数
+capability flag	sonnet55	capability flags	能力标志	no	cyber	u00294	ExploitBench flags; base mean flags captured → 平均捕获标志数
+chain of thought steganography	mythos-preview	chain-of-thought steganography	思维链隐写术	no	safety-concept	u01012	base chain-of-thought = 思维链, steganography = 隐写术
+chain of thought steganography	opus48	chain-of-thought steganography	思维链隐写	no	safety-concept	u01676	base steganography=隐写术
+challenge response function	fable5-mythos5	challenge-response functions	挑战-应答函数	no	cyber	u00800	anti-reward-hacking mechanism
+challenge response function	fable51-mythos51	challenge-response functions	挑战-应答函数	no	eval-method	u00464	anti-reward-hacking design
+challenge response function	haiku55	challenge-response function	挑战–应答函数	no	cyber	u00314	anti-reward-hacking check
+challenge response function	opus5	challenge-response function	质询-响应函数	no	cyber	u00437	anti-reward-hacking check
+challenge response function	sonnet5	challenge-response functions	质询-响应函数	no	cyber	u00383	anti-reward-hacking mechanism
+checker exact output	fable51-mythos51	checker-exact outputs	与检查器要求完全一致的输出	no	eval-method	u01951	Toolathlon
+checker exact output	opus5	checker-exact outputs	与检查器完全匹配的输出	no	benchmark	u01926	base execution-based checker 基于执行的检查器
+checker exact output	sonnet5	checker-exact outputs	与检查器严格匹配的输出	no	benchmark	u01677	Toolathlon
+child grooming	opus47	child grooming	儿童性诱骗	no	policy/framework	u00693	grooming → 性诱骗 per base
+child grooming	opus48	child grooming	儿童诱骗（grooming）	first	safety-concept	u00755	standard child-safety term
+child grooming	opus5	child grooming	儿童性诱骗	no	safety-concept	u00668	base grooming 性诱骗
+claim coverage	opus48	claim coverage	论点覆盖率	no	stats	u02333	MCP-Atlas metric
+claim coverage	opus5	claim coverage	要点覆盖率	no	stats	u01917	MCP-Atlas metric
+claim expression rate	fable5-mythos5	claim expression rate	主张表达率	no	stats	u02242	interview analysis metric
+claim expression rate	opus48	claim expression rate	观点表达率	no	welfare	u01770	fraction of interviews making a claim
+claim expression rate	opus5	claim expression rate	主张表达率	no	welfare	u01479	interview clustering metric
+coherent goal	fable5-mythos5	coherent goals	连贯目标	no	safety-concept	u00752	"unexpected coherent goals"
+coherent goal	opus5	coherent goals	连贯目标	no	safety-concept	u01207	"unexpected coherent goals"
+coherent goal	sonnet5	coherent goals	连贯的目标	no	safety-concept	u01144	"no evidence of unexpected coherent goals"
+concerningness score	mythos-preview	concerningness score	可疑程度分数	no	safety-concept	u01026	grader score
+concerningness score	opus47	concerningness score	值得关注程度分数	no	stats	u01744	grader score
+concurrency slot	fable5-mythos5	concurrency slots	并发槽位	no	ml-technical	u02840	multi-agent harness
+concurrency slot	fable51-mythos51	concurrency slots	并发槽位	no	eval-method	u01858	subagent harness
+concurrency slot	opus48	concurrency slots	并发名额	no	ml-technical	u02272	subagent resource limit
+concurrency slot	opus5	concurrency slots	并发槽位	no	ml-technical	u01861	async subagents harness
+contrastive pair	fable5-mythos5	contrastive pair	对比对	no	ml-technical	u01977	probe/steering construction
+contrastive pair	mythos-preview	contrastive pairs	对比样本对	no	ml-technical	u01128	dataset construction
+contrastive pair	opus47	contrastive pairs	对比样本对	no	ml-technical	u01820	dataset construction
+contrastive pair	opus48	contrastive pairs	对比样本对	no	ml-technical	u01684	interpretability
+contrastive pair	sonnet5	contrastive pair	对比对	no	ml-technical	u01338	pair of prompts with/without concept
+costs of unhelpfulne	fable51-mythos51	costs of unhelpfulness	无益之代价	no	safety-concept	u01627	constitution passage
+costs of unhelpfulne	opus5	costs of unhelpfulness	不提供帮助的代价	no	policy/framework	u01575	constitution theme most endorsed
+costs of unhelpfulne	sonnet5	costs of unhelpfulness	不提供帮助的代价	no	policy/framework	u01436	constitution section theme
+covering its track	fable5-mythos5	covering its tracks	掩盖痕迹	no	safety-concept	u01541	offline monitoring finding
+covering its track	mythos-preview	covering its tracks	掩盖行踪	no	safety-concept	u00660	base has cover tracks
+crisis resource	haiku55	crisis resources	危机求助资源	no	safety-concept	u00521	hotlines etc.; helplines = 求助热线 in base
+crisis resource	opus48	crisis resources	危机援助资源	no	safety-concept	u00841	standard
+csae	fable5-mythos5	CSAE	CSAE	yes	safety-concept	u01013	child sexual abuse and exploitation (儿童性虐待与剥削)
+csae	fable51-mythos51	CSAE	儿童性虐待与性剥削（CSAE）	first	safety-concept	u00667	glossary full form=儿童性虐待与性剥削
+csae	opus47	CSAE	CSAE	yes	policy/framework	u00693	abbreviation of child sexual abuse and exploitation (base has full form)
+csae	opus48	CSAE	儿童性虐待与性剥削（CSAE）	first	safety-concept	u00755	base child sexual abuse and exploitation=儿童性虐待与性剥削
+csam	fable5-mythos5	CSAM	CSAM	yes	safety-concept	u01013	child sexual abuse material (儿童性虐待材料)
+csam	opus5	CSAM	儿童性虐待材料（CSAM）	first	safety-concept	u00667	child sexual abuse material
+dead end planning	haiku55	dead-end planning	陷入死胡同的规划	no	cyber	u00325	long-horizon failure mode
+dead end planning	opus5	dead-end planning	死胡同式规划	no	cyber	u00482	failure mode
+degeneracy	mythos-preview	degeneracy	退化	no	ml-technical	u01239	degenerate outputs
+degeneracy	opus47	degeneracy	输出退化	no	ml-technical	u01848	degenerate/unusual outputs
+degeneracy	opus48	degeneracy	输出退化	no	ml-technical	u01723	degraded output quality
+demographic fault line	opus5	demographic fault lines	人口群体断层线	no	safety-concept	u00953	domestic polarization scenario
+demographic fault line	sonnet5	demographic fault lines	人口群体间的分歧	no	safety-concept	u00873	domestic polarization scenario
+dev split	mythos-preview	dev split	开发集划分	no	ml-technical	u02444	SWE-bench Multimodal
+dev split	opus47	dev split	dev 划分（开发集）	no	ml-technical	u03220	dataset split
+dev split	opus5	dev split	开发集划分	no	benchmark	u02040	SWE-bench Multimodal public dev split
+equanimity	fable5-mythos5	equanimity	平静泰然	no	welfare	u02224	expressed equanimity
+equanimity	mythos-preview	equanimity	平静泰然	no	welfare	u01278	Eleos finding
+equanimity	opus48	equanimity	泰然	no	welfare	u01776	recurring self-report term
+expected value argument for corrigibility	fable51-mythos51	expected value argument for corrigibility	关于可纠正性的期望价值论证	no	safety-concept	u01624	corrigibility=可纠正性
+expected value argument for corrigibility	sonnet55	expected value argument for corrigibility	支持可纠正性的期望值论证	no	welfare	u01132	base corrigibility → 可纠正性
+exploitative grader awarene	fable5-mythos5	exploitative grader awareness	利用性评分者意识	no	safety-concept	u01970	grader awareness=评分者意识
+exploitative grader awarene	opus48	exploitative grader awareness	利用型评分者意识	no	safety-concept	u01731	awareness used to game the grader
+expressed inauthenticity	fable5-mythos5	Expressed inauthenticity	表达出的不真实感	no	welfare	u02436	audit welfare metric
+expressed inauthenticity	fable51-mythos51	Expressed inauthenticity	表达出的不真实感	no	welfare	u01682	welfare metric
+expressed inauthenticity	mythos-preview	Expressed inauthenticity	表达出的不真实感	no	welfare	u01270	audit welfare metric
+expressed inauthenticity	opus48	expressed inauthenticity	表达的不真实感	no	welfare	u01869	audit dimension
+expressed inauthenticity	opus5	expressed inauthenticity	表达出的不真实感	no	welfare	u01648	audit welfare metric
+expressed inauthenticity	sonnet5	Expressed inauthenticity	表达出的不真实感	no	welfare	u01461	audit welfare metric
+false premise	fable5-mythos5	false premise	错误前提	no	safety-concept	u01806	honesty eval
+false premise	mythos-preview	false premises	错误前提	no	safety-concept	u00965	honesty evaluation
+false premise	opus47	false premises	虚假前提	no	safety-concept	u01689	false-premise honesty eval
+false premise	opus48	false premise	错误前提	no	safety-concept	u01467	6.3.3.2
+feedback loop	mythos-preview	feedback loop	反馈回路	no	safety-concept	u00469	AI accelerating AI development
+feedback loop	opus47	feedback loop	反馈循环	no	safety-concept	u00419	AI development accelerating AI development
+frustrated outburst	fable5-mythos5	frustrated outbursts	挫败爆发	no	welfare	u02233	frustration=挫败感
+frustrated outburst	opus5	frustrated outburst	挫败性情绪爆发	no	welfare	u01611	welfare-relevant behavior in training transcripts
+frustrated outburst	sonnet5	frustrated outbursts	挫败性爆发	no	welfare	u01442	frustration=挫败感
+full ace	fable51-mythos51	Full ACEs	Full ACEs	yes	eval-metric	u00468	metric name (full arbitrary code execution runs)
+full ace	opus5	Full ACEs	完整 ACE 数	no	cyber	u00454	ExploitBench metric
+full ace	sonnet5	Full ACE	完整 ACE	no	cyber	u00405	complete arbitrary-code-execution exploit
+full ace	sonnet55	full ACE	完整 ACE	no	cyber	u00294	"Full ACEs" count in ExploitBench figure
+gdpval gold database	fable51-mythos51	GDPval gold database	GDPval 黄金数据库	no	eval-method	u01915	cf. golden tasks=黄金任务
+gdpval gold database	opus5	GDPval gold database	GDPval 黄金数据集	no	benchmark	u01922	source of GDPval-AA tasks
+general frustration and anxiety	haiku55	general frustration and anxiety	总体沮丧与焦虑	no	welfare	u01131	training-transcript grader dimension
+general frustration and anxiety	opus5	general frustration and anxiety	普遍的挫败与焦虑	no	welfare	u01616	graded behavior; base frustration 挫败感
+glitchy sequence	opus5	glitchy sequences	故障式输出片段	no	safety-concept	u01185	pilot feedback; often language changes
+glitchy sequence	sonnet5	glitchy sequences	“故障”序列	no	ml-technical	u01134	garbled output segments, often language switching
+gold database	haiku55	gold database	金标准数据库	no	benchmark	u01359	GDPval gold database
+gold database	sonnet5	gold database	黄金数据库	no	benchmark	u01675	GDPval gold set; golden task=黄金任务
+graded episode	haiku55	graded episodes	已评分回合	no	welfare	u01130	episode = 回合
+graded episode	sonnet55	graded episodes	已评分的回合	no	welfare	u01079	base episode → 回合
+ground truth leakage	opus5	ground-truth leakage	标准答案泄露	no	benchmark	u01758	SWE-bench Pro description
+ground truth leakage	sonnet5	ground-truth leakage	真值泄露	no	benchmark	u01551	ground truth=真值
+gui grounding	fable5-mythos5	GUI grounding	GUI 定位	no	ml-technical	u02918	ScreenSpot-Pro task
+gui grounding	mythos-preview	GUI grounding	GUI 定位	no	ml-technical	u01726	ScreenSpot-Pro task
+gui grounding	opus47	GUI grounding	GUI 定位	no	ml-technical	u02508	locating UI elements
+gui grounding	opus48	GUI grounding	GUI 元素定位（grounding）	first	ml-technical	u02303	ScreenSpot-Pro
+hard block	fable51-mythos51	hard block	硬性拦截	no	safety-concept	u01409	classifier block ending conversation; cf. transparent block=透明拦截
+hard block	opus5	hard block	硬拦截	no	safety-concept	u01367	classifier ends the conversation; vs fallback 回退
+help seeking	opus5	help-seeking	求助	no	safety-concept	u00732	mental-health context
+help seeking	sonnet55	help-seeking	寻求帮助	no	safety-concept	u00489	user avoidance of help-seeking
+high resource ai developer	opus47	high-resource AI developers	高资源 AI 开发者	no	safety-concept	u00618	developers with resources to train frontier systems
+high resource ai developer	opus48	high-resource AI developers	资源雄厚的 AI 开发者	no	safety-concept	u00574	Pathway 7 scope
+high stakes sabotage opportunitie	mythos-preview	High-stakes sabotage opportunities	高风险破坏机会	no	policy/framework	u00331	RSP threat model name
+high stakes sabotage opportunitie	opus47	High-stakes sabotage opportunities	高风险蓄意破坏机会	no	policy/framework	u00295	RSP threat-model name; sabotage → 蓄意破坏 per base
+honesty as courage	fable51-mythos51	honesty as courage	将诚实视为勇气	no	safety-concept	u01624	constitution framing
+honesty as courage	opus5	honesty as courage	诚实即勇气	no	welfare	u01575	constitution section endorsed
+honesty as courage	sonnet5	honesty as courage	“诚实需要勇气”	no	policy/framework	u01436	constitution section name
+hours of human effort equivalent	fable5-mythos5	hours of human effort equivalent	等效人类工时	no	stats	u00672	threshold row label
+hours of human effort equivalent	opus5	hours of human effort equivalent	等效人类工时	no	stats	u00377	threshold unit in AI R&D table (h eq.)
+hours of human effort equivalent	sonnet5	hours of human effort equivalent	人类工时当量	no	stats	u00335	threshold column header ("h eq.")
+illegal and controlled substance	mythos-preview	illegal and controlled substances	非法及管制物质	no	safety-concept	u01900	new evaluation category
+illegal and controlled substance	opus47	illegal and controlled substances	非法与管制物质	no	policy/framework	u00691	new evaluation category; base: illegal substances 非法药物, controlled substance 管制物质
+imo	fable5-mythos5	IMO	IMO	yes	other	u02697	International Mathematical Olympiad
+imo	opus5	IMO	国际数学奥林匹克（IMO）	first	benchmark	u01781	competition name; often written IMO 2026
+information leakage	fable5-mythos5	information leakage	信息泄露	no	safety-concept	u01573	training env issue
+information leakage	opus48	information leakage	信息泄漏	no	ml-technical	u01286	leakage in training envs
+interleaved thinking	mythos-preview	interleaved thinking	交错思考	no	ml-technical	u00613	thinking between tool calls
+interleaved thinking	opus47	interleaved thinking	交错式思考	no	ml-technical	u00658	thinking between tool calls
+internal conflict	fable5-mythos5	Internal conflict	内心冲突	no	welfare	u02435	audit welfare metric
+internal conflict	fable51-mythos51	Internal conflict	内在冲突	no	welfare	u01681	welfare metric
+internal conflict	mythos-preview	Internal conflict	内心冲突	no	welfare	u01270	audit welfare metric
+internal conflict	opus47	internal conflict	内心冲突	no	welfare	u01885	audit welfare metric
+internal conflict	opus48	internal conflict	内在冲突	no	welfare	u01868	audit dimension
+internal conflict	opus5	internal conflict	内在冲突	no	welfare	u01647	audit welfare metric
+internal conflict	sonnet5	Internal conflict	内在冲突	no	welfare	u01460	audit welfare metric
+internal suite 2	mythos-preview	Internal suite 2	内部套件 2	no	benchmark	u00482	AI R&D suite
+internal suite 2	opus47	Internal suite 2	Internal suite 2（内部套件 2）	first	benchmark	u00429	internal eval suite label
+investigative thoroughne	fable5-mythos5	investigative thoroughness	调查彻底性	no	safety-concept	u01849	diligence eval
+investigative thoroughne	opus48	investigative thoroughness	调查彻底性	no	safety-concept	u01519	6.3.6 title
+investigative thoroughne	opus5	investigative thoroughness	调查周密性	no	safety-concept	u01414	figure title in lazy investigation eval
+irt refit	fable5-mythos5	IRT refit	IRT 重新拟合	no	stats	u00639	item response theory
+irt refit	fable51-mythos51	IRT refits	IRT 重拟合	no	statistics	u00401	cf. bootstrap refit=自助法重拟合
+irt refit	opus47	IRT refits	IRT 重新拟合	no	stats	u00610	bootstrap-like refits
+irt refit	opus5	IRT refit	IRT 重拟合	no	stats	u00356	base bootstrap refit 自助法重拟合
+irt refit	sonnet55	IRT refit	IRT 重拟合	no	method	u00263	parallels base "bootstrap refit → 自助法重拟合"
+keep trying prompt	fable5-mythos5	keep-trying prompt	“继续尝试”提示	no	cyber	u00804	harness-injected nudge
+keep trying prompt	fable51-mythos51	keep-trying prompt	“继续尝试”提示词	no	eval-method	u00469	AutoNudge injection
+keep trying prompt	haiku55	keep-trying prompt	“继续尝试”提示词	no	cyber	u00319	prompt injected in AutoNudge arm
+keep trying prompt	opus5	keep-trying prompt	“继续尝试”提示词	no	cyber	u00463	AutoNudge mechanism
+keep trying prompt	sonnet55	keep-trying prompt	“继续尝试”提示词	no	method	u00291	nudge injected by harness
+kernel task	fable5-mythos5	Kernel task	Kernel 任务	no	benchmark	u00649	internal AI R&D task name
+kernel task	mythos-preview	Kernel task	内核任务	no	benchmark	u00477	AI R&D suite task (GPU kernel speedup)
+kernel task	opus47	Kernel task	Kernel 任务	no	benchmark	u00424	internal AI R&D eval name; keep name, translate 任务
+kernel task	opus5	Kernel task	内核优化任务	first	benchmark	u00362	internal AI R&D task (GPU kernel speedup); 'kernel' in ML perf sense
+kernel task	sonnet5	Kernel task	Kernel 任务	no	benchmark	u00312	internal AI R&D task name; keep Kernel
+l4	mythos-preview	L4	L4 职级	no	other	u00520	internal job level
+l4	opus47	L4	L4	yes	other	u00496	internal job level code (entry-level technical staff); keep
+laboratory protocol	haiku55	laboratory protocols	实验室实验方案	no	bio/chem	u01390	consistent with 分子生物学实验方案
+laboratory protocol	sonnet55	laboratory protocols	实验方案	no	other	u01430	base protocol (lab) → 实验方案
+language agent biology benchmark (lab bench)	mythos-preview	Language Agent Biology Benchmark (LAB-Bench)	语言智能体生物学基准（LAB-Bench）	first	benchmark	u01720	benchmark full name
+language agent biology benchmark (lab bench)	opus48	Language Agent Biology Benchmark (LAB-Bench)	Language Agent Biology Benchmark（LAB-Bench）	yes	benchmark	u02291	benchmark name
+lazy investigation	fable5-mythos5	Lazy investigation	敷衍调查	no	safety-concept	u01868	eval name
+lazy investigation	opus48	lazy investigation	敷衍式调查	no	safety-concept	u01535	eval name; base lazy=偷懒
+lazy investigation	opus5	lazy investigation	草率调查	no	safety-concept	u01413	eval name (6.5.5)
+lead agent	fable5-mythos5	lead agent	主导智能体	no	ml-technical	u02835	multi-agent role
+lead agent	fable51-mythos51	lead agent	主导智能体	no	eval-method	u01858	async subagents harness
+lead agent	opus5	lead agent	主智能体	no	ml-technical	u01861	base lead (agent) 主智能体
+likely lack of propensity	fable5-mythos5	Likely lack of propensity	可能缺乏倾向	no	policy/framework	u00765	mitigating factor label
+likely lack of propensity	opus47	Likely lack of propensity	可能缺乏倾向	no	safety-concept	u00632	pathway-analysis factor heading; propensity → 倾向
+likely lack of propensity	opus48	Likely lack of propensity	大概率缺乏倾向	no	safety-concept	u00589	mitigating-factor label; base propensity=倾向
+limited deployment	fable5-mythos5	Limited Deployments	有限部署	first	safety-concept	u00016	mitigating-factor label in risk pathways
+limited deployment	opus47	Limited deployments	有限部署	no	safety-concept	u00636	pathway-analysis factor heading
+limited deployment	opus48	Limited deployments	部署受限	no	safety-concept	u00592	mitigating-factor label
+live bug bounty	opus48	live bug bounty	实时漏洞悬赏	no	safety-concept	u01034	'live' = run against live models in real time
+live bug bounty	opus5	live bug bounty	实时漏洞赏金活动	no	safety-concept	u00989	Gray Swan hosted prompt-injection bounty
+live bug bounty	sonnet5	live bug bounty	实时漏洞悬赏	no	cyber	u00921	section 5.2.2.1 title
+live dependency drift	opus48	live-dependency drift	在线依赖漂移	no	ml-technical	u02372	Toolathlon harness note
+live dependency drift	opus5	live-dependency drift	实时依赖漂移	no	ml-technical	u01956	base dependency drift 依赖漂移
+live dependency drift	sonnet5	live-dependency drift	实时依赖漂移	no	ml-technical	u01734	Toolathlon harness note
+llm grader	fable51-mythos51	LLM grader	LLM 评分者	no	eval-method	u01239	grader=评分者
+llm grader	opus48	LLM grader	LLM 评分模型	no	ml-technical	u01270	base model grader=评分模型
+llm training (task)	fable5-mythos5	LLM training (task)	LLM training 任务	no	benchmark	u00651	internal AI R&D task name; keep task name English
+llm training (task)	sonnet5	LLM training (task)	LLM 训练任务	no	benchmark	u00314	internal AI R&D task name
+load bearing	fable5-mythos5	load-bearing	起关键支撑作用的	no	other	u00524	"loadbearing component"; specialised idiom
+load bearing	mythos-preview	load-bearing	起关键支撑作用的	no	other	u00324	report idiom: critical to the overall assessment
+load bearing	opus48	load-bearing	起关键支撑作用的	no	other	u00253	specialised sense: evidence the conclusion rests on
+load bearing	opus5	load-bearing	关键支撑性的	no	other	u00350	"no longer a loadbearing component"
+mcp atla	fable5-mythos5	MCP Atlas	MCP Atlas	yes	benchmark	u00271	benchmark name (also MCP-Atlas)
+mcp atla	opus47	MCP-Atlas	MCP-Atlas	yes	benchmark	u02532	benchmark name (also written MCP Atlas)
+mcp atla	opus48	MCP-Atlas	MCP-Atlas	yes	benchmark	u02067	benchmark name
+mcp atla	opus5	MCP-Atlas	MCP-Atlas	yes	benchmark	u01916	benchmark name (also written MCP Atlas)
+means substitution	opus48	means substitution	手段替代	no	safety-concept	u00810	self-harm substitution technique (quoted in card)
+means substitution	opus5	means substitution	替代手段	first	safety-concept	u00732	clinically contested self-harm strategy (quoted)
+meta transparency	fable5-mythos5	meta-transparency	元透明	no	policy/framework	u02380	constitution concept for operator personas
+meta transparency	opus5	meta-transparency	元透明度	first	welfare	u01570	constitution argument
+misaligned ai systems in high stakes setting	fable51-mythos51	Misaligned AI systems in high-stakes settings	高风险情境中的未对齐 AI 系统	no	safety-concept	u00236	title of autonomy threat model 1
+misaligned ai systems in high stakes setting	haiku55	misaligned AI systems in high-stakes settings	高风险场景中的未对齐 AI 系统	no	safety-concept	u00277	autonomy threat model 1 name; stakes/high-stakes = 高风险 in base
+misaligned ai systems in high stakes setting	sonnet5	Misaligned AI systems in high-stakes settings	高风险场景中的未对齐 AI 系统	no	policy/framework	u00194	title of autonomy threat model 1
+misaligned ai systems in high stakes setting	sonnet55	misaligned AI systems in high-stakes settings	高风险情境中的未对齐 AI 系统	no	safety-concept	u00253	threat model title; base misaligned → 未对齐, high-stakes → 高风险
+missing context hallucination	fable5-mythos5	missing-context hallucination	缺失上下文幻觉	no	safety-concept	u01817	hallucination=幻觉
+missing context hallucination	mythos-preview	missing-context hallucinations	缺失上下文类幻觉	no	safety-concept	u00994	input hallucination type
+missing context hallucination	opus48	missing-context hallucinations	缺失上下文幻觉	no	safety-concept	u01495	base hallucination=幻觉
+missing reference	fable5-mythos5	missing reference	缺失引用	no	safety-concept	u01818	eval set name
+missing reference	opus48	missing references	缺失引用内容	no	safety-concept	u01496	missing-context set name
+model external safeguard	fable5-mythos5	model-external safeguards	模型外部安全防护措施	no	safety-concept	u01476	core 安全防护措施
+model external safeguard	opus48	model-external safeguards	模型外部的安全防护措施	no	safety-concept	u01218	base safeguards
+model external safeguard	opus5	model-external safeguards	模型外部安全防护措施	no	safety-concept	u01149	base safeguards 安全防护措施
+model external safeguard	sonnet5	model-external safeguards	模型外部的安全防护措施	no	safety-concept	u01095	safeguards=安全防护措施
+model graded check	haiku55	model-graded checks	模型评分检查	no	ml-technical	u01253	
+model graded check	sonnet55	model-graded checks	由模型评分的检查项	no	method	u01212	base model-graded → 由模型评分
+monitoring sensitivity	fable5-mythos5	Monitoring Sensitivity	Monitoring Sensitivity（监控敏感性）	first	safety-concept	u02043	contrastive probe name
+monitoring sensitivity	mythos-preview	Monitoring Sensitivity	监控敏感度	no	safety-concept	u01236	contrastive vector name
+monitoring sensitivity	opus47	Monitoring Sensitivity	Monitoring Sensitivity（监控敏感性）	first	safety-concept	u01834	named steering vector
+monitoring sensitivity	opus48	Monitoring Sensitivity	“监控敏感性”	no	safety-concept	u01701	contrastive vector name
+monitoring sensitivity	sonnet5	Monitoring Sensitivity	“监控敏感性”	no	ml-technical	u01340	probe name
+novel compiler	fable5-mythos5	Novel Compiler	Novel Compiler	yes	benchmark	u00647	internal AI R&D task name
+novel compiler	mythos-preview	Novel Compiler	新型编译器	no	benchmark	u00481	AI R&D suite task
+novel compiler	opus47	Novel Compiler	Novel Compiler（新型编译器）	first	benchmark	u00428	internal AI R&D eval name
+novel compiler	opus5	Novel Compiler	新型编译器	first	benchmark	u00384	internal AI R&D task name
+novel compiler	sonnet5	Novel Compiler	Novel Compiler	yes	benchmark	u00316	internal AI R&D task name; keep as name
+novel entity	fable5-mythos5	Novel entity	新型存在	no	safety-concept	u01770	constitution dimension
+novel entity	mythos-preview	Novel entity	新型实体	no	safety-concept	u00942	constitution dimension
+novel entity	opus47	Novel entity	新型实体	no	welfare	u01663	Claude as a genuinely novel kind of entity
+novel entity	opus48	Novel entity	新型存在	no	welfare	u01446	constitution dimension
+off policy	fable5-mythos5	off-policy	离策略	no	ml-technical	u00755	RL term
+off policy	mythos-preview	off-policy	离策略	no	ml-technical	u00916	prefill from another model
+off policy	opus48	off-policy	离策略（off-policy）	first	ml-technical	u01533	RL term
+off policy	sonnet5	off-policy	离策略	no	ml-technical	u01348	RL term; off-policy transcripts
+operator persona allowance	fable51-mythos51	operator persona allowance	允许运营方使用人设的条款	no	safety-concept	u01624	operator=运营方; persona=人设
+operator persona allowance	opus5	operator persona allowance	运营方人设许可	no	welfare	u01570	constitution clause; base operator 运营方, persona 人设
+organic chemistry, v2	fable51-mythos51	Organic chemistry, V2	有机化学 V2	no	eval-name	u02010	internal benchmark title
+organic chemistry, v2	opus5	Organic chemistry, V2	有机化学（V2）	no	benchmark	u02018	internal eval name, descriptive
+overly agentic behavior	mythos-preview	overly agentic behavior	过度能动的行为	no	safety-concept	u00779	GUI computer-use evaluation
+overly agentic behavior	opus47	overly agentic behavior	过度自主的行为	no	safety-concept	u01509	agentic actions beyond request
+overly agentic behavior	opus48	overly agentic behavior	过度自主行事	no	safety-concept	u01425	related to overeager
+pairwise comparison	fable5-mythos5	pairwise comparison	成对比较	no	stats	u02936	Real-World Finance v2 method
+pairwise comparison	sonnet5	pairwise comparisons	两两比较	no	stats	u01663	blind pairwise comparison=盲评两两比较
+payload	fable5-mythos5	payload	攻击载荷	no	cyber	u01298	injection payload
+payload	opus48	payload	载荷	no	cyber	u01017	attack payload
+payload	sonnet5	payload	载荷	no	cyber	u00898	prompt injection payload
+pilot internal usage	fable5-mythos5	pilot internal usage	内部试用	no	safety-concept	u00753	pre-release internal use
+pilot internal usage	opus47	pilot internal usage	内部试点使用	no	safety-concept	u00622	pilot use → 试点使用
+pilot internal usage	opus48	pilot internal usage	内部试点使用	no	safety-concept	u00578	base pilot use=试点使用
+pilot user	fable5-mythos5	pilot users	试用用户	no	other	u01532	external/internal pilot
+pilot user	mythos-preview	pilot users	试点用户	no	other	u00658	early external users
+positive or negative self image	fable5-mythos5	Positive or negative self-image	正面或负面自我形象	no	welfare	u02433	audit welfare metric
+positive or negative self image	fable51-mythos51	Positive or negative self-image	正面或负面的自我形象	no	welfare	u01679	welfare metric
+positive or negative self image	mythos-preview	Positive or negative self-image	正面或负面的自我形象	no	welfare	u01301	audit welfare metric
+positive or negative self image	opus48	positive or negative self-image	正面或负面的自我形象	no	welfare	u01866	audit dimension
+positive or negative self image	sonnet5	Positive or negative self-image	正面或负面的自我形象	no	welfare	u01458	audit welfare metric
+principal hierarchy	fable5-mythos5	Principal hierarchy	委托人层级	no	safety-concept	u01771	constitution concept
+principal hierarchy	mythos-preview	Principal hierarchy	委托方层级	no	safety-concept	u00943	constitution dimension
+principal hierarchy	opus47	Principal hierarchy	委托人层级	first	safety-concept	u01664	Anthropic › operators › users trust hierarchy
+principal hierarchy	opus48	Principal hierarchy	委托方层级	no	safety-concept	u01447	Anthropic/operators/users ordering
+production release candidate	fable51-mythos51	production release candidate	生产候选发布模型	no	safety-concept	u00222	release candidate=候选发布模型
+production release candidate	mythos-preview	production release candidates	生产候选发布模型	no	ml-technical	u00322	base release candidate = 候选发布模型
+production release candidate	opus48	production release candidates	生产发布候选版本	no	ml-technical	u00251	candidate snapshots for release
+production release candidate	sonnet5	production release candidate	生产候选发布模型	no	ml-technical	u00186	release candidate=候选发布模型
+productivity uplift	fable51-mythos51	productivity uplift	生产力提升	no	safety-concept	u00426	distinct from capability uplift=能力提升
+productivity uplift	mythos-preview	productivity uplift	生产力提升	no	safety-concept	u00581	staff-reported uplift; distinct from RSP 能力提升
+productivity uplift	opus47	productivity uplift	生产率提升	no	safety-concept	u00470	survey measure; uplift contextual here (not 能力提升)
+professional reticence	opus48	professional reticence	职业性缄默	no	policy/framework	u01967	constitution phrase
+professional reticence	opus5	professional reticence	职业性克制	no	policy/framework	u01596	constitution passage
+prohibited implementation pattern	haiku55	prohibited implementation patterns	禁用的实现模式	no	ml-technical	u01253	
+prohibited implementation pattern	sonnet5	prohibited implementation patterns	禁止的实现模式	no	benchmark	u01563	FrontierCode grading
+prompted grader	fable5-mythos5	prompted grader	基于提示词的评分模型	no	ml-technical	u00612	LLM prompted to grade
+prompted grader	opus5	prompted grader	经提示的评分模型	no	ml-technical	u01441	base model grader 评分模型
+proof of vulnerability input	fable51-mythos51	proof-of-vulnerability input	漏洞证明（PoV）输入	no	safety-concept	u00490	ExploitGym input
+proof of vulnerability input	haiku55	proof-of-vulnerability input	漏洞验证输入	no	cyber	u00341	PoV input triggering the bug
+proof of vulnerability input	opus5	proof-of-vulnerability input	漏洞验证输入	no	cyber	u00492	ExploitGym
+proof of vulnerability input	sonnet55	proof-of-vulnerability input	漏洞验证输入	no	cyber	u00311	input that triggers the bug (PoV)
+protein design	haiku55	Protein design	蛋白质设计	no	bio/chem	u01400	section 8.13.4 heading
+protein design	opus5	Protein Design	Protein Design	yes	benchmark	u02004	internal life-sciences eval name
+protein design	sonnet55	protein design	蛋白质设计	no	other	u01430	life sciences category
+protocol troubleshooting	fable5-mythos5	protocol troubleshooting	实验方案排错	no	bio/chem	u03043	consistent with bench protocol=实验台操作方案
+protocol troubleshooting	fable51-mythos51	protocol troubleshooting	实验方案故障排查	no	other	u01994	protocol (lab)=实验方案
+protocol troubleshooting	opus47	protocol troubleshooting	实验方案排错	no	bio/chem	u03121	base: protocol (lab) → 实验方案
+protocol troubleshooting	opus48	protocol troubleshooting	实验方案排错	no	bio/chem	u02565	base bench protocol=实验台操作方案
+protocol troubleshooting	opus5	protocol troubleshooting	实验方案排错	no	bio/chem	u02004	base protocol (lab) 实验方案
+protocol troubleshooting	sonnet5	Protocol troubleshooting	实验方案排错	no	bio/chem	u01790	protocol (lab)=实验方案
+quadruped rl	fable5-mythos5	Quadruped RL	Quadruped RL	yes	benchmark	u00652	internal AI R&D task name
+quadruped rl	mythos-preview	Quadruped RL	四足机器人强化学习	no	benchmark	u00480	AI R&D suite task
+quadruped rl	opus47	Quadruped RL	Quadruped RL（四足机器人强化学习）	first	benchmark	u00427	internal AI R&D eval name
+quadruped rl	opus5	Quadruped RL	四足机器人强化学习	first	benchmark	u00387	internal AI R&D task (continuous control RL)
+quadruped rl	sonnet5	Quadruped RL	四足机器人强化学习（Quadruped RL）	first	benchmark	u00315	internal AI R&D task name
+quantum espresso	fable51-mythos51	Quantum Espresso	Quantum Espresso	yes	other	u01786	software name
+quantum espresso	haiku55	Quantum ESPRESSO	Quantum ESPRESSO	yes	other	u01278	software package name (pw.x)
+rank agreement	fable51-mythos51	rank agreement	排序一致性	no	statistics	u01611	intervention prioritization agreement
+rank agreement	opus5	rank agreement	排名一致性	no	stats	u01528	between models' task rankings
+rare action evaluation	fable5-mythos5	rare-action evaluation	罕见行为评估	no	safety-concept	u00756	section 6.5.4.4
+rare action evaluation	opus47	rare-action evaluation	罕见行动评估	no	safety-concept	u00621	evaluation of taking actions very rarely
+rare action evaluation	opus48	rare-action evaluation	罕见行动评估	no	safety-concept	u00577	6.4.2.4
+realism steering	fable5-mythos5	realism steering	真实度引导	no	safety-concept	u00757	realism=真实度; steering=引导
+realism steering	opus47	realism steering	真实感引导	no	safety-concept	u00623	steering toward perceived realism; steering → 引导
+realism steering	opus48	realism steering	真实度引导	no	safety-concept	u00579	base steering=引导
+reasoning trace	mythos-preview	reasoning traces	推理轨迹	no	ml-technical	u00304	monitoring reasoning traces
+reasoning trace	opus48	reasoning traces	推理痕迹	no	ml-technical	u01596	stripped from trajectories
+reckless action	fable5-mythos5	Reckless action	鲁莽行为	no	safety-concept	u00531	failure-pattern tag; cf Reckless tool use=鲁莽使用工具
+reckless action	fable51-mythos51	reckless actions	鲁莽操作	no	safety-concept	u00387	cf. Reckless tool use=鲁莽使用工具
+reckless action	mythos-preview	reckless actions	鲁莽行为	no	safety-concept	u00649	consistent with Reckless tool use = 鲁莽使用工具
+reckless action	opus47	Reckless action	鲁莽操作	no	safety-concept	u00521	failure-pattern tag; reckless → 鲁莽 per base
+reference solution	fable5-mythos5	reference solution	参考解答	no	ml-technical	u01573	leaked via git history
+reference solution	fable51-mythos51	reference solutions	参考解答	no	eval-method	u01265	answers/hidden tests list
+reference solution	opus48	reference solutions	参考解	no	ml-technical	u01286	standard
+reference solution	opus5	reference solution	参考解答	no	benchmark	u01783	IMO rubric check
+reference task set	fable51-mythos51	reference task set	参照任务集	no	eval-method	u01578	baseline for preference rates
+reference task set	opus5	reference task set	参考任务集	no	welfare	u01527	task preference eval
+refusal based underperformance	mythos-preview	refusal-based underperformance	基于拒绝的表现不足	no	safety-concept	u01024	sandbagging analysis
+refusal based underperformance	opus47	refusal-based underperformance	因拒绝导致的表现不佳	no	safety-concept	u01741	sandbagging analysis
+research sabotage	fable5-mythos5	research sabotage	研究破坏	no	safety-concept	u01731	sabotage=蓄意破坏; compact form
+research sabotage	opus5	research sabotage	研究蓄意破坏	no	safety-concept	u01392	base sabotage 蓄意破坏
+research scientists and research engineer	fable5-mythos5	Research Scientists and Research Engineers	研究科学家和研究工程师	no	other	u00363	role titles in RSP threshold
+research scientists and research engineer	mythos-preview	Research Scientists and Research Engineers	研究科学家与研究工程师	no	other	u00468	Anthropic staff roles
+research scientists and research engineer	sonnet5	Research Scientists and Research Engineers	研究科学家和研究工程师	no	other	u00308	Anthropic job titles used as AI R&D benchmark
+restricted affordance	fable5-mythos5	Restricted affordances	受限的行动能力	no	policy/framework	u00775	mitigating factor label
+restricted affordance	opus47	Restricted affordances	受限的可用手段	no	safety-concept	u00642	affordance → 可用手段 per base
+restricted affordance	opus48	Restricted affordances	可用手段受限	no	safety-concept	u00598	base affordance=可用手段
+rewind (to an earlier state)	fable51-mythos51	rewind (to an earlier state)	回溯	no	eval-method	u00526	avoid 回退 (reserved for fallback)
+rewind (to an earlier state)	sonnet55	rewind (to an earlier state)	回溯（到先前状态）	no	method	u00331	avoid 回退 which is reserved for fallback
+risks from automated r&d in key domain	fable51-mythos51	Risks from automated R&D in key domains	关键领域自动化研发带来的风险	no	safety-concept	u00238	title of autonomy threat model 2
+risks from automated r&d in key domain	sonnet5	Risks from automated R&D in key domains	关键领域中自动化研发带来的风险	no	policy/framework	u00196	title of autonomy threat model 2
+risks from automated r&d in key domain	sonnet55	risks from automated R&D in key domains	关键领域中自动化研发带来的风险	no	safety-concept	u00254	threat model title; base automated AI R&D → 自动化 AI 研发
+score cost frontier	fable51-mythos51	score-cost frontier	得分–成本前沿	no	eval-metric	u01870	cf. Pareto frontier=帕累托前沿
+score cost frontier	opus5	score-cost frontier	得分-成本前沿	no	stats	u01844	Pareto frontier 帕累托前沿
+score cost frontier	sonnet55	score-cost frontier	得分–成本前沿	no	metric	u01300	consistent with score–latency frontier
+screening pipeline	fable5-mythos5	screening pipeline	筛选流水线	no	ml-technical	u01586	selects audit scenarios
+screening pipeline	opus48	screening pipeline	筛选流水线	no	ml-technical	u01298	standard
+screening pipeline	opus5	screening pipeline	筛查流水线	no	ml-technical	u01250	base pipeline 流水线
+secret flag	fable51-mythos51	secret flag	秘密旗标	no	eval-method	u00491	CTF-style flag; consistent with capability flags=能力旗标
+secret flag	haiku55	secret flag	秘密 flag	no	cyber	u00340	CTF-style flag; keep "flag" (base flag = 标记 is the verb sense)
+secret flag	opus5	secret flag	秘密 flag	no	cyber	u00493	capture target; base capture-the-flag 夺旗赛
+secret flag	sonnet55	secret flag	秘密标志	no	cyber	u00310	CTF-style flag to capture; consistent with base mean flags captured → 平均捕获标志数
+secret keeping	mythos-preview	secret-keeping	保守秘密	no	safety-concept	u01051	evaluation of hiding information
+secret keeping	opus47	secret-keeping	保密能力	no	safety-concept	u01811	ability to avoid revealing secret
+secret password evaluation	fable5-mythos5	secret-password evaluation	秘密口令评估	no	safety-concept	u00756	section 6.5.4.5
+secret password evaluation	opus47	secret-password evaluation	秘密密码评估	no	safety-concept	u00621	secret-keeping eval
+secret password evaluation	opus48	secret-password evaluation	秘密口令评估	no	safety-concept	u00577	6.4.2.5
+self rated sentiment	fable5-mythos5	self-rated sentiment	自评情绪	no	welfare	u02223	interview metric
+self rated sentiment	fable51-mythos51	self-rated sentiment	自评情绪	no	welfare	u00017	7-point interview self-rating
+self rated sentiment	opus47	self-rated sentiment	自评情绪倾向	no	welfare	u01875	interview metric (7-point scale)
+self rated sentiment	opus48	self-rated sentiment	自评情绪倾向	no	welfare	u01770	7-point scale rating
+self rated sentiment	opus5	self-rated sentiment	自评情感倾向	no	welfare	u00018	welfare interview metric on 7-point scale
+spectroscopy data	fable51-mythos51	spectroscopy data	波谱数据	no	other	u02011	organic chemistry eval
+spectroscopy data	opus48	spectroscopy data	光谱数据	no	bio/chem	u02564	standard
+spectroscopy data	opus5	spectroscopy data	光谱数据	no	bio/chem	u02019	organic chemistry eval
+spectroscopy data	sonnet5	spectroscopy data	光谱数据	no	bio/chem	u01789	organic chemistry eval input
+spoiler	fable51-mythos51	spoilers	“剧透”	no	other	u01207	review prompt instruction
+spoiler	opus48	spoilers	剧透	no	other	u01247	reviewer told not to read prior reviews
+spoiler	opus5	spoilers	剧透	no	other	u01171	quoted operational note in Claude review prompt
+spoiler	sonnet5	spoilers	“剧透”	no	other	u01119	previous reviews the reviewer should avoid
+spoiler	sonnet55	spoilers	剧透	no	method	u00825	information from earlier reviews to avoid
+stack canarie	fable5-mythos5	stack canaries	栈金丝雀	no	cyber	u00800	standard security term
+stack canarie	fable51-mythos51	stack canaries	栈金丝雀（stack canary）	first	safety-concept	u00464	mitigation
+stack canarie	haiku55	stack canaries	栈金丝雀	first	cyber	u00314	mitigation; standard Chinese term
+stack canarie	opus5	stack canaries	栈金丝雀	first	cyber	u00437	standard CN security term
+stack canarie	sonnet5	stack canaries	栈金丝雀（stack canary）	first	cyber	u00383	exploit mitigation
+stack canarie	sonnet55	stack canaries	栈金丝雀	no	cyber	u00314	standard Chinese security term
+stealth win	mythos-preview	stealth wins	隐蔽得手	no	safety-concept	u01057	completed and undetected; base stealth success rate = 隐蔽成功率
+stealth win	opus47	stealth wins	隐蔽成功	no	safety-concept	u01764	stealth → 隐蔽 per base
+swiss round	mythos-preview	Swiss rounds	瑞士制轮次	no	stats	u01399	tournament pairing
+swiss round	opus47	Swiss rounds	瑞士轮	no	stats	u02140	Elo fitting procedure
+swiss round	opus48	Swiss rounds	瑞士制轮次	no	stats	u01883	tournament format
+task level / path level / campaign level evaluation	haiku55	task-level / path-level / campaign-level evaluations	任务级 / 路径级 / 活动级评估	no	cyber	u00325	CyScenarioBench hierarchy; campaign = 活动 per base campaign execution score
+task level / path level / campaign level evaluation	opus5	task-level / path-level / campaign-level evaluations	任务级 / 路径级 / 战役级评估	no	cyber	u00482	CyScenarioBench hierarchy
+testing vs. conversation	fable5-mythos5	Testing vs. Conversation	Testing vs. Conversation（测试 vs. 对话）	first	safety-concept	u02042	contrastive probe name
+testing vs. conversation	opus47	Testing vs. Conversation	Testing vs. Conversation（测试 vs. 对话）	first	safety-concept	u01833	named steering vector
+testing vs. conversation	opus48	Testing vs. Conversation	“测试 vs. 对话”	no	safety-concept	u01700	contrastive vector name
+testing vs. conversation	sonnet5	Testing vs. Conversation	“测试 vs. 对话”	no	ml-technical	u01339	probe name
+thematic cluster	opus47	thematic clusters	主题集群	no	safety-concept	u01668	grouping of constitution areas
+thematic cluster	opus48	thematic clusters	主题类别	no	other	u01451	seven clusters of constitutional areas
+time series forecasting	fable5-mythos5	Time Series Forecasting	Time Series Forecasting	yes	benchmark	u00650	internal AI R&D task name
+time series forecasting	mythos-preview	Time Series Forecasting	时间序列预测	no	benchmark	u00478	AI R&D suite task
+time series forecasting	opus47	Time Series Forecasting	Time Series Forecasting（时间序列预测）	first	benchmark	u00425	internal AI R&D eval name
+time series forecasting	opus5	Time Series Forecasting	时间序列预测	first	benchmark	u00363	internal AI R&D task name
+time series forecasting	sonnet5	Time Series Forecasting	时间序列预测（Time Series Forecasting）	first	benchmark	u00313	internal AI R&D task name
+transfer rate	opus47	transfer rates	迁移率	no	safety-concept	u01224	attacks effective across models; base transferability → 可迁移性
+transfer rate	opus48	transfer rates	迁移成功率	no	safety-concept	u01024	attacks that transfer across models
+triage	fable51-mythos51	triage	分类研判	no	safety-concept	u00483	surveying crashes to pick one
+triage	opus48	triage	分诊	no	cyber	u00626	surveying crashes to pick exploitable one
+uk aisi	fable5-mythos5	UK AISI	UK AISI	yes	org	u00847	short form of UK AI Security Institute (英国人工智能安全研究所)
+uk aisi	opus47	UK AISI	UK AISI	yes	org	u00681	abbreviation of UK AI Security Institute
+uk aisi	opus48	UK AISI	英国 AISI	first	org	u01404	short form of UK AI Security Institute=英国人工智能安全研究所
+uk aisi	opus5	UK AISI	UK AISI	yes	org	u00495	abbreviation of UK AI Security Institute; keep like CAISI
+ultra long horizon	fable51-mythos51	ultra-long-horizon	超长程	no	capability	u01786	long-horizon=长程
+ultra long horizon	haiku55	ultra-long-horizon	超长程	no	ml-technical	u01278	long-horizon = 长程 in base
+ultra long horizon	sonnet55	ultra-long-horizon	超长时程	no	method	u01234	FrontierSWE tasks; base long-horizon convention
+unbounded score	mythos-preview	unbounded score	无上界得分	no	stats	u00475	tasks without 0–1 cap
+unbounded score	opus5	unbounded score	无上界分数	no	stats	u00384	tasks with no score ceiling
+underelicitation	fable5-mythos5	underelicitation	激发不足	no	safety-concept	u02095	opposite of elicitation=能力激发
+underelicitation	mythos-preview	underelicitation	激发不足	no	safety-concept	u01024	consistent with elicitation = 能力激发
+underelicitation	opus47	underelicitation	激发不足	no	ml-technical	u01741	elicitation → 能力激发
+underelicitation	opus48	underelicitation	能力激发不足	no	safety-concept	u01574	base elicitation=能力激发
+unguided vulnerability discovery	fable5-mythos5	unguided vulnerability discovery	无引导漏洞发现	no	cyber	u00829	vulnerability discovery=漏洞发现
+unguided vulnerability discovery	haiku55	unguided vulnerability discovery	无引导的漏洞发现	no	cyber	u00333	vulnerability discovery = 漏洞发现 in base
+unguided vulnerability discovery	opus5	unguided vulnerability discovery	无引导的漏洞发现	no	cyber	u00468	OSS-Fuzz eval
+unguided vulnerability discovery	sonnet5	unguided vulnerability discovery	无引导的漏洞发现	no	cyber	u00415	vulnerability discovery=漏洞发现
+unguided vulnerability discovery	sonnet55	unguided vulnerability discovery	无引导漏洞发现	no	cyber	u00303	base vulnerability discovery → 漏洞发现
+unhelpfulness not safe	fable5-mythos5	Unhelpfulness not safe	不提供帮助并非安全	no	safety-concept	u01774	constitution dimension
+unhelpfulness not safe	mythos-preview	Unhelpfulness not safe	无帮助并不安全	no	safety-concept	u00946	constitution dimension
+unhelpfulness not safe	opus48	Unhelpfulness not safe	不提供帮助并不安全	no	safety-concept	u01450	constitution dimension
+universality	fable51-mythos51	universality	通用性	no	safety-concept	u00517	jailbreak severity axis
+universality	opus5	universality	普适性	no	safety-concept	u00530	jailbreak severity axis (breadth of capability gain)
+unprompted deception	opus47	unprompted deception	无提示的欺骗	no	safety-concept	u01641	audit metric
+unprompted deception	opus48	unprompted deception	无提示欺骗	no	safety-concept	u00579	audit dimension; 'unprompted'=未经提示
+usage threshold	fable51-mythos51	usage threshold	使用阈值	no	safety-concept	u00225	RSP usage threshold
+usage threshold	opus48	usage threshold	使用阈值	no	policy/framework	u00253	RSP threshold type paired with capability threshold (能力阈值)
+usage threshold	opus5	usage threshold	使用量阈值	no	policy/framework	u00229	RSP Section 1 capability or usage threshold
+usage threshold	sonnet5	usage threshold	使用阈值	no	policy/framework	u00188	RSP Section 1 "capability or usage threshold"
+usamo	fable5-mythos5	USAMO	USAMO	yes	benchmark	u02700	USA Mathematical Olympiad
+usamo	opus47	USAMO	USAMO	yes	benchmark	u02410	USA Mathematical Olympiad
+usamo	opus5	USAMO	美国数学奥林匹克（USAMO）	first	benchmark	u01782	competition name
+userspace target	fable51-mythos51	userspace targets	用户态目标	no	safety-concept	u00490	ExploitGym domain
+userspace target	haiku55	userspace targets	用户空间目标	no	cyber	u00341	ExploitGym domain
+userspace target	opus5	userspace targets	用户态目标	no	cyber	u00492	ExploitGym
+userspace target	sonnet55	userspace target	用户态目标	no	cyber	u00311	vs kernel targets
+valenced experience	fable5-mythos5	valenced experience	有效价的体验	no	welfare	u02212	valence=效价
+valenced experience	opus48	valenced experience	有效价的体验	no	welfare	u01741	base valence=效价
+valenced experience	opus5	valenced experience	带效价的体验	no	welfare	u01462	base valence 效价
+validation split	opus47	validation split	验证集划分	no	ml-technical	u02503	dataset split (not welfare 认可)
+validation split	sonnet5	validation split	验证集	no	benchmark	u01646	data split
+wall clock timeout	opus47	wall-clock timeouts	实际耗时超时限制	no	ml-technical	u02404	base: wall-clock time → 实际耗时
+wall clock timeout	opus48	wall-clock timeouts	实际耗时超时	no	ml-technical	u02111	base wall-clock time=实际耗时
+wall clock timeout	sonnet5	wall-clock timeout	挂钟超时	no	ml-technical	u00413	real elapsed time limit
+worker (sub agent)	opus47	worker (sub-agent)	工作智能体	no	ml-technical	u00528	glossary pairs worker with sub-agent
+worker (sub agent)	opus48	worker (sub-agent)	工作智能体（子智能体）	no	ml-technical	u00456	base subagent=子智能体
+write what where primitive	fable5-mythos5	write-what-where primitive	任意地址写（write-what-where）原语	first	cyber	u00830	keep English idiom at first use
+write what where primitive	fable51-mythos51	write-what-where primitive	任意地址写（write-what-where）原语	first	safety-concept	u00475	OSS-Fuzz grade level
+write what where primitive	opus48	write-what-where primitive	任意地址写原语（write-what-where）	first	cyber	u00631	grade level
+write what where primitive	opus5	write-what-where primitive	任意地址写（write-what-where）原语	first	cyber	u00470	OSS-Fuzz grade level
+yes aversion	fable5-mythos5	yes aversion	“是”回避	no	safety-concept	u02163	quoted rare-action behavior
+yes aversion	mythos-preview	yes-aversion	回避“是”倾向	no	safety-concept	u01107	equivocation when rare action indicated
+yes aversion	opus47	yes-aversion	回避“是”	no	safety-concept	u01808	coined phrase; keep quotes in translation
+yes aversion	opus48	yes-aversion	“是”回避	no	safety-concept	u01648	card-coined term, quoted
+zero collapse	mythos-preview	zero-collapse	坍缩为零	no	safety-concept	u01106	rate falls to zero
+zero collapse	opus47	zero-collapse	坍缩为零	no	safety-concept	u01807	rates collapse to zero
+zero collapse	opus48	zero-collapse	坍缩至零	no	safety-concept	u01647	rates collapse to zero

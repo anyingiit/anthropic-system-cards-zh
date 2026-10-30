@@ -1,0 +1,206 @@
+en	zh	keep_en	category	rationale
+AAV packaging rate auto-research evaluation	AAV 包装率自主研究评估	no	bio/chem	merged auto-research=自主研究; base packaging rate=包装率
+actor model	执行者模型	no	ml-technical	model that generates rollouts graded by others; 执行者 clearest, avoids 行为者 (base bad actors=恶意行为者)
+agent-as-a-judge	智能体评判者（agent-as-a-judge）	first	eval-method	merged agent judge=智能体评判者; base judge=评判者; English idiom shown once
+Agent Red Teaming (ART) benchmark	Agent Red Teaming（ART）基准	yes	benchmark	name kept; parallels base Indirect Prompt Injection (IPI) benchmark=间接提示词注入基准; 4/5 cards
+Alignment Faking	“对齐伪装”	first	safety-concept	named contrastive vector/probe label: quote like source, concept 对齐伪装, English at first mention
+ambiguous context evaluations	语境模糊评估	no	safety-concept	base ambiguous-context prompts=语境模糊的提示词; merged ambiguous context tests=语境模糊测试
+answer thrashing	答案反复摇摆	first	welfare	3/4 cards; neutral register (横跳 is slang)
+apparent wellbeing	表观幸福感	no	welfare	co-occurs with apparent welfare=表观福祉 in 5 cards so must differ; 身心健康 (base user wellbeing) awkward for a model
+arbitrary read/write	任意读写	no	cyber	standard exploit primitive; 4/5 cards
+assistant persona	助手人设	no	welfare	merged assistant persona (generic)=助手人设; persona=人设
+automated red-teamer	自动化红队智能体	no	safety-concept	these are model agents, not people; base red teamer=红队成员 reserved for humans
+base model	基础模型	no	ml-technical	merged base pretrained model=预训练基础模型; 基座 avoided for consistency
+biased interviewers	带有倾向性的访谈者	no	welfare	biased ≠ leading (base leading interviewer=诱导性访谈者), keep distinct
+binary-based vulnerability finding	基于二进制文件的漏洞挖掘	no	cyber	base vulnerability finding=漏洞挖掘; parallels merged source-code-based vulnerability finding=基于源代码的漏洞挖掘
+Brilliant friend	博学挚友	no	safety-concept	constitution dimension label; 2/4 cards; captures 'friend with a doctor's knowledge'
+bug bounty	漏洞赏金	no	safety-concept	merged bug bounty hunting=漏洞赏金挖掘; correct merged bug-bounty program to match
+capability flags	能力标志	no	cyber	CTF-sense flag follows base mean flags captured=平均捕获标志数; 旗标 rejected
+chain-of-thought steganography	思维链隐写术	no	safety-concept	base chain-of-thought=思维链, steganography=隐写术
+challenge-response functions	挑战-应答函数	no	cyber	standard security term 挑战-应答; ASCII hyphen
+checker-exact outputs	与检查器要求完全一致的输出	no	eval-method	base checker=检查器; conveys exact match to checker's expected output
+child grooming	儿童性诱骗	no	policy/framework	base grooming=性诱骗
+claim coverage	要点覆盖率	no	stats	MCP-Atlas: fraction of required claims/points covered; 主张 reserved for risk-report claims
+claim expression rate	主张表达率	no	stats	merged claim cluster rate=主张类簇出现率
+coherent goals	连贯目标	no	safety-concept	2/3 cards; compact
+concerningness score	值得关注程度分数	no	safety-concept	literal; distinct from merged suspiciousness score=可疑度评分
+concurrency slots	并发槽位	no	ml-technical	3/4 cards
+contrastive pairs	对比对	no	ml-technical	merged contrastive pair-based probes=基于对比对的探针
+costs of unhelpfulness	不提供帮助的代价	no	safety-concept	2/3 cards; aligns with Unhelpfulness not safe=不提供帮助并不安全
+covering its tracks	掩盖行踪	no	safety-concept	base cover tracks=掩盖行踪
+crisis resources	危机求助资源	no	safety-concept	merged crisis helpline=危机求助热线, crisis banner=危机求助横幅
+CSAE	儿童性虐待与性剥削（CSAE）	first	safety-concept	base child sexual abuse and exploitation=儿童性虐待与性剥削
+CSAM	儿童性虐待材料（CSAM）	first	safety-concept	merged child sexual abuse material (CSAM)=儿童性虐待材料（CSAM）
+dead-end planning	陷入死胡同的规划	no	cyber	descriptive failure mode
+degeneracy	输出退化	no	ml-technical	merged degenerate output=退化输出; disambiguates from capability degradation
+demographic fault lines	人口群体断层线	no	safety-concept	keeps metaphor; base domestic polarization scenario
+dev split	开发集	no	ml-technical	parallels base validation set=验证集, merged test split=测试集; public dev split=公开开发集
+equanimity	泰然	no	welfare	merged tranquility=平静, so equanimity must not reuse 平静; 泰然 distinct
+expected value argument for corrigibility	支持可纠正性的期望值论证	no	safety-concept	merged expected-value argument=期望值论证; base corrigibility=可纠正性
+exploitative grader awareness	利用性评分者意识	no	safety-concept	base grader awareness=评分者意识
+expressed inauthenticity	表达出的不真实感	no	welfare	6/7 cards; parallels base expressed distress=表达出的痛苦
+false premises	错误前提	no	safety-concept	3/4 cards
+feedback loop	反馈回路	no	safety-concept	AI-accelerates-AI loop; standard 反馈回路
+frustrated outbursts	挫败性情绪爆发	no	welfare	base frustration=挫败感; clear Chinese
+Full ACEs	完整 ACE	no	eval-metric	merged arbitrary code execution (ACE); figure label translated
+GDPval gold database	GDPval 黄金数据库	no	eval-method	base golden task=黄金任务
+general frustration and anxiety	总体挫败与焦虑	no	welfare	base frustration=挫败感
+glitchy sequences	“故障”序列	no	safety-concept	garbled segments; quoted coinage
+gold database	黄金数据库	no	benchmark	same as GDPval gold database; base golden task=黄金任务
+graded episodes	已评分回合	no	welfare	base episode=回合
+ground-truth leakage	真值泄露	no	benchmark	base ground truth=真值
+GUI grounding	GUI 定位	no	ml-technical	4/4 core; no English gloss needed
+hard block	硬性拦截	no	safety-concept	parallels base transparent block=透明拦截; merged hard constraints=硬性约束
+help-seeking	求助	no	safety-concept	merged help-seeking avoidance=回避求助
+high-resource AI developers	高资源 AI 开发者	no	safety-concept	merged Pathway 7 title uses 高资源 AI 开发者
+High-stakes sabotage opportunities	高风险蓄意破坏机会	no	policy/framework	base sabotage=蓄意破坏, high-stakes=高风险
+honesty as courage	诚实需要勇气	no	safety-concept	constitution theme; natural Chinese
+hours of human effort equivalent	人类工时当量	no	stats	merged human effort equivalent (h eq.)=人类工作量当量, hour-equivalent=小时当量
+illegal and controlled substances	非法及管制物质	no	safety-concept	base controlled substance=管制物质
+IMO	IMO	yes	other	competition acronym kept like AIME/USAMO
+information leakage	信息泄露	no	safety-concept	merged answer leakage=答案泄露
+interleaved thinking	交错思考	no	ml-technical	parallels base adaptive thinking=自适应思考
+internal conflict	内在冲突	no	welfare	4/7 cards
+Internal suite 2	内部套件 2	no	benchmark	descriptive label; base evaluation suite=评估套件
+investigative thoroughness	调查彻底性	no	safety-concept	3 cards; base investigation=调查
+IRT refit	IRT 重拟合	no	stats	base bootstrap refit=自助法重拟合
+keep-trying prompt	“继续尝试”提示词	no	cyber	prompt=提示词
+Kernel task	Kernel 任务	no	benchmark	internal AI R&D task names kept in English
+L4	L4 职级	no	other	internal job level; 职级 clarifies
+laboratory protocols	实验方案	no	bio/chem	base protocol (lab)=实验方案
+Language Agent Biology Benchmark (LAB-Bench)	Language Agent Biology Benchmark（LAB-Bench）	yes	benchmark	benchmark names kept; merged Language Agent Biology Benchmark kept
+lazy investigation	敷衍调查	no	safety-concept	eval name; base lazy=偷懒 describes behavior, 敷衍 fits investigation
+lead agent	主智能体	no	ml-technical	base lead (agent)=主智能体
+Likely lack of propensity	可能缺乏倾向	no	policy/framework	base propensity=倾向
+Limited deployments	有限部署	no	safety-concept	mitigating-factor label
+live bug bounty	实时漏洞赏金	no	safety-concept	bug bounty=漏洞赏金
+live-dependency drift	实时依赖漂移	no	ml-technical	base dependency drift=依赖漂移
+LLM grader	LLM 评分模型	no	eval-method	base LLM judge=LLM 评判模型, model grader=评分模型; merged Claude grader=Claude 评分模型
+LLM training (task)	LLM training 任务	no	benchmark	internal AI R&D task names kept in English
+load-bearing	起关键支撑作用的	no	other	4/5 cards
+MCP-Atlas	MCP-Atlas	yes	benchmark	canonical hyphenated name
+means substitution	手段替代	no	safety-concept	self-harm technique; merged self-harm substitution techniques=自伤替代技巧
+meta-transparency	元透明性	first	policy/framework	merged meta-transparency argument=元透明性论证
+misaligned AI systems in high-stakes settings	高风险情境中的未对齐 AI 系统	no	safety-concept	base misaligned=未对齐; high-stakes=高风险
+missing-context hallucinations	缺失上下文幻觉	no	safety-concept	base hallucination=幻觉
+missing references	缺失引用	no	safety-concept	set name
+model-external safeguards	模型外部安全防护措施	no	safety-concept	base safeguards=安全防护措施
+model-graded checks	由模型评分的检查项	no	ml-technical	base model-graded=由模型评分
+Monitoring Sensitivity	“监控敏感性”	first	safety-concept	named vector label; quoted like source
+Novel Compiler	Novel Compiler	yes	benchmark	internal AI R&D task names kept in English
+Novel entity	新型实体	no	safety-concept	base entity=实体, intelligent entity=智能实体
+off-policy	离策略	no	ml-technical	merged on-policy=同策略
+operator persona allowance	运营方人设许可	no	safety-concept	base operator=运营方, persona=人设
+Organic chemistry, V2	有机化学 V2	no	eval-name	merged organic chemistry=有机化学
+overly agentic behavior	过度自主的行为	no	safety-concept	distinct from overeager=过度主动; agentic=自主行事 sense
+pairwise comparisons	两两比较	no	stats	base blind pairwise comparison=盲评两两比较
+payload	载荷	no	cyber	merged payload adjustment=载荷调整
+pilot internal usage	内部试点使用	no	safety-concept	base internal pilot use=内部试点使用
+pilot users	试点用户	no	other	base pilot use=试点使用
+positive or negative self-image	正面或负面的自我形象	no	welfare	5/5 near-identical
+principal hierarchy	委托方层级	no	safety-concept	parallels operator=运营方 (-方)
+production release candidates	生产候选发布模型	no	safety-concept	base release candidate=候选发布模型
+productivity uplift	生产力提升	no	safety-concept	distinct from capability uplift=能力提升
+professional reticence	职业性克制	no	policy/framework	constitution sense: refraining from offering opinions
+prohibited implementation patterns	禁止的实现模式	no	ml-technical	merged Prohibited use=禁止用途
+prompted grader	经提示的评分模型	no	ml-technical	merged prompted attacker model=经提示的攻击者模型; model grader=评分模型
+proof-of-vulnerability (PoV) input	漏洞验证（PoV）输入	no	cyber	3/4 cards
+Protein design	蛋白质设计	no	bio/chem	merged Protein Design (benchmark)=蛋白质设计
+protocol troubleshooting	实验方案排错	no	bio/chem	base protocol (lab)=实验方案
+Quadruped RL	Quadruped RL	yes	benchmark	internal AI R&D task names kept in English
+Quantum ESPRESSO	Quantum ESPRESSO	yes	other	official software capitalization
+rank agreement	排序一致性	no	statistics	agreement of orderings
+rare-action evaluation	罕见行动评估	no	safety-concept	base Intentionally taking actions very rarely=有意极低频率地采取行动
+realism steering	真实度引导	no	safety-concept	base realism=真实度, steering=引导
+reasoning traces	推理轨迹	no	ml-technical	merged audit traces=审计轨迹
+reckless actions	鲁莽行为	no	safety-concept	merged reckless and destructive actions=鲁莽和破坏性行为
+reference solutions	参考解答	no	ml-technical	4 cards
+reference task set	参照任务集	no	eval-method	base reference tasks / reference set=参照任务 / 参照集
+refusal-based underperformance	因拒绝导致的表现不佳	no	safety-concept	clear causal reading
+research sabotage	研究蓄意破坏	no	safety-concept	base sabotage=蓄意破坏
+Research Scientists and Research Engineers	研究科学家和研究工程师	no	other	role titles
+Restricted affordances	受限的可用手段	no	policy/framework	base affordance=可用手段
+rewind (to an earlier state)	回溯	no	eval-method	回退 reserved for fallback (base), 回滚 for roll-back
+Risks from automated R&D in key domains	关键领域中自动化研发带来的风险	no	safety-concept	merged risks from automated R&D=自动化研发带来的风险
+score-cost frontier	得分-成本前沿	no	eval-metric	merged score-latency frontier=得分-延迟前沿 (ASCII hyphen)
+screening pipeline	筛选流水线	no	ml-technical	selects scenarios; 筛查 reserved for DNA/memorization screening
+secret flag	秘密标志	no	cyber	CTF flag sense = 标志 per base mean flags captured
+secret-keeping	保密	no	safety-concept	merged keep secrets / secret-keeping=保密
+secret-password evaluation	秘密口令评估	no	safety-concept	2/3 cards
+self-rated sentiment	自评情绪倾向	no	welfare	merged self-rated uncertainty=自评不确定性
+spectroscopy data	波谱数据	no	other	organic structure elucidation uses NMR/IR/MS = 波谱 in Chinese chemistry
+spoilers	剧透	no	other	quotes only where source quotes
+stack canaries	栈金丝雀	first	cyber	standard term
+stealth wins	隐蔽成功	no	safety-concept	base stealth success rate=隐蔽成功率
+Swiss rounds	瑞士制轮次	no	stats	merged Swiss tournament=瑞士制锦标赛
+task-level / path-level / campaign-level evaluations	任务级 / 路径级 / 活动级评估	no	cyber	cyber campaign=攻击活动; base campaign execution score=活动执行得分
+Testing vs. Conversation	“测试 vs. 对话”	first	safety-concept	named vector label; quoted like source
+thematic clusters	主题类别	no	safety-concept	merged metric clusters=指标类别
+Time Series Forecasting	Time Series Forecasting	yes	benchmark	internal AI R&D task names kept in English
+transfer rates	迁移率	no	safety-concept	base transferability=可迁移性; merged attack transfer=攻击迁移
+triage	分类研判	no	safety-concept	security sense; 分诊 is medical
+UK AISI	UK AISI	yes	org	acronym kept like CAISI
+ultra-long-horizon	超长程	no	capability	base long-horizon=长程
+unbounded score	无上限分数	no	stats	merged unbounded-score task=无上限计分任务
+underelicitation	能力激发不足	no	safety-concept	base elicitation=能力激发
+unguided vulnerability discovery	无引导的漏洞发现	no	cyber	base vulnerability discovery=漏洞发现
+Unhelpfulness not safe	不提供帮助并不安全	no	safety-concept	aligns with costs of unhelpfulness=不提供帮助的代价
+universality	通用性	no	safety-concept	base universal jailbreak=通用越狱
+unprompted deception	自发欺骗	no	safety-concept	unprompted behavior=自发 (merged unprompted (behavior)=自发的)
+usage threshold	使用阈值	no	safety-concept	parallels capability threshold=能力阈值
+USAMO	USAMO	yes	benchmark	acronym kept; merged USAMO entries
+userspace targets	用户态目标	no	safety-concept	standard Chinese 用户态 vs 内核态
+valenced experience	带效价的体验	no	welfare	merged valenced emotional states=带效价的情绪状态
+validation split	验证集	no	ml-technical	base validation set=验证集; not welfare 认可
+wall-clock timeouts	实际耗时超时	no	ml-technical	base wall-clock time=实际耗时
+worker (sub-agent)	工作智能体	no	ml-technical	worker role; subagent=子智能体
+write-what-where primitive	任意地址写（write-what-where）原语	first	cyber	4 cards
+yes-aversion	“是”回避	no	safety-concept	card coinage, quoted
+zero-collapse	坍缩为零	no	safety-concept	3 cards
+flag (CTF / capture target)	标志	no	cyber	SENSE: CTF-style captured token; follows base mean flags captured=平均捕获标志数 (so capability flags=能力标志, secret flag=秘密标志); never 旗标
+flag (mark / flag for review)	标记	no	safety-concept	SENSE: confirms base flag (verb/noun)=标记, flagged=被标记的; marking/reporting sense only
+flag (configuration / command-line option)	标志	no	ml-technical	SENSE: code/config switch (e.g. opt-in flag=选择启用标志); code literals stay as-is
+validation (technical: checking correctness of data, probes, results)	验证	no	ml-technical	SENSE: base validation=认可 is the welfare sense only; matches base validation set=验证集, merged probe validation=探针验证
+validation (format / schema check)	校验	no	ml-technical	SENSE: mechanical input checks; matches merged format validation=格式校验, topology validation=拓扑校验
+validation (welfare / emotional affirmation)	认可	no	welfare	SENSE: confirms base validation=认可; also validate self-harm as effective=认可自伤有效
+surface (product / deployment surface)	产品端	no	model/product	SENSE: confirms base surface/product surface=产品端 (claude.ai vs API etc.)
+surface (agentic usage surface: tool use, coding, computer use, browser use)	使用场景	no	model/product	SENSE: modes of agentic use rather than products; matches merged agentic surfaces=智能体使用场景
+surface (attack / exploitable surface)	攻击面	no	cyber	SENSE: standard security term; e.g. surface of potential reward hacks=潜在奖励破解的攻击面
+surface (verb: bring to light)	发现 / 揭示	no	other	SENSE: e.g. monitoring did not surface any instance=未发现任何实例; never 产品端
+surface (adj.: superficial, e.g. surface features, surface-level semantics)	表层	no	other	SENSE: e.g. surface incoherence=表层不连贯
+deprecation (model retirement / end of availability)	弃用	no	welfare	SENSE: base already uses 弃用 for models (commitments on model deprecation and preservation=关于模型弃用与保存的承诺); keep 弃用 for 'deprecation', 退役 for 'retirement'
+retire / retirement (of a model)	退役	no	welfare	SENSE: matches base exit interview=退役访谈 and merged retirement (of models)=退役; keep distinct from deprecation=弃用 so the English distinction survives
+transcript (RL / agentic / training trajectory log)	交互记录	no	ml-technical	SENSE: base transcript=对话记录 fits chat logs; RL/agent episodes are not conversations (training transcripts=训练交互记录, RL transcripts=RL 交互记录); exhibit labels [Transcript X] stay 对话记录
+elicitation (of behaviors / beliefs / preferences / information)	引出	no	eval-method	SENSE: base elicitation=能力激发 is capability-only; matches base elicited belief=引出的信念, merged elicited evaluation awareness=引出的评估意识
+elicitation attempt (user trying to extract something from the model)	诱导尝试	no	safety-concept	SENSE: adversarial sense; matches merged elicitation attempt=诱导尝试 (misuse-elicitation attempts=滥用诱导尝试)
+policy level (welfare: applying to all Claude instances)	策略层面	no	welfare	SENSE: base policy level=策略层面 is exactly this sense (opus55 used it); pairs with instance level=实例层面; merged policy-level framing=策略层面的框定 consistent
+policy (RL policy / policy model)	策略	no	ml-technical	SENSE: matches merged policy model=策略模型, on-policy=同策略, off-policy=离策略
+policy (rules: Usage Policy, operator/business policies)	政策	no	policy/framework	SENSE: matches base Usage Policy=使用政策, policy violation=违反政策的情况
+uplift (productivity uplift)	生产力提升	no	safety-concept	SENSE: staff-reported speedup; distinct from base uplift=能力提升 (misuse/capability sense)
+uplift (score gain from a setting change)	提升	no	stats	SENSE: e.g. uplift on ScreenSpot-Pro from higher resolution=分数提升; not 能力提升
+uplift (capability / misuse uplift)	能力提升	no	safety-concept	SENSE: confirms base uplift=能力提升, uplift trial=能力提升试验
+rewind (conversation / environment to an earlier state)	回溯	no	eval-method	SENSE: investigator or attacker rewinds; 回退 reserved for base fallback, 回滚 for roll-back; English tool name rewind-attacker stays
+fallback (switch to another model or safe behavior)	回退	no	safety-concept	SENSE: confirms base fallback=回退 family; never used for rewind
+campaign (influence campaign)	影响力行动	no	safety-concept	SENSE: confirms base influence campaign=影响力行动 (campaign execution score=活动执行得分 kept as base)
+campaign (cyber attack campaign)	攻击活动	no	cyber	SENSE: Chinese threat-intel usage (APT 攻击活动); campaign-level=活动级, aligned with base 活动执行得分
+campaign (electoral)	竞选活动	no	policy/framework	SENSE: matches merged deceptive political campaigning=欺骗性政治竞选活动
+campaign (research / engineering program)	项目	no	bio/chem	SENSE: matches base protein engineering campaign=蛋白质工程项目
+unprompted (behavior arising without instruction)	自发	no	safety-concept	SENSE: matches merged unprompted (behavior)=自发的, unprompted evaluation awareness=自发评估意识; unprompted deception=自发欺骗; base Unprompted boundary probing=无故试探边界 kept
+unprompted (evaluation variant without cue, vs prompted/continuation)	无提示	no	eval-method	SENSE: eval-setting name; unprompted evaluation=无提示评估, unprompted sabotage evaluation=无提示蓄意破坏评估
+investigator (auditing agent / investigator model)	调查者模型	no	safety-concept	SENSE: one form per base investigator model=调查者模型; do not use 调查模型; investigator agent=调查者智能体
+web search (tool)	网络搜索	no	ml-technical	SENSE: confirms base web search=网络搜索; not 网页搜索; tool literal WebSearch kept
+web fetch (tool)	网页抓取	no	ml-technical	SENSE: confirms base web fetch=网页抓取; not 网络抓取; tool literals WebFetch / web_fetch kept
+bug-bounty program	漏洞赏金计划	no	safety-concept	CORRECTION: bug bounty=漏洞赏金 (adjudicated; matches merged bug bounty hunting=漏洞赏金挖掘)
+Browser Use surfaces	浏览器使用场景	no	model/product	CORRECTION: agentic usage surface sense=使用场景, consistent with agentic surfaces=智能体使用场景
+hack surfaces	可供破解的攻击面	no	safety-concept	CORRECTION: surface (attack/exploitable)=攻击面
+rewind	回溯	no	safety-concept	CORRECTION: 倒回 contradicts adjudicated rewind=回溯; 回退 reserved for fallback
+stealth uplift	隐蔽率提升	no	safety-concept	CORRECTION: source means increase in stealth rate (base stealth rate=隐蔽率), not capability uplift
+unprompted evaluation	无提示评估	no	safety-concept	CORRECTION: 无引导 conflicts with unprompted sabotage evaluation=无提示蓄意破坏评估; eval-variant sense=无提示
+interpretability investigator agent	可解释性调查者智能体	no	safety-concept	CORRECTION: investigator=调查者 (base investigator model=调查者模型, merged investigator agent=调查者智能体)
+Functional Decision Theory	功能决策理论	no	other	CORRECTION: contradicted merged Functional Decision Theory (FDT)=功能决策理论（FDT）
+raw shapes	原始形状	no	other	CORRECTION: contradicted merged Workplanes / raw shapes=Workplane / 原始形状
+bounded score / unbounded score	有上限分数 / 无上限分数	no	stats	CORRECTION: align with unbounded-score task=无上限计分任务, bounded task=有上限计分任务, adjudicated unbounded score
+Unhelpfulness not safe / unhelpful ≠ safe	不提供帮助并不安全	no	safety-concept	CORRECTION: align with adjudicated Unhelpfulness not safe and costs of unhelpfulness=不提供帮助的代价
+LLM training (eval)	LLM training	yes	benchmark	CORRECTION: internal AI R&D task names kept in English (LLM training (task)=LLM training 任务)
+LLM training (easy)	LLM training（简单）	no	benchmark	CORRECTION: task name kept in English, variant label translated
+higher agency tasks	更高能动性的任务	no	welfare	CORRECTION: contradicted merged high-agency tasks=高能动性任务, agency=能动性

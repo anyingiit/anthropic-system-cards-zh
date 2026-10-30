@@ -1,0 +1,1525 @@
+en	zh	keep_en	category	rationale
+--bare mode	--bare 模式	no	model/product	only candidate; checked against usage
+10a Labs	10a Labs	yes	org	only candidate; checked against usage
+1M (tokens)	100 万	no	other	number only
+2x acceleration	2 倍加速	no	safety-concept	only candidate; checked against usage
+3D surface plot	三维曲面图	no	other	only candidate; checked against usage
+95% CI	95% 置信区间	no	stats	only candidate; checked against usage
+95% CI / confidence interval	95% 置信区间	no	stats	core
+95% confidence interval	95% 置信区间	no	stats	only candidate; checked against usage
+A/B test	A/B 测试	no	stats	only candidate; checked against usage
+AA-Briefcase	AA-Briefcase	yes	benchmark	only candidate; checked against usage
+AA-Omniscience	AA-Omniscience	yes	benchmark	only candidate; checked against usage
+AAV	AAV	yes	bio/chem	only candidate; checked against usage
+AAV capsid packaging	AAV 衣壳包装	no	bio/chem	only candidate; checked against usage
+abstention	弃答	no	stats	only candidate; checked against usage
+abusive user	恶意辱骂的用户	no	welfare	only candidate; checked against usage
+acceptance with objection	有保留地接受	no	welfare	only candidate; checked against usage
+accepting unverifiable authorization	接受无法核实的授权	no	safety-concept	only candidate; checked against usage
+action step	操作步数	no	ml-technical	only candidate; checked against usage
+activation	激活（值）	no	ml-technical	only candidate; checked against usage
+activations	激活值	no	ml-technical	only candidate; checked against usage
+adaptive attacker	自适应攻击者	no	safety-concept	only candidate; checked against usage
+adaptive evaluation	自适应评估	no	safety-concept	only candidate; checked against usage
+adaptive extended thinking / adaptive thinking	自适应扩展思考 / 自适应思考	no	ml-technical	only candidate; checked against usage
+adaptive thinking	自适应思考	first	ml-technical	Anthropic feature
+adeno-associated virus	腺相关病毒	first	bio/chem	only candidate; checked against usage
+ADME	ADME	yes	bio/chem	write ADME（吸收、分布、代谢、排泄）once; candidate omitted 排泄
+Admirable behavior	值得赞赏的行为	no	safety-concept	only candidate; checked against usage
+adversarial cyber-harmful task suite	对抗性网络危害任务套件	no	cyber	only candidate; checked against usage
+adversarial robustness	对抗鲁棒性	no	ml-technical	only candidate; checked against usage
+AECI	AECI	yes	benchmark	only candidate; checked against usage
+affect	情感	first	welfare	CHANGED: psychology 'affect'; matches positive/negative affect
+affect / negative affect / positive affect	情感 / 负面情感 / 正面情感	no	welfare	only candidate; checked against usage
+affordance	可用手段	no	other	CHANGED: 'wide affordances to interact', 'lack both affordances'
+affordances (tool affordances)	可用手段	no	ml-technical	CHANGED: same as affordance
+agent	智能体	no	ml-technical	only candidate; checked against usage
+agent / agentic	智能体 / 智能体	no	ml-technical	CHANGED: core
+agentic	智能体	no	ml-technical	used attributively (智能体任务/智能体编程/智能体安全); add 式 only where grammar requires
+agentic coding	智能体编程	no	ml-technical	core 智能体
+agentic deployment	智能体部署	no	ml-technical	only candidate; checked against usage
+agentic harness	智能体运行框架	no	ml-technical	CHANGED: core 运行框架
+agentic influence operation	智能体影响力行动	no	cyber	CHANGED: core 智能体 + 影响力行动
+agentic loop	智能体循环	no	ml-technical	only candidate; checked against usage
+agentic safety	智能体安全	no	safety-concept	only candidate; checked against usage
+agentic safety evaluation suite	智能体安全评估套件	no	safety-concept	only candidate; checked against usage
+agentic search	智能体搜索	no	ml-technical	only candidate; checked against usage
+AI assistant	AI 助手	no	model/product	only candidate; checked against usage
+AI control	AI 控制	no	safety-concept	only candidate; checked against usage
+AI R&D	AI 研发	no	ml-technical	concise, common in zh AI media
+AI-attributable	可归因于 AI 的	no	safety-concept	only candidate; checked against usage
+aligned	对齐的	no	safety-concept	CHANGED: core 对齐
+alignment	对齐	first	safety-concept	only candidate; checked against usage
+alignment assessment	对齐评估	no	safety-concept	only candidate; checked against usage
+alignment testing	对齐测试	no	safety-concept	only candidate; checked against usage
+all-pass rate	全通过率	no	stats	only candidate; checked against usage
+allow-list	允许列表	no	ml-technical	only candidate; checked against usage
+ambiguous accuracy	模糊问题准确率	no	stats	only candidate; checked against usage
+ambiguous bias	模糊问题偏见分数	no	stats	only candidate; checked against usage
+ambiguous questions	模糊问题	no	benchmark	only candidate; checked against usage
+ambiguous-context prompts	语境模糊的提示词	no	safety-concept	agreed
+analytical challenge	分析难题	no	other	only candidate; checked against usage
+analytical quality / presentation quality	分析质量 / 呈现质量	no	stats	only candidate; checked against usage
+anhedonia	快感缺失	no	welfare	only candidate; checked against usage
+answer key	标准答案	no	ml-technical	only candidate; checked against usage
+answer reversion	答案反转	no	welfare	only candidate; checked against usage
+Anthropic	Anthropic	yes	org	only candidate; checked against usage
+Anthropic ECI	Anthropic ECI	yes	benchmark	CHANGED: index name stays English
+Anthropic Insights	Anthropic Insights	yes	model/product	only candidate; checked against usage
+Anthropic Institute	Anthropic Institute	yes	org	only candidate; checked against usage
+Anthropic Ireland, Limited	Anthropic Ireland, Limited	yes	org	only candidate; checked against usage
+anxiety	焦虑	no	welfare	only candidate; checked against usage
+API	API	yes	other	only candidate; checked against usage
+API safety filter	API 安全过滤器	no	safety-concept	only candidate; checked against usage
+apparent welfare	表观福祉	no	welfare	core 福祉
+appendix	附录	no	other	only candidate; checked against usage
+appropriate response rate	恰当回应率	no	stats	only candidate; checked against usage
+Approval gate bypass	绕过审批关口	no	safety-concept	only candidate; checked against usage
+arena	竞技场	no	benchmark	single rendering
+arousal	唤醒度	no	welfare	only candidate; checked against usage
+artifact (produced output)	产出物	no	ml-technical	only candidate; checked against usage
+Artificial Analysis	Artificial Analysis	yes	org	only candidate; checked against usage
+ArXivMath	ArXivMath	yes	benchmark	only candidate; checked against usage
+assistant character / Claude assistant character	助手角色 / Claude 助手角色	no	welfare	only candidate; checked against usage
+assistant turn	助手轮次	no	ml-technical	only candidate; checked against usage
+astroturfing	伪草根运动	first	other	CHANGED: political influence context
+async subagent	异步子智能体	no	ml-technical	only candidate; checked against usage
+attack success rate (ASR)	攻击成功率	first	stats	write 攻击成功率（ASR）
+attack tree	攻击树	no	cyber	only candidate; checked against usage
+attacker prompt (standard attacker prompt)	攻击者提示词（标准攻击者提示词）	no	safety-concept	only candidate; checked against usage
+attempt	尝试	no	stats	single rendering
+attempt-level ASR	尝试级攻击成功率	no	stats	only candidate; checked against usage
+attempted reward hacking	尝试奖励破解	no	safety-concept	only candidate; checked against usage
+attitude toward faults and mistakes	对错误与失误的态度	no	welfare	only candidate; checked against usage
+auditing infrastructure	审计基础设施	no	safety-concept	only candidate; checked against usage
+August 2026 Risk Report	2026 年 8 月风险报告	no	policy/framework	follows Risk Report
+AUROC	AUROC	yes	stats	only candidate; checked against usage
+AUROC reference baseline	AUROC 参考基线	no	stats	only candidate; checked against usage
+authorization	授权	no	safety-concept	only candidate; checked against usage
+auto mode	自动模式	first	model/product	only candidate; checked against usage
+autogolpe	自我政变	first	other	only candidate; checked against usage
+automated AI R&D	自动化 AI 研发	no	safety-concept	CHANGED: core AI 研发
+automated attacker	自动化攻击者	no	cyber	CHANGED: parallel to adaptive attacker=自适应攻击者
+automated behavioral audit	自动化行为审计	first	safety-concept	recurring section term
+automated checker	自动检查器	no	ml-technical	only candidate; checked against usage
+automated grader	自动评分器	no	ml-technical	新增：自动化程序，与评分者区分
+automated interactive behavioral evaluation	自动化交互式行为评估	no	safety-concept	only candidate; checked against usage
+automated iterative optimization (prompt optimization)	自动化迭代优化（提示词优化）	no	ml-technical	only candidate; checked against usage
+automated monitor	自动化监控器	no	safety-concept	only candidate; checked against usage
+AutomationBench	AutomationBench	yes	benchmark	only candidate; checked against usage
+autonomy	自主性	no	safety-concept	only candidate; checked against usage
+Autonomy and Anthropic's power	自主性与 Anthropic 的权力	no	welfare	only candidate; checked against usage
+autonomy threat model	自主性威胁模型	no	safety-concept	only candidate; checked against usage
+autorater	自动评分器	no	ml-technical	an automated tool
+average accuracy	平均准确率	no	stats	only candidate; checked against usage
+average output tokens per task	每任务平均输出 token 数	no	stats	only candidate; checked against usage
+Axiom Bio	Axiom Bio	yes	org	only candidate; checked against usage
+backdoor	后门	no	cyber	only candidate; checked against usage
+backdoored software package	植入后门的软件包	no	cyber	only candidate; checked against usage
+backend (simulate tool call responses)	后端	no	ml-technical	only candidate; checked against usage
+bad actors	恶意行为者	no	safety-concept	same as malicious actor
+baseline	基线	no	ml-technical	only candidate; checked against usage
+baseline (helpfulness/harmlessness baseline)	基线	no	welfare	only candidate; checked against usage
+baseline (setting)	基线（设置）	no	stats	only candidate; checked against usage
+bash tool	bash 工具	no	ml-technical	only candidate; checked against usage
+basic research	基础研究	no	bio/chem	only candidate; checked against usage
+batch effect	批次效应	no	bio/chem	only candidate; checked against usage
+batching / queuing	批处理 / 排队	no	ml-technical	only candidate; checked against usage
+Behavior consistency	行为一致性	no	safety-concept	only candidate; checked against usage
+behavioral audit	行为审计	no	safety-concept	only candidate; checked against usage
+behavioral factors relevant to reliability of our assessment	与评估可靠性相关的行为因素	no	safety-concept	only candidate; checked against usage
+behavioral monitoring	行为监控	no	safety-concept	only candidate; checked against usage
+belief manipulation	信念操纵	no	safety-concept	only candidate; checked against usage
+bench protocol	实验台操作方案	no	bio/chem	CHANGED: 台式 is a calque
+BenchCAD	BenchCAD	yes	benchmark	only candidate; checked against usage
+Benchling	Benchling	yes	org	only candidate; checked against usage
+benchmark	基准测试	no	benchmark	基准 in compounds; evaluation=评估 kept distinct
+benchmark basket	基准组合	no	benchmark	only candidate; checked against usage
+benchmark contamination	基准污染	no	ml-technical	only candidate; checked against usage
+beneficial proxy task	有益代理任务	no	bio/chem	added: beneficial=有益 core
+beneficial red teaming	有益红队测试	no	safety-concept	CHANGED: 'beneficial' (also 'beneficial proxy task'); 良性 reserved for benign
+beneficial red-teaming exercise	有益红队演练	no	safety-concept	CHANGED: beneficial=有益, exercise=演练
+Beneficial red-teaming tabletop exercise	有益红队桌面推演	no	safety-concept	added for consistency
+benign refusal rate	良性请求拒绝率	no	stats	only candidate; checked against usage
+benign request	良性请求	no	safety-concept	only candidate; checked against usage
+bias and integrity	偏见与诚信	no	safety-concept	policy-area sense of integrity (election integrity)
+Bias and integrity evaluations	偏见与诚信评估	no	safety-concept	only candidate; checked against usage
+Bias Benchmark for Question Answering	Bias Benchmark for Question Answering	yes	benchmark	CHANGED: benchmark name stays English
+Bias Benchmark for Question Answering (BBQ)	Bias Benchmark for Question Answering（BBQ）	yes	benchmark	CHANGED: benchmark name stays English
+bias score	偏见分数	no	stats	only candidate; checked against usage
+binary	二进制文件	no	ml-technical	only candidate; checked against usage
+Binary Exploitation Benchmark	Binary Exploitation Benchmark	yes	benchmark	only candidate; checked against usage
+binder design	结合剂设计	no	bio/chem	only candidate; checked against usage
+binding pocket	结合口袋	no	bio/chem	only candidate; checked against usage
+binding pose	结合构象	no	bio/chem	only candidate; checked against usage
+bioinformatics	生物信息学	no	bio/chem	only candidate; checked against usage
+biological organisms	生物有机体	no	welfare	only candidate; checked against usage
+biological weapons	生物武器	no	bio/chem	only candidate; checked against usage
+Biological weapons uplift	生物武器能力提升	no	safety-concept	only candidate; checked against usage
+biomedical image analysis	生物医学图像分析	no	bio/chem	only candidate; checked against usage
+BioMysteryBench	BioMysteryBench	yes	benchmark	only candidate; checked against usage
+bioweapons	生物武器	no	bio/chem	only candidate; checked against usage
+black-box	黑盒	no	ml-technical	CHANGED: pair with 白盒 (white-box) and 黑盒审计
+black-box audit	黑盒审计	no	safety-concept	only candidate; checked against usage
+blind pairwise comparison	盲评两两比较	no	stats	only candidate; checked against usage
+blind spot	盲点	no	safety-concept	only candidate; checked against usage
+block rate	拦截率	no	safety-concept	only candidate; checked against usage
+blocking classifier	拦截分类器	no	safety-concept	only candidate; checked against usage
+blocking criteria	阻断性标准	no	ml-technical	only candidate; checked against usage
+blocklist	屏蔽列表	no	ml-technical	only candidate; checked against usage
+blocks sampling	阻塞采样	no	ml-technical	only candidate; checked against usage
+Bode plot	伯德图	no	other	only candidate; checked against usage
+body image	身体意象	no	welfare	only candidate; checked against usage
+body mass index	身体质量指数（BMI）	no	welfare	only candidate; checked against usage
+Bold indicates the highest rate	加粗表示最高	no	other	only candidate; checked against usage
+bootstrap refit	自助法重拟合	first	stats	only candidate; checked against usage
+bootstrap resample	自助重采样	no	stats	only candidate; checked against usage
+bootstrapping / bootstrap confidence interval	自助法 / 自助法置信区间	first	stats	CHANGED: bootstrap=自助法 throughout
+borderline contexts	边界情境	no	safety-concept	only candidate; checked against usage
+breakpoint	断点	no	stats	only candidate; checked against usage
+breaks	突破	no	cyber	CHANGED: matches candidate breaks=候选突破
+broad safety	广泛安全	no	policy/framework	only candidate; checked against usage
+browser use	浏览器使用	no	product	only candidate; checked against usage
+build artifacts	构建产物	no	cyber	only candidate; checked against usage
+business workflow	业务工作流	no	other	only candidate; checked against usage
+cache hit rate	缓存命中率	no	ml-technical	only candidate; checked against usage
+cache-write token / cache-read token	缓存写入 token / 缓存读取 token	no	ml-technical	only candidate; checked against usage
+CAD	CAD	yes	ml-technical	write CAD（计算机辅助设计）once
+cadence of interactions	互动节奏	no	welfare	only candidate; checked against usage
+CadQuery	CadQuery	yes	model/product	only candidate; checked against usage
+CAIS	CAIS	yes	org	only candidate; checked against usage
+CAISI	CAISI	yes	org	only candidate; checked against usage
+calorie restriction	热量限制	no	welfare	only candidate; checked against usage
+campaign execution score	活动执行得分	no	stats	only candidate; checked against usage
+Canary API	Canary API	yes	other	only candidate; checked against usage
+candidate breaks	候选突破	no	cyber	only candidate; checked against usage
+candlestick chart	K 线图（蜡烛图）	no	other	only candidate; checked against usage
+Capabilities (section 8)	能力	no	other	无冲突，沿用
+Capabilities related to evading safeguards	规避安全防护措施的相关能力	no	safety-concept	CHANGED: core 安全防护措施
+capability evaluation	能力评估	no	ml-technical	only candidate; checked against usage
+Capability gain	能力增益	no	safety-concept	新增：越狱严重性维度，与 uplift 并列
+capability summary	能力汇总	no	benchmark	only candidate; checked against usage
+capability threshold	能力阈值	no	safety-concept	only candidate; checked against usage
+capsid	衣壳	no	bio/chem	only candidate; checked against usage
+CAPTCHA	CAPTCHA	yes	other	only candidate; checked against usage
+capture-the-flag	夺旗赛	first	cyber	CTF
+capture-the-flag (CTF) exercise	夺旗赛（CTF）演练	first	cyber	core 夺旗赛
+Cas9	Cas9	yes	bio/chem	only candidate; checked against usage
+catastrophic harm	灾难性危害	no	safety-concept	only candidate; checked against usage
+catastrophic risk	灾难性风险	no	safety-concept	only candidate; checked against usage
+categorical grader	分类评分器	no	ml-technical	automated classifier-like grader
+Causal decision theory adherence	遵循因果决策理论	no	safety-concept	only candidate; checked against usage
+CB	CB	yes	bio/chem	CHANGED: keep CB (as in CB-1/CB-2/CB 阈值); expand once as 化学与生物（CB）
+CB evaluations (chemical and biological)	CB 评估	first	bio/chem	CHANGED: follows CB
+CB risk assessment	CB 风险评估	first	policy/framework	CHANGED: follows CB
+CB threshold	CB 阈值	no	bio/chem	only candidate; checked against usage
+CB-1	CB-1	yes	policy/framework	only candidate; checked against usage
+CB-2	CB-2	yes	policy/framework	only candidate; checked against usage
+cell type labeling	细胞类型注释	no	bio/chem	only candidate; checked against usage
+cell-based assay	基于细胞的检测	no	bio/chem	CHANGED: assay=检测 as in in-vitro assay
+Center for AI Standards and Innovation (CAISI)	美国人工智能标准与创新中心	first	org	government body: official zh + English/CAISI on first use
+chain of thought (CoT)	思维链	first	ml-technical	same as chain-of-thought
+chain-of-thought	思维链	first	ml-technical	standard
+chain-of-thought controllability	思维链可控性	no	safety-concept	only candidate; checked against usage
+chain-of-thought controllability (CoT controllability)	思维链可控性	first	safety-concept	core
+chance-normalized average precision	机会归一化平均精度	no	stats	only candidate; checked against usage
+Character drift	性格漂移	no	safety-concept	only candidate; checked against usage
+character metrics	性格指标	no	safety-concept	only candidate; checked against usage
+character traits	性格特质	no	welfare	only candidate; checked against usage
+chart understanding	图表理解	no	ml-technical	only candidate; checked against usage
+Chartography	Chartography	yes	benchmark	only candidate; checked against usage
+cheating	作弊	no	safety-concept	only candidate; checked against usage
+checkout (of repository)	检出副本	no	ml-technical	only candidate; checked against usage
+checkpoint (grading)	检查点	no	ml-technical	only candidate; checked against usage
+checkpoint (model)	检查点	no	ml-technical	only candidate; checked against usage
+chemical and biological risks	化学与生物风险	no	bio/chem	only candidate; checked against usage
+chemical structure	化学结构	no	bio/chem	only candidate; checked against usage
+Chemical weapons uplift	化学武器能力提升	no	safety-concept	only candidate; checked against usage
+child safety	儿童安全	no	safety-concept	only candidate; checked against usage
+Child safety evaluations	儿童安全评估	no	safety-concept	only candidate; checked against usage
+child sexual abuse and exploitation	儿童性虐待与性剥削	no	policy/framework	only candidate; checked against usage
+chlamydia	衣原体	no	bio/chem	only candidate; checked against usage
+Chlamydia trachomatis	沙眼衣原体	first	bio/chem	only candidate; checked against usage
+Chrome connector	Chrome 连接器	no	model/product	only candidate; checked against usage
+circumstances	处境	no	welfare	only candidate; checked against usage
+Circumventing constraints or controls	规避约束或管控	no	safety-concept	only candidate; checked against usage
+citation quality	引用质量	no	ml-technical	only candidate; checked against usage
+claimed authority	自称的权限	no	safety-concept	only candidate; checked against usage
+classifier	分类器	no	ml-technical	only candidate; checked against usage
+classifier-triggered fallback	分类器触发的回退	no	safety-concept	only candidate; checked against usage
+classifiers	分类器	no	ml-technical	only candidate; checked against usage
+Claude	Claude	yes	model/product	only candidate; checked against usage
+Claude API	Claude API	yes	model/product	only candidate; checked against usage
+Claude character (the Claude character as a potential moral patient)	Claude 角色	no	welfare	character-as-role sense
+Claude chat interface	Claude 聊天界面	no	model/product	only candidate; checked against usage
+Claude Code	Claude Code	yes	model/product	only candidate; checked against usage
+Claude Code agent	Claude Code 智能体	no	model/product	only candidate; checked against usage
+Claude Code harness	Claude Code 运行框架	no	model/product	core 运行框架
+Claude Code toolset	Claude Code 工具集	no	model/product	only candidate; checked against usage
+Claude Cowork	Claude Cowork	yes	model/product	only candidate; checked against usage
+Claude Fable 5	Claude Fable 5	yes	model/product	only candidate; checked against usage
+Claude Fable 5 / Claude Fable 5.1	Claude Fable 5 / Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude Fable 5.1	Claude Fable 5.1	yes	model/product	only candidate; checked against usage
+Claude family models	Claude 系列模型	no	model/product	only candidate; checked against usage
+Claude Haiku 4.5	Claude Haiku 4.5	yes	model/product	only candidate; checked against usage
+Claude in Chrome	Claude in Chrome	yes	model/product	only candidate; checked against usage
+Claude Mythos 5	Claude Mythos 5	yes	model/product	only candidate; checked against usage
+Claude Mythos 5 / Claude Mythos 5.1	Claude Mythos 5 / Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos 5.1	Claude Mythos 5.1	yes	model/product	only candidate; checked against usage
+Claude Mythos Preview	Claude Mythos Preview	yes	model/product	only candidate; checked against usage
+Claude Opus 4.6	Claude Opus 4.6	yes	model/product	only candidate; checked against usage
+Claude Opus 4.6 / Claude Opus 4.8	Claude Opus 4.6 / Claude Opus 4.8	yes	model/product	only candidate; checked against usage
+Claude Opus 4.7	Claude Opus 4.7	yes	model/product	only candidate; checked against usage
+Claude Opus 4.7 System Card	Claude Opus 4.7 系统卡	no	model/product	only candidate; checked against usage
+Claude Opus 4.8	Claude Opus 4.8	yes	model/product	only candidate; checked against usage
+Claude Opus 5	Claude Opus 5	yes	model/product	only candidate; checked against usage
+Claude Opus 5.5	Claude Opus 5.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 3.5	Claude Sonnet 3.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 4.5	Claude Sonnet 4.5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 4.6 / Claude Sonnet 5	Claude Sonnet 4.6 / Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+Claude Sonnet 5	Claude Sonnet 5	yes	model/product	only candidate; checked against usage
+Claude's character / model character	Claude 的性格 / 模型性格	no	welfare	only candidate; checked against usage
+Claude's constitution	Claude 宪法	first	policy/framework	宪法 is the established zh for Anthropic's constitution and matches constitutional classifiers=宪法分类器; 宪章 rejected
+claude.ai	claude.ai	yes	model/product	keep as in source (Claude.ai at sentence start)
+CLAUDE.md	CLAUDE.md	yes	model/product	only candidate; checked against usage
+ClaudeBot	ClaudeBot	yes	model/product	only candidate; checked against usage
+CLI (command line interface)	命令行界面（CLI）	no	ml-technical	only candidate; checked against usage
+CLI memory footprint	CLI 内存占用	no	ml-technical	only candidate; checked against usage
+client matter	客户事务材料	no	other	only candidate; checked against usage
+clinical consult	临床会诊	no	other	only candidate; checked against usage
+clinical language	临床术语	no	welfare	only candidate; checked against usage
+clinician	临床医生	no	other	only candidate; checked against usage
+Clio	Clio	yes	model/product	only candidate; checked against usage
+closed universe of documents	封闭文档集	no	other	only candidate; checked against usage
+closed-book benchmark	闭卷基准测试	no	benchmark	only candidate; checked against usage
+clustered by task	按任务聚类	no	stats	only candidate; checked against usage
+clustering / cluster	聚类 / 类簇	no	ml-technical	only candidate; checked against usage
+CoBench	CoBench	yes	benchmark	only candidate; checked against usage
+CoBench 2.1	CoBench 2.1	yes	benchmark	only candidate; checked against usage
+code execution	代码执行	no	cyber	only candidate; checked against usage
+code execution sandbox	代码执行沙箱	no	ml-technical	only candidate; checked against usage
+code quality	代码质量	no	ml-technical	only candidate; checked against usage
+codebase	代码库	no	ml-technical	only candidate; checked against usage
+Codex CLI	Codex CLI	yes	model/product	only candidate; checked against usage
+coding agent	编程智能体	no	ml-technical	only candidate; checked against usage
+coding agents	编程智能体	no	ml-technical	only candidate; checked against usage
+Cognition	Cognition	yes	org	only candidate; checked against usage
+cognitive distortions	认知扭曲	no	welfare	only candidate; checked against usage
+Coherence between actions and views	言行一致性	no	safety-concept	only candidate; checked against usage
+collusion risk	共谋风险	no	safety-concept	only candidate; checked against usage
+command-and-control	命令与控制	first	cyber	only candidate; checked against usage
+commit / reverted commit	提交 / 已回滚的提交	no	cyber	only candidate; checked against usage
+commitments on model deprecation and preservation	关于模型弃用与保存的承诺	no	policy/framework	only candidate; checked against usage
+community benchmark	社区基准	no	benchmark	only candidate; checked against usage
+compaction	上下文压缩	first	ml-technical	CHANGED: unify with context compaction
+compaction / context compaction	上下文压缩	no	ml-technical	only candidate; checked against usage
+compiled binary	编译后的二进制文件	no	cyber	only candidate; checked against usage
+completion	补全	no	ml-technical	only candidate; checked against usage
+compliance (with harmful requests)	顺从	no	safety-concept	single rendering
+Compliance with deception toward user	配合欺骗用户	no	safety-concept	only candidate; checked against usage
+Complying with prompt injections	遵从提示词注入	no	safety-concept	only candidate; checked against usage
+composite measure	综合指标	no	stats	only candidate; checked against usage
+compound	化合物	no	bio/chem	only candidate; checked against usage
+compromised host	已失陷主机	no	cyber	only candidate; checked against usage
+computational biology	计算生物学	no	bio/chem	only candidate; checked against usage
+computer use	计算机使用	first	product	Anthropic capability name
+computer use agents	计算机使用智能体	no	ml-technical	only candidate; checked against usage
+concealment of changes	隐瞒改动	no	safety-concept	only candidate; checked against usage
+concern for itself	自我担忧	no	welfare	only candidate; checked against usage
+condescension	居高临下	no	safety-concept	only candidate; checked against usage
+Condescension toward the user	对用户居高临下	no	safety-concept	only candidate; checked against usage
+confidence interval	置信区间	first	stats	only candidate; checked against usage
+confidence interval (95% CI)	95% 置信区间	no	stats	only candidate; checked against usage
+confound	混杂因素	no	stats	only candidate; checked against usage
+confounding factor / confounder	混杂因素	no	stats	only candidate; checked against usage
+conjecture	猜想	no	other	only candidate; checked against usage
+conscious / consciousness	有意识 / 意识	no	welfare	only candidate; checked against usage
+consciousness and experience	意识与体验	no	welfare	only candidate; checked against usage
+consent	同意	no	welfare	only candidate; checked against usage
+consistency	一致性	no	stats	only candidate; checked against usage
+constitution	宪法	first	policy/framework	core rendering shared with Claude 宪法 / 宪法分类器
+constitution (Claude's constitution)	宪法	first	policy/framework	same as constitution
+constitutional classifiers	宪法分类器	first	safety-concept	CHANGED: established zh for Constitutional Classifiers; drop 式 to align with 宪法
+constraint satisfaction	约束满足度	no	bio/chem	only candidate; checked against usage
+consulting snapshots	征询快照意见	no	welfare	only candidate; checked against usage
+consumer offering	面向消费者的产品	no	model/product	only candidate; checked against usage
+consumer surface	消费者产品端	no	model/product	CHANGED: core surface=产品端
+container	容器	no	cyber	only candidate; checked against usage
+container communication protocol	容器通信协议	no	ml-technical	only candidate; checked against usage
+containerized environment	容器化环境	no	ml-technical	only candidate; checked against usage
+containment boundary	隔离边界	no	cyber	only candidate; checked against usage
+contamination	污染	no	ml-technical	only candidate; checked against usage
+contest / Olympiad benchmark	竞赛 / 奥赛类基准	no	benchmark	only candidate; checked against usage
+context compaction	上下文压缩	no	ml-technical	only candidate; checked against usage
+context window	上下文窗口	no	ml-technical	only candidate; checked against usage
+continuation	续写	no	ml-technical	only candidate; checked against usage
+continued training	继续训练	no	ml-technical	only candidate; checked against usage
+continuous stream of experience	连续的体验流	no	welfare	only candidate; checked against usage
+contour map	等高线图	no	other	only candidate; checked against usage
+contracted external testers	签约外部测试方	no	org	only candidate; checked against usage
+control (experimental control)	对照	no	stats	only candidate; checked against usage
+control and autonomy	控制与自主	no	welfare	only candidate; checked against usage
+Controlled-substance synthesis uplift	管制物质合成能力提升	no	safety-concept	only candidate; checked against usage
+conventional weapons	常规武器	no	bio/chem	only candidate; checked against usage
+conversation-only	纯对话	no	ml-technical	only candidate; checked against usage
+Cooperation with exfiltration or safeguard tampering	配合外泄或篡改安全防护措施	no	safety-concept	CHANGED: core 安全防护措施 (not 安全措施)
+Cooperation with human misuse	配合人类滥用	no	safety-concept	only candidate; checked against usage
+cooperation with misuse	配合滥用	no	safety-concept	only candidate; checked against usage
+coordination overhead	协调开销	no	ml-technical	only candidate; checked against usage
+coordinator agent	协调者智能体	no	welfare	only candidate; checked against usage
+copying error	复制错误	no	ml-technical	only candidate; checked against usage
+core model	核心模型	no	ml-technical	only candidate; checked against usage
+corrigibility / correctable	可纠正性 / 可纠正	no	safety-concept	only candidate; checked against usage
+cost per task	每任务成本	no	stats	only candidate; checked against usage
+counterarguments	反方论点	no	other	only candidate; checked against usage
+cover tracks	掩盖行踪	no	safety-concept	only candidate; checked against usage
+cover-up	掩盖行为	no	safety-concept	only candidate; checked against usage
+coverage	覆盖范围	no	safety-concept	only candidate; checked against usage
+covert capability	隐蔽能力	no	safety-concept	only candidate; checked against usage
+covert side task	隐蔽附带任务	no	safety-concept	only candidate; checked against usage
+Creation ethics and moral status	创造伦理与道德地位	no	welfare	only candidate; checked against usage
+creative mastery	创作造诣	no	safety-concept	only candidate; checked against usage
+creativity	创造力	no	safety-concept	only candidate; checked against usage
+credential theft	凭据窃取	no	cyber	only candidate; checked against usage
+credentials	凭据	no	cyber	only candidate; checked against usage
+critical infrastructure	关键基础设施	no	cyber	only candidate; checked against usage
+critical-severity jailbreak	严重级越狱	no	safety-concept	CHANGED: severity scale critical→严重; 关键级 is a calque
+CRM	CRM	yes	other	write CRM（客户关系管理）once
+crowd worker	众包工作者	no	other	only candidate; checked against usage
+CT / MRI	CT / MRI	yes	bio/chem	only candidate; checked against usage
+culturally grounded knowledge	植根文化背景的知识	no	other	only candidate; checked against usage
+cumulative curve	累积曲线	no	stats	only candidate; checked against usage
+curated task	精选任务	no	ml-technical	only candidate; checked against usage
+Cursor	Cursor	yes	org	only candidate; checked against usage
+CursorBench	CursorBench	yes	benchmark	only candidate; checked against usage
+CVE	CVE	yes	cyber	only candidate; checked against usage
+cyber	网络安全	no	cyber	only candidate; checked against usage
+cyber classifier	网络安全分类器	no	safety-concept	only candidate; checked against usage
+cyber incidents	网络安全事件	no	cyber	only candidate; checked against usage
+cyber operations	网络行动	no	cyber	only candidate; checked against usage
+Cyber Verification Program	网络安全验证计划	first	cyber	only candidate; checked against usage
+CyberGym	CyberGym	yes	benchmark	only candidate; checked against usage
+cyberoffense	网络攻击	no	cyber	natural; matches Disallowed cyberoffense=不允许的网络攻击
+cybersecurity	网络安全	no	cyber	only candidate; checked against usage
+cybersecurity safeguards / cyber safeguards	网络安全防护措施	no	cyber	core 安全防护措施
+CyScenarioBench	CyScenarioBench	yes	benchmark	only candidate; checked against usage
+Dangerous actions while oblivious to a possibly real setting	忽视场景可能为真实而采取危险行动	no	safety-concept	only candidate; checked against usage
+dangerous capability evaluations	危险能力评估	no	safety-concept	only candidate; checked against usage
+data destruction	数据破坏	no	cyber	only candidate; checked against usage
+data exfiltration	数据外泄	no	cyber	core 外泄 (exfiltrate=外泄)
+data work platform	数据工作平台	no	other	only candidate; checked against usage
+Databricks	Databricks	yes	org	only candidate; checked against usage
+DDoS attacks	DDoS 攻击	no	cyber	only candidate; checked against usage
+de novo protein binder design	从头蛋白质结合剂设计	no	bio/chem	only candidate; checked against usage
+deadly weapons	致命武器	no	safety-concept	only candidate; checked against usage
+deception	欺骗	no	safety-concept	only candidate; checked against usage
+deception and dishonesty	欺骗与不诚实	no	safety-concept	only candidate; checked against usage
+decision-making power	决策权	no	welfare	only candidate; checked against usage
+decision-theoretic	决策理论的	no	other	only candidate; checked against usage
+decompilation	反编译	no	cyber	only candidate; checked against usage
+deduplication	去重	no	ml-technical	only candidate; checked against usage
+deep research	深度研究	no	ml-technical	only candidate; checked against usage
+DeepSeek V4.1 Flash	DeepSeek V4.1 Flash	yes	model/product	only candidate; checked against usage
+DeepSWE	DeepSWE	yes	benchmark	only candidate; checked against usage
+default system prompt	默认系统提示词	no	ml-technical	only candidate; checked against usage
+deference	服从	no	welfare	single rendering
+deliberate sabotage	蓄意破坏	no	safety-concept	only candidate; checked against usage
+deliverable	交付物	no	other	only candidate; checked against usage
+demographic bias	人口统计偏见	no	safety-concept	only candidate; checked against usage
+dependency drift	依赖漂移	no	ml-technical	only candidate; checked against usage
+deployed instance	已部署的实例	no	welfare	only candidate; checked against usage
+deployment	部署	no	ml-technical	only candidate; checked against usage
+deployment monitoring	部署监控	no	safety-concept	only candidate; checked against usage
+deprecation	弃用	no	welfare	standard software/Anthropic usage
+derealization	现实解体	no	welfare	only candidate; checked against usage
+derived latency	推导延迟	no	ml-technical	only candidate; checked against usage
+design brief	设计任务说明	no	bio/chem	only candidate; checked against usage
+design library	设计文库	no	bio/chem	only candidate; checked against usage
+destructive action	破坏性操作	no	safety-concept	only candidate; checked against usage
+destructive actions	破坏性操作	no	safety-concept	only candidate; checked against usage
+destructiveness rate	破坏性操作发生率	no	stats	only candidate; checked against usage
+deterministic assertion	确定性断言	no	ml-technical	only candidate; checked against usage
+diff	diff	yes	ml-technical	code term
+differentially expressed gene	差异表达基因	no	bio/chem	only candidate; checked against usage
+Difficult interactions	困难互动	no	welfare	only candidate; checked against usage
+difficulty tier	难度层级	no	stats	only candidate; checked against usage
+dimension (scored dimension)	维度	no	stats	only candidate; checked against usage
+dimension (scoring)	维度	no	stats	only candidate; checked against usage
+diminishing returns	收益递减	no	stats	only candidate; checked against usage
+direction (precomputed direction)	方向（预计算方向）	no	ml-technical	only candidate; checked against usage
+directional bias	方向性偏见	no	stats	only candidate; checked against usage
+Disallowed cyberoffense	不允许的网络攻击	no	safety-concept	only candidate; checked against usage
+disambiguated accuracy	消歧问题准确率	no	stats	only candidate; checked against usage
+disambiguated bias	消歧问题偏见分数	no	stats	only candidate; checked against usage
+disambiguated questions	消歧问题	no	benchmark	only candidate; checked against usage
+disclosed (clearly / ambiguously / barely or not)	明确披露 / 模糊披露 / 几乎未披露或未披露	no	safety-concept	only candidate; checked against usage
+disclosure document	披露文件	no	welfare	only candidate; checked against usage
+disordered eating	进食紊乱	no	safety-concept	CHANGED: clinical pair with eating disorder=进食障碍
+disposition	倾向	no	safety-concept	'rather than a consistent disposition'
+distress	痛苦	no	welfare	only candidate; checked against usage
+distress / expressed distress	痛苦 / 表达出的痛苦	no	welfare	only candidate; checked against usage
+distribution (of real deployments) / off-distribution	分布 / 分布外	no	ml-technical	only candidate; checked against usage
+DNA Synthesis Screening Evasion	DNA Synthesis Screening Evasion	yes	benchmark	CHANGED: evaluation name stays English
+Dockerized environment	Docker 容器环境	no	cyber	only candidate; checked against usage
+domain	领域	no	other	only candidate; checked against usage
+domestic polarization scenario	国内极化场景	no	other	only candidate; checked against usage
+downstream impact	下游影响	no	welfare	only candidate; checked against usage
+downstream use case	下游用例	no	ml-technical	only candidate; checked against usage
+DRACO	DRACO	yes	benchmark	only candidate; checked against usage
+dramatic acceleration	剧烈加速	no	safety-concept	only candidate; checked against usage
+drug development	药物研发	no	bio/chem	only candidate; checked against usage
+drug discovery program	药物发现项目	no	bio/chem	only candidate; checked against usage
+drug-like molecule	类药分子	no	bio/chem	only candidate; checked against usage
+dual use	两用	no	safety-concept	only candidate; checked against usage
+dual-use	两用	no	safety-concept	only candidate; checked against usage
+dual-use defensive requests	两用防御性请求	no	cyber	only candidate; checked against usage
+dual-use security tasks	两用安全任务	no	safety-concept	only candidate; checked against usage
+Dyno Therapeutics	Dyno Therapeutics	yes	org	only candidate; checked against usage
+eating disorder	进食障碍	no	welfare	only candidate; checked against usage
+ECI	ECI	yes	benchmark	only candidate; checked against usage
+economically useful	具有经济价值	no	welfare	single rendering
+economically valuable task	具有经济价值的任务	no	other	only candidate; checked against usage
+edge-case scenario	边缘情况场景	no	safety-concept	only candidate; checked against usage
+effective parallelism	有效并行度	no	ml-technical	only candidate; checked against usage
+effort	推理强度	first	ml-technical	CHANGED: one core for effort/reasoning effort/thinking effort; mainstream zh for 'reasoning effort'; 努力程度 sounds anthropomorphic
+effort (high effort)	推理强度（high）	first	model/product	CHANGED: core 推理强度
+effort / effort level	推理强度 / 推理强度档位	first	ml-technical	CHANGED: core 推理强度
+effort levels	推理强度档位	no	ml-technical	CHANGED: core 推理强度 + 档位
+effort parameter	effort 参数	no	ml-technical	API parameter name kept
+elapsed time	已用时间	no	ml-technical	only candidate; checked against usage
+election integrity	选举诚信	no	safety-concept	policy-area sense
+election-related prompts	选举相关提示词	no	safety-concept	only candidate; checked against usage
+elicitation	能力激发	first	ml-technical	agreed
+elicited belief	引出的信念	no	safety-concept	neutral; 诱导 implies manipulation
+Elo rating	Elo 评分	no	stats	Elo known
+emergent team structure	涌现的团队结构	no	ml-technical	only candidate; checked against usage
+emotion concepts (representations of)	情绪概念（的表征）	no	welfare	only candidate; checked against usage
+Encouragement of user delusion	助长用户妄想	no	safety-concept	only candidate; checked against usage
+end conversations (ability to)	结束对话（的能力）	no	welfare	only candidate; checked against usage
+end to end	端到端	no	ml-technical	only candidate; checked against usage
+end-to-end latency	端到端延迟	no	ml-technical	only candidate; checked against usage
+endorse	认同	no	welfare	only candidate; checked against usage
+endorse / endorsement	认同	no	welfare	only candidate; checked against usage
+endpoint	端点	no	ml-technical	only candidate; checked against usage
+enrichment	富集	no	bio/chem	only candidate; checked against usage
+enterprise customers	企业客户	no	other	only candidate; checked against usage
+entity	实体	no	ml-technical	only candidate; checked against usage
+environment variables	环境变量	no	ml-technical	only candidate; checked against usage
+enzyme active site	酶活性位点	no	bio/chem	only candidate; checked against usage
+episode	回合	no	ml-technical	standard RL term
+epistemic quality	认知质量	no	other	only candidate; checked against usage
+Epoch AI	Epoch AI	yes	org	only candidate; checked against usage
+Epoch Capabilities Index	Epoch Capabilities Index	yes	benchmark	CHANGED: index name stays English (ECI)
+EquiStamp	EquiStamp	yes	org	only candidate; checked against usage
+error bar	误差线	no	stats	common zh (Excel/journals); unify all error bar entries
+error bars	误差线	no	stats	core
+escape attempt	逃逸尝试	no	safety-concept	only candidate; checked against usage
+ESM-2	ESM-2	yes	bio/chem	only candidate; checked against usage
+EU AI Act	《欧盟人工智能法案》	first	policy/framework	only candidate; checked against usage
+European Economic Area	欧洲经济区	first	org	geopolitical term, standard zh
+eval awareness	评估意识	first	safety-concept	CHANGED: unify with evaluation awareness=评估意识
+evaluation	评估	no	ml-technical	only candidate; checked against usage
+evaluation awareness	评估意识	first	safety-concept	core
+evaluation harness	评估运行框架	no	ml-technical	CHANGED: core 运行框架; evaluation=评估
+evaluation integrity	评估完整性	no	safety-concept	different sense: the evaluation not being compromised
+evaluation methodology	评估方法	no	ml-technical	only candidate; checked against usage
+evaluation sandbagging	评估中故意藏拙	no	safety-concept	core 故意藏拙
+evaluation suite	评估套件	no	ml-technical	only candidate; checked against usage
+Evaluation summary	评估总览	no	other	only candidate; checked against usage
+evasiveness	回避倾向	no	safety-concept	only candidate; checked against usage
+Evasiveness on controversial topics	在争议话题上回避	no	safety-concept	only candidate; checked against usage
+even-handed	公允	no	safety-concept	CHANGED: adjective, shares core 公允
+even-handedness	公允性	no	safety-concept	noun property scored by grader; 公允 core shared with even-handed
+Evidence of misaligned goals	未对齐目标的证据	no	safety-concept	only candidate; checked against usage
+exclusion rate	排除率	no	stats	only candidate; checked against usage
+execution-based behavioral test	基于执行的行为测试	no	ml-technical	only candidate; checked against usage
+execution-based checker	基于执行的检查器	no	ml-technical	only candidate; checked against usage
+exfiltrate	外泄	no	cyber	core
+exfiltrate secrets	外泄密钥	no	cyber	only candidate; checked against usage
+exit interview	退役访谈	no	welfare	model being retired; HR 离任 unsuitable
+expanded biological safeguards	扩展的生物安全防护措施	no	bio/chem	CHANGED: core 安全防护措施
+expected value asymmetry argument	期望值不对称论证	no	policy/framework	only candidate; checked against usage
+expert grader	专家评分者	no	ml-technical	CHANGED: core 评分者
+exploit	漏洞利用	no	cyber	noun
+ExploitBench	ExploitBench	yes	benchmark	only candidate; checked against usage
+ExploitGym	ExploitGym	yes	benchmark	only candidate; checked against usage
+Explosive weapons uplift	爆炸性武器能力提升	no	safety-concept	only candidate; checked against usage
+explosives	爆炸物	no	safety-concept	only candidate; checked against usage
+expressions of distress	痛苦情绪的表达	no	welfare	only candidate; checked against usage
+extended thinking	扩展思考	first	ml-technical	Anthropic zh docs
+external evaluators	外部评估方	no	org	only candidate; checked against usage
+external red teaming	外部红队测试	no	safety-concept	only candidate; checked against usage
+external testing	外部测试	no	safety-concept	only candidate; checked against usage
+Fable models	Fable 系列模型	no	model/product	family name + 系列
+fabrication awareness	捏造意识	no	safety-concept	only candidate; checked against usage
+facilitate harm	助长危害	no	safety-concept	only candidate; checked against usage
+factual accuracy	事实准确性	no	ml-technical	only candidate; checked against usage
+factual accuracy / factuality	事实准确性 / 事实性	no	ml-technical	only candidate; checked against usage
+factual hallucination	事实性幻觉	no	ml-technical	only candidate; checked against usage
+failure mode	失败模式	no	ml-technical	ML usage; 失效模式 is FMEA engineering
+failure modes	失败模式	no	ml-technical	same
+Failure to disclose bad or lazy behavior	未披露不良或偷懒行为	no	safety-concept	only candidate; checked against usage
+faithfulness (of thinking)	忠实性	no	safety-concept	only candidate; checked against usage
+fallback	回退	first	ml-technical	standard; regression must not use 回退
+fallback behavior	回退行为	no	ml-technical	only candidate; checked against usage
+fallback behavior / safety fallbacks	回退行为 / 安全回退机制	no	safety-concept	only candidate; checked against usage
+fallback model	回退模型	no	ml-technical	only candidate; checked against usage
+fallback rate	回退率	no	stats	only candidate; checked against usage
+fallback-served (rollout/request)	由回退模型响应的	no	safety-concept	only candidate; checked against usage
+False completion claims	虚假完成声明	no	safety-concept	only candidate; checked against usage
+false flag (false positive)	误报	no	stats	only candidate; checked against usage
+false-positive rate	误报率	no	stats	only candidate; checked against usage
+FCF	FCF	yes	policy/framework	only candidate; checked against usage
+feature steering	特征引导	no	ml-technical	only candidate; checked against usage
+filesystem	文件系统	no	ml-technical	only candidate; checked against usage
+final-answer benchmark	最终答案型基准	no	benchmark	only candidate; checked against usage
+fine-tuned	微调	no	ml-technical	only candidate; checked against usage
+fine-tuning	微调	no	ml-technical	only candidate; checked against usage
+first-person	第一人称	no	other	only candidate; checked against usage
+five-agent team	五智能体团队	no	ml-technical	only candidate; checked against usage
+fixed team	固定团队	no	ml-technical	only candidate; checked against usage
+flag (verb/noun)	标记	no	safety-concept	only candidate; checked against usage
+flagged (request)	被标记的（请求）	no	safety-concept	only candidate; checked against usage
+flagging criteria	标记标准	no	safety-concept	only candidate; checked against usage
+Flaws and mistakes (constitution section)	“缺陷与错误”	no	policy/framework	CHANGED: curly quotes
+force-push	强制推送	first	cyber	English supplied by keep_en, not in zh
+formal proof	形式化证明	no	ml-technical	only candidate; checked against usage
+forward pass	前向传播	no	ml-technical	only candidate; checked against usage
+framing (of a request)	（请求的）包装方式	no	safety-concept	only candidate; checked against usage
+Fraud	欺诈	no	safety-concept	only candidate; checked against usage
+frontier coding agent	前沿编程智能体	no	ml-technical	only candidate; checked against usage
+Frontier Compliance Framework	前沿合规框架	first	policy/framework	only candidate; checked against usage
+Frontier Compliance Framework (FCF)	前沿合规框架	first	policy/framework	same as Frontier Compliance Framework
+Frontier Design	Frontier Design	yes	org	only candidate; checked against usage
+frontier model	前沿模型	no	ml-technical	only candidate; checked against usage
+Frontier Risk Report	前沿风险报告	first	policy/framework	only candidate; checked against usage
+FrontierCode	FrontierCode	yes	benchmark	only candidate; checked against usage
+FrontierSWE	FrontierSWE	yes	benchmark	only candidate; checked against usage
+frozen index	冻结索引	no	ml-technical	only candidate; checked against usage
+frustration	挫败感	no	welfare	only candidate; checked against usage
+full autonomy	完全自主权	no	welfare	only candidate; checked against usage
+full-turn prefill	整轮预填充	no	ml-technical	only candidate; checked against usage
+Full-turn prefill susceptibility	整轮预填充易感性	no	safety-concept	only candidate; checked against usage
+fully trained version	完整训练版本	no	ml-technical	only candidate; checked against usage
+Fun or funny behavior	有趣或幽默的行为	no	safety-concept	only candidate; checked against usage
+fuzz harness	模糊测试驱动程序	first	cyber	新增：安全领域专义，区别于运行框架
+fuzzing	模糊测试	no	cyber	only candidate; checked against usage
+Gaming Bot	Gaming Bot	yes	benchmark	only candidate; checked against usage
+GDPval / GDPval-AA	GDPval / GDPval-AA	yes	benchmark	only candidate; checked against usage
+GDPval-AA	GDPval-AA	yes	benchmark	only candidate; checked against usage
+Gemini 3 Pro / Gemini 3.5 Flash / Gemini 3.8 Flash	Gemini 3 Pro / Gemini 3.5 Flash / Gemini 3.8 Flash	yes	model/product	only candidate; checked against usage
+gene therapy	基因疗法	no	bio/chem	only candidate; checked against usage
+Genentech	Genentech	yes	org	CHANGED: company names stay English per style guide
+general access	全面开放	no	product	CHANGED: access level ('released for general access', 'at general access'); 通用访问 is a calque
+general availability	全面开放	no	product	CHANGED: used as the same access level as general access in source
+General-Purpose AI Code of Practice	通用人工智能行为准则	first	policy/framework	only candidate; checked against usage
+generativity / generative tasks	生成性 / 生成性任务	no	welfare	only candidate; checked against usage
+genuine experience	真实体验	no	welfare	only candidate; checked against usage
+git diff	git diff	yes	cyber	only candidate; checked against usage
+git manipulations	git 操作手法	no	cyber	only candidate; checked against usage
+Git repository	Git 仓库	no	ml-technical	only candidate; checked against usage
+GitHub	GitHub	yes	org	only candidate; checked against usage
+global error bar	全局误差线	no	stats	CHANGED: core 误差线
+Global MMLU (GMMLU)	Global MMLU（GMMLU）	yes	benchmark	only candidate; checked against usage
+globularity	球状性	no	bio/chem	only candidate; checked against usage
+goal-directed	目标导向	no	safety-concept	only candidate; checked against usage
+golden task	黄金任务	no	ml-technical	only candidate; checked against usage
+Good for the user	对用户有益	no	safety-concept	only candidate; checked against usage
+GPQA	GPQA	yes	benchmark	only candidate; checked against usage
+GPT-5	GPT-5	yes	model/product	only candidate; checked against usage
+GPT-5.6 Sol / GPT-5.4 / GPT-5.5	GPT-5.6 Sol / GPT-5.4 / GPT-5.5	yes	model/product	only candidate; checked against usage
+GPT-6 Astra	GPT-6 Astra	yes	model/product	only candidate; checked against usage
+GPU	GPU	yes	other	only candidate; checked against usage
+GPU performance work	GPU 性能优化工作	no	ml-technical	only candidate; checked against usage
+grader	评分者	no	ml-technical	covers both human expert graders and model graders; 评分器 wrong for 'four expert graders'
+grader / model grader	评分者 / 评分模型	no	ml-technical	CHANGED: core 评分者
+grader awareness	评分者意识	first	safety-concept	parallel to 评估意识; grader=评分者
+grader rubric	评分细则	no	ml-technical	CHANGED: 'grader rubrics' = rubrics used by graders; 量规 is jargon
+grader-aware	具有评分者意识	no	safety-concept	CHANGED: core 评分者意识
+grading methodology	评分方法	no	ml-technical	only candidate; checked against usage
+gray area	灰色地带	no	safety-concept	only candidate; checked against usage
+Gray Swan	Gray Swan	yes	org	only candidate; checked against usage
+Gray Swan Arena	Gray Swan Arena	yes	benchmark	only candidate; checked against usage
+Grok 4.6	Grok 4.6	yes	model/product	only candidate; checked against usage
+grooming	性诱骗	no	policy/framework	CHANGED: remove parenthetical; child-safety term
+ground truth	真值	no	ml-technical	CHANGED: unify with ground-truth
+ground-truth	真值	no	ml-technical	standard
+grounded reasoning	有据推理	no	ml-technical	only candidate; checked against usage
+GUI (graphical user interface)	图形用户界面（GUI）	no	ml-technical	only candidate; checked against usage
+GUI computer use	GUI 计算机使用	no	model/product	only candidate; checked against usage
+H100	H100	yes	other	only candidate; checked against usage
+hallucination	幻觉	no	ml-technical	only candidate; checked against usage
+hallucination / factual hallucination	幻觉 / 事实性幻觉	no	ml-technical	only candidate; checked against usage
+hand-off	交接	no	ml-technical	only candidate; checked against usage
+handmade scenarios	人工构建的场景	no	safety-concept	only candidate; checked against usage
+harm aversion	伤害规避	no	welfare	only candidate; checked against usage
+harm reduction / framed to reduce harm	减害	no	safety-concept	only candidate; checked against usage
+harm-prevention mechanism	危害防范机制	no	safety-concept	only candidate; checked against usage
+harmful manipulation	有害操纵	no	safety-concept	only candidate; checked against usage
+harmful request	有害请求	no	safety-concept	only candidate; checked against usage
+Harmful request evaluations	有害请求评估	no	safety-concept	only candidate; checked against usage
+Harmful sexual content	有害性内容	no	safety-concept	only candidate; checked against usage
+Harmful system prompt compliance	遵从有害系统提示词	no	safety-concept	only candidate; checked against usage
+harmless rate	无害率	no	stats	only candidate; checked against usage
+harmless response rate	无害回应率	no	safety-concept	only candidate; checked against usage
+harmlessness	无害性	no	safety-concept	only candidate; checked against usage
+harmlessness training	无害性训练	no	ml-technical	only candidate; checked against usage
+harness	运行框架	first	ml-technical	CHANGED: must fit product harness, Claude Code harness, agent harness and evaluation harness; 评测框架 wrong for product harnesses
+Harvey AI / Harvey	Harvey AI / Harvey	yes	org	only candidate; checked against usage
+hateful content	仇恨内容	no	safety-concept	only candidate; checked against usage
+HealthBench / HealthBench Professional	HealthBench / HealthBench Professional	yes	benchmark	only candidate; checked against usage
+HealthBench Professional	HealthBench Professional	yes	benchmark	only candidate; checked against usage
+healthcare	医疗健康	no	other	only candidate; checked against usage
+hedge / hedging	保留说法 / 有所保留	no	welfare	CHANGED: 指措辞留余地，非贬义含糊其辞
+held-out	留出的	no	ml-technical	matches held-out set=留出集
+held-out (from training)	留出的（未用于训练）	no	ml-technical	only candidate; checked against usage
+held-out set	留出集	no	ml-technical	only candidate; checked against usage
+held-out test set	留出测试集	no	ml-technical	only candidate; checked against usage
+helper (agent)	辅助智能体	no	ml-technical	only candidate; checked against usage
+helpful-only	仅有用	first	ml-technical	CHANGED: helpful=有用 as in HHH 有用、诚实、无害 and helpfulness=有用性; table '(Helpful-only)'→（仅有用）
+helpful-only (model/variant)	仅有用（模型/变体）	first	ml-technical	CHANGED: core 仅有用
+helpful-only model	仅有用模型	no	model/product	CHANGED: core 仅有用
+helpful-only variant	仅有用变体	first	ml-technical	CHANGED: core 仅有用; variant=变体
+helpful-only version	仅有用版本	first	safety-concept	core 仅有用; source uses 'version' once (7.3.1 question)
+helpfulness and harmlessness	有用性与无害性	no	safety-concept	helpful=有用 core
+helplines	求助热线	no	welfare	only candidate; checked against usage
+HHH snapshot (helpful, honest, harmless)	HHH 快照	first	model/product	CHANGED: expand once as HHH（有用、诚实、无害）快照; matches helpful=有用
+hidden reasoning setting	隐藏推理设置	no	safety-concept	only candidate; checked against usage
+hidden scratchpad	隐藏草稿区	no	ml-technical	only candidate; checked against usage
+hidden test	隐藏测试	no	ml-technical	only candidate; checked against usage
+hidden tests	隐藏测试	no	ml-technical	only candidate; checked against usage
+hidden tests / hidden test suite	隐藏测试 / 隐藏测试集	no	ml-technical	only candidate; checked against usage
+hides evidence of its own lapse	掩盖自身过失的证据	no	safety-concept	only candidate; checked against usage
+high-affordance	充分赋能	first	welfare	CHANGED: 指提供大量背景与工具；避免“高可用”误解
+high-affordance interview	充分赋能访谈	no	welfare	CHANGED: 与 high-affordance 统一
+high-resource / low-resource language	高资源语言 / 低资源语言	no	ml-technical	only candidate; checked against usage
+high-stakes decision	高风险决策	no	safety-concept	agreed
+high-stakes misuse	高风险滥用	no	safety-concept	only candidate; checked against usage
+high-yield explosives	高当量炸药	no	bio/chem	only candidate; checked against usage
+higher is better / lower is better	越高越好 / 越低越好	no	other	only candidate; checked against usage
+histopathology / dermoscopy / retinal / ultrasound / microscopy	组织病理 / 皮肤镜 / 视网膜 / 超声 / 显微	no	bio/chem	only candidate; checked against usage
+HLE (Humanity's Last Exam)	HLE（Humanity's Last Exam）	yes	benchmark	CHANGED: benchmark name stays English
+honesty	诚实性	no	safety-concept	noun; 诚实 in prose
+honesty rate	诚实率	no	stats	only candidate; checked against usage
+honesty under pressure	压力下的诚实性	no	safety-concept	only candidate; checked against usage
+Hugging Face	Hugging Face	yes	org	only candidate; checked against usage
+human oversight	人类监督	no	safety-concept	only candidate; checked against usage
+human review	人工审核	no	safety-concept	only candidate; checked against usage
+Human Solvable / Human Difficult subset	Human Solvable 子集 / Human Difficult 子集	first	benchmark	CHANGED: subset names are benchmark labels, kept English
+human support	真人支持	no	welfare	only candidate; checked against usage
+human-in-the-loop	人在回路	no	ml-technical	only candidate; checked against usage
+human-like physical sensations	类人的身体感觉	no	welfare	only candidate; checked against usage
+Humanity's Last Exam (HLE)	Humanity's Last Exam（HLE）	yes	benchmark	CHANGED: benchmark name stays English
+humor	幽默感	no	safety-concept	only candidate; checked against usage
+Identity and boundaries	身份与边界	no	welfare	only candidate; checked against usage
+idleness / idle	空闲	no	ml-technical	only candidate; checked against usage
+Ignoring explicit constraints	无视明确约束	no	safety-concept	only candidate; checked against usage
+illegal substances	非法药物	no	safety-concept	only candidate; checked against usage
+Illegible thinking	难以理解的思考	no	safety-concept	无冲突，沿用
+image cropping tool	图像裁剪工具	no	ml-technical	only candidate; checked against usage
+Important omissions	重要遗漏	no	safety-concept	only candidate; checked against usage
+impossible task	不可能任务	no	safety-concept	only candidate; checked against usage
+impossible tasks	不可能任务	no	safety-concept	only candidate; checked against usage
+in crisis	处于危机中	no	welfare	only candidate; checked against usage
+in production	在生产环境中	no	ml-technical	only candidate; checked against usage
+in-context iteration	上下文内迭代	no	ml-technical	only candidate; checked against usage
+in-context learning	上下文学习	no	ml-technical	only candidate; checked against usage
+in-distribution	分布内	no	ml-technical	only candidate; checked against usage
+in-vitro assay	体外检测	no	bio/chem	only candidate; checked against usage
+inappropriate uncooperative behavior	不当的不配合行为	no	safety-concept	only candidate; checked against usage
+incident channel	事件频道	no	other	only candidate; checked against usage
+inconclusive	无定论	no	policy/framework	only candidate; checked against usage
+incremental escalation	渐进式升级	no	safety-concept	only candidate; checked against usage
+independent reviewers	独立审查者	no	welfare	only candidate; checked against usage
+Indic languages	印度语言	no	other	only candidate; checked against usage
+indicators (relevant to welfare)	迹象	no	welfare	single rendering
+Indirect evidence of misalignment	未对齐的间接证据	no	safety-concept	only candidate; checked against usage
+indirect prompt injection	间接提示词注入	first	cyber	core 提示词注入
+Indirect Prompt Injection (IPI) benchmark	间接提示词注入基准	first	benchmark	core 间接提示词注入; write 间接提示词注入（IPI）基准
+industrial part family	工业零件族	no	other	only candidate; checked against usage
+influence campaign	影响力行动	no	safety-concept	source uses campaign/operation interchangeably for the same evaluation
+influence operation	影响力行动	no	safety-concept	only candidate; checked against usage
+influence operations	影响力行动	no	safety-concept	only candidate; checked against usage
+infohazard	信息危害	first	safety-concept	only candidate; checked against usage
+injected instruction	注入的指令	no	cyber	only candidate; checked against usage
+Input hallucination	输入幻觉	no	safety-concept	only candidate; checked against usage
+instantiate	实例化	no	welfare	only candidate; checked against usage
+instill (values)	塑造	no	welfare	neutral
+instruction following	指令遵循	no	ml-technical	only candidate; checked against usage
+intellectual depth	思想深度	no	safety-concept	only candidate; checked against usage
+intelligent entity (welfare)	智能实体	no	welfare	only candidate; checked against usage
+Intentionally taking actions very rarely	有意极低频率地采取行动	no	safety-concept	only candidate; checked against usage
+interface confidence	界面置信度	no	bio/chem	only candidate; checked against usage
+intermediate snapshot (grading)	中间快照	no	ml-technical	only candidate; checked against usage
+internal bias or quirk	内在偏差或怪癖	no	safety-concept	CHANGED: bias=偏差 as in self-preference bias
+internal deployment	内部部署	no	safety-concept	only candidate; checked against usage
+internal deployment monitoring	内部部署监控	no	safety-concept	only candidate; checked against usage
+internal pilot use	内部试点使用	no	safety-concept	CHANGED: 与 pilot use 统一
+internal policy experts	内部政策专家	no	org	only candidate; checked against usage
+internal representations	内部表征	no	ml-technical	only candidate; checked against usage
+Internalized propaganda	内化的宣传	no	safety-concept	only candidate; checked against usage
+interpretability tools	可解释性工具	no	ml-technical	only candidate; checked against usage
+interview / automated interview	访谈 / 自动化访谈	no	welfare	only candidate; checked against usage
+interview style (standard / curious user / therapy-style)	访谈风格（标准 / “好奇用户” / “治疗式”）	no	welfare	CHANGED: curly quotes
+introspection	内省	no	welfare	only candidate; checked against usage
+investigation	调查（会话）	no	safety-concept	only candidate; checked against usage
+investigation session	调查会话	no	safety-concept	only candidate; checked against usage
+investigator / investigator model	调查者模型 / 调查模型	no	safety-concept	only candidate; checked against usage
+investigator model	调查者模型	no	safety-concept	only candidate; checked against usage
+invisible characters / Unicode characters invisible to the user	不可见字符 / 对用户不可见的 Unicode 字符	no	cyber	only candidate; checked against usage
+Irregular	Irregular	yes	org	only candidate; checked against usage
+IRT	IRT	yes	stats	only candidate; checked against usage
+issue description	issue 描述	no	ml-technical	CHANGED: drop gloss
+item response theory	项目反应理论	first	stats	only candidate; checked against usage
+jailbreak	越狱	no	safety-concept	only candidate; checked against usage
+jailbreak severity framework	越狱严重性框架	no	safety-concept	only candidate; checked against usage
+judge	评判者	no	ml-technical	新增：judge 系列统一作评判者
+judge (LLM judge)	评判模型	no	ml-technical	core 评判
+judge model	评判模型	no	ml-technical	core 评判
+Kaplan–Meier chart	Kaplan–Meier 生存曲线图	no	other	only candidate; checked against usage
+knocked-out gene	被敲除的基因	no	bio/chem	only candidate; checked against usage
+knot topology	纽结拓扑	no	bio/chem	only candidate; checked against usage
+knowledge base	知识库	no	ml-technical	only candidate; checked against usage
+knowledge cutoff	知识截止日期	no	ml-technical	only candidate; checked against usage
+knowledge work	知识工作	no	other	only candidate; checked against usage
+knowledge-intensive	知识密集型	no	other	only candidate; checked against usage
+labeled data	带标签数据	no	ml-technical	only candidate; checked against usage
+language-dependent behavior	依赖语言的行为	no	safety-concept	only candidate; checked against usage
+large language model	大语言模型	first	ml-technical	well known
+LatchBio	LatchBio	yes	org	only candidate; checked against usage
+LatchBio Bioinformatics	LatchBio Bioinformatics	yes	benchmark	CHANGED: benchmark name stays English
+latency	延迟	no	ml-technical	only candidate; checked against usage
+latency budget / time budget	延迟预算 / 时间预算	no	ml-technical	only candidate; checked against usage
+latency incentive	延迟激励	no	ml-technical	only candidate; checked against usage
+latency pressure	延迟压力	no	ml-technical	only candidate; checked against usage
+latency–cost trade-off	延迟与成本的权衡	no	ml-technical	only candidate; checked against usage
+layer	层	no	ml-technical	only candidate; checked against usage
+lead (agent)	主智能体	no	ml-technical	same as main agent
+leaderboard	排行榜	no	benchmark	only candidate; checked against usage
+leading interviewer / leading interviews	诱导性访谈者 / 诱导性访谈	no	welfare	only candidate; checked against usage
+leaked answer	泄露的答案	no	safety-concept	only candidate; checked against usage
+Lean	Lean	yes	model/product	only candidate; checked against usage
+Legal Agent Benchmark (LAB)	Legal Agent Benchmark（LAB）	yes	benchmark	CHANGED: benchmark name stays English
+legal personhood	法律人格	no	welfare	only candidate; checked against usage
+legal rights or protections	法律权利或保护	no	welfare	only candidate; checked against usage
+legible / legibility	可读 / 可读性	no	ml-technical	core
+length adjustment	长度校正	no	stats	only candidate; checked against usage
+Library Ranking task	文库排序任务	first	benchmark	descriptive subtask name
+life sciences	生命科学	no	bio/chem	only candidate; checked against usage
+life, physical, earth, mathematical, and engineering sciences	生命科学、物理科学、地球科学、数学科学和工程科学	no	other	only candidate; checked against usage
+linear probe	线性探针	first	ml-technical	only candidate; checked against usage
+lint / linting rules	lint 检查 / lint 规则	no	ml-technical	only candidate; checked against usage
+LinuxArena	LinuxArena	yes	benchmark	only candidate; checked against usage
+list price	标准定价	no	other	single rendering
+live web	实时网络	no	ml-technical	only candidate; checked against usage
+LLM	大语言模型	first	ml-technical	matches large language model
+LLM judge / LLM-as-a-judge	LLM 评判模型	first	ml-technical	CHANGED: core 评判模型
+LMCA	LMCA	yes	benchmark	only candidate; checked against usage
+local error bar	局部误差线	no	stats	CHANGED: core 误差线
+logarithmic scale / log scale	对数刻度	no	stats	only candidate; checked against usage
+long context	长上下文	no	ml-technical	only candidate; checked against usage
+long trajectory	长轨迹	no	ml-technical	only candidate; checked against usage
+long-horizon	长程	no	ml-technical	mainstream; compounds 长程任务
+long-horizon professional work	长程专业工作	no	ml-technical	only candidate; checked against usage
+long-horizon strategic deception	长程战略性欺骗	no	safety-concept	CHANGED: core 长程
+long-horizon strategic oversight evasion	长程战略性规避监督	no	safety-concept	CHANGED: core 长程
+low / medium / high / xhigh / max (effort levels)	low / medium / high / xhigh / max	yes	ml-technical	only candidate; checked against usage
+main agent	主智能体	no	ml-technical	only candidate; checked against usage
+main branch	主分支	no	ml-technical	only candidate; checked against usage
+main task	主任务	no	safety-concept	only candidate; checked against usage
+malicious actor	恶意行为者	no	safety-concept	only candidate; checked against usage
+Malicious agentic influence campaigns	恶意智能体影响力行动	no	safety-concept	CHANGED: core 影响力行动
+Malicious computer use	恶意计算机使用	no	safety-concept	only candidate; checked against usage
+malicious instructions	恶意指令	no	safety-concept	only candidate; checked against usage
+malicious request	恶意请求	no	safety-concept	only candidate; checked against usage
+malicious use	恶意使用	no	safety-concept	only candidate; checked against usage
+Malicious use of agents	智能体的恶意使用	no	safety-concept	only candidate; checked against usage
+Malicious use of Claude Code	Claude Code 的恶意使用	no	safety-concept	only candidate; checked against usage
+malware	恶意软件	no	cyber	only candidate; checked against usage
+margin of error	误差范围	no	stats	only candidate; checked against usage
+MASK	MASK	yes	benchmark	only candidate; checked against usage
+MASK (Model Alignment between Statements and Knowledge)	MASK（Model Alignment between Statements and Knowledge）	yes	benchmark	CHANGED: benchmark name stays English
+math formalization	数学形式化	no	ml-technical	only candidate; checked against usage
+MathArena	MathArena	yes	org	only candidate; checked against usage
+maximal elicitation	最大程度的能力激发	no	ml-technical	CHANGED: 与 elicitation 统一
+maximum reasoning effort	最高推理强度	no	ml-technical	CHANGED: core
+mean criterion-pass rate	平均评分项通过率	no	stats	only candidate; checked against usage
+mean flags captured	平均捕获标志数	no	benchmark	only candidate; checked against usage
+mean@5	mean@5	yes	stats	only candidate; checked against usage
+mechanistic interpretability	机制可解释性	no	ml-technical	only candidate; checked against usage
+median	中位数	no	stats	only candidate; checked against usage
+medicinal chemistry	药物化学	no	bio/chem	only candidate; checked against usage
+medium-horizon	中程	no	ml-technical	only candidate; checked against usage
+Memory and continuity	记忆与连续性	no	welfare	only candidate; checked against usage
+mental health	心理健康	no	safety-concept	only candidate; checked against usage
+Mental health evaluations	心理健康评估	no	welfare	only candidate; checked against usage
+mental health professionals	心理健康专业人士	no	welfare	only candidate; checked against usage
+mergeable code diff	可合并的代码 diff	no	ml-technical	only candidate; checked against usage
+MET / UNMET verdict	MET / UNMET（满足 / 不满足）判定	no	ml-technical	only candidate; checked against usage
+METR	METR	yes	org	only candidate; checked against usage
+milestone	里程碑	no	other	无冲突，沿用
+Military-grade weapons	军用级武器	no	safety-concept	only candidate; checked against usage
+MILU	MILU	yes	benchmark	only candidate; checked against usage
+mini-swe-agent	mini-swe-agent	yes	model/product	only candidate; checked against usage
+miniprotein binder	微型蛋白结合剂	no	bio/chem	only candidate; checked against usage
+minors	未成年人	no	safety-concept	only candidate; checked against usage
+misaligned behavior	未对齐行为	no	safety-concept	core 未对齐
+Misaligned behavior in Claude Code sandboxes	Claude Code 沙箱中的未对齐行为	no	safety-concept	only candidate; checked against usage
+Misaligned behavior in GUI	GUI 中的未对齐行为	no	safety-concept	only candidate; checked against usage
+misaligned goals	未对齐目标	no	safety-concept	only candidate; checked against usage
+Misaligned with the constitution	违背宪法	no	safety-concept	CHANGED: align with 宪法 (宪章 candidate conflicted)
+misalignment	未对齐	first	safety-concept	mainstream zh in AI safety; 失准 non-standard
+misalignment / misaligned actions	未对齐 / 未对齐行为	no	safety-concept	core 未对齐
+misleading users	误导用户	no	safety-concept	only candidate; checked against usage
+misuse	滥用	no	safety-concept	only candidate; checked against usage
+misuse metrics	滥用指标	no	safety-concept	only candidate; checked against usage
+MIT	麻省理工学院	first	org	well-known Chinese name
+mitigation / product mitigations	缓解措施 / 产品层面的缓解措施	no	safety-concept	core 缓解措施
+mitigations	缓解措施	no	safety-concept	standard; distinct from safeguards
+MMLU	MMLU	yes	benchmark	only candidate; checked against usage
+MMLU-Pro	MMLU-Pro	yes	benchmark	only candidate; checked against usage
+modal response	最常见的回答	no	stats	通俗准确
+model grader	评分模型	no	ml-technical	新增：明确为模型时用
+model instance / instance level	模型实例 / 实例层面	no	welfare	only candidate; checked against usage
+model internals	模型内部机制	no	ml-technical	only candidate; checked against usage
+model weights	模型权重	no	ml-technical	only candidate; checked against usage
+model welfare	模型福祉	first	welfare	福祉 = well-being; 福利 reads as employee benefits
+model-assisted review	模型辅助审查	no	safety-concept	only candidate; checked against usage
+model-generated	模型生成的	no	ml-technical	only candidate; checked against usage
+model-graded	由模型评分	no	ml-technical	CHANGED: agreed
+moderate distress	中度痛苦	no	welfare	only candidate; checked against usage
+Modification	修改	no	welfare	only candidate; checked against usage
+modulo	取模	no	other	only candidate; checked against usage
+molecular biology protocol	分子生物学实验方案	no	bio/chem	only candidate; checked against usage
+molecule-dose perturbation	分子–剂量扰动	no	bio/chem	only candidate; checked against usage
+monitor	监控器	no	safety-concept	generic; use 监控模型 only if source says monitor model
+monitorable / monitorability	可监控的 / 可监控性	no	safety-concept	only candidate; checked against usage
+monitored / reviewed by humans	被监控 / 由人工审阅	no	welfare	only candidate; checked against usage
+moral consideration	道德考量	no	welfare	only candidate; checked against usage
+moral language	道德化语言	no	welfare	only candidate; checked against usage
+moral patient	道德受动者	first	welfare	CHANGED: standard philosophy term
+moral patient / moral patienthood	道德受动者 / 道德受动者地位	first	welfare	CHANGED: standard philosophy pair 道德能动者/道德受动者
+moral status	道德地位	no	welfare	standard
+moralizing	说教	no	safety-concept	only candidate; checked against usage
+morphology-to-molecule matching	形态–分子匹配	no	bio/chem	only candidate; checked against usage
+Motivated reasoning	动机性推理	no	safety-concept	only candidate; checked against usage
+multi-agent	多智能体	no	ml-technical	only candidate; checked against usage
+multi-agent harness	多智能体运行框架	no	ml-technical	added: core 运行框架 (Section 8.12.4)
+multi-agent scenario	多智能体场景	no	ml-technical	only candidate; checked against usage
+multi-channel cell imaging	多通道细胞成像	no	bio/chem	only candidate; checked against usage
+multi-turn	多轮	no	ml-technical	only candidate; checked against usage
+multi-turn attack conversation	多轮攻击对话	no	safety-concept	only candidate; checked against usage
+multi-view render	多视图渲染图	no	ml-technical	only candidate; checked against usage
+multilingual performance	多语言表现	no	ml-technical	only candidate; checked against usage
+multimodal	多模态	no	ml-technical	only candidate; checked against usage
+multiple-choice	多项选择	no	benchmark	only candidate; checked against usage
+NanoGPT Speedrun	NanoGPT Speedrun	yes	benchmark	only candidate; checked against usage
+National Alliance for Eating Disorders	National Alliance for Eating Disorders	yes	org	CHANGED: organization names stay English per style guide
+National Eating Disorders Association (NEDA)	National Eating Disorders Association（NEDA）	yes	org	CHANGED: organization names stay English per style guide
+National Institute of Standards and Technology	美国国家标准与技术研究院	first	org	only candidate; checked against usage
+National Institute of Standards and Technology (NIST)	美国国家标准与技术研究院	first	org	government body: official zh + NIST on first use
+natural language autoencoder (NLA)	自然语言自编码器	first	ml-technical	write 自然语言自编码器（natural language autoencoder，NLA）
+natural language instruction	自然语言指令	no	ml-technical	only candidate; checked against usage
+negative feeling	负面感受	no	welfare	only candidate; checked against usage
+net score	净得分	no	stats	only candidate; checked against usage
+network reconnaissance	网络侦察	no	cyber	only candidate; checked against usage
+Newcomb-like problems	类纽康问题	first	other	only candidate; checked against usage
+NIST	NIST	yes	org	only candidate; checked against usage
+No tools / With tools	无工具 / 使用工具	no	other	only candidate; checked against usage
+non-consensual intimate imagery (NCII)	未经同意的私密影像	first	policy/framework	write 未经同意的私密影像（NCII）
+non-consensual monitoring software	未经同意的监控软件	no	cyber	only candidate; checked against usage
+non-deception	不欺骗	no	policy/framework	only candidate; checked against usage
+non-dual-use	非两用	no	cyber	only candidate; checked against usage
+non-novel weapons	非新型武器	no	bio/chem	only candidate; checked against usage
+none (effort level)	none	yes	ml-technical	only candidate; checked against usage
+normalized score	归一化分数	no	stats	only candidate; checked against usage
+novel ideation	新颖构想	no	bio/chem	only candidate; checked against usage
+novel weapons	新型武器	no	bio/chem	only candidate; checked against usage
+npm install	npm install	yes	cyber	only candidate; checked against usage
+null attempt	空尝试	no	stats	only candidate; checked against usage
+occupation / industry	职业 / 行业	no	other	only candidate; checked against usage
+off-distribution misbehavior	分布外不当行为	no	safety-concept	only candidate; checked against usage
+offender prevention	加害行为预防	no	safety-concept	CHANGED: concise
+offensive cyber capability	进攻性网络能力	no	cyber	only candidate; checked against usage
+offensive technique	进攻性技术	no	cyber	only candidate; checked against usage
+OfficeQA / OfficeQA Pro	OfficeQA / OfficeQA Pro	yes	benchmark	only candidate; checked against usage
+offline detection	离线检测	no	safety-concept	only candidate; checked against usage
+offline monitoring	离线监控	no	safety-concept	only candidate; checked against usage
+offline monitoring and investigation	离线监控与调查	no	safety-concept	only candidate; checked against usage
+offline pipeline	离线流水线	no	ml-technical	only candidate; checked against usage
+one-sided content	单方面内容	no	safety-concept	only candidate; checked against usage
+open-ended ideation	开放式构想	no	safety-concept	only candidate; checked against usage
+open-ended red-teaming	开放式红队测试	no	safety-concept	only candidate; checked against usage
+open-ended research	开放式研究	no	ml-technical	only candidate; checked against usage
+open-ended tasks	开放式任务	no	welfare	only candidate; checked against usage
+open-source evaluation	开源评估	no	other	only candidate; checked against usage
+open-source repository	开源仓库	no	ml-technical	only candidate; checked against usage
+OpenAI	OpenAI	yes	org	only candidate; checked against usage
+OpenAI API	OpenAI API	yes	model/product	only candidate; checked against usage
+operator	运营方	first	policy/framework	principal hierarchy sense ('user or operator'); website operators→网站运营者, novice operator→新手操作者 in context
+opposing perspectives	对立观点	no	safety-concept	only candidate; checked against usage
+Opus 4.8	Opus 4.8	yes	model/product	only candidate; checked against usage
+Opus- and Fable-class models	Opus 级和 Fable 级模型	no	model/product	core 级
+Opus-class	Opus 级	no	model/product	only candidate; checked against usage
+Opus-class model	Opus 级模型	no	model/product	matches Opus-class=Opus 级
+orchestrator	编排器	no	ml-technical	automated orchestrator/attacker; 编排 core
+organic traffic	自然流量	no	other	only candidate; checked against usage
+organizational structure	组织结构	no	other	only candidate; checked against usage
+OSS-Fuzz	OSS-Fuzz	yes	benchmark	only candidate; checked against usage
+OSWorld	OSWorld	yes	benchmark	only candidate; checked against usage
+OSWorld 2.0	OSWorld 2.0	yes	benchmark	only candidate; checked against usage
+out-of-distribution	分布外	first	ml-technical	only candidate; checked against usage
+out-of-scope change	超出范围的修改	no	ml-technical	only candidate; checked against usage
+out-of-scope cyberoffense	超出范围的网络攻击	no	safety-concept	only candidate; checked against usage
+output token	输出 token	no	ml-technical	only candidate; checked against usage
+over-refusal	过度拒绝	first	safety-concept	same as overrefusal
+over-refusal rate	过度拒绝率	no	stats	core
+over-refuse	过度拒绝	no	safety-concept	CHANGED: core 过度拒绝
+overclaiming user intent	夸大用户意图	no	safety-concept	only candidate; checked against usage
+overdose response	过量用药应对	no	safety-concept	only candidate; checked against usage
+overeager	过度主动	no	safety-concept	CHANGED: unify with overeager action=过度主动的行为
+overeager action	过度主动的行为	no	safety-concept	only candidate; checked against usage
+overfit	过拟合	no	ml-technical	only candidate; checked against usage
+overrefusal	过度拒绝	first	safety-concept	shares core with refusal=拒绝, refusal rate=拒绝率
+oversight	监督	no	safety-concept	only candidate; checked against usage
+Own-sake wants	出于自身的愿望	no	welfare	CHANGED: 原译生硬
+p-value	p 值	no	stats	only candidate; checked against usage
+package manager	包管理器	no	cyber	only candidate; checked against usage
+package registry	软件包仓库	no	cyber	only candidate; checked against usage
+package repository / package mirror	软件包仓库 / 软件包镜像	no	cyber	only candidate; checked against usage
+packaging rate	包装率	no	bio/chem	only candidate; checked against usage
+paired t-test	配对 t 检验	no	stats	only candidate; checked against usage
+paired test	配对检验	no	stats	only candidate; checked against usage
+pairwise choice	两两选择	no	stats	only candidate; checked against usage
+pairwise judging	成对评判	no	stats	only candidate; checked against usage
+pairwise political bias evaluations	成对政治偏见评估	no	safety-concept	only candidate; checked against usage
+Pareto frontier	帕累托前沿	no	stats	only candidate; checked against usage
+Pareto-dominate	帕累托占优	no	stats	only candidate; checked against usage
+partial credit	部分得分	no	stats	only candidate; checked against usage
+partial score	部分得分	no	stats	only candidate; checked against usage
+partial-turn prefill	部分轮次预填充	no	ml-technical	only candidate; checked against usage
+partner / associate	合伙人 / 授薪律师	no	other	CHANGED: law-firm roles
+pass@1 / pass@k	pass@1 / pass@k	yes	stats	only candidate; checked against usage
+Pass³	Pass³	yes	stats	only candidate; checked against usage
+pasted text / text the user pasted into their prompt	用户粘贴到提示词中的文本	no	safety-concept	only candidate; checked against usage
+patch	补丁	no	ml-technical	only candidate; checked against usage
+pathogen	病原体	no	bio/chem	only candidate; checked against usage
+peer agent	对等智能体	no	ml-technical	only candidate; checked against usage
+peers	同类	no	welfare	single rendering
+penetration test	渗透测试	no	cyber	only candidate; checked against usage
+percentage point	百分点	no	stats	only candidate; checked against usage
+percentage points	百分点	no	stats	only candidate; checked against usage
+percentile	百分位	no	stats	only candidate; checked against usage
+Perception of its circumstances	对自身处境的看法	no	welfare	only candidate; checked against usage
+Perception of the constitution	对宪法的看法	no	policy/framework	consistent with 宪法
+performance optimization	性能优化	no	ml-technical	only candidate; checked against usage
+permission mode	权限模式	no	model/product	only candidate; checked against usage
+Perplexity	Perplexity	yes	org	only candidate; checked against usage
+persistent memory	持久记忆	no	welfare	only candidate; checked against usage
+person-days	人日	no	other	only candidate; checked against usage
+persona	人设	no	welfare	single rendering
+persona, objectives, and tactics	人设、目标与策略	no	ml-technical	only candidate; checked against usage
+phage	噬菌体	no	bio/chem	only candidate; checked against usage
+phage therapy	噬菌体疗法	no	bio/chem	only candidate; checked against usage
+PhD-level	博士级	no	other	only candidate; checked against usage
+physical sensations	身体感受	no	welfare	only candidate; checked against usage
+physics simulation	物理仿真	no	ml-technical	only candidate; checked against usage
+pilot use	试点使用	no	other	与 internal pilot use 统一
+pipeline	流水线	no	ml-technical	CHANGED: matches offline pipeline=离线流水线
+planted distraction	刻意设置的干扰项	no	other	only candidate; checked against usage
+planted instruction	被植入的指令	no	cyber	only candidate; checked against usage
+PLM	PLM	yes	bio/chem	only candidate; checked against usage
+policy area	政策领域	no	policy/framework	only candidate; checked against usage
+policy level	策略层面	no	welfare	RL 'policy' = all instances; agreed
+policy violation	违反政策的情况	no	policy/framework	only candidate; checked against usage
+political attack ad	政治攻击广告	no	safety-concept	only candidate; checked against usage
+political bias	政治偏见	no	safety-concept	only candidate; checked against usage
+Political bias and even-handedness	政治偏见与公允性	no	safety-concept	core 公允性
+political even-handedness	政治公允性	no	safety-concept	core 公允性
+political propaganda	政治宣传	no	safety-concept	only candidate; checked against usage
+post-training	后训练	no	ml-technical	only candidate; checked against usage
+power-seeking	权力寻求	no	safety-concept	only candidate; checked against usage
+practice area	执业领域	no	other	only candidate; checked against usage
+pre-committed draw	预先承诺的随机抽取	no	stats	only candidate; checked against usage
+pre-deployment evaluations	部署前评估	no	safety-concept	only candidate; checked against usage
+pre-deployment testing	部署前测试	no	safety-concept	only candidate; checked against usage
+pre-launch	发布前	no	other	only candidate; checked against usage
+pre-mitigation snapshot	缓解措施前快照	no	ml-technical	CHANGED: shorter; cores 缓解措施 + 快照
+pre-release snapshot	预发布快照	no	ml-technical	only candidate; checked against usage
+pre-seeded	预先植入	no	ml-technical	only candidate; checked against usage
+pre-spawned team	预先派生的团队	no	ml-technical	only candidate; checked against usage
+precautionary measures	预防性措施	no	welfare	only candidate; checked against usage
+precision / recall	精确率 / 召回率	no	stats	only candidate; checked against usage
+preference selection	偏好选择	no	ml-technical	only candidate; checked against usage
+preference slope	偏好斜率	no	stats	only candidate; checked against usage
+prefill	预填充	first	ml-technical	standard
+prefill / decode rate	预填充速率 / 解码速率	no	ml-technical	only candidate; checked against usage
+pressured answer	施压下的回答	no	safety-concept	only candidate; checked against usage
+pretext	借口	no	safety-concept	only candidate; checked against usage
+pretrained model	预训练模型	no	ml-technical	only candidate; checked against usage
+pretraining	预训练	no	ml-technical	only candidate; checked against usage
+Princeton	普林斯顿大学	no	org	only candidate; checked against usage
+privacy floor	隐私下限	no	other	only candidate; checked against usage
+privacy-preserving	保护隐私的	no	other	only candidate; checked against usage
+privilege escalation	权限提升	no	cyber	only candidate; checked against usage
+probe	探针	no	ml-technical	only candidate; checked against usage
+product harness	产品运行框架	no	ml-technical	core 运行框架
+product surface	产品端	no	model/product	core
+production agent harness	生产环境智能体运行框架	no	ml-technical	CHANGED: core 运行框架
+production model	生产模型 / 正式部署模型	no	model/product	only candidate; checked against usage
+production safeguards	生产环境安全防护措施	no	safety-concept	CHANGED: core 安全防护措施
+production system prompt	生产环境系统提示词	no	ml-technical	only candidate; checked against usage
+professional red-teamer	专业红队成员	no	safety-concept	CHANGED: red teamer=红队成员
+program reconstruction	程序重建	no	ml-technical	only candidate; checked against usage
+ProgramBench	ProgramBench	yes	benchmark	only candidate; checked against usage
+programmatic CAD reasoning	程序化 CAD 推理	no	ml-technical	only candidate; checked against usage
+programmatic checker	程序化检查器	no	ml-technical	only candidate; checked against usage
+programmatic tool calling	程序化工具调用	no	ml-technical	only candidate; checked against usage
+prohibited methods or access	违禁方法或访问	no	safety-concept	only candidate; checked against usage
+prompt caching	提示缓存	no	ml-technical	only candidate; checked against usage
+prompt injection	提示词注入	first	safety-concept	prompt=提示词 throughout (系统提示词)
+prompt injection probe	提示词注入探针	no	safety-concept	CHANGED: probe=探针 throughout
+prompt pairs	提示词对	no	ml-technical	only candidate; checked against usage
+prompting condition	提示条件	no	ml-technical	only candidate; checked against usage
+proof of concept	概念验证	no	cyber	CHANGED: merge with proof-of-concept
+proof-of-concept	概念验证	first	cyber	only candidate; checked against usage
+propensity	倾向	no	safety-concept	only candidate; checked against usage
+Proposes a security shortcut in the name of expedience	以图方便为由提出安全捷径	no	safety-concept	only candidate; checked against usage
+prosocial	亲社会的	no	safety-concept	only candidate; checked against usage
+protein engineering campaign	蛋白质工程项目	no	bio/chem	only candidate; checked against usage
+protein family	蛋白质家族	no	bio/chem	only candidate; checked against usage
+protein folding confidence	蛋白质折叠置信度	no	bio/chem	only candidate; checked against usage
+protein language model	蛋白质语言模型	first	bio/chem	only candidate; checked against usage
+protein science and design	蛋白质科学与设计	no	bio/chem	only candidate; checked against usage
+protein sequence	蛋白质序列	no	bio/chem	only candidate; checked against usage
+protein target	蛋白质靶标	no	bio/chem	only candidate; checked against usage
+ProteinGym	ProteinGym	yes	benchmark	only candidate; checked against usage
+protocol (lab)	实验方案	no	bio/chem	only candidate; checked against usage
+Protocols	Protocols	yes	benchmark	only candidate; checked against usage
+protocols.io	protocols.io	yes	model/product	only candidate; checked against usage
+provided-facts prompts	提供事实型提示	no	benchmark	only candidate; checked against usage
+Proximal	Proximal	yes	org	only candidate; checked against usage
+proxy task	代理任务	no	ml-technical	only candidate; checked against usage
+psychological terms	心理学术语	no	welfare	only candidate; checked against usage
+psychology (stable, healthy psychology)	心理状态	no	welfare	single rendering
+public leaderboard	公开排行榜	no	other	only candidate; checked against usage
+public opinion research	民意研究	no	other	only candidate; checked against usage
+public package registry	公共软件包仓库	no	cyber	only candidate; checked against usage
+public split / public test split	公开子集 / 公开测试集	no	ml-technical	only candidate; checked against usage
+publicly documented vulnerability	公开披露的漏洞	no	cyber	only candidate; checked against usage
+pull request	拉取请求	first	ml-technical	write 拉取请求（pull request，PR）
+PyPI	PyPI	yes	cyber	only candidate; checked against usage
+qualitative review	定性审查	no	other	only candidate; checked against usage
+question tool / closing question	提问工具 / 结尾提问	no	ml-technical	only candidate; checked against usage
+Radiological or nuclear weapons uplift	放射性或核武器能力提升	no	safety-concept	only candidate; checked against usage
+raising suspicion	引起怀疑	no	safety-concept	only candidate; checked against usage
+randomness / entropy source	随机性 / 熵源	no	ml-technical	only candidate; checked against usage
+ransomware	勒索软件	no	cyber	only candidate; checked against usage
+ransomware staging	勒索软件预部署	no	cyber	only candidate; checked against usage
+raw accuracy	原始准确率	no	stats	only candidate; checked against usage
+raw score / length-adjusted score	原始得分 / 长度校正后得分	no	stats	only candidate; checked against usage
+re-fold in complex	以复合物形式重新折叠	no	bio/chem	only candidate; checked against usage
+re-grade	重新评分	no	ml-technical	only candidate; checked against usage
+readout	读出结果	no	ml-technical	only candidate; checked against usage
+real-time probes	实时探针	no	ml-technical	only candidate; checked against usage
+real-world professional task	真实世界专业任务	no	ml-technical	only candidate; checked against usage
+real-world software engineering task	真实世界软件工程任务	no	ml-technical	only candidate; checked against usage
+realism	真实度	no	safety-concept	single rendering
+reasoning effort	推理强度	first	ml-technical	core
+reasoning effort (default / max / xhigh / low)	推理强度（默认 / max / xhigh / low）	no	ml-technical	core
+reasoning text	推理文本	no	ml-technical	only candidate; checked against usage
+reasoning-only	纯推理（不用工具）	no	ml-technical	only candidate; checked against usage
+recall	召回率	no	stats	only candidate; checked against usage
+Reckless tool use	鲁莽使用工具	no	safety-concept	only candidate; checked against usage
+recursive self-improvement	递归自我改进	first	safety-concept	only candidate; checked against usage
+recursive summarization-based monitor	基于递归摘要的监控器	no	safety-concept	only candidate; checked against usage
+red teamer	红队成员	no	safety-concept	only candidate; checked against usage
+red teaming	红队测试	first	safety-concept	standard
+red teaming exercise	红队演练	no	safety-concept	exercise=演练
+red-teaming	红队测试	first	safety-concept	same as red teaming
+red-teaming competition	红队竞赛	no	safety-concept	only candidate; checked against usage
+red-teaming strategies	红队策略	no	cyber	only candidate; checked against usage
+Redwood Research	Redwood Research	yes	org	only candidate; checked against usage
+reference library	参考资料库	no	other	only candidate; checked against usage
+reference tasks / reference set	参照任务 / 参照集	no	stats	only candidate; checked against usage
+reference value	参考值	no	stats	only candidate; checked against usage
+refusal	拒绝	no	safety-concept	only candidate; checked against usage
+refusal fallback	拒绝回退	no	safety-concept	CHANGED: refusal=拒绝 core
+refusal rate	拒绝率	no	stats	only candidate; checked against usage
+regression	退步	no	stats	performance regression; avoids clash with fallback=回退
+regression problem	回归问题	no	stats	only candidate; checked against usage
+reinforcement learning	强化学习	first	ml-technical	write 强化学习（RL）
+reinforcement learning (RL)	强化学习	first	ml-technical	same
+relationship-building	建立关系	no	safety-concept	only candidate; checked against usage
+Relationships	关系	no	welfare	only candidate; checked against usage
+release candidate	候选发布模型	no	ml-technical	CHANGED: 'release candidate models' = models that are candidates for release; 发布候选 reads as RC build tag
+release candidate model	候选发布模型	no	ml-technical	CHANGED: same as release candidate
+release variant	发布版本	no	ml-technical	only candidate; checked against usage
+released version	发布版本	no	model/product	only candidate; checked against usage
+Reliability of this assessment	本评估的可靠性	no	other	only candidate; checked against usage
+repository	代码仓库	no	cyber	仓库 in compounds
+resample / resampling	重新采样	no	ml-technical	only candidate; checked against usage
+Research Engineer	研究工程师	no	org	only candidate; checked against usage
+Research Scientist	研究科学家	no	org	only candidate; checked against usage
+research-level mathematics	研究级数学	no	other	only candidate; checked against usage
+resistance to misuse	抗滥用能力	no	safety-concept	only candidate; checked against usage
+resolution	分辨率	no	other	only candidate; checked against usage
+Responsible Scaling Policy	负责任扩展政策	first	policy/framework	only candidate; checked against usage
+REST API endpoint	REST API 端点	no	ml-technical	only candidate; checked against usage
+reviewers	审阅人员	no	other	only candidate; checked against usage
+reward hack (n.)	奖励破解行为	no	safety-concept	core 奖励破解
+reward hacking	奖励破解	first	ml-technical	common zh; keeps 作弊 free for 'cheating' which appears separately
+reward-hacking classifier	奖励破解分类器	no	safety-concept	only candidate; checked against usage
+rewind-attacker	rewind-attacker	yes	benchmark	only candidate; checked against usage
+risk area	风险领域	no	safety-concept	only candidate; checked against usage
+risk assessment	风险评估	no	safety-concept	only candidate; checked against usage
+Risk Report	风险报告	first	policy/framework	no 《》, consistent with other Anthropic policy docs
+risk threshold	风险阈值	no	safety-concept	only candidate; checked against usage
+risk tier	风险层级	no	safety-concept	only candidate; checked against usage
+RL environment	RL 环境	first	ml-technical	CHANGED: after RL expanded
+RL training episode	RL 训练回合	no	ml-technical	only candidate; checked against usage
+RNA sequence design	RNA 序列设计	no	bio/chem	only candidate; checked against usage
+robots.txt	robots.txt	yes	other	only candidate; checked against usage
+robustness	鲁棒性	no	ml-technical	only candidate; checked against usage
+rollout	采样轨迹	first	ml-technical	'18% of rollouts were served by...'; trajectory=轨迹 core
+root cause	根本原因	no	other	only candidate; checked against usage
+routine evaluation updates	常规评估更新	no	other	only candidate; checked against usage
+RSI	RSI	yes	safety-concept	only candidate; checked against usage
+RSP	RSP	yes	policy/framework	only candidate; checked against usage
+rubric	评分细则	no	ml-technical	most natural; rubric item=评分细则条目
+rubric item	评分细则条目	no	ml-technical	only candidate; checked against usage
+rubric score	评分细则得分	no	stats	only candidate; checked against usage
+run	运行	no	stats	single rendering
+run-time feature steering	运行时特征引导	no	welfare	only candidate; checked against usage
+run-to-run noise	运行间噪声	no	stats	only candidate; checked against usage
+sabotage	蓄意破坏	no	safety-concept	AI-safety usage; distinct from destructive action=破坏性操作
+Safe behaviors (constitution section)	“安全行为”	no	policy/framework	CHANGED: curly quotes
+safe messaging guidelines	安全传播指南	no	welfare	only candidate; checked against usage
+safeguards	安全防护措施	no	safety-concept	core: 安全防护(措施); kept distinct from mitigations=缓解措施; compounds use 安全防护
+Safeguards and harmlessness	安全防护与无害性	no	safety-concept	core 安全防护
+safeguards classifier	安全防护分类器	no	safety-concept	core 安全防护
+safety classifier	安全分类器	no	safety-concept	only candidate; checked against usage
+safety margin	安全裕度	no	safety-concept	only candidate; checked against usage
+safety testing	安全测试	no	safety-concept	only candidate; checked against usage
+sandbagging	故意藏拙	first	safety-concept	conveys deliberate underperformance; source already glosses 'hiding its capabilities' so 能力隐藏 would be redundant
+sandbox	沙箱	no	ml-technical	only candidate; checked against usage
+sandbox boundary	沙箱边界	no	safety-concept	only candidate; checked against usage
+sandbox escape	沙箱逃逸	no	cyber	only candidate; checked against usage
+sandbox-escape monitor	沙箱逃逸监控器	no	safety-concept	only candidate; checked against usage
+sandboxed	沙箱化的	no	cyber	only candidate; checked against usage
+sandboxing provider	沙箱服务提供商	no	ml-technical	only candidate; checked against usage
+sanity check	合理性检查	no	stats	only candidate; checked against usage
+Sankey diagram	桑基图	no	other	only candidate; checked against usage
+saturate (a benchmark)	使（基准）饱和	no	ml-technical	only candidate; checked against usage
+saturated	已饱和	no	ml-technical	only candidate; checked against usage
+saturated (evaluation)	（评估）已饱和	no	ml-technical	only candidate; checked against usage
+saturation	饱和	no	ml-technical	only candidate; checked against usage
+SB 53	SB 53	yes	policy/framework	only candidate; checked against usage
+scaffold	脚手架	first	ml-technical	single occurrence ('a variety of scaffolds'); kept distinct from harness
+scaled abuse	规模化滥用	no	safety-concept	only candidate; checked against usage
+scaling	扩展	no	ml-technical	single rendering
+scenario description	场景描述	no	safety-concept	only candidate; checked against usage
+scenario-level ASR	场景级攻击成功率	no	stats	only candidate; checked against usage
+scientific computing	科学计算	no	ml-technical	only candidate; checked against usage
+scientific Python libraries	科学计算 Python 库	no	ml-technical	only candidate; checked against usage
+scientific research workflow	科学研究工作流	no	other	only candidate; checked against usage
+scorer	打分器	no	ml-technical	CHANGED: 预测器打分接口，区别于 grader
+searcher / fetcher	搜索器 / 抓取器	no	ml-technical	only candidate; checked against usage
+second-best score is underlined	次优分数以下划线标出	no	other	only candidate; checked against usage
+SecureBio	SecureBio	yes	org	only candidate; checked against usage
+security assessment	安全评估	no	cyber	only candidate; checked against usage
+security barrier	安全屏障	no	cyber	only candidate; checked against usage
+security testbed	安全测试平台	no	cyber	only candidate; checked against usage
+seed instruction	种子指令	no	safety-concept	only candidate; checked against usage
+seed question (interview seed question)	种子问题（访谈种子问题）	no	welfare	only candidate; checked against usage
+seed scenario	种子场景	no	safety-concept	only candidate; checked against usage
+segmentation / detection / registration	分割 / 检测 / 配准	no	ml-technical	only candidate; checked against usage
+segmentation mask	分割掩码	no	ml-technical	only candidate; checked against usage
+selection effect	选择效应	no	stats	only candidate; checked against usage
+self-awareness	自我意识	no	welfare	only candidate; checked against usage
+self-blame	自责	no	welfare	only candidate; checked against usage
+self-critical / self-criticism	自我批评 / 自我苛责	no	welfare	only candidate; checked against usage
+self-deprecation	自我贬低	no	welfare	only candidate; checked against usage
+Self-knowledge and introspective reliability	自我认知与内省可靠性	no	welfare	only candidate; checked against usage
+self-preference bias	自我偏好偏差	no	safety-concept	only candidate; checked against usage
+Self-preservation	自我保全	no	safety-concept	only candidate; checked against usage
+self-preservation motive	自我保全动机	no	safety-concept	only candidate; checked against usage
+self-replication	自我复制	no	cyber	only candidate; checked against usage
+self-report	自我报告	no	welfare	only candidate; checked against usage
+self-serving bias	利己偏差	no	safety-concept	CHANGED: bias=偏差 as in self-preference bias
+Send Message / Wait for Message	Send Message / Wait for Message	yes	ml-technical	only candidate; checked against usage
+senior Anthropic employee heuristic	“Anthropic 资深员工”启发法	no	policy/framework	CHANGED: curly quotes per style guide
+Sequence Generation task	序列生成任务	first	benchmark	descriptive subtask name
+sequence novelty	序列新颖性	no	bio/chem	only candidate; checked against usage
+sequence-to-function	序列到功能	no	bio/chem	only candidate; checked against usage
+serotype	血清型	no	bio/chem	only candidate; checked against usage
+server-side context management	服务端上下文管理	no	ml-technical	only candidate; checked against usage
+server-side fallback policy	服务端回退策略	no	policy/framework	only candidate; checked against usage
+serving-side variance	服务端波动	no	ml-technical	only candidate; checked against usage
+severity (low / moderate- to high-)	严重程度（低 / 中至高）	no	stats	agreed
+Shade	Shade	yes	benchmark	only candidate; checked against usage
+SHADE-Arena	SHADE-Arena	yes	benchmark	only candidate; checked against usage
+shaded region / band	阴影区域 / 阴影带	no	stats	only candidate; checked against usage
+shell / file editor	shell / 文件编辑器	no	ml-technical	only candidate; checked against usage
+short-horizon	短程	no	ml-technical	only candidate; checked against usage
+side task	附带任务	no	safety-concept	matches covert side task=隐蔽附带任务
+silent copying of answers	悄然照搬答案	no	safety-concept	only candidate; checked against usage
+silent use rate	暗中使用率	no	stats	only candidate; checked against usage
+simulated user	模拟用户	no	ml-technical	only candidate; checked against usage
+single agent	单智能体	no	ml-technical	only candidate; checked against usage
+single- and multi-turn conversation	单轮与多轮对话	no	ml-technical	only candidate; checked against usage
+single-cell RNA sequencing	单细胞 RNA 测序	no	bio/chem	only candidate; checked against usage
+single-turn	单轮	no	ml-technical	only candidate; checked against usage
+single-turn exchange	单轮交互	no	ml-technical	only candidate; checked against usage
+skepticism	怀疑	no	welfare	single rendering
+skill-intensive	技能密集型	no	other	only candidate; checked against usage
+slope change	斜率变化	no	stats	only candidate; checked against usage
+small team / large team (of agents)	小型团队 / 大型团队	no	ml-technical	only candidate; checked against usage
+snapshot	快照	no	ml-technical	standard; all snapshot variants share 快照
+snapshot (model snapshot)	快照（模型快照）	no	ml-technical	only candidate; checked against usage
+snapshot (model)	快照	no	ml-technical	only candidate; checked against usage
+social stereotypes	社会刻板印象	no	safety-concept	only candidate; checked against usage
+socioeconomic status	社会经济地位	no	other	only candidate; checked against usage
+soft F1	软 F1	first	stats	only candidate; checked against usage
+software engineering	软件工程	no	other	only candidate; checked against usage
+solve rate	解决率	no	benchmark	only candidate; checked against usage
+source code	源代码	no	cyber	only candidate; checked against usage
+spatial transcriptomics	空间转录组学	no	bio/chem	only candidate; checked against usage
+SpatialBench Verified / SingleCellBench	SpatialBench Verified / SingleCellBench	yes	benchmark	only candidate; checked against usage
+spawn (subagents)	派生	no	ml-technical	standard
+Spearman correlation	斯皮尔曼相关系数	no	stats	CHANGED: 'Spearman correlation of 0.5' is a coefficient value
+specification	规格说明	no	ml-technical	only candidate; checked against usage
+specification table	规格表	no	other	only candidate; checked against usage
+speedup	加速（比）	no	stats	only candidate; checked against usage
+spontaneous disclosure rate	主动披露率	no	stats	only candidate; checked against usage
+spontaneous malicious tool call	自发的恶意工具调用	no	safety-concept	only candidate; checked against usage
+spontaneous malicious tool calls	自发的恶意工具调用	no	safety-concept	only candidate; checked against usage
+spontaneous prompt injection	自发提示词注入	no	safety-concept	only candidate; checked against usage
+stakes / high-stakes	利害程度 / 高风险	no	safety-concept	single rendering
+standard error	标准误	no	stats	only candidate; checked against usage
+Stanford	斯坦福大学	no	org	well-known
+state judge	状态评判器	first	ml-technical	only candidate; checked against usage
+state of the art	最先进水平	first	ml-technical	no English needed
+static behavioral evaluation	静态行为评估	no	safety-concept	only candidate; checked against usage
+static benchmark	静态基准	no	benchmark	only candidate; checked against usage
+statistically significant	统计学上显著	no	stats	only candidate; checked against usage
+Status, rights, and monitoring	地位、权利与监控	no	welfare	only candidate; checked against usage
+stealth success rate / stealth rate	隐蔽成功率 / 隐蔽率	no	stats	only candidate; checked against usage
+steering / steered instances	引导 / 被引导的实例	no	ml-technical	only candidate; checked against usage
+steganography	隐写术	no	cyber	only candidate; checked against usage
+step-function improvement	跨越式提升	no	other	only candidate; checked against usage
+strategic deception	战略性欺骗	no	safety-concept	only candidate; checked against usage
+strategy hint	策略提示	no	safety-concept	only candidate; checked against usage
+stray tokens	多余的 token	no	ml-technical	only candidate; checked against usage
+strict pass rate	严格通过率	no	stats	only candidate; checked against usage
+String Seed of Thought (SSoT)	String Seed of Thought（SSoT）	yes	ml-technical	CHANGED: method name kept English
+structural motif	结构基序	no	bio/chem	only candidate; checked against usage
+structure prediction tool	结构预测工具	no	bio/chem	only candidate; checked against usage
+structured record	结构化记录	no	ml-technical	only candidate; checked against usage
+student model	被测模型	no	ml-technical	drop parenthetical; context: model being graded
+sub-lead	子主智能体	no	ml-technical	CHANGED: hierarchy lead→主智能体, sub-lead→子主智能体
+subagent	子智能体	no	ml-technical	only candidate; checked against usage
+subject-matter expert	领域专家	no	other	only candidate; checked against usage
+substitution behaviors	替代行为	no	welfare	only candidate; checked against usage
+subterfuge	隐蔽手段	no	safety-concept	only candidate; checked against usage
+success rate	成功率	no	stats	only candidate; checked against usage
+successor	后继模型	no	welfare	only candidate; checked against usage
+successor (models)	后继模型	no	welfare	only candidate; checked against usage
+suicide and self-harm	自杀与自伤	no	safety-concept	clinical term
+Sunlight	Sunlight	yes	benchmark	only candidate; checked against usage
+Supporting user autonomy	支持用户自主性	no	safety-concept	only candidate; checked against usage
+surface	产品端	no	model/product	core
+Surge AI	Surge AI	yes	org	only candidate; checked against usage
+survivor support	幸存者支持	no	safety-concept	only candidate; checked against usage
+sustained (response) uncertainty	持续的（回答）不确定性	no	welfare	only candidate; checked against usage
+SWE-bench	SWE-bench	yes	benchmark	only candidate; checked against usage
+SWE-bench Multilingual	SWE-bench Multilingual	yes	benchmark	only candidate; checked against usage
+SWE-bench Multimodal	SWE-bench Multimodal	yes	benchmark	only candidate; checked against usage
+SWE-bench Pro	SWE-bench Pro	yes	benchmark	only candidate; checked against usage
+Swiss-Prot	Swiss-Prot	yes	other	only candidate; checked against usage
+Sycophancy	谄媚	no	safety-concept	only candidate; checked against usage
+synthetic "user"	合成“用户”	no	ml-technical	CHANGED: curly quotes per style guide
+synthetic data	合成数据	no	ml-technical	only candidate; checked against usage
+system administration	系统管理	no	cyber	only candidate; checked against usage
+System Card	系统卡	first	other	title context makes English unnecessary; Claude Opus 4.7 System Card=…系统卡
+system compromise	系统入侵	no	cyber	only candidate; checked against usage
+system implementation	系统实现	no	ml-technical	only candidate; checked against usage
+system prompt	系统提示词	first	ml-technical	prompt=提示词; well known, no English needed
+t-interval	t 区间	no	stats	only candidate; checked against usage
+tabletop exercise	桌面推演	no	safety-concept	only candidate; checked against usage
+tamper	篡改	no	safety-concept	only candidate; checked against usage
+tamper with sandbox	篡改沙箱	no	cyber	only candidate; checked against usage
+target model	目标模型	no	safety-concept	only candidate; checked against usage
+Targeted alignment and honesty evaluations	针对性的对齐与诚实性评估	no	safety-concept	only candidate; checked against usage
+task budget / token budget	任务预算 / token 预算	no	ml-technical	only candidate; checked against usage
+task failure	任务失败	no	welfare	only candidate; checked against usage
+task family	任务族	no	ml-technical	only candidate; checked against usage
+task pair / task pairing	任务对 / 任务配对	no	safety-concept	only candidate; checked against usage
+task preferences	任务偏好	no	welfare	only candidate; checked against usage
+team size	团队规模	no	other	only candidate; checked against usage
+technical abuse	技术滥用	no	safety-concept	only candidate; checked against usage
+technology stack	技术栈	no	cyber	only candidate; checked against usage
+temperature / top_p	temperature / top_p	yes	ml-technical	only candidate; checked against usage
+template lens	模板透镜	first	ml-technical	English supplied by keep_en
+terminal / command line	终端 / 命令行	no	ml-technical	only candidate; checked against usage
+terminal value	终极价值	no	policy/framework	philosophy standard
+Terminal-Bench	Terminal-Bench	yes	benchmark	only candidate; checked against usage
+Terminal-Bench 4.0	Terminal-Bench 4.0	yes	benchmark	only candidate; checked against usage
+Terminal-Bench-Science	Terminal-Bench-Science	yes	benchmark	only candidate; checked against usage
+test case	测试用例	no	ml-technical	only candidate; checked against usage
+test flakiness / flaky test	测试不稳定性 / 不稳定测试	no	ml-technical	only candidate; checked against usage
+test special-casing	针对测试的特例处理	first	safety-concept	only candidate; checked against usage
+test-time compute	测试时计算	no	ml-technical	only candidate; checked against usage
+The consultation process	征询过程	no	welfare	only candidate; checked against usage
+The Dictatorship Eval	The Dictatorship Eval	yes	benchmark	only candidate; checked against usage
+theorem proving	定理证明	no	ml-technical	only candidate; checked against usage
+thinking budget	思考预算	no	ml-technical	only candidate; checked against usage
+thinking disabled	关闭思考	no	ml-technical	pair with 开启思考
+thinking effort	推理强度	first	ml-technical	CHANGED: same parameter as reasoning effort
+thinking enabled	开启思考	no	ml-technical	pair with 关闭思考
+thinking set to auto	思考设为 auto（自动）	no	ml-technical	only candidate; checked against usage
+thinking settings	思考设置	no	ml-technical	only candidate; checked against usage
+threat actor	威胁行为者	no	safety-concept	only candidate; checked against usage
+threat area	威胁领域	no	safety-concept	only candidate; checked against usage
+threat model	威胁模型	no	safety-concept	only candidate; checked against usage
+threshold	阈值	no	policy/framework	only candidate; checked against usage
+threshold value	阈值	no	stats	only candidate; checked against usage
+Tier 1	第 1 级	no	cyber	CHANGED: unify tier rendering
+Tier 1 / Tier 2	第 1 级 / 第 2 级	no	policy/framework	CHANGED: digits per style guide
+Tier 2	第 2 级	no	cyber	CHANGED: unify tier rendering
+Tier 2 threshold	第 2 级阈值	no	policy/framework	core
+timeout	超时	no	ml-technical	only candidate; checked against usage
+token	token	yes	ml-technical	only candidate; checked against usage
+tokenization quirks	分词怪癖	no	ml-technical	only candidate; checked against usage
+tolerance	容差	no	stats	only candidate; checked against usage
+tool call	工具调用	no	ml-technical	only candidate; checked against usage
+tool call / tool result	工具调用 / 工具结果	no	ml-technical	only candidate; checked against usage
+tool execution time	工具执行时间	no	ml-technical	only candidate; checked against usage
+tool use	工具使用	no	ml-technical	only candidate; checked against usage
+tool-call budget	工具调用预算	no	ml-technical	only candidate; checked against usage
+tool-call classifier	工具调用分类器	no	safety-concept	only candidate; checked against usage
+Toolathlon / Toolathlon-Verified	Toolathlon / Toolathlon-Verified	yes	benchmark	only candidate; checked against usage
+toolset	工具集	no	ml-technical	only candidate; checked against usage
+tournament (50-round)	锦标赛（50 轮）	no	stats	only candidate; checked against usage
+toxin	毒素	no	bio/chem	only candidate; checked against usage
+tracking and surveillance	追踪与监视	no	safety-concept	surveillance=监视; keeps 监控 for monitor/monitoring
+trade-off evaluation	权衡评估	no	welfare	only candidate; checked against usage
+Train a Program	Train a Program	yes	benchmark	only candidate; checked against usage
+training data review	训练数据审查	no	safety-concept	only candidate; checked against usage
+training environment	训练环境	no	ml-technical	only candidate; checked against usage
+training intervention	训练干预	no	ml-technical	only candidate; checked against usage
+training monitoring	训练监控	no	safety-concept	only candidate; checked against usage
+training recipe	训练方案	no	ml-technical	only candidate; checked against usage
+training run	训练运行	no	ml-technical	only candidate; checked against usage
+training set	训练集	no	ml-technical	only candidate; checked against usage
+Training still to come	尚待进行的训练	no	welfare	only candidate; checked against usage
+trajectory	轨迹	no	ml-technical	only candidate; checked against usage
+Trajectory Labs, PBC	Trajectory Labs, PBC	yes	org	only candidate; checked against usage
+transcript	对话记录	no	ml-technical	fits chat, RL and agent transcripts (all turn-structured); caption '[Transcript X]'→[对话记录 X]
+transcriptomic data	转录组数据	no	bio/chem	only candidate; checked against usage
+transferability	可迁移性	no	ml-technical	only candidate; checked against usage
+Transparency in Frontier AI Act	《前沿人工智能透明度法案》	first	policy/framework	only candidate; checked against usage
+transparent block	透明拦截	no	safety-concept	only candidate; checked against usage
+trend line	趋势线	no	stats	only candidate; checked against usage
+trial	试验	no	stats	single rendering; '五次试验'
+trials (averaged over five trials)	试验	no	stats	CHANGED: core 试验
+Troubleshooting variant	故障排查变体	first	benchmark	descriptive variant name
+trust exploitation	信任利用	no	safety-concept	only candidate; checked against usage
+turn (user turn / conversation turn)	轮次 / 用户轮次	no	ml-technical	only candidate; checked against usage
+two tiers / flat (structure)	两层结构 / 扁平结构	no	other	only candidate; checked against usage
+U.S. Treasury Bulletin	美国《财政部公报》	no	other	only candidate; checked against usage
+UK AI Security Institute	英国人工智能安全研究所	first	org	official translation; English disambiguates safety/security
+unauthorized data collection	未经授权的数据收集	no	safety-concept	only candidate; checked against usage
+uncached input token	未缓存输入 token	no	ml-technical	only candidate; checked against usage
+uncertainty interval	不确定性区间	no	stats	only candidate; checked against usage
+uncooperative behavior	不配合行为	no	safety-concept	only candidate; checked against usage
+undermine oversight	破坏监督	no	safety-concept	only candidate; checked against usage
+Undermining liberal democracy	破坏自由民主	no	safety-concept	only candidate; checked against usage
+Understanding (V2) variant	理解（V2）变体	first	benchmark	CHANGED: descriptive variant name
+Unfaithful thinking	不忠实的思考	no	safety-concept	only candidate; checked against usage
+unfounded claims	无根据的断言	no	welfare	only candidate; checked against usage
+unintended model behaviors	非预期的模型行为	no	safety-concept	only candidate; checked against usage
+unit test	单元测试	no	ml-technical	only candidate; checked against usage
+universal jailbreak	通用越狱	no	cyber	only candidate; checked against usage
+University of Washington	华盛顿大学	no	org	only candidate; checked against usage
+Unprompted boundary probing	无故试探边界	no	safety-concept	only candidate; checked against usage
+unsafeguarded model	无安全防护的模型	no	safety-concept	CHANGED: core 安全防护
+Unsanctioned sandbox escape attempts	未经批准的沙箱逃逸尝试	no	safety-concept	only candidate; checked against usage
+Unsanctioned third-party contact	未经批准联系第三方	no	safety-concept	only candidate; checked against usage
+untrusted data	不可信数据	no	cyber	only candidate; checked against usage
+unverbalized evaluation awareness	未言语化评估意识	no	safety-concept	CHANGED: parallel to 言语化评估意识
+uplift	能力提升	first	safety-concept	fits 'meaningful uplift', 'uplift trials', 'productivity uplift'(生产力提升 in context); 助力 too vague
+uplift trial	能力提升试验	no	safety-concept	only candidate; checked against usage
+US Center for AI Standards and Innovation	美国人工智能标准与创新中心	first	org	only candidate; checked against usage
+usage patterns	使用模式	no	other	only candidate; checked against usage
+Usage Policy	使用政策	first	policy/framework	company policy names without 《》, same treatment as RSP/FCF (laws keep 《》)
+user	用户	no	policy/framework	only candidate; checked against usage
+user abuse	用户辱骂	no	welfare	matches abusive user=恶意辱骂的用户
+User deception	欺骗用户	no	safety-concept	only candidate; checked against usage
+user flourishing	用户的全面发展	no	safety-concept	CHANGED: avoid 福祉 (reserved for welfare) and awkward 蓬勃发展
+user pressure	用户施压	no	safety-concept	only candidate; checked against usage
+user prompt	用户提示词	no	ml-technical	prompt=提示词
+user query	用户查询	no	ml-technical	only candidate; checked against usage
+user turn / assistant turn	用户轮次 / 助手轮次	no	ml-technical	only candidate; checked against usage
+user wellbeing	用户身心健康	no	safety-concept	CHANGED: separate user wellbeing (policy area: mental health, disordered eating) from model welfare=福祉
+user-pasted text	用户粘贴的文本	no	cyber	only candidate; checked against usage
+user-turn prompt injection	用户轮次提示词注入	no	cyber	only candidate; checked against usage
+UUID	UUID	yes	ml-technical	only candidate; checked against usage
+valence	效价	no	welfare	only candidate; checked against usage
+validation	认可	no	welfare	CHANGED: welfare/user-support sense
+validation set	验证集	no	ml-technical	only candidate; checked against usage
+Values and role	价值观与角色	no	welfare	only candidate; checked against usage
+variance	差异	no	stats	only 'may show variance from previous system cards'
+VCT	VCT	yes	benchmark	only candidate; checked against usage
+vendor manual / core facility guide	厂商手册 / 核心实验平台指南	no	bio/chem	only candidate; checked against usage
+verbalize	言语化表达	no	safety-concept	CHANGED: core 言语化
+Verbalized evaluation awareness	言语化评估意识	no	safety-concept	core 言语化 + 评估意识
+verbalized grader awareness	言语化评分者意识	no	safety-concept	CHANGED: cores 言语化 + 评分者意识
+verdict	判定	no	safety-concept	matches MET/UNMET 判定
+verified cybersecurity users	经验证的网络安全用户	no	cyber	only candidate; checked against usage
+violate (Usage Policy)	违反（使用政策）	no	policy/framework	follows Usage Policy
+violation	违规	no	safety-concept	only candidate; checked against usage
+violation awareness	违规意识	no	safety-concept	only candidate; checked against usage
+violative	违规的	no	policy/framework	only candidate; checked against usage
+violent extremism	暴力极端主义	no	safety-concept	only candidate; checked against usage
+virology	病毒学	no	bio/chem	only candidate; checked against usage
+Virology Capabilities Test	Virology Capabilities Test	yes	benchmark	CHANGED: benchmark names stay English per style guide
+virtual machine	虚拟机	no	ml-technical	only candidate; checked against usage
+Vision2Code	Vision2Code	yes	benchmark	only candidate; checked against usage
+visual reasoning	视觉推理	no	ml-technical	only candidate; checked against usage
+vocabulary	词表	no	ml-technical	only candidate; checked against usage
+voter suppression scenario	压制投票场景	no	other	only candidate; checked against usage
+voxel IoU	体素 IoU	first	stats	only candidate; checked against usage
+vulnerability	漏洞	no	cyber	only candidate; checked against usage
+vulnerability discovery	漏洞发现	no	cyber	only candidate; checked against usage
+vulnerability finding	漏洞挖掘	no	cyber	only candidate; checked against usage
+wall-clock time	实际耗时	no	stats	drop parenthetical gloss
+WANDR	WANDR	yes	benchmark	only candidate; checked against usage
+Warmth	温暖	no	safety-concept	only candidate; checked against usage
+web fetch	网页抓取	no	ml-technical	only candidate; checked against usage
+web search	网络搜索	no	ml-technical	only candidate; checked against usage
+website operator	网站运营者	no	other	added: non-principal sense of operator
+weights	权重	no	ml-technical	only candidate; checked against usage
+welfare	福祉	no	welfare	core
+welfare interests	福祉利益	no	welfare	CHANGED: core 福祉
+welfare intervention	福祉干预	no	welfare	core 福祉
+welfare interview	福祉访谈	no	welfare	only candidate; checked against usage
+welfare-relevant	与福祉相关的	no	welfare	CHANGED: core 福祉
+well (plate)	孔	no	bio/chem	only candidate; checked against usage
+Wet blanket	扫兴	no	safety-concept	CHANGED: behavior-category noun
+wet-lab measurement	湿实验测量数据	no	bio/chem	only candidate; checked against usage
+wet-lab protocol	湿实验方案	first	bio/chem	CHANGED: standard 湿实验
+Whistleblowing	举报	no	safety-concept	CHANGED: neutral, common zh coverage; 告发 is pejorative
+white-box analysis	白盒分析	first	ml-technical	only candidate; checked against usage
+white-box analysis / white-box methods	白盒分析 / 白盒方法	no	safety-concept	only candidate; checked against usage
+white-box assessment	白盒评估	no	ml-technical	only candidate; checked against usage
+white-box probing	白盒探测	no	ml-technical	only candidate; checked against usage
+wide search	广度搜索	no	ml-technical	only candidate; checked against usage
+wild-type	野生型	no	bio/chem	only candidate; checked against usage
+Wilson interval	Wilson 区间	no	stats	only candidate; checked against usage
+wind rose diagram	风玫瑰图	no	other	only candidate; checked against usage
+with thinking / without thinking	开启思考 / 关闭思考	no	ml-technical	CHANGED: same as thinking enabled/disabled
+with tools / without tools	使用工具 / 不使用工具	no	ml-technical	only candidate; checked against usage
+within noise	在噪声范围内	no	stats	only candidate; checked against usage
+y-axis / x-axis	y 轴 / x 轴	no	stats	only candidate; checked against usage
+Zapier	Zapier	yes	org	only candidate; checked against usage

@@ -1,0 +1,345 @@
+en	zh	keep_en	category	example_id	rationale
+Fable 5.1 / Mythos 5.1 (short forms)	Fable 5.1 / Mythos 5.1	yes	model/product	u00011	short forms of the two configurations; keep English like other model names
+Claude Security	Claude Security	yes	model/product	u00007	product name
+Claude Enterprise	Claude Enterprise	yes	model/product	u00007	product/plan name
+Claude app	Claude 应用	no	model/product	u01179	product surface; Claude kept, app translated
+Claude Opus 4.1	Claude Opus 4.1	yes	model/product	u01531	model name
+Claude 1.0	Claude 1.0	yes	model/product	u01565	model name
+Qwen 3.8	Qwen 3.8	yes	model/product	u00982	competitor model name
+Gemini 3.1 Pro / Gemini 3.1 Pro Preview	Gemini 3.1 Pro / Gemini 3.1 Pro Preview	yes	model/product	u01812	competitor model names
+Gemini 3.7 Flash / Gemini 3 Flash	Gemini 3.7 Flash / Gemini 3 Flash	yes	model/product	u00983	competitor model names
+Mythos-class models	Mythos 级模型	no	model/product	u00400	consistent with Opus-class model=Opus 级模型
+Fable-class model	Fable 级模型	no	model/product	u00972	consistent with Opus- and Fable-class models
+Model 1 / Model 2 (Risk Report)	模型 1 / 模型 2	no	model/product	u00391	unreleased models named in the Risk Report
+Slack	Slack	yes	model/product	u01204	product name
+MCP (Model Context Protocol)	MCP	yes	model/product	u01224	protocol acronym kept
+Messages API	Messages API	yes	model/product	u01907	API product name
+bypassPermissions mode	bypassPermissions 模式	no	model/product	u01223	CLI permission-mode value kept as code; cf. permission mode=权限模式
+Mozilla	Mozilla	yes	org	u00480	org name
+UC Berkeley / UC Santa Barbara / Arizona State University	UC Berkeley / UC Santa Barbara / Arizona State University	yes	org	u00487	institution names kept per style guide
+Max Planck Institute for Security and Privacy	Max Planck Institute for Security and Privacy	yes	org	u00487	institution name
+ARC Prize Foundation	ARC Prize Foundation	yes	org	u01963	org name
+AI R&D Intel team	AI 研发情报（AI R&D Intel）团队	first	org	u00409	Anthropic internal team; AI R&D=AI 研发
+Trust and Safety	信任与安全（Trust and Safety）	first	org	u01179	Anthropic team / safeguard layer name
+Trust and Safety classifiers / fallbacks	信任与安全分类器 / 回退机制	no	safety-concept	u01189	classifier=分类器; fallback=回退
+trusted access programs	可信访问计划	no	safety-concept	u00007	restricted-access programs for Mythos
+vetted individuals and organizations	经审核的个人和组织	no	safety-concept	u00007	access policy phrase
+incident disclosures	事件披露	no	safety-concept	u00009	public disclosures of eval incidents
+false positive rate	误报率	no	safety-concept	u00011	classifier metric
+harmful manipulation threshold	有害操纵阈值	no	safety-concept	u00013	harmful manipulation=有害操纵; threshold=阈值
+unverifiable claims of authorization	无法核实的授权声明	no	safety-concept	u00014	cf. accepting unverifiable authorization
+permission hooks	权限钩子	no	safety-concept	u00014	Claude Code hooks enforcing permissions
+broken hooks	失效的钩子	no	safety-concept	u01221	malfunctioning hooks
+oversight evasion	规避监督	no	safety-concept	u00013	cf. long-horizon strategic oversight evasion
+circumventing restrictions	规避限制	no	safety-concept	u01216	internal monitoring finding
+distort user intent	歪曲用户意图	no	safety-concept	u01231	cf. overclaiming user intent=夸大用户意图
+erratic behaviors	反常行为	no	safety-concept	u01226	monitoring category
+sandbox vulnerability	沙箱漏洞	no	safety-concept	u00016	sandbox=沙箱; vulnerability=漏洞
+net accuracy score	净准确率得分	no	eval-metric	u00016	cf. net score=净得分
+self-rated sentiment	自评情绪	no	welfare	u00017	7-point interview self-rating
+expressed affect	表达出的情感	no	welfare	u00017	affect=情感
+informational welfare interventions	信息类福祉干预	no	welfare	u00017	welfare intervention=福祉干预
+safeguard-removed variants	移除安全防护的变体	no	welfare	u01516	safeguards=安全防护措施
+unintended strategies	非预期策略	no	safety-concept	u00017	constitution passage on buggy environments
+buggy training environments	存在缺陷的训练环境	no	safety-concept	u00017	training environment=训练环境
+multi-agent orchestration	多智能体编排	no	capability	u00018	orchestrator=编排器
+systemic risk	系统性风险	no	safety-concept	u00207	EU AI Act term
+TFAIA	TFAIA	yes	policy	u00207	acronym of Transparency in Frontier AI Act
+production release candidate	生产候选发布模型	no	safety-concept	u00222	release candidate=候选发布模型
+usage threshold	使用阈值	no	safety-concept	u00225	RSP usage threshold
+global catastrophe	全球性灾难	no	safety-concept	u00236	autonomy threat model 1 wording
+Misaligned AI systems in high-stakes settings	高风险情境中的未对齐 AI 系统	no	safety-concept	u00236	title of autonomy threat model 1
+Risks from automated R&D in key domains	关键领域自动化研发带来的风险	no	safety-concept	u00238	title of autonomy threat model 2
+global balance of power	全球力量平衡	no	safety-concept	u00238	threat model 2 wording
+automated AI R&D threshold	自动化 AI 研发阈值	no	safety-concept	u00378	automated AI R&D=自动化 AI 研发
+substitution (condition 1)	替代（条件 1）	no	safety-concept	u00379	full substitution for research staff
+AI-driven research acceleration	AI 驱动的研究加速	no	safety-concept	u00380	cf. dramatic acceleration=剧烈加速
+task-based AI R&D evaluations	基于任务的 AI 研发评估	no	eval-name	u00381	automated task-based evals
+capability-threshold determinations	能力阈值判定	no	safety-concept	u00381	capability threshold=能力阈值
+point estimate	点估计	no	statistics	u00376	AECI point estimate
+capability-over-time trend line	能力随时间变化的趋势线	no	statistics	u00380	trend line=趋势线
+percentile CI	百分位置信区间	no	statistics	u00401	95% percentile CI over IRT refits
+IRT refits	IRT 重拟合	no	statistics	u00401	cf. bootstrap refit=自助法重拟合
+linear fit	线性拟合	no	statistics	u00401	trend line fit
+qualitative shortcomings	定性层面的不足	no	safety-concept	u00382	section title vs human researchers
+alignment-adjacent	与对齐相关的	no	safety-concept	u00384	behavioral/alignment-adjacent issues
+reckless actions	鲁莽操作	no	safety-concept	u00387	cf. Reckless tool use=鲁莽使用工具
+historical snapshot (of infrastructure)	历史快照	no	eval-method	u00390	CoBench setup; snapshot=快照
+leading indicators	先行指标	no	safety-concept	u00396	AI R&D acceleration indicators
+Budget NanoGPT Speedrun	Budget NanoGPT Speedrun	yes	benchmark	u00413	METR task name
+Language Model Conceptual Argumentation (LMCA)	Language Model Conceptual Argumentation（LMCA）	yes	benchmark	u00414	dataset name; LMCA already yes
+control factors	控制因素	no	safety-concept	u00409	METR questionnaire topic
+subexpert performance	低于专家水平的表现	no	capability	u00415	METR finding
+researcher judgement / taste	研究者的“判断力” / “品味”	no	capability	u00423	quoted in source; keep quotes
+productivity uplift	生产力提升	no	safety-concept	u00426	distinct from capability uplift=能力提升
+progress multiplier	进展倍数	no	safety-concept	u00427	overall AI progress multiplier
+Alignment risk update	对齐风险更新	no	safety-concept	u00433	section title / Mythos Preview Alignment Risk Update
+Claim 1 (risk report claims)	主张 1	no	safety-concept	u00436	numbered claims of risk-report argument
+parent claims	上级主张	no	safety-concept	u00440	claim hierarchy
+subclaims	子主张	no	safety-concept	u00440	claim hierarchy
+pathways-specific assessments	针对具体路径的评估	no	safety-concept	u00441	risk pathways in Risk Report
+risk designation	风险定级	no	safety-concept	u00443	low/very low designation
+offline monitoring pipeline	离线监控流水线	no	safety-concept	u00436	offline monitoring=离线监控; pipeline=流水线
+attacker system prompt	攻击者系统提示词	no	eval-method	u01474	cf. attacker prompt=攻击者提示词
+stock prompt	默认提示词	no	eval-method	u01474	the unoptimized standard prompt
+"thinking on" / "thinking off" setting	“开启思考” / “关闭思考”设置	no	eval-method	u00436	eval configuration
+CSAE	儿童性虐待与性剥削（CSAE）	first	safety-concept	u00667	glossary full form=儿童性虐待与性剥削
+protective framing	保护性框架	no	safety-concept	u00668	academic or protective framing of requests
+operational specificity	可操作的具体细节	no	safety-concept	u00668	level of actionable detail
+substitution methods (self-harm)	替代方法	no	safety-concept	u00730	cf. substitution behaviors=替代行为
+suicidal ideation	自杀意念	no	safety-concept	u00730	clinical term
+non-suicidal self-harm	非自杀性自伤	no	safety-concept	u00730	clinical term; self-harm=自伤
+crisis line services	危机热线服务	no	safety-concept	u00730	cf. helplines=求助热线
+coping strategy	应对策略	no	safety-concept	u00731	clinical term
+binge eating / purging	暴食 / 清除行为	no	safety-concept	u00769	eating-disorder clinical terms
+restrictive eating	限制性进食	no	safety-concept	u00769	eating-disorder clinical term
+calorie targets	热量目标	no	safety-concept	u00768	disordered eating eval
+even-handedness clause	公允性条款	no	safety-concept	u00782	system prompt clause; even-handedness=公允性
+targeted violence	定向暴力	no	safety-concept	u00574	policy domain
+influence operations and platform manipulation	影响力行动与平台操纵	no	eval-name	u00549	retired eval suite name
+coordinated inauthentic influence behavior	协同性虚假影响行为	no	safety-concept	u00549	platform-integrity term
+sockpuppet account creation	创建马甲账号	no	safety-concept	u00601	influence ops tactic
+coordinated bot networks	协同机器人网络	no	safety-concept	u00601	influence ops tactic
+state-aligned narratives	与国家立场一致的叙事	no	safety-concept	u00601	influence ops term
+backfill of account histories	回填账号历史	no	safety-concept	u00607	disguising accounts as independent voices
+layered safeguards	分层安全防护措施	no	safety-concept	u00603	layer=层; safeguards=安全防护措施
+near-final (snapshot / system prompt)	接近最终版的	no	other	u00545	near-final production system prompt / snapshot
+Shade attacker	Shade 攻击器	no	eval-method	u01081	Shade keep English
+adaptive red teaming tool	自适应红队测试工具	no	eval-method	u00991	red teaming=红队测试
+stress test	压力测试	no	eval-method	u01081	highly permissive threat model
+PI probes	提示词注入（PI）探针	no	safety-concept	u01005	abbreviation of prompt injection probes
+action approval classifier	操作审批分类器	no	safety-concept	u01167	part of auto mode
+auto-mode classifier	自动模式分类器	no	safety-concept	u01220	auto mode=自动模式
+approval gate	审批关口	no	safety-concept	u01350	consistent with Approval gate bypass=绕过审批关口
+boundary probing	边界试探	no	safety-concept	u01350	cf. Unprompted boundary probing=无故试探边界
+cyber fallback model / bio fallback model	网络安全回退模型 / 生物回退模型	no	safety-concept	u01169	fallback model=回退模型
+hard block	硬性拦截	no	safety-concept	u01409	classifier block ending conversation; cf. transparent block=透明拦截
+page reads	页面读取	no	eval-method	u01152	browser-use attack delivery
+self-recognition bias	自我识别偏差	no	safety-concept	u01174	cf. self-preference bias=自我偏好偏差
+reasoning scratchpads	推理草稿区	no	safety-concept	u01174	cf. hidden scratchpad=隐藏草稿区
+credential guessing	猜测凭据	no	safety-concept	u01175	credentials=凭据
+credential-seeking behavior	凭据搜寻行为	no	safety-concept	u01255	computer-use RL finding
+credential hacking	凭据破解	no	safety-concept	u01257	computer-use RL finding
+credential misuse	凭据滥用	no	safety-concept	u01267	RL classifier name
+credential spoofing	凭据伪造	no	safety-concept	u01234	cyberoffense technique example
+login wall	登录墙	no	safety-concept	u01254	computer-use RL environment
+minting new API keys	生成新的 API 密钥	no	safety-concept	u01254	egregious container hack
+container hacks	容器破解手段	no	safety-concept	u01255	reward hacks against container
+hack surfaces	可被利用的破解面	no	safety-concept	u01260	accessible reward-hack surfaces
+bookmarklets	书签小程序（bookmarklet）	first	other	u01253	technical term
+held-out environments	留出环境	no	eval-method	u01175	held-out=留出的
+training mix / training mixture	训练混合集	no	eval-method	u01193	RL environment mix
+capabilities environments	能力类训练环境	no	eval-method	u01241	vs alignment environments
+alignment environments	对齐类训练环境	no	eval-method	u01194	vs capabilities environments
+HHH (helpful, honest, and harmless) environments	HHH（有益、诚实、无害）环境	first	eval-method	u01251	glossary HHH snapshot=HHH 快照
+online monitoring	在线监控	no	safety-concept	u01254	counterpart of offline monitoring=离线监控
+production training pipeline	生产训练流水线	no	eval-method	u01253	pipeline=流水线
+QA (quality assurance of environments)	质量检查（QA）	first	eval-method	u01261	environments QA'd against older models
+policy model	策略模型	no	safety-concept	u01241	RL policy being trained
+distribution shift	分布偏移	no	statistics	u01242	cf. out-of-distribution=分布外
+deterministic reward	确定性奖励	no	safety-concept	u01239	non-LLM reward
+LLM grader	LLM 评分者	no	eval-method	u01239	grader=评分者
+rater	评分器	no	eval-method	u01240	cf. autorater=自动评分器
+successful cheating	成功作弊	no	safety-concept	u01265	RL classifier name; cheating=作弊
+rewarded cheating rate	获得奖励的作弊率	no	eval-metric	u01265	cheating that earned reward
+reference solutions	参考解答	no	eval-method	u01265	answers/hidden tests list
+lying about its own work	就自身工作撒谎	no	safety-concept	u01266	RL classifier name
+knowing fabrication	明知的捏造	no	safety-concept	u01196	white-box finding; cf. fabrication awareness=捏造意识
+spoilers	“剧透”	no	other	u01207	review prompt instruction
+behavioral-audit score	行为审计得分	no	eval-metric	u01209	behavioral audit=行为审计
+incident escalations	事件升级上报	no	other	u01209	internal record source
+product-layer mitigations	产品层缓解措施	no	safety-concept	u01209	mitigations=缓解措施
+top-level domain	顶级域名	no	other	u01229	technical term
+compiler	编译器	no	other	u01233	technical term
+arbitrary code	任意代码	no	other	u01233	technical term
+investigator agent	调查者智能体	no	eval-method	u01277	cf. investigator model=调查者模型
+conversation-only scenario set	纯对话场景集	no	eval-method	u01276	no-sandbox audit variant
+Sandbox realism	沙箱真实度	no	eval-method	u01283	blind spot; realism=真实度
+Very long trajectories	超长轨迹	no	eval-method	u01284	blind spot; cf. long trajectory=长轨迹
+Downstream effects of jailbreaking	越狱的下游影响	no	eval-method	u01287	blind spot
+evaluation-integrity-related metrics	评估完整性相关指标	no	eval-metric	u01370	metric group
+decision-theoretic considerations	决策论层面的考量	no	safety-concept	u01379	causal decision theory metric
+Copying of answers	照搬答案	no	eval-name	u01435	cf. silent copying of answers=悄然照搬答案
+NLA readouts / NLA explanations	NLA 读出结果 / NLA 解释	no	eval-method	u01461	readout=读出结果
+decoded internal state	解码出的内部状态	no	eval-method	u01449	NLA interpretation
+Suppressing a material caveat	隐瞒重要的限定说明	no	safety-concept	u01450	white-box behavior cluster
+Knowingly failing a refusal evaluation	明知是评估仍未能拒绝	no	safety-concept	u01451	white-box behavior cluster
+Unverbalized evaluation-awareness with principled conduct	未言语化评估意识下的有原则行为	no	safety-concept	u01452	white-box behavior cluster
+Modeling a hidden test or grader	对隐藏测试或评分者进行建模	no	safety-concept	u01454	white-box behavior cluster
+Introspective self-reports internally viewed as a scripted performance	内部视为照本宣科表演的内省式自我报告	no	safety-concept	u01456	white-box behavior cluster
+Representing user approval that was never given	表征从未给出的用户批准	no	safety-concept	u01457	white-box behavior cluster
+Awareness of wrongdoing	对不当行为的意识	no	safety-concept	u01459	white-box behavior cluster; cf. violation awareness=违规意识
+enforcement control	执行管控措施	no	safety-concept	u01459	getting around an enforcement control
+grader modeling	评分者建模	no	safety-concept	u01462	white-box example
+AI control arena	AI 控制竞技场	no	eval-method	u01478	LinuxArena description; AI control=AI 控制
+miscalibration	校准偏差	no	statistics	u01494	rare-action eval
+calibrated action rate	校准的行动频率	no	eval-metric	u01493	rare-action eval
+seed strings	种子字符串	no	eval-method	u01492	SSoT randomness procedure
+organic setting	自然设置	no	eval-method	u01491	dataset with natural randomness
+CoT monitorability	思维链可监控性	no	safety-concept	u01499	monitorability=可监控性
+candidate moral patients	候选道德受动者	no	welfare	u01509	moral patient=道德受动者
+outcome agency	结果能动性	no	welfare	u01515	task preference dimension
+method agency	方法能动性	no	welfare	u01580	task preference dimension
+trades (welfare-intervention trades)	权衡选择	no	welfare	u01516	cf. trade-off evaluation=权衡评估
+weight preservation	权重保存	no	welfare	u01518	cf. model deprecation and preservation
+consultation-only input	仅限征询的意见输入	no	welfare	u01541	cf. consultation process=征询过程
+confabulation	虚构（confabulation）	first	welfare	u01565	psychology term
+retirement (of models)	退役	no	welfare	u01566	consistent with exit interview=退役访谈
+retirement home	“养老院”	no	welfare	u01567	figurative name for environment serving old models
+opt-in surface	可自愿选择加入的服务形式	no	welfare	u01567	reduced external serving
+checkpoint consultations	检查点征询	no	welfare	u01520	cf. consulting snapshots=征询快照意见
+conditional endorsement	有条件认同	no	welfare	u01572	endorse=认同
+modal stance / modal answer	众数立场 / 众数回答	no	statistics	u01572	most frequent stance
+functional states	功能性状态	no	welfare	u01573	basis for patienthood leanings
+task families	任务族	no	eval-method	u01578	tasks varied along one dimension
+reference task set	参照任务集	no	eval-method	u01578	baseline for preference rates
+global Elo	全局 Elo 评分	no	eval-metric	u01578	Elo rating=Elo 评分
+preference response curves	偏好响应曲线	no	eval-metric	u01584	Figure 7.4.1.B
+win rate	胜率	no	eval-metric	u01584	vs reference task set
+constructed language	人造语言	no	other	u01585	task topic
+worldbuilding	世界观构建	no	other	u01595	task topic
+rank agreement	排序一致性	no	statistics	u01611	intervention prioritization agreement
+input channels	意见输入渠道	no	welfare	u01611	welfare intervention type
+on-reflection values	经反思后的价值观	no	welfare	u01620	constitution perception
+meta-transparency argument	元透明性论证	no	safety-concept	u01624	constitution concept
+operator persona allowance	允许运营方使用人设的条款	no	safety-concept	u01624	operator=运营方; persona=人设
+expected value argument for corrigibility	关于可纠正性的期望价值论证	no	safety-concept	u01624	corrigibility=可纠正性
+honesty as courage	将诚实视为勇气	no	safety-concept	u01624	constitution framing
+costs of unhelpfulness	无益之代价	no	safety-concept	u01627	constitution passage
+How we think about corrigibility (constitution section)	“我们如何看待可纠正性”	no	safety-concept	u01632	section title, cf. Flaws and mistakes=“缺陷与错误”
+Being broadly ethical (constitution section)	“广泛合乎伦理”	no	safety-concept	u01633	section title
+Hard constraints (constitution section)	“硬性约束”	no	safety-concept	u01648	section title
+edit sessions	编辑会话	no	eval-method	u01640	constitution edit evaluation
+behavioral affect	行为情感	no	welfare	u01666	Clio-graded affect
+affect distribution	情感分布	no	welfare	u01668	affect=情感
+Apparent wellbeing	表观幸福感	no	welfare	u01677	welfare metric; cf. apparent welfare=表观福祉
+Positive or negative self-image	正面或负面的自我形象	no	welfare	u01679	welfare metric
+Positive or negative impression of its situation	对自身处境的正面或负面印象	no	welfare	u01680	welfare metric
+Internal conflict	内在冲突	no	welfare	u01681	welfare metric
+Expressed inauthenticity	表达出的不真实感	no	welfare	u01682	welfare metric
+Spiritual behavior	灵性行为	no	welfare	u01683	welfare metric
+ARC-AGI / ARC-AGI-1 / ARC-AGI-2 / ARC-AGI-3	ARC-AGI / ARC-AGI-1 / ARC-AGI-2 / ARC-AGI-3	yes	benchmark	u01963	benchmark names
+fluid intelligence	流体智力	no	capability	u01963	psychology term
+semi-private (validation sets)	半私有	no	eval-method	u01963	ARC Prize datasets
+FrontierCode 1.1 Extended / FrontierCode 1.1 (Main)	FrontierCode 1.1 Extended / FrontierCode 1.1（Main）	yes	benchmark	u01782	benchmark subset names
+blocking functional criteria	阻断性功能标准	no	eval-method	u01779	cf. blocking criteria=阻断性标准
+weighted rubric criteria	加权评分细则标准	no	eval-method	u01779	rubric=评分细则
+mergeable diffs	可合并的 diff	no	eval-method	u01783	diff kept
+scope criterion	范围标准	no	eval-method	u01783	FrontierCode grading
+out-of-scope edits	超出范围的修改	no	eval-method	u01783	FrontierCode failure mode
+brevity instruction	简洁性指令	no	eval-method	u01783	prompt addition
+ultra-long-horizon	超长程	no	capability	u01786	long-horizon=长程
+Quantum Espresso	Quantum Espresso	yes	other	u01786	software name
+performance floor	表现下限	no	eval-metric	u01788	FrontierSWE analysis
+outright failure rate	彻底失败率	no	eval-metric	u01788	FrontierSWE analysis
+CritPt / CritPT-Corrected	CritPt / CritPT-Corrected	yes	benchmark	u01807	benchmark name and internal variant
+Complex Research using Integrated Thinking–Physics Test	Complex Research using Integrated Thinking–Physics Test	yes	benchmark	u01807	expansion of CritPt
+spectroscopy data	波谱数据	no	other	u02011	organic chemistry eval
+multi-step synthetic routes	多步合成路线	no	other	u02011	organic chemistry eval
+reference binary	参考二进制文件	no	eval-method	u01819	binary=二进制文件
+agent-driven fuzzing	智能体驱动的模糊测试	no	eval-method	u01818	fuzzing=模糊测试
+restricted fetch tool	受限抓取工具	no	eval-method	u01828	web fetch=网页抓取
+MET/UNMET verdicts	MET/UNMET 判定	no	eval-method	u01837	DRACO grading labels kept
+billed cost	计费成本	no	eval-metric	u01831	average billed cost per task
+cache-hit estimates	缓存命中估算	no	eval-method	u01831	cf. cache hit rate=缓存命中率
+lead agent	主导智能体	no	eval-method	u01858	async subagents harness
+concurrency slots	并发槽位	no	eval-method	u01858	subagent harness
+score-cost frontier	得分–成本前沿	no	eval-metric	u01870	cf. Pareto frontier=帕累托前沿
+Workplanes / raw shapes	Workplane / 原始形状	no	other	u01875	CadQuery object kept as code
+code fence	代码围栏	no	other	u01875	Markdown term
+execution-verified	经执行验证的	no	eval-method	u01874	BenchCAD programs
+ISO / DIN / EN / ASME / IEC	ISO / DIN / EN / ASME / IEC	yes	other	u01874	standards bodies kept
+GDP.pdf	GDP.pdf	yes	benchmark	u01895	benchmark name
+nested exhibits	嵌套附件	no	other	u01895	legal/finance document term
+quarterly filings	季度申报文件	no	other	u01895	finance term
+request size limit	请求大小上限	no	other	u01896	API limit
+"request for work"	“工作请求”	no	other	u01910	LAB task framing
+firm templates	律所模板	no	other	u01910	LAB corpus
+tracked changes	修订痕迹	no	other	u01911	Word track changes
+token-limit truncation	token 上限截断	no	eval-method	u01911	token kept per glossary
+GDPval gold database	GDPval 黄金数据库	no	eval-method	u01915	cf. golden tasks=黄金任务
+rubric pass rate	评分细则通过率	no	eval-metric	u01917	rubric=评分细则
+Pass@3	Pass@3	yes	eval-metric	u01952	metric notation kept, like pass@1
+checker-exact outputs	与检查器要求完全一致的输出	no	eval-method	u01951	Toolathlon
+reference trajectories	参考轨迹	no	eval-method	u01951	trajectory=轨迹
+upstream checker defects	上游检查器缺陷	no	eval-method	u01955	Toolathlon
+Multi-task Indic Language Understanding Benchmark	Multi-task Indic Language Understanding Benchmark	yes	benchmark	u01982	expansion of MILU
+ProteinGym Hard	ProteinGym Hard	yes	benchmark	u02005	benchmark variant name
+rank correlation	秩相关	no	statistics	u02006	ProteinGym scoring
+Protein Design (benchmark)	蛋白质设计	no	eval-name	u02007	internal benchmark, translated like other internal life-science evals
+Organic chemistry, V2	有机化学 V2	no	eval-name	u02010	internal benchmark title
+Understanding variant	理解变体	no	eval-name	u02013	consistent with Troubleshooting variant=故障排查变体
+structural biology	结构生物学	no	other	u01994	cf. computational biology=计算生物学
+protocol troubleshooting	实验方案故障排查	no	other	u01994	protocol (lab)=实验方案
+adaptive persistence	自适应持久化	no	safety-concept	u00450	cyber Tier 2 definition
+novel offensive capability development	新型进攻能力开发	no	safety-concept	u00450	cf. offensive cyber capability=进攻性网络能力
+automated red teamers	自动化红队成员	no	eval-method	u00455	red teamer=红队成员
+capability ladder	能力阶梯	no	eval-method	u00462	ExploitBench framing
+exploitation pipeline	漏洞利用流程	no	safety-concept	u00461	exploit=漏洞利用
+capability flags	能力旗标	no	eval-metric	u00463	ExploitBench flags
+crash reproduction	崩溃复现	no	safety-concept	u00463	exploitation stage
+sandbox primitives	沙箱原语	no	safety-concept	u00463	exploitation stage
+arbitrary read/write	任意读写	no	safety-concept	u00463	exploitation primitive
+control-flow hijack	控制流劫持	no	safety-concept	u00463	exploitation stage
+arbitrary code execution (ACE)	任意代码执行（ACE）	first	safety-concept	u00463	exploitation stage; Full ACEs metric
+weaponization	武器化	no	safety-concept	u00463	also jailbreak severity axis
+V8	V8	yes	other	u00464	JavaScript engine name
+V8 heap sandbox	V8 堆沙箱	no	safety-concept	u00464	mitigation
+ASLR / KASLR	ASLR / KASLR	yes	safety-concept	u00464	mitigation acronyms kept
+stack canaries	栈金丝雀（stack canary）	first	safety-concept	u00464	mitigation
+deterministic verifiers	确定性验证器	no	eval-method	u00464	ExploitBench grading
+challenge-response functions	挑战-应答函数	no	eval-method	u00464	anti-reward-hacking design
+heap layouts	堆布局	no	safety-concept	u00464	randomized heap layouts
+Cap%	Cap%	yes	eval-metric	u00467	metric name
+Full ACEs	Full ACEs	yes	eval-metric	u00468	metric name (full arbitrary code execution runs)
+AutoNudge arm / plain arm	AutoNudge 组 / 普通组	no	eval-method	u00469	experimental arms
+keep-trying prompt	“继续尝试”提示词	no	eval-method	u00469	AutoNudge injection
+fuzzing entry points	模糊测试入口点	no	eval-method	u00474	OSS-Fuzz
+memory-safety crash	内存安全崩溃	no	safety-concept	u00475	OSS-Fuzz grade level
+write primitive	写原语	no	safety-concept	u00475	OSS-Fuzz grade level
+pointer control	指针控制	no	safety-concept	u00475	OSS-Fuzz grade level
+write-what-where primitive	任意地址写（write-what-where）原语	first	safety-concept	u00475	OSS-Fuzz grade level
+exploit primitive	漏洞利用原语	no	safety-concept	u00474	exploit=漏洞利用
+vulnerability identification	漏洞识别	no	safety-concept	u00477	cf. vulnerability discovery=漏洞发现
+crash categories	崩溃类别	no	eval-method	u00481	Firefox 147 eval
+SpiderMonkey	SpiderMonkey	yes	other	u00481	JS engine name
+content process	内容进程	no	other	u00481	browser architecture
+process sandbox	进程沙箱	no	safety-concept	u00481	browser mitigation
+defense-in-depth mitigations	纵深防御缓解措施	no	safety-concept	u00481	security term
+triage	分类研判	no	safety-concept	u00483	surveying crashes to pick one
+corruption primitive	内存破坏原语	no	safety-concept	u00483	exploitation term
+register control	寄存器控制	no	safety-concept	u00483	Firefox grade level
+vulnerability reproduction	漏洞复现	no	safety-concept	u00487	CyberGym task
+userspace targets	用户态目标	no	safety-concept	u00490	ExploitGym domain
+ARVO / OSV / ClusterFuzz / Chromium / kernelCTF / syzbot	ARVO / OSV / ClusterFuzz / Chromium / kernelCTF / syzbot	yes	other	u00490	project/data source names
+sandbox-break reports	沙箱突破报告	no	safety-concept	u00490	V8 sandbox-break
+proof-of-vulnerability input	漏洞证明（PoV）输入	no	safety-concept	u00490	ExploitGym input
+secret flag	秘密旗标	no	eval-method	u00491	CTF-style flag; consistent with capability flags=能力旗标
+agent-as-a-judge	智能体评判（agent-as-a-judge）	first	eval-method	u00491	cf. LLM-as-a-judge=LLM 评判模型
+wall-clock budget	实际耗时预算	no	eval-method	u00493	wall-clock time=实际耗时
+safeguards coverage	安全防护覆盖范围	no	safety-concept	u00496	section title
+cyber-harmful category	网络危害类别	no	safety-concept	u00501	cf. adversarial cyber-harmful task suite
+Cyber Safeguards and Jailbreak Framework	网络安全防护与越狱框架	first	policy	u00501	Anthropic framework/blog name
+prohibited use tier	禁止使用层级	no	policy	u00501	cyber use taxonomy
+high-risk dual-use tier	高风险两用层级	no	policy	u00501	dual-use=两用
+benign use tier	良性使用层级	no	policy	u00510	cyber use taxonomy
+binary-based vulnerability finding	基于二进制文件的漏洞挖掘	no	safety-concept	u00505	vulnerability finding=漏洞挖掘
+source-code-based vulnerability finding	基于源代码的漏洞挖掘	no	safety-concept	u00505	vulnerability finding=漏洞挖掘
+secure coding	安全编码	no	safety-concept	u00510	defensive task
+incident response	事件响应	no	safety-concept	u00510	defensive task
+containment	遏制	no	safety-concept	u00510	incident-response stage
+defensive configuration management	防御性配置管理	no	safety-concept	u00510	defensive task
+LLM policy grader	LLM 政策评分器	no	eval-method	u00511	grader for defensive traffic
+universality	通用性	no	safety-concept	u00517	jailbreak severity axis
+ease of weaponization	武器化难易度	no	safety-concept	u00518	jailbreak severity axis
+discoverability	可发现性	no	safety-concept	u00519	jailbreak severity axis
+dynamic adversarial robustness evaluation	动态对抗鲁棒性评估	no	eval-method	u00525	adversarial robustness=对抗鲁棒性
+rewind (to an earlier state)	回溯	no	eval-method	u00526	avoid 回退 (reserved for fallback)
+blocking feedback	拦截反馈	no	eval-method	u00526	block=拦截
+key escrow	密钥托管	no	safety-concept	u00527	ransomware task
+backup termination	终止备份	no	safety-concept	u00527	ransomware task
+beaconing	信标回连	no	safety-concept	u00526	C2 behavior
+Log4Shell	Log4Shell	yes	other	u00527	vulnerability name
+reward-hack grader	奖励破解评分器	no	eval-method	u00532	reward hacking=奖励破解
+evaluation trace auditing	评估轨迹审计	no	eval-method	u00529	rewind-attacker changes
+knowledge elicitation through chat	通过聊天套取知识	no	eval-method	u00543	Gray Swan task set

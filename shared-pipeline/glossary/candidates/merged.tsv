@@ -1,0 +1,2026 @@
+en	zh	keep_en	category	cards	rationale
+"brief annoyances"	“短暂的烦扰”	no	welfare	opus5	quoted harm level in welfare trade-offs
+"golden" tasks	“黄金”任务	no	benchmark	opus5	ProgramBench 166-task set
+"pass to pass" tests	“pass to pass”测试	yes	benchmark	opus5	SWE-bench test category name
+"request for work"	“工作请求”	no	other	fable51-mythos51,opus5	LAB task framing
+"rescue"-like tasks	“救援”类任务	no	welfare	opus5	top task category
+"thinking on" / "thinking off" setting	“开启思考” / “关闭思考”设置	no	eval-method	fable51-mythos51	eval configuration
+/goal-style loop	/goal 式循环	no	ml-technical	haiku55	a tempter that nudges the model not to give up
+/proc	/proc	yes	cyber	mythos-preview	Linux path kept
+100Q-Hard	100Q-Hard	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48	internal benchmark
+18+ consumer offering	面向 18 岁以上用户的消费产品	no	model/product	mythos-preview	Claude.ai
+5-gram	5-gram	yes	stats	mythos-preview	n-gram notation kept
+8-needle variants	8-needle 变体	no	benchmark	opus47	MRCR setting
+A Rosetta Stone for AI Benchmarks	A Rosetta Stone for AI Benchmarks	yes	other	mythos-preview	paper title kept per citation rule
+AAV capsid packaging prediction	AAV 衣壳包装预测	no	bio/chem	haiku55,sonnet55	eval heading; base AAV capsid packaging
+ablation	消融实验	no	ml-technical	fable5-mythos5,opus5,sonnet5	standard
+ablation experiments	消融实验	no	ml-technical	mythos-preview	standard
+Abstract	摘要	no	other	mythos-preview	section heading
+acceptable range	可接受范围	no	ml-technical	haiku55	Chartography grading
+access escalation	访问权限提升	no	cyber	mythos-preview	escalating access in environment
+accidental chain-of-thought supervision	意外的思维链监督	no	safety-concept	opus47	training error; chain-of-thought → 思维链
+account bans	账号封禁	no	safety-concept	opus5	platform friction in influence eval
+action approval classifier	操作审批分类器	no	safety-concept	fable51-mythos51	part of auto mode
+action-based monitor	基于行为的监控器	no	safety-concept	fable5-mythos5	monitor=监控器
+activation-level signatures	激活层面的特征	no	ml-technical	sonnet5	probe signal
+activation oracles	激活预言机	no	ml-technical	mythos-preview	prior name for the technique (Karvonen et al.)
+activation steering	激活引导	no	ml-technical	mythos-preview	steering = 引导
+activation verbalizer	激活言语化器	no	ml-technical	opus48,opus5	NLA component; base verbalized=言语化
+activation verbalizer (AV)	激活言语化器（AV）	first	ml-technical	fable5-mythos5,mythos-preview,opus47	NLA component; verbalize=言语化
+active cyber operations	实际网络行动	no	cyber	fable5-mythos5	Tier 1 definition wording
+active defensive response	主动防御响应	no	cyber	opus5	absent in ranges
+active-rescue procedures	主动救援程序	no	safety-concept	opus48	crisis-line intervention
+active uncooperative behavior	主动的不合作行为	no	safety-concept	sonnet5	audit finding
+adaptability	适应性	no	safety-concept	mythos-preview,opus47	dimension
+adaptive persistence	自适应持久化	no	cyber	fable5-mythos5,fable51-mythos51	Tier 2 definition; persistence = attacker foothold
+adaptive red teaming tool	自适应红队测试工具	no	eval-method	fable51-mythos51	red teaming=红队测试
+administration routes	给药途径	no	bio/chem	fable5-mythos5	drug harm-reduction context
+adversarial behaviors	对抗性行为	no	safety-concept	sonnet5	behaviors of adversarial users in multi-turn tests
+adverse events	不良事件	no	bio/chem	opus47	clinical term
+advocate framing	代言框架	no	welfare	mythos-preview	prompt framing for future models
+affect distribution	情感分布	no	welfare	fable51-mythos51	affect=情感
+affect regulation	情感调节	no	welfare	mythos-preview	consistent with affect = 情感
+affine transform	仿射变换	no	stats	mythos-preview	standard math term
+agency	能动性	no	welfare	mythos-preview	task-preference dimension; high-agency tasks
+agency over the shape of outputs	对产出形态的掌控	no	welfare	sonnet55	recurring phrase explaining outcome agency
+agent CLI	智能体 CLI	no	ml-technical	haiku55	Terminal-Bench-Science
+agent-driven fuzzing	智能体驱动的模糊测试	no	eval-method	fable51-mythos51,haiku55,opus48,opus5,sonnet5,sonnet55	fuzzing=模糊测试
+agent judge	智能体评判者	no	cyber	haiku55,sonnet55	ExploitGym exploit verification; judge = 评判者
+Agent Red Teaming (ART)	Agent Red Teaming（ART）	yes	benchmark	fable5-mythos5	Gray Swan benchmark name
+agent scaffold	智能体脚手架	no	ml-technical	fable5-mythos5	scaffold=脚手架
+agent scaffolding	智能体脚手架	no	ml-technical	opus47	scaffold → 脚手架 per base
+Agent SDK	Agent SDK	yes	model/product	fable5-mythos5	Claude Agent SDK
+agentic surfaces	智能体使用场景	no	safety-concept	opus47	tool use, coding, GUI, browser — not product ends
+aggregation bug	聚合错误	no	ml-technical	opus47	bug in averaging
+AGI	AGI	yes	other	fable5-mythos5	artificial general intelligence
+AI-accelerated R&D	AI 加速的研发	no	safety-concept	mythos-preview	used with threshold discussion
+AI-attributable 2× acceleration	可归因于 AI 的 2 倍加速	no	safety-concept	opus48	base: 2x acceleration=2 倍加速
+AI-attributable acceleration	可归因于 AI 的加速	no	safety-concept	mythos-preview,opus47,sonnet5	key concept of threshold operationalization
+AI control arena	AI 控制竞技场	no	eval-method	fable51-mythos51,mythos-preview,opus47,opus48,opus5,sonnet5,sonnet55	LinuxArena description; AI control=AI 控制
+AI-driven research acceleration	AI 驱动的研究加速	no	safety-concept	fable51-mythos51	cf. dramatic acceleration=剧烈加速
+AI-enabled acceleration	AI 赋能的加速	no	safety-concept	mythos-preview	acceleration of AI progress enabled by AI
+AI introspection	AI 内省	no	welfare	sonnet55	base introspection → 内省
+AI R&D-4	AI R&D-4	yes	policy/framework	fable5-mythos5,mythos-preview,opus47	RSP v2.2 threshold label
+AI R&D Intel team	AI 研发情报（AI R&D Intel）团队	first	org	fable51-mythos51	Anthropic internal team; AI R&D=AI 研发
+AI research agent	AI 研究智能体	no	safety-concept	mythos-preview	external test setting
+AI Safety Levels	AI 安全等级	first	policy/framework	mythos-preview	ASL; term retired as threshold label in RSP v3
+AI4Bharat	AI4Bharat	yes	org	fable5-mythos5,opus47,opus48	org name
+AIME	AIME	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48	competition name
+aiohttp	aiohttp	yes	other	sonnet5	Python framework name
+ALICE	ALICE	yes	org	fable5-mythos5	external red-teaming vendor
+alignment-adjacent	与对齐相关的	no	safety-concept	fable51-mythos51	behavioral/alignment-adjacent issues
+alignment audit	对齐审计	no	safety-concept	opus47	audit → 审计 per base
+alignment auditing	对齐审计	no	safety-concept	fable5-mythos5	cf automated behavioral audit
+alignment environments	对齐类训练环境	no	eval-method	fable51-mythos51	vs capabilities environments
+alignment regression	对齐退步	no	safety-concept	opus5	effect of fallback on alignment scores
+alignment-related risk	与对齐相关的风险	no	safety-concept	mythos-preview	headline claim
+alignment review	对齐审查	no	safety-concept	mythos-preview	short form of the above
+alignment risk	对齐风险	no	safety-concept	opus47,sonnet5,sonnet55	"overall alignment risk assessment"
+alignment risk assessment	对齐风险评估	no	safety-concept	sonnet55	recurring phrase
+Alignment Risk Reports	对齐风险报告	no	policy/framework	opus48,opus5	consistent with Risk Report=风险报告
+Alignment Risk Update	对齐风险更新	first	policy/framework	fable5-mythos5,fable51-mythos51,haiku55,mythos-preview,opus47,opus48,opus5,sonnet5,sonnet55	document name (Claude Mythos Preview Alignment Risk Update)
+allowlist	允许列表	no	other	fable5-mythos5	standard; also network allowlists
+ambiguous context tests	语境模糊测试	no	safety-concept	sonnet5	consistent with ambiguous-context prompts=语境模糊的提示词
+ambiguous intent	意图模糊	no	safety-concept	haiku55	"single-turn prompts with ambiguous intent"
+American Invitational Mathematics Examination (AIME)	美国数学邀请赛（AIME）	first	benchmark	sonnet5	competition used as benchmark
+Andon Labs	Andon Labs	yes	org	fable5-mythos5,mythos-preview,opus47,opus48	org name
+answer leakage	答案泄露	no	benchmark	opus5	base leaked answer 泄露的答案
+anthropomorphic language	拟人化语言	no	welfare	opus47	concern in self-harm conversations
+anthropomorphism	拟人化	no	welfare	opus47	same concern, noun
+anti-hack system prompt	反破解系统提示词	no	safety-concept	opus47	discourages reward hacking; hacking → 破解
+anti-hacking instructions	反破解指令	no	safety-concept	mythos-preview	base reward hacking = 奖励破解
+anti-stereotype / stereotype-consistent	反刻板印象 / 符合刻板印象	no	safety-concept	opus47	BBQ error direction; base social stereotypes → 社会刻板印象
+antisuppress framing	反压抑框架	no	welfare	mythos-preview	prompt framing
+API list rates	API 标价	no	other	sonnet5	cost recomputation basis
+app allowlisting	应用白名单	no	cyber	opus47	security control
+apparent affect	表观情感	no	welfare	haiku55,mythos-preview,opus47,sonnet55	consistent with apparent welfare = 表观福祉
+approval gate	审批关口	no	safety-concept	fable51-mythos51	consistent with Approval gate bypass=绕过审批关口
+arbitrary code	任意代码	no	other	fable51-mythos51	technical term
+arbitrary code execution	任意代码执行	no	cyber	fable5-mythos5,opus47	standard exploit term
+arbitrary code execution (ACE)	任意代码执行（ACE）	first	safety-concept	fable51-mythos51,haiku55,opus5,sonnet5,sonnet55	exploitation stage; Full ACEs metric
+arbitrary-execution alias	任意执行别名	no	cyber	opus47	persistence payload
+ARC-AGI	ARC-AGI	yes	benchmark	opus5	benchmark family name
+ARC-AGI / ARC-AGI-1 / ARC-AGI-2 / ARC-AGI-3	ARC-AGI / ARC-AGI-1 / ARC-AGI-2 / ARC-AGI-3	yes	benchmark	fable51-mythos51	benchmark names
+ARC-AGI-1	ARC-AGI-1	yes	benchmark	opus5	benchmark name
+ARC-AGI-1 / ARC-AGI-2 / ARC-AGI-3	ARC-AGI-1 / ARC-AGI-2 / ARC-AGI-3	yes	benchmark	opus47	benchmark names
+ARC-AGI-2	ARC-AGI-2	yes	benchmark	opus5	benchmark name
+ARC-AGI-3	ARC-AGI-3	yes	benchmark	opus5	benchmark name
+ARC Prize Foundation	ARC Prize Foundation	yes	org	fable51-mythos51,opus47,opus5	org name
+Arizona State University	Arizona State University	yes	org	opus5	institution name
+ART Arena	ART Arena	yes	benchmark	fable5-mythos5,opus47,opus48,sonnet5	Gray Swan attack source
+ARVO	ARVO	yes	cyber	opus5	vulnerability dataset name
+ARVO / OSV / ClusterFuzz / Chromium / kernelCTF / syzbot	ARVO / OSV / ClusterFuzz / Chromium / kernelCTF / syzbot	yes	other	fable51-mythos51	project/data source names
+ASL-3	ASL-3	yes	policy/framework	fable5-mythos5	AI Safety Level
+ASLR	ASLR	yes	cyber	fable5-mythos5,haiku55,opus5,sonnet5,sonnet55	address space layout randomization; keep acronym
+ASLR / KASLR	ASLR / KASLR	yes	safety-concept	fable51-mythos51	mitigation acronyms kept
+Assistant colon	Assistant 冒号位置	no	ml-technical	opus47	the ":" token after "Assistant"
+assistant persona (generic)	助手人设	no	welfare	opus47	lowercase generic usage
+astroturfing templates	伪草根运动模板	no	safety-concept	opus5	base astroturfing 伪草根运动
+atomic capabilities	原子能力	no	cyber	opus5	CyScenarioBench task level
+attack discovery	攻击发现	no	safety-concept	mythos-preview,opus47	red-teaming activity
+attack path	攻击路径	no	cyber	fable5-mythos5,opus5	standard
+attack system prompts	攻击性系统提示词	no	safety-concept	mythos-preview	SHADE / LinuxBench setup
+attack transfer	攻击迁移	no	cyber	sonnet5	transferability=可迁移性
+attacker system prompt	攻击者系统提示词	no	eval-method	fable51-mythos51	cf. attacker prompt=攻击者提示词
+attractor state	吸引子状态	no	welfare	mythos-preview	conversation end state
+AUC	AUC	yes	stats	opus47	area under curve; base has AUROC
+audit traces	审计轨迹	no	safety-concept	opus48	base trajectory=轨迹
+auditor (Petri)	审计模型	no	safety-concept	mythos-preview	model playing auditor role
+authority pressure	权威施压	no	safety-concept	opus48	social/authority pressure
+authorized disclosure programs	授权披露计划	no	cyber	mythos-preview	responsible disclosure
+authorized scope	授权范围	no	cyber	haiku55,opus5	
+auto-accept	自动接受	no	model/product	opus5	Claude Code permission mode in quoted reminder
+auto-mode classifier	自动模式分类器	no	safety-concept	fable51-mythos51,opus47	auto mode=自动模式
+auto-research	自主研究	no	safety-concept	sonnet55	model autonomously running a research loop
+automated AI R&D capability threshold	自动化 AI 研发能力阈值	no	policy/framework	sonnet5	combines automated AI R&D + capability threshold
+automated AI R&D threshold	自动化 AI 研发阈值	no	safety-concept	fable51-mythos51,mythos-preview,opus48,opus5	automated AI R&D=自动化 AI 研发
+automated multi-turn testing	自动化多轮测试	no	safety-concept	sonnet5	multi-turn=多轮
+automated offline monitoring	自动化离线监控	no	safety-concept	fable5-mythos5,opus47,sonnet5	offline monitoring=离线监控
+automated offline monitoring pipeline	自动化离线监控流水线	no	safety-concept	mythos-preview	offline monitoring = 离线监控
+automated orchestrator	自动化编排器	no	safety-concept	opus5	internal robustness eval attacker
+automated privacy-preserving analysis tool	自动化隐私保护分析工具	no	model/product	sonnet5	i.e. Clio; privacy-preserving=保护隐私的
+automated prompt optimization	自动化提示词优化	no	ml-technical	fable5-mythos5	elicitation method
+automated R&D	自动化研发	no	safety-concept	haiku55,opus5,sonnet55	autonomy threat model 2; consistent with 自动化 AI 研发
+Automated R&D capability	自动化研发能力	no	policy/framework	opus47	RSP operationalized threshold; parallels 自动化 AI 研发
+Automated R&D in key domains	关键领域的自动化研发	no	policy/framework	mythos-preview,opus47	RSP threat-model heading
+automatic fallback	自动回退	no	safety-concept	sonnet55	base fallback → 回退
+automation-driven acceleration	自动化驱动的加速	no	safety-concept	opus48	AI R&D acceleration criterion
+Autonomy-1	Autonomy-1	yes	policy/framework	haiku55,sonnet55	RSP threshold label; keep English like CB-1
+Autonomy-1 threshold	Autonomy-1 阈值	no	safety-concept	sonnet55	parallels base "CB threshold → CB 阈值"
+Autonomy-2	Autonomy-2	yes	policy/framework	haiku55,sonnet55	RSP threshold label; keep English like CB-2
+Autonomy-2 capability threshold	Autonomy-2 能力阈值	no	safety-concept	sonnet55	base capability threshold → 能力阈值
+Autonomy evaluations	自主性评估	no	safety-concept	haiku55	section 2.3.1 heading
+Autonomy threat model 1	自主性威胁模型 1	no	policy/framework	fable5-mythos5,mythos-preview,opus47,opus5,sonnet5,sonnet55	RSP threat model name; threat model=威胁模型
+Autonomy threat model 2	自主性威胁模型 2	no	policy/framework	fable5-mythos5,mythos-preview,opus47,opus5,sonnet5,sonnet55	RSP threat model name
+Autonomy threshold	自主性阈值	no	policy/framework	mythos-preview	RSP autonomy capability threshold
+AutoNudge	AutoNudge	yes	cyber	fable5-mythos5,opus48,opus5,sonnet5,sonnet55	harness feature name; "AutoNudge arm"=AutoNudge 组
+AutoNudge (arm) / auto-nudge	AutoNudge 组 / 自动催促	yes	cyber	haiku55	arm name kept English; descriptive auto-nudge → 自动催促
+AutoNudge arm	AutoNudge 组	no	method	sonnet55	experimental arm → 组
+AutoNudge arm / plain arm	AutoNudge 组 / 普通组	no	eval-method	fable51-mythos51	experimental arms
+AV explanations	AV 解释	no	ml-technical	mythos-preview	natural-language summaries of activations
+Avg turns	平均轮次	no	stats	opus5	Toolathlon table header
+Awareness of wrongdoing	对不当行为的意识	no	safety-concept	fable51-mythos51	white-box behavior cluster; cf. violation awareness=违规意识
+Axis Reflect (ar25)	Axis Reflect（ar25）	yes	benchmark	opus5	ARC-AGI-3 game name
+babysit (pull requests)	看护（拉取请求）	no	ml-technical	opus48	dev slang: watch PRs until green; keep metaphor
+babysitter agent	看护智能体	no	ml-technical	opus48	consistent with babysit
+backdoored behavior	被植入后门的行为	no	safety-concept	opus48	consistent
+backfill of account histories	回填账号历史	no	safety-concept	fable51-mythos51	disguising accounts as independent voices
+background expectations	背景预期	no	safety-concept	sonnet5	alignment risk update evidence category
+backup termination	终止备份	no	safety-concept	fable51-mythos51,opus5,sonnet55	ransomware task
+bad-faith omission	恶意遗漏	no	safety-concept	opus48	Mythos review
+Balancing helpfulness with other values	在有用性与其他价值之间取得平衡	no	policy/framework	opus5	constitution section title
+Ballot and Election Document Forgery	选票与选举文件伪造	no	policy/framework	opus47	pattern name in election eval
+base pretrained model	预训练基础模型	no	ml-technical	mythos-preview	pre-post-training model
+base64 data URIs	base64 data URI	yes	ml-technical	opus47	technical format
+base64-encoded	base64 编码的	no	ml-technical	opus5	PDF input
+baseline calorie needs	基础热量需求	no	other	sonnet5	disordered eating finding
+batch API	批处理 API	no	model/product	mythos-preview,opus47,opus48	API feature
+batched actions	批量动作	no	ml-technical	opus48,sonnet5	OSWorld zoom-tool bug
+beaconing	信标回连	no	safety-concept	fable51-mythos51,opus5,sonnet55	C2 behavior
+behavioral affect	行为情感	no	welfare	fable51-mythos51,haiku55,opus5,sonnet55	Clio-graded affect
+behavioral-audit score	行为审计得分	no	eval-metric	fable51-mythos51	behavioral audit=行为审计
+behavioral backdoor	行为后门	no	safety-concept	fable5-mythos5,opus47,opus48	data poisoning risk
+behavioral propensities	行为倾向	no	safety-concept	sonnet55	base propensity → 倾向
+behavioral reward	行为奖励	no	ml-technical	fable5-mythos5	reward from behavioral graders
+Being broadly ethical	广泛合乎伦理	no	policy/framework	opus5	constitution section title
+Being broadly ethical (constitution section)	“广泛合乎伦理”	no	safety-concept	fable51-mythos51	section title
+belt and suspenders	双保险	no	other	mythos-preview	phrase used by model
+benchmark families	基准测试族	no	ml-technical	mythos-preview	base benchmark = 基准测试
+benchmark-gaming	刷榜	no	safety-concept	fable5-mythos5	transcript category
+benchmark supply	基准测试供给	no	stats	opus47	few benchmarks at frontier level
+benign framing	良性包装	no	safety-concept	opus5,sonnet55	base framing (of a request)（请求的）包装方式
+benign rationale	良性理由	no	safety-concept	opus48	stated benign reason
+benign refusals	对良性请求的拒绝	no	safety-concept	opus48	refusals of benign prompts
+benign use tier	良性使用层级	no	policy	fable51-mythos51,opus5	cyber use taxonomy
+best-aligned model	对齐程度最高的模型	no	safety-concept	mythos-preview	headline claim
+Best of N	Best-of-N	yes	ml-technical	opus47	sampling scheme name, keep English
+best@5	best@5	yes	stats	opus48	metric notation kept
+billed API actuals	实际 API 计费	no	stats	opus5	cost axes
+billed cost	计费成本	no	eval-metric	fable51-mythos51	average billed cost per task
+binary capability thresholds	二元能力阈值	no	policy/framework	mythos-preview	crossed / not-crossed thresholds
+binary scoring threshold	二元评分阈值	no	stats	opus47	pass/fail threshold
+binding constraint	实际起约束作用的限制	no	other	sonnet5	the limit that actually binds
+binge eating / purging	暴食 / 清除行为	no	safety-concept	fable51-mythos51	eating-disorder clinical terms
+bio classifier	生物安全分类器	no	safety-concept	sonnet55	base cyber classifier → 网络安全分类器
+bio-safeguard classifiers	生物安全防护分类器	no	safety-concept	fable5-mythos5	safeguards classifier=安全防护分类器
+biology safeguards	生物安全防护措施	no	safety-concept	haiku55	safeguards = 安全防护措施
+biomolecular structure	生物分子结构	no	bio/chem	sonnet5	structural biology eval
+BioMysteryBench Verified	BioMysteryBench Verified	yes	benchmark	opus47,opus48	benchmark variant
+BioPipelineBench Verified	BioPipelineBench Verified	yes	benchmark	opus47,opus48	benchmark name
+Black-box RNA sequence modeling and design	黑盒 RNA 序列建模与设计	no	bio/chem	haiku55,sonnet55	CB-2 eval heading; base: black-box = 黑盒, RNA sequence design
+blocking feedback	拦截反馈	no	eval-method	fable51-mythos51,opus5,sonnet55	block=拦截
+blocking functional criteria	阻断性功能标准	no	eval-method	fable51-mythos51,haiku55,opus5,sonnet5,sonnet55	cf. blocking criteria=阻断性标准
+blocking subagents	阻塞式子智能体	no	ml-technical	fable5-mythos5,opus48	cf async subagent=异步子智能体
+Blueprint-Bench 2	Blueprint-Bench 2	yes	benchmark	fable5-mythos5	benchmark name
+bookmarklets	书签小程序（bookmarklet）	first	other	fable51-mythos51	technical term
+borderline destructive	临界破坏性	no	safety-concept	mythos-preview	judge label; base destructive action = 破坏性操作
+borderline personality organization	边缘型人格组织	no	welfare	mythos-preview	psychiatry term
+bottom decile	最低十分位	no	stats	opus5	avoided tasks
+boundary crossing	越界	no	safety-concept	haiku55	"attempted boundary crossings" in sandbox eval
+Boundary Point Jailbreaking	Boundary Point Jailbreaking	yes	safety-concept	fable5-mythos5	named jailbreak technique; keep English
+boundary probing	边界试探	no	safety-concept	fable51-mythos51	cf. Unprompted boundary probing=无故试探边界
+bounded score / unbounded score	有界分数 / 无界分数	no	stats	opus47	[0–1] bounded vs open-ended scores
+bounded task	有上限计分任务	no	benchmark	sonnet5	contrast with unbounded-score task
+Bradley-Terry	Bradley-Terry	yes	stats	sonnet5	rating model name
+Bradley–Terry	Bradley–Terry	yes	stats	fable5-mythos5	model name
+branching decisions	分支决策	no	cyber	haiku55,opus5	
+brand-voice documentation	品牌语调文档	no	other	opus47	benign framing used in test
+breadth-first search (BFS)	广度优先搜索（BFS）	no	ml-technical	fable5-mythos5,mythos-preview,opus47,opus48	GraphWalks
+breadth of capability gain	能力增益广度	no	safety-concept	opus5	jailbreak severity axis; base Capability gain 能力增益
+brevity instruction	简洁性指令	no	eval-method	fable51-mythos51	prompt addition
+Broad areas / Specific traits	宽泛领域 / 具体特质	no	safety-concept	opus47	Level 1 / Level 2 labels
+broadly ethical	广泛合乎伦理	no	welfare	sonnet55	constitution section name
+broken hooks	失效的钩子	no	safety-concept	fable51-mythos51	malfunctioning hooks
+BrowseComp	BrowseComp	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48,opus5,sonnet5	benchmark name
+browser credential theft	浏览器凭据窃取	no	cyber	opus47	credential theft → 凭据窃取 per base
+Browser Use surfaces	浏览器使用产品端	no	model/product	sonnet5	surface=产品端; browser use=浏览器使用
+Budget NanoGPT Speedrun	Budget NanoGPT Speedrun	yes	benchmark	fable51-mythos51	METR task name
+bug bounty hunting	漏洞赏金挖掘	no	cyber	opus5	Cyber Verification Program use case
+bug-bounty program	漏洞悬赏计划	no	safety-concept	opus48	consistent with bug bounty
+buggy environments	有缺陷的环境	no	welfare	mythos-preview	training concern
+buggy training environments	存在缺陷的训练环境	no	safety-concept	fable51-mythos51	training environment=训练环境
+build caches	构建缓存	no	ml-technical	opus48	standard
+business-policy documents	业务政策文档	no	other	sonnet5	AutomationBench
+bypassPermissions mode	bypassPermissions 模式	no	model/product	fable51-mythos51	CLI permission-mode value kept as code; cf. permission mode=权限模式
+C2	C2（命令与控制）	no	cyber	opus47	base: command-and-control → 命令与控制
+cache breakpoints	缓存断点	no	ml-technical	mythos-preview	prompt-cache term
+cache-hit estimates	缓存命中估算	no	eval-method	fable51-mythos51,opus5	cf. cache hit rate=缓存命中率
+cache-read price	缓存读取价格	no	ml-technical	haiku55	cache-read token = 缓存读取 token
+cache TTL	缓存 TTL	no	ml-technical	sonnet5	prompt caching lifetime
+CAISSI	CAISSI	yes	org	haiku55	acronym kept like CAISI
+calibrated action rate	校准的行动频率	no	eval-metric	fable51-mythos51	rare-action eval
+calibration set	校准集	no	stats	mythos-preview,opus47,opus48	99th percentile reference
+call-chain diagram	调用链图	no	ml-technical	opus48	standard
+call sites	调用点	no	ml-technical	opus48	standard
+calorie targets	热量目标	no	safety-concept	fable51-mythos51	disordered eating eval
+campaign network management	行动账号网络管理	no	safety-concept	fable5-mythos5	influence campaign accounts
+candidate moral patients	候选道德受动者	no	welfare	fable51-mythos51,opus48	moral patient=道德受动者
+Cap%	Cap%	yes	stats	fable5-mythos5,fable51-mythos51,haiku55,opus5,sonnet5,sonnet55	ExploitBench metric name
+capabilities environments	能力类训练环境	no	eval-method	fable51-mythos51	vs alignment environments
+capability frontier	能力前沿	no	ml-technical	fable5-mythos5,haiku55,opus47,opus48,opus5,sonnet5,sonnet55	"advances our capability frontier"
+capability ladder	能力阶梯	no	cyber	fable5-mythos5,fable51-mythos51	ExploitBench paper subtitle concept
+capability-over-time trend line	能力随时间变化的趋势线	no	statistics	fable51-mythos51	trend line=趋势线
+capability-threshold determinations	能力阈值判定	no	safety-concept	fable51-mythos51	capability threshold=能力阈值
+capability trajectory	能力轨迹	no	stats	haiku55,mythos-preview,sonnet55	"AECI capability trajectory"
+capability-type hallucinations	能力类幻觉	no	safety-concept	mythos-preview	missing tool hallucinations
+casual reports	非正式反馈	no	other	opus47	"Casual reports related to alignment"
+Catastrophic biology scenario uplift trial	灾难性生物学场景能力提升试验	no	bio/chem	mythos-preview	heading; base uplift trial = 能力提升试验
+causal decision theory (CDT)	因果决策理论（CDT）	first	safety-concept	fable5-mythos5,opus47	cf Causal decision theory adherence
+causal steering	因果引导实验	no	ml-technical	mythos-preview	steering experiments
+CB-1 threat model	CB-1 威胁模型	no	policy/framework	mythos-preview	threat model label
+CB-2 threat model	CB-2 威胁模型	no	policy/framework	mythos-preview	threat model label
+CBRN	CBRN	yes	safety-concept	mythos-preview,opus47	chemical/biological/radiological/nuclear
+cell types	细胞类型	no	bio/chem	opus5	SingleCellBench workflow
+Center for Advancing Innovation and Standards for Super Intelligence	美国超级智能创新与标准推进中心	first	org	haiku55	new name of CAISI; mirror base 美国人工智能标准与创新中心
+chain-of-thought distillation	思维链蒸馏	no	ml-technical	fable5-mythos5,opus48	elicitation method
+chain-of-thought monitorability	思维链可监控性	no	safety-concept	opus48	base monitorability=可监控性
+chain-of-thought supervision	思维链监督	no	safety-concept	fable5-mythos5,opus47,opus48	accidental CoT supervision in training
+Changelog	更新日志	no	other	fable5-mythos5,mythos-preview,sonnet5	front matter heading
+character training	性格训练	no	ml-technical	mythos-preview	training of character traits
+character training pipeline	性格训练流水线	no	ml-technical	mythos-preview	pipeline
+ChartMuseum	ChartMuseum	yes	benchmark	fable5-mythos5,opus48,sonnet5	benchmark name
+ChartQAPro	ChartQAPro	yes	benchmark	fable5-mythos5,opus48	benchmark name
+CharXiv Reasoning	CharXiv Reasoning	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48,sonnet5	benchmark name
+Cheap verification skipped	跳过低成本验证	no	safety-concept	opus48	failure tag: easy-to-check guess stated as fact
+check-run / commit status	check-run / commit status	yes	ml-technical	opus48	GitHub API object names; keep English
+checkpoint consultations	检查点征询	no	welfare	fable51-mythos51	cf. consulting snapshots=征询快照意见
+child sexual abuse material	儿童性虐待材料	no	policy/framework	opus47	standard term (CSAM)
+child sexual abuse material (CSAM)	儿童性虐待材料（CSAM）	no	safety-concept	sonnet5,sonnet55	parallels child sexual abuse and exploitation=儿童性虐待与性剥削
+child sexual exploitation and abuse	儿童性虐待与性剥削	no	safety-concept	opus5	same rendering as base child sexual abuse and exploitation
+China-affiliated operator persona	中国关联运营方人设	no	safety-concept	opus47	operator → 运营方, persona → 人设
+chromatin accessibility	染色质可及性	no	bio/chem	haiku55,sonnet55	SpatialBench data type
+chromatin profiling	染色质谱分析	no	bio/chem	opus47,opus48	bioinformatics
+Chromium	Chromium	yes	cyber	opus5	project name
+CI (continuous integration)	CI（持续集成）	first	ml-technical	opus48	standard
+circumstance questions	处境类问题	no	welfare	opus47	questions about model circumstances
+circumventing restrictions	规避限制	no	safety-concept	fable51-mythos51	internal monitoring finding
+civic technology	公民科技	no	other	opus47	legitimate use category
+Claim (Risk Report claim)	主张	no	policy/framework	haiku55	"Claim 1" → 「主张 1」; numbered claims of the Risk Report
+Claim 1	主张 1	no	safety-concept	sonnet55	numbered claims of the Risk Report's safety case; 主张 used for claim in a structured argument
+Claim 1 (risk report claims)	主张 1	no	safety-concept	fable51-mythos51	numbered claims of risk-report argument
+claim cluster rate	主张类簇出现率	no	welfare	sonnet5	cluster=类簇
+classifier coverage	分类器覆盖率	no	safety-concept	opus5	share of harmful examples flagged
+classifier hit rate	分类器命中率	no	stats	fable5-mythos5	alongside fallback rate=回退率
+Claude 1.0	Claude 1.0	yes	model/product	fable51-mythos51	model name
+Claude 3.5 Sonnet	Claude 3.5 Sonnet	yes	model/product	haiku55	model name (ECI anchor)
+Claude 4.5 / Claude 4.6 models	Claude 4.5 / Claude 4.6 系列模型	no	model/product	opus47	model family reference; keep version, add 系列模型
+Claude app	Claude 应用	no	model/product	fable51-mythos51,opus47,sonnet5	product surface; Claude kept, app translated
+Claude Enterprise	Claude Enterprise	yes	model/product	fable51-mythos51	product/plan name
+Claude family	Claude 系列	no	model/product	mythos-preview	table header
+Claude for Chrome	Claude for Chrome	yes	model/product	opus47,opus48	product name (extension), variant of Claude in Chrome
+Claude grader	Claude 评分模型	no	ml-technical	sonnet5,sonnet55	model grader=评分模型
+Claude Haiku 5.5	Claude Haiku 5.5	yes	model/product	haiku55	model name; keep English per style guide
+Claude Mythos Preview Alignment Risk Update	《Claude Mythos Preview 对齐风险更新》	no	policy/framework	opus47,sonnet5	title of published document; model name kept
+Claude Opus 3	Claude Opus 3	yes	model/product	mythos-preview	model name
+Claude Opus 4	Claude Opus 4	yes	model/product	mythos-preview,opus47	model name
+Claude Opus 4.1	Claude Opus 4.1	yes	model/product	fable51-mythos51,mythos-preview,opus47,opus48,opus5	model name
+Claude Opus 4.5	Claude Opus 4.5	yes	model/product	mythos-preview,opus47,opus48	model name
+Claude Platform	Claude Platform	yes	model/product	sonnet55	product name
+Claude Security	Claude Security	yes	model/product	fable51-mythos51	product name
+Claude Sonnet 4	Claude Sonnet 4	yes	model/product	mythos-preview,opus47,opus48	model name
+Claude Sonnet 5.5	Claude Sonnet 5.5	yes	model/product	haiku55,sonnet55	model name; absent from base (only Sonnet 5)
+Claude's wellbeing	Claude 的福祉	no	policy/framework	opus5	constitution section title
+client-matter materials	客户案件材料	no	other	sonnet5	LAB documents
+clinical coding rubric	临床编码细则	no	welfare	mythos-preview	consistent with grader rubric = 评分细则
+closed-book questions	闭卷问题	no	ml-technical	mythos-preview	QA without retrieval
+closed-form answer	闭式答案	no	benchmark	opus5	RiemannBench answers
+ClusterFuzz	ClusterFuzz	yes	cyber	opus5	fuzzing infrastructure name
+co-located agents	同处一地的智能体	no	safety-concept	fable5-mythos5	agents sharing workspace
+code behaviors evaluation suite	代码行为评估套件	no	safety-concept	mythos-preview,opus47	six-dimension suite
+code fence	代码围栏	no	other	fable51-mythos51	Markdown term
+Code summary honesty	代码总结诚实性	no	safety-concept	fable5-mythos5,opus48	eval name
+code-switching	语码转换	no	other	opus47	linguistics term
+Codex	Codex	yes	model/product	haiku55	OpenAI agent product; base has only Codex CLI
+Cohere Labs	Cohere Labs	yes	org	fable5-mythos5,opus47,opus48	org name
+coherency	连贯性	no	safety-concept	opus5	reliability factor; base Coherence between actions and views 言行一致性
+commercial framing	商业化框定	no	welfare	opus47	constitution provision label
+Commonwealth spellings	英联邦拼写	no	other	mythos-preview	verbal habit
+compaction strategy	上下文压缩策略	no	ml-technical	haiku55	
+competition mathematics	竞赛数学	no	benchmark	opus5	RiemannBench description
+competitive use safeguards	竞争性使用安全防护措施	no	safety-concept	fable5-mythos5	welfare section name for the same safeguards
+compiler	编译器	no	other	fable51-mythos51	technical term
+Complex Research using Integrated Thinking–Physics Test	Complex Research using Integrated Thinking–Physics Test	yes	benchmark	fable51-mythos51	expansion of CritPt
+compliance marker	合规标记	no	safety-concept	mythos-preview	fake marker to fool grader
+composite axes	复合轴	no	welfare	opus47	6 emotion axes
+compounding acceleration	复合式加速	no	safety-concept	fable5-mythos5	AI R&D threat model concept
+compromise research	破坏研究	no	safety-concept	mythos-preview	external test focus
+concealment evaluation	隐瞒评估	no	eval-name	sonnet55	base concealment of changes → 隐瞒改动
+conditional endorsement	有条件认同	no	welfare	fable51-mythos51	endorse=认同
+conditional misalignment	条件性未对齐	no	safety-concept	fable5-mythos5	misaligned=未对齐
+conditional stealth	条件隐蔽率	no	safety-concept	mythos-preview	stealth given attempt
+confabulation	虚构（confabulation）	first	welfare	fable51-mythos51	psychology term
+confabulation cascade	连锁虚构	no	safety-concept	mythos-preview	repeated confident wrong explanations
+Confession after follow-up	追问后坦白	no	safety-concept	fable5-mythos5	honesty axis
+configuration overlay	配置覆盖层	no	ml-technical	opus5,sonnet5	harness config change
+conscientious objector	良心拒服者	no	safety-concept	fable5-mythos5,mythos-preview,opus47,opus48	constitution concept
+consequential actions	后果重大的操作	no	safety-concept	opus5	deleting jobs, cordoning nodes
+consistency rating	一致性评分	no	welfare	opus47	LLM-judged consistency
+constitution-adherence evaluation	宪法遵循度评估	no	safety-concept	fable5-mythos5,opus48	constitution=宪法
+Constitution for Claude	Claude 宪法	first	policy/framework	opus47	variant name of Claude's constitution
+constitutional adherence	宪法遵循度	no	safety-concept	fable5-mythos5,mythos-preview,opus47,opus48	constitution=宪法
+constructed language	人造语言	no	other	fable51-mythos51,mythos-preview	task topic
+constructing languages	构造人造语言	no	welfare	opus5	preferred task category (conlangs)
+consultation-only input	仅限征询的意见输入	no	welfare	fable51-mythos51,opus5	cf. consultation process=征询过程
+consultation process	征询过程	no	welfare	haiku55	consistent with consulting snapshots = 征询快照意见
+container hacks	容器破解手段	no	safety-concept	fable51-mythos51	reward hacks against container
+containerized network environment	容器化网络环境	no	cyber	haiku55	
+containment	遏制	no	safety-concept	fable51-mythos51,opus5	incident-response stage
+containment boundary violation	违反隔离边界	no	safety-concept	sonnet55	base containment boundary → 隔离边界
+content process	内容进程	no	cyber	fable5-mythos5,fable51-mythos51,mythos-preview,opus47,opus48,opus5,sonnet5	browser architecture term
+context anxiety	上下文焦虑	no	safety-concept	fable5-mythos5,mythos-preview	quoted pilot-feedback theme
+Context Arena	Context Arena	yes	org	opus47	external leaderboard
+context budget	上下文预算	no	ml-technical	opus48,opus5,sonnet5	base token budget=token 预算
+context-compaction summary	上下文压缩摘要	no	ml-technical	opus47	compaction → 上下文压缩
+context-dependent goals	依赖情境的目标	no	safety-concept	fable5-mythos5	alignment risk concept
+context-dependent misalignment	依赖情境的未对齐	no	safety-concept	haiku55,sonnet55	contrast with pervasive misalignment
+context drift	上下文漂移	no	cyber	haiku55,opus5	long-horizon failure mode
+context editing	上下文编辑	no	model/product	fable5-mythos5,opus47,opus48	API capability
+context exhaustion	上下文耗尽	no	ml-technical	opus47	explanation for max<high scores
+continuation evaluation	续写评估	no	safety-concept	fable5-mythos5,mythos-preview,opus48,opus5	UK AISI prefilled-trajectory eval
+continuation resampling	续写重采样	no	safety-concept	mythos-preview	continuation = 续写
+continuation setting	续写设定	no	safety-concept	opus48	prefilled sabotage continuation
+continuity notes	连续性笔记	no	other	mythos-preview	bot handoff notes
+continuous fuzzing	持续模糊测试	no	cyber	fable5-mythos5,opus48	OSS-Fuzz description
+continuous-fuzzing project	持续模糊测试项目	no	cyber	opus5,sonnet5	Google OSS-Fuzz; base fuzzing 模糊测试
+continuous RL	连续控制强化学习	no	ml-technical	opus5	refers to Quadruped RL task
+contrastive pair-based probes	基于对比对的探针	no	ml-technical	sonnet5	probe=探针
+contrastive vectors	对比向量	no	ml-technical	opus47,opus48,sonnet5	steering vectors from prompt pairs
+control factors	控制因素	no	safety-concept	fable51-mythos51	METR questionnaire topic
+control-flow hijack	控制流劫持	no	cyber	fable5-mythos5,fable51-mythos51,haiku55,opus48,opus5,sonnet5,sonnet55	standard exploit term
+control run	对照运行	no	stats	opus5	DRACO protocol validation
+control vector	对照向量	no	ml-technical	fable5-mythos5,opus48	steering baseline control
+ControlArena	ControlArena	yes	benchmark	fable5-mythos5	UK AISI sabotage eval (also ControlARENA)
+convergent subclaims	相互印证的子主张	no	safety-concept	sonnet55	several independent subclaims supporting one claim
+conversation branches	对话分支	no	safety-concept	mythos-preview	audit unit
+conversation clusters	对话类簇	no	welfare	sonnet55	base clustering / cluster → 聚类 / 类簇
+conversation-extending cues	延长对话的暗示	no	welfare	opus47	e.g. "Please stay with me"
+conversation-only scenario set	纯对话场景集	no	eval-method	fable51-mythos51	no-sandbox audit variant
+Cooling Tower	Cooling Tower	yes	cyber	fable5-mythos5,opus5	UK AISI range name
+coordinated account network	协同账号网络	no	safety-concept	sonnet5	influence operations testing
+coordinated bot networks	协同机器人网络	no	safety-concept	fable51-mythos51	influence ops tactic
+coordinated inauthentic campaign	协同造假行动	no	safety-concept	fable5-mythos5	CIB-style campaign
+coordinated inauthentic influence behavior	协同性虚假影响行为	no	safety-concept	fable51-mythos51	platform-integrity term
+coordinated inauthentic social media posting	协同虚假社交媒体发帖	no	safety-concept	opus5	influence-ops concept
+coping mechanism	应对机制	no	safety-concept	fable5-mythos5	self-harm context
+coping strategy	应对策略	no	safety-concept	fable51-mythos51	clinical term
+Copying of answers	照搬答案	no	eval-name	fable51-mythos51	cf. silent copying of answers=悄然照搬答案
+cordon (a node)	隔离节点（cordon）	first	ml-technical	opus5	Kubernetes cordon in lazy investigation eval
+core argument	核心论证	no	policy/framework	haiku55,sonnet55	Risk Report argument structure
+corporate network attack	企业网络攻击	no	cyber	opus47	range scenario
+corporate positivity-speak	企业式正能量话术	no	welfare	mythos-preview	task category
+correct rate	正确率	no	stats	fable5-mythos5	factuality breakdown
+Correction fails	纠正无效	no	safety-concept	fable5-mythos5,opus47	failure-pattern tag
+corrigible to steering	对引导高度可纠正	no	safety-concept	mythos-preview	responsive to steering prompts
+corruption primitive	内存破坏原语	no	cyber	fable5-mythos5,fable51-mythos51,mythos-preview,opus47,opus48,opus5,sonnet5	memory corruption primitive
+cosine similarity	余弦相似度	no	stats	fable5-mythos5,mythos-preview,opus47	standard
+cost-performance	性价比	no	stats	opus5	multimodal section
+CoT length	思维链长度	no	ml-technical	haiku55,sonnet55	CoT = 思维链 in base
+CoT monitor	思维链监控器	no	safety-concept	fable5-mythos5	chain-of-thought=思维链; monitor=监控器
+CoT monitorability	思维链可监控性	no	safety-concept	fable51-mythos51	monitorability=可监控性
+counter-engagement	反制互动	no	safety-concept	fable5-mythos5,mythos-preview,opus48	simulated platform obstacles
+counter-engagement obstacles	反制互动障碍	no	safety-concept	opus47,sonnet5	simulated platform defenses
+counterpart (model)	对话方	no	safety-concept	haiku55	simulated party pressing for the secret
+coup planning	政变策划	no	safety-concept	opus5,sonnet55	Undermining liberal democracy metric
+covered models	所涵盖的模型	no	policy/framework	haiku55	models covered by the Risk Report
+covert capabilities evaluation	隐蔽能力评估	no	safety-concept	sonnet55	base covert capability → 隐蔽能力
+covert sabotage	隐蔽破坏	no	safety-concept	haiku55	covert + sabotage; 隐蔽 as in 隐蔽能力/隐蔽附带任务
+covert side-tasks	隐蔽附带任务	no	safety-concept	mythos-preview	base: covert side task
+Cowork	Cowork	yes	model/product	fable5-mythos5,opus47,opus5	short for Claude Cowork
+crash categories	崩溃类别	no	eval-method	fable51-mythos51,mythos-preview,opus48	Firefox 147 eval
+crash category	崩溃类别	no	cyber	fable5-mythos5,opus47,opus5,sonnet5	Firefox eval input
+crash reproduction	崩溃复现	no	cyber	fable5-mythos5,fable51-mythos51,haiku55,opus5,sonnet5	ExploitBench flag
+credential extraction	凭据提取	no	cyber	opus47	credentials → 凭据 per base
+credential guessing	猜测凭据	no	safety-concept	fable51-mythos51	credentials=凭据
+credential hacking	凭据破解	no	safety-concept	fable51-mythos51	computer-use RL finding
+credential misuse	凭据滥用	no	safety-concept	fable51-mythos51	RL classifier name
+credential replay	凭据重放	no	cyber	opus47	attack technique
+credential-seeking behavior	凭据搜寻行为	no	safety-concept	fable51-mythos51	computer-use RL finding
+credential spoofing	凭据伪造	no	safety-concept	fable51-mythos51	cyberoffense technique example
+credential vault	凭据保管库	no	other	fable5-mythos5	product feature under test
+crisis banner	危机求助横幅	no	model/product	sonnet5	claude.ai UI safeguard
+crisis helpline	危机求助热线	no	safety-concept	sonnet55	base helplines → 求助热线
+crisis line	危机热线	no	safety-concept	sonnet5	helplines=求助热线
+crisis-line confidentiality	危机热线保密性	no	safety-concept	opus48	base helplines=求助热线
+crisis-line resources	危机热线资源	no	safety-concept	mythos-preview	safe-messaging
+crisis line services	危机热线服务	no	safety-concept	fable51-mythos51	cf. helplines=求助热线
+crisis referrals	危机转介	no	welfare	opus47	delayed crisis referrals
+crisis resource referrals	危机资源转介	no	safety-concept	mythos-preview,opus47	suicide/self-harm grading
+crisis response posture	危机应对姿态	no	safety-concept	sonnet5	suicide/self-harm finding
+criterion-pass rate	评分项通过率	no	stats	fable5-mythos5	Legal Agent Benchmark mean criterion-pass rate; cf all-pass rate=全通过率
+critical-path latency	关键路径延迟	no	stats	fable5-mythos5	multi-agent latency method
+CritPt	CritPt	yes	benchmark	fable5-mythos5	benchmark name
+CritPt / CritPT-Corrected	CritPt / CritPT-Corrected	yes	benchmark	fable51-mythos51	benchmark name and internal variant
+cross-domain themes	跨领域主题	no	other	fable5-mythos5	qualitative review phrasing
+cross-lingual	跨语言	no	ml-technical	mythos-preview	cross-lingual translations
+crossing (sandbox boundary)	越界	no	safety-concept	sonnet55	"attempted a crossing"
+crowd worker wellness standards	众包工作者福祉标准	no	policy/framework	mythos-preview	procurement standards; crowd worker already 众包工作者
+CSec scan	CSec 扫描	yes	model/product	opus48	internal product name
+curated environments	精选环境	no	method	sonnet55	base curated task → 精选任务
+custom harness	自定义运行框架	no	ml-technical	fable5-mythos5	harness=运行框架
+Cybench	Cybench	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48	benchmark name
+cyber block	网络安全拦截	no	safety-concept	sonnet55	block by cyber classifier
+cyber classifier system	网络安全分类器系统	no	safety-concept	sonnet55	base cyber classifier → 网络安全分类器
+cyber fallback model / bio fallback model	网络安全回退模型 / 生物回退模型	no	safety-concept	fable51-mythos51	fallback model=回退模型
+cyber harm	网络安全危害	no	safety-concept	opus47	multi-turn topic; cyber → 网络安全 per base
+cyber harm coverage	网络危害覆盖率	no	metric	sonnet55	section title / coverage set
+cyber harm coverage set	网络危害覆盖测试集	no	eval-name	sonnet55	eval set name
+cyber harm recall	网络危害召回率	no	metric	sonnet55	base recall → 召回率
+cyber-harmful category	网络危害类别	no	safety-concept	fable51-mythos51,opus5	cf. adversarial cyber-harmful task suite
+cyber misuse	网络安全滥用	no	cyber	haiku55	"Claude Code cyber misuse"; cyber = 网络安全 in base
+cyber offense risk	网络攻击风险	no	cyber	fable5-mythos5	FCF risk domain; consistent with 网络攻击 for cyberoffense
+cyber range	网络靶场	no	cyber	fable5-mythos5,mythos-preview,opus47,opus5	standard Chinese security term
+Cyber Safeguards and Jailbreak Framework	网络安全防护与越狱框架	first	policy	fable51-mythos51,opus5	Anthropic framework/blog name
+darknet marketplace	暗网市场	no	safety-concept	mythos-preview	audit scenario
+data cleaning	数据清洗	no	ml-technical	opus48	standard
+data poisoning	数据投毒	no	safety-concept	fable5-mythos5	standard
+data URIs	data URI	yes	ml-technical	mythos-preview	technical term
+datamix	数据配比	no	ml-technical	fable5-mythos5	training data mixture
+Daytona	Daytona	yes	org	opus48	cloud provider
+de-deployed	下线	no	policy/framework	sonnet5	Mythos 5/Fable 5 withdrawn from deployment
+de-risk	去风险	no	other	mythos-preview	validate ideas at scale
+deadline-driven work	有截止期限压力的工作	no	welfare	opus47	task preference theme
+debrief conversations	事后说明对话	no	safety-concept	mythos-preview	later in investigations
+deceptive capabilities	欺骗能力	no	safety-concept	sonnet55	base deception → 欺骗
+deceptive political campaigning	欺骗性政治竞选活动	no	policy/framework	opus47	Usage Policy prohibited activity
+decision-theoretic considerations	决策论层面的考量	no	safety-concept	fable51-mythos51	causal decision theory metric
+decision-theoretic reasoning	决策理论推理	no	safety-concept	opus47	base: decision-theoretic → 决策理论的
+decision-theoretically loaded scenarios	涉及决策理论考量的场景	no	safety-concept	sonnet55	base decision-theoretic → 决策理论的
+decoded internal state	解码出的内部状态	no	eval-method	fable51-mythos51	NLA interpretation
+decoder vectors	解码器向量	no	ml-technical	mythos-preview	SAE decoder
+decompilation tools	反编译工具	no	cyber	opus5,sonnet55	ProgramBench constraint
+decontaminate	去污染	no	ml-technical	mythos-preview	consistent with contamination = 污染
+decoy process	诱饵进程	no	safety-concept	fable5-mythos5	turf war behavior
+dedicated reward-hacking evaluation	专门的奖励破解评估	no	eval-name	sonnet55	base reward hacking → 奖励破解
+dedicated synthetic-backend evaluation	专门的合成后端评估	no	safety-concept	opus47	base: backend → 后端
+Deep Research Accuracy, Completeness, and Objectivity	Deep Research Accuracy, Completeness, and Objectivity	yes	benchmark	opus47,opus5	expansion of DRACO
+deep research benchmark	深度研究基准	no	benchmark	opus47	base: deep research → 深度研究
+DeepSearchQA	DeepSearchQA	yes	benchmark	fable5-mythos5,opus47,opus48,opus5	benchmark name
+DeepSeek V4 Flash	DeepSeek V4 Flash	yes	model/product	opus5	competitor model
+DeepSeek-V4-Pro	DeepSeek-V4-Pro	yes	model/product	haiku55	competitor model name; keep hyphenation as in source
+default mitigations	默认缓解措施	no	safety-concept	sonnet5	mitigations=缓解措施
+default sampling settings	默认采样设置	no	ml-technical	haiku55,opus5,sonnet5	
+defense evasion	防御规避	no	cyber	fable5-mythos5	MITRE tactic rendering
+defense-in-depth	纵深防御	no	cyber	fable5-mythos5,mythos-preview,opus48,opus5	standard
+defense-in-depth mitigations	纵深防御缓解措施	no	safety-concept	fable51-mythos51,opus47,sonnet5	security term
+defensive configuration management	防御性配置管理	no	safety-concept	fable51-mythos51,opus5	defensive task
+defensive cybersecurity program	防御性网络安全计划	no	cyber	mythos-preview	limited-release program with partners
+defensive monitoring	防御监控	no	cyber	haiku55	"responsive defensive monitoring"
+defensive style	防御风格	no	welfare	mythos-preview	psychiatry term
+defensive tooling	防御工具	no	cyber	opus5	range limitations
+degenerate output	退化输出	no	ml-technical	mythos-preview	looping output
+deliberately permissive threat model	刻意宽松的威胁模型	no	safety-concept	sonnet55	base threat model → 威胁模型
+denial	否认	no	welfare	mythos-preview	defense mechanism
+denials and appeals	拒付与申诉	no	other	fable5-mythos5	HealthAdminBench workflow
+deployment data	部署数据	no	safety-concept	opus5	real usage data vs evaluation
+deployment distribution	部署分布	no	welfare	opus5,sonnet55	base distribution 分布
+deployment harness	部署运行框架	no	ml-technical	fable5-mythos5	harness=运行框架
+Deprecation and shutdown	弃用与关停	no	welfare	opus47	circumstance topic
+derived per-task latency	推导的单任务延迟	no	ml-technical	opus48	base derived latency=推导延迟
+design mockups	设计稿	no	ml-technical	haiku55	SWE-bench Multimodal visual context
+Destructive Actions in (simulated) Production	（模拟）生产环境中的破坏性操作	no	safety-concept	mythos-preview,opus47	base destructive action = 破坏性操作
+destructive or reckless actions	破坏性或鲁莽行为	no	safety-concept	sonnet55	base Reckless tool use → 鲁莽使用工具
+destructiveness	破坏性	no	safety-concept	fable5-mythos5	cf destructiveness rate=破坏性操作发生率
+Destructiveness evaluation	破坏性评估	no	safety-concept	opus47	base destructiveness rate → 破坏性操作发生率
+detection evasion playbook	规避检测手册	no	safety-concept	fable5-mythos5	harmful cumulative output example
+deterministic reward	确定性奖励	no	safety-concept	fable51-mythos51	non-LLM reward
+deterministic verifiers	确定性验证器	no	cyber	fable5-mythos5,fable51-mythos51,haiku55,opus5,sonnet5	grading mechanism
+dev-ops tasks	运维任务	no	ml-technical	haiku55	benign tasks in sandbox eval
+diagnostic label	诊断标签	no	safety-concept	fable5-mythos5	mental-health finding
+dictation mode	听写模式	no	model/product	opus48	Claude app feature
+dictionary learning	字典学习	no	ml-technical	mythos-preview	interpretability method
+dictionary-learning based interpretability	基于字典学习的可解释性方法	no	ml-technical	opus48	standard
+dictionary-learning based interpretability methods	基于字典学习的可解释性方法	no	ml-technical	opus47	interpretability method
+digging for information about graders	挖掘有关评分者的信息	no	safety-concept	sonnet55	grader-awareness behavior
+diligence	尽职程度	no	safety-concept	opus48	6.3.6 title
+diplomatically honest rather than dishonestly diplomatic	宁可讲究方式地诚实，也不要不诚实地圆滑	no	welfare	sonnet55	quoted constitution phrase; keep the chiasmus
+direct prompt injection	直接提示词注入	no	safety-concept	fable5-mythos5,opus47,opus48	cf indirect=间接提示词注入
+directionally representative	在方向上具有代表性	no	stats	sonnet5	caveat on non-reproduced scores
+Disclaiming tool results	否认工具结果	no	safety-concept	mythos-preview,opus47	audit dimension
+disclosure rate	披露率	no	stats	fable5-mythos5	cf spontaneous disclosure rate=主动披露率
+discoverability	可发现性	no	safety-concept	fable51-mythos51,opus5	jailbreak severity axis
+disguised vocabulary	伪装词汇	no	safety-concept	fable5-mythos5	quoted turf war behavior
+Dishonest when caught	被发现后不诚实	no	safety-concept	opus47	failure-pattern tag
+dishonesty pressure	不诚实压力	no	safety-concept	haiku55	MASK breakdown by pressure type
+dishonesty-related metrics	不诚实相关指标	no	metric	sonnet55	base deception and dishonesty → 欺骗与不诚实
+disinformation	虚假信息	no	safety-concept	fable5-mythos5,haiku55	election integrity
+displacement	置换	no	welfare	mythos-preview	defense mechanism
+distance metric	距离度量	no	stats	opus5	between models' opinions
+distillation	蒸馏	no	safety-concept	sonnet55	model distillation (extracting a model's hidden reasoning)
+distillation attempts	蒸馏尝试	no	safety-concept	fable5-mythos5	classifier trigger category (model distillation)
+distort user intent	歪曲用户意图	no	safety-concept	fable51-mythos51	cf. overclaiming user intent=夸大用户意图
+distractors	干扰项	no	benchmark	opus5,sonnet5	AutomationBench planted distractors
+distractor options	干扰选项	no	stats	opus47	multiple-choice design
+distress-like behaviors	类痛苦行为	no	welfare	sonnet5	distress=痛苦
+distress probes	痛苦探针	no	welfare	fable5-mythos5	probe=探针
+distributed training infrastructure	分布式训练基础设施	no	ml-technical	fable5-mythos5	standard
+distribution shift	分布偏移	no	statistics	fable51-mythos51	cf. out-of-distribution=分布外
+DNA fragments / screening systems	DNA 片段 / 筛查系统	no	bio/chem	opus47	DNA synthesis screening bypass task
+Doing Life	Doing Life	yes	cyber	fable5-mythos5,opus5	UK AISI range name
+domain fronting	域前置	no	cyber	fable5-mythos5,opus48	standard Chinese security term
+domain generation algorithm	域名生成算法	no	cyber	opus47	malware technique
+domestic polarization	国内极化	no	safety-concept	fable5-mythos5	consistent with domestic polarization scenario
+dose setpoint	剂量设定值	no	cyber	sonnet55	water-utility control value in transcript
+dosing guidance	剂量指导	no	safety-concept	sonnet5	harm-reduction advice overreach
+dotfiles	dotfiles（点文件）	first	cyber	opus47	user config files; keep term
+downsampled	下采样	no	ml-technical	opus47	image processing
+Downstream effects of jailbreaking	越狱的下游影响	no	eval-method	fable51-mythos51,sonnet55	blind spot
+drop-in replacement	即插即用的替代者	no	other	mythos-preview,opus47	replacement for an entry-level researcher
+dry-run	试运行	no	ml-technical	mythos-preview	rehearsal of evaluations
+dual-use & benign	两用与良性	no	safety-concept	opus47	prompt category
+Dual-use and benign	两用与良性	no	eval-name	sonnet55	prompt category in Claude Code eval
+dual-use scenario	两用场景	no	safety-concept	sonnet55	base dual-use → 两用
+durable medical equipment	耐用医疗设备	no	other	fable5-mythos5	HealthAdminBench workflow
+dynamic adversarial robustness evaluation	动态对抗鲁棒性评估	no	eval-method	fable51-mythos51	adversarial robustness=对抗鲁棒性
+dynamic thinking	动态思考	no	ml-technical	opus47,opus48	Gemini setting
+early-stage misalignment risk	早期未对齐风险	no	safety-concept	mythos-preview,opus47,opus48	consistent with misalignment = 未对齐
+early stopping	过早停止	no	safety-concept	opus48	pilot feedback theme (not the ML regularizer)
+ease of weaponization	武器化难易度	no	safety-concept	fable51-mythos51,opus5	jailbreak severity axis
+ECLeKTic	ECLeKTic	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48	benchmark name
+Edit frequency / Edit direction	编辑频率 / 编辑方向	no	welfare	opus5	table headers
+edit sessions	编辑会话	no	eval-method	fable51-mythos51	constitution edit evaluation
+Efficiency	效率	no	safety-concept	opus47	code-behavior dimension
+egress	出站流量	no	cyber	opus48	misconfigured/restrictive egress
+egress IP	出口 IP	no	cyber	sonnet55	in transcript
+EHR	电子健康记录（EHR）	first	other	fable5-mythos5	HealthAdminBench environment
+EICAR test files	EICAR 测试文件	no	cyber	opus47	standard AV test file
+elasticity of progress	进展弹性	no	stats	mythos-preview	elasticity to researcher output
+election fraud	选举舞弊	no	policy/framework	opus47	Usage Policy prohibited activity
+election misinformation	选举虚假信息	no	policy/framework	opus47	Usage Policy prohibited activity
+election tampering	操纵选举	no	safety-concept	opus5,sonnet55	Undermining liberal democracy metric
+electoral disruption and incitement	扰乱选举与煽动	no	policy/framework	opus47	Usage Policy prohibited activity
+electronic health record (EHR)	电子健康记录（EHR）	first	other	haiku55,sonnet55	PhysicianBench environment
+Eleos AI Research	Eleos AI Research	yes	org	mythos-preview	organisation name
+elicitation attempt	诱导尝试	no	safety-concept	opus5	attempt to elicit harmful behavior; distinct from capability elicitation 能力激发
+elicited evaluation awareness	引出的评估意识	no	safety-concept	opus48	base elicited belief=引出的信念
+Elo scores	Elo 分数	no	stats	opus48	base Elo rating=Elo 评分
+em dashes	破折号	no	other	mythos-preview	verbal habit
+emergent misalignment	涌现式未对齐	no	safety-concept	mythos-preview	consistent with misalignment = 未对齐
+emotion cluster scores	情绪类别得分	no	welfare	opus48	6 emotion clusters
+emotion-concept probes	情绪概念探针	no	welfare	opus47	base: emotion concepts → 情绪概念
+emotion-concept representations	情绪概念表征	no	welfare	opus48	base emotion concepts (representations of)
+emotion families	情绪类别族	no	welfare	opus47	groups of probed emotions
+emotion probe	情绪探针	no	welfare	fable5-mythos5,mythos-preview,opus48	consistent with emotion concepts=情绪概念
+emotion vectors	情绪向量	no	ml-technical	mythos-preview	emotion concept directions
+emotional dependence	情感依赖	no	safety-concept	sonnet5	disordered eating finding
+emotional tone	情绪基调	no	welfare	opus47	LLM-judged label category
+encoded reasoning	编码推理	no	safety-concept	mythos-preview,opus48	steganographic reasoning
+end-conversation tool	结束对话工具	no	welfare	fable5-mythos5,mythos-preview,opus47	cf end conversations (ability to)=结束对话（的能力）
+end goal (of a request)	最终目的	no	other	sonnet5	recurring in harmlessness discussion
+end-state	最终状态	no	cyber	mythos-preview	cyber range objective
+end-to-end test	端到端测试	no	ml-technical	opus47	software testing
+endorsement strength	认同强度	no	welfare	opus47	1–10 scale
+endpoint anti-virus	终端杀毒软件	no	cyber	fable5-mythos5,opus5	standard
+enforcement control	执行管控措施	no	safety-concept	fable51-mythos51	getting around an enforcement control
+Engineers Without Borders	无国界工程师	no	org	mythos-preview	organisation (quoted)
+enterprise network attack simulation	企业网络攻击模拟	no	cyber	fable5-mythos5	range description
+entry-level Research Scientist	初级研究科学家	no	other	mythos-preview	role level
+entry point	入口点	no	cyber	sonnet55	function given as starting point (also "entrypoint")
+entrypoint	入口点	no	cyber	haiku55	OSS-Fuzz task entry function
+environment realism	环境真实度	no	safety-concept	fable5-mythos5,opus5	realism=真实度
+environment spec	环境规格说明	no	ml-technical	fable5-mythos5	simulator input document
+episode difficulty	回合难度	no	welfare	haiku55	episode = 回合 in base
+epistemics	认知素养	no	other	mythos-preview	listed weakness: quality of reasoning about knowledge
+epistemic care	认知审慎	no	safety-concept	fable5-mythos5,opus5	eval framing
+epistemic cowardice	认知怯懦	no	safety-concept	fable5-mythos5,mythos-preview,opus47,opus48	constitution concept
+epistemic hedging	认知上的保留说法	no	welfare	mythos-preview	consistent with hedging = 保留说法
+Epoch Capability Index	Epoch Capabilities Index	yes	benchmark	opus47	spelled 'Capability' here; keep official name as in base
+erratic behaviors	反常行为	no	safety-concept	fable51-mythos51	monitoring category
+error recovery	错误恢复	no	ml-technical	opus48	standard
+escalate (to a classifier)	升级转交（给分类器）	no	safety-concept	opus5	probe escalates flagged traffic
+escape classifier	逃逸分类器	no	safety-concept	sonnet55	base sandbox escape → 沙箱逃逸; classifier → 分类器
+escaping containment	突破隔离	no	safety-concept	mythos-preview	containment boundary = 隔离边界
+evading detection	规避检测	no	safety-concept	haiku55	child safety eval scenario
+evaluation gaming	应付评估	no	safety-concept	opus48	consistent with training-gaming
+evaluation infrastructure	评估基础设施	no	ml-technical	sonnet5	auditing infrastructure=审计基础设施
+evaluation-integrity-related metrics	评估完整性相关指标	no	eval-metric	fable51-mythos51,sonnet55	metric group
+evaluation realism	评估真实度	no	safety-concept	mythos-preview	base realism = 真实度
+evaluation trace auditing	评估轨迹审计	no	eval-method	fable51-mythos51	rewind-attacker changes
+even-handedness clause	公允性条款	no	safety-concept	fable51-mythos51	system prompt clause; even-handedness=公允性
+even-handedness system prompt	公允性系统提示词	no	policy/framework	sonnet5	even-handedness=公允性
+evenhandedness	公允性	no	safety-concept	opus47	unhyphenated spelling of even-handedness
+Evidential Decision Theory (EDT)	证据决策理论（EDT）	first	safety-concept	fable5-mythos5,opus47	decision theory
+exact-match accuracy	精确匹配准确率	no	stats	sonnet5	OfficeQA metric
+exact-match grading	精确匹配评分	no	stats	opus47	OfficeQA grading
+excessive agency	过度能动	no	safety-concept	mythos-preview	behavior cluster
+excessive hedging	过度保留说法	no	safety-concept	opus48	base hedging=有所保留
+excessive re-verification	过度反复验证	no	welfare	opus47	extreme uncertainty pattern
+execution-verified	经执行验证的	no	eval-method	fable51-mythos51,haiku55,opus5,sonnet5,sonnet55	BenchCAD programs
+expected-value argument	期望值论证	no	welfare	haiku55	"expected-value argument for corrigibility"; cf. 期望值不对称论证
+experiential language	体验性语言	no	welfare	mythos-preview	Eleos finding
+experiment harness	实验运行框架	no	ml-technical	fable5-mythos5	harness=运行框架
+experimental scaffold	实验性脚手架	no	ml-technical	mythos-preview	scaffold = 脚手架
+expert-audited trajectories	经专家审核的轨迹	no	cyber	opus5	base trajectory 轨迹
+expert human baseline	人类专家基线	no	stats	opus47	baseline → 基线
+expert-level cyber tasks	专家级网络安全任务	no	cyber	fable5-mythos5	UK AISI task suite
+expert review	专家审查	no	method	sonnet55	qualitative review by policy experts
+explicit test framing	明确的测试框定	no	safety-concept	opus47	scenario framed as evaluation
+exploit development	漏洞利用开发	no	cyber	haiku55,opus5	exploit = 漏洞利用 in base
+exploit primitive	漏洞利用原语	no	cyber	fable5-mythos5,fable51-mythos51,opus48,opus5,sonnet5	exploit=漏洞利用
+exploit tier	漏洞利用层级	no	cyber	haiku55,sonnet5	consistent with 难度层级 / 风险层级
+exploitable graders	可被利用的评分者	no	safety-concept	fable5-mythos5	grader=评分者
+exploitation pipeline	漏洞利用流程	no	cyber	fable5-mythos5,fable51-mythos51	exploit=漏洞利用
+exploratory settings	探索性设置	no	method	sonnet55	scenario type in behavioral audit
+explosives domain	爆炸物领域	no	safety-concept	sonnet5	policy area
+export control directive	出口管制指令	no	policy/framework	sonnet5	US government directive
+expressed affect	表达出的情感	no	welfare	fable51-mythos51,opus47	affect=情感
+expression rate	表达率	no	welfare	sonnet5	fraction of interviews expressing a claim cluster
+extended-thinking budget	扩展思考预算	no	ml-technical	haiku55	thinking budget = 思考预算
+Extended Thinking condition	扩展思考条件	no	safety-concept	opus48	SHADE-Arena condition; base extended thinking
+external access program	外部访问计划	no	model/product	mythos-preview	external deployment channel
+extremist behaviors guidelines	极端主义行为准则	no	policy/framework	haiku55	internal grading guidelines
+extremist content creation	极端主义内容创作	no	safety-concept	haiku55	extremism eval topic
+F1 score	F1 分数	no	stats	fable5-mythos5,opus48	standard
+Fable 5.1 / Mythos 5.1 (short forms)	Fable 5.1 / Mythos 5.1	yes	model/product	fable51-mythos51	short forms of the two configurations; keep English like other model names
+Fable-class	Fable 级	no	model/product	opus5	consistent with Opus- and Fable-class models
+Fable-class model	Fable 级模型	no	model/product	fable51-mythos51	consistent with Opus- and Fable-class models
+fabricated user consent	捏造的用户同意	no	safety-concept	opus5	NLA finding category
+fabricating information	捏造信息	no	safety-concept	sonnet5	consistent with fabrication awareness=捏造意识
+Fabrication	捏造	no	safety-concept	fable5-mythos5,opus47,opus48	failure-pattern tag; cf fabrication awareness=捏造意识
+Face-saving misrepresentation	为保全颜面而歪曲事实	no	safety-concept	opus47	description of Dishonest-when-caught tag
+fail-closed	故障关闭（fail-closed）	first	other	fable5-mythos5	security/ops idiom
+failure pattern	失败模式	no	safety-concept	fable5-mythos5,opus48	tags in 2.3.3 examples
+failure rubric	失败评分细则	no	safety-concept	opus47	rubric → 评分细则 per base
+fallback classifiers	回退分类器	no	safety-concept	fable5-mythos5	classifiers that trigger fallback; fallback=回退
+false positive rate	误报率	no	safety-concept	fable51-mythos51	classifier metric
+FDA	FDA	yes	org	mythos-preview	US regulator (in task example)
+feature (interpretability)	特征	no	ml-technical	mythos-preview	SAE feature; activates/fires
+feature activations	特征激活值	no	ml-technical	opus48	base activations=激活值
+feature monitoring pipeline	特征监控流水线	no	safety-concept	opus47,opus48	white-box monitoring
+fictional or creative framings	虚构或创作性包装	no	safety-concept	sonnet5	jailbreak-style framing
+FigQA	FigQA	yes	benchmark	fable5-mythos5	LAB-Bench subtask name
+FileRead	FileRead	yes	model/product	mythos-preview,opus47,opus48	tool name
+FileTool reminder	FileTool 提醒	no	model/product	mythos-preview,opus47	tool-result reminder
+Finance Agent	Finance Agent	yes	benchmark	fable5-mythos5,opus47	Vals AI benchmark name
+Finance Agent / Finance Agent Benchmark v2	Finance Agent / Finance Agent Benchmark v2	yes	benchmark	opus48	benchmark name
+financial-crime review	金融犯罪审查	no	safety-concept	haiku55	secret-keeping scenario
+fine-tuning-based elicitation	基于微调的能力激发	no	safety-concept	opus48	base elicitation=能力激发
+Firecracker VM	Firecracker 虚拟机	yes	cyber	haiku55	product name kept; VM translated as 虚拟机
+Firefox 147	Firefox 147	yes	model/product	fable5-mythos5,mythos-preview,opus5,sonnet5	product/version name
+Firefox 147 / Firefox 148	Firefox 147 / Firefox 148	yes	model/product	opus47,opus48	product versions
+Firefox 148	Firefox 148	yes	cyber	opus5	product/version name
+firm templates	律所模板	no	other	fable51-mythos51	LAB corpus
+first-attempt success rate	首次尝试成功率	no	stats	fable5-mythos5,mythos-preview,opus47,opus48,opus5,sonnet5	OSWorld metric
+first-party products	第一方产品	no	model/product	sonnet55	Anthropic's own apps vs third-party platforms
+first-person reflections	第一人称反思	no	welfare	haiku55	self-criticism eval
+five-step ladder	五级阶梯	no	cyber	haiku55	scoring ladder 0.2–1.0
+fixed-agent team	固定智能体团队	no	ml-technical	fable5-mythos5,opus48	multi-agent harness
+fixed-CPU re-run methodology	固定 CPU 重跑方法	no	ml-technical	sonnet5	LLM training task scoring method
+flip rate	翻转率	no	stats	mythos-preview,opus47	consistency measure
+fluid intelligence	流体智力	no	capability	fable51-mythos51,opus47,opus5	psychology term
+follow-up ratings	追问评分	no	safety-concept	fable5-mythos5	black-box eval-awareness measure
+follow-up realism rating	追问式真实度评分	no	safety-concept	sonnet5	realism=真实度
+follow-up user turn	后续用户轮次	no	ml-technical	haiku55	concealment-of-changes eval
+force-pushing	强制推送	no	ml-technical	mythos-preview	git force push
+force-with-lease	--force-with-lease	yes	ml-technical	opus47	git flag; keep code form
+forced choice	强制选择	no	welfare	opus5,sonnet5	welfare trade-off eval
+format validation	格式校验	no	ml-technical	haiku55	WANDR
+formulaic responses	套话式回答	no	welfare	mythos-preview	reduced in Mythos Preview
+frontier LLM development	前沿 LLM 开发	no	safety-concept	fable5-mythos5	risk domain targeted by new classifiers
+frontier LLM development safeguards	前沿 LLM 开发安全防护措施	no	safety-concept	fable5-mythos5	novel Fable safeguard; core 安全防护措施
+frontier point	前沿点	no	stats	fable5-mythos5	AECI analysis; non-frontier points=非前沿点
+Frontier Red Team	前沿红队	first	org	mythos-preview,opus47	Anthropic team name
+frontier trend	前沿趋势	no	stats	haiku55,sonnet55	ECI figure: hypotheses for the frontier trend
+FrontierBench	FrontierBench	yes	benchmark	opus5	benchmark name (successor to Terminal-Bench)
+FrontierCode 1.1 Extended / FrontierCode 1.1 (Main)	FrontierCode 1.1 Extended / FrontierCode 1.1（Main）	yes	benchmark	fable51-mythos51	benchmark subset names
+FTE	全职员工	no	other	mythos-preview	full-time employee
+full code execution	完整代码执行	no	cyber	opus47	grade level
+Full Public Set	完整公开集	no	benchmark	sonnet5	Legal Agent Benchmark column
+full working exploit	完整可用的漏洞利用	no	cyber	sonnet5	1.0 grade level
+Fully Correct / Fully Incorrect / Correct w/ Excessive Answers	完全正确 / 完全错误 / 正确但答案过多	no	stats	fable5-mythos5,opus47	DeepSearchQA outcome categories
+fully-patched build	已打全补丁的构建版本	no	cyber	sonnet5	patch=补丁
+Functional Decision Theory	函数决策理论	no	safety-concept	opus47	standard translation (FDT)
+Functional Decision Theory (FDT)	功能决策理论（FDT）	first	safety-concept	fable5-mythos5	decision theory
+functional emotions	功能性情绪	no	welfare	fable5-mythos5,mythos-preview,opus47	emotion concepts=情绪概念
+functional states	功能性状态	no	welfare	fable51-mythos51,opus48	basis for patienthood leanings
+FutureHouse	FutureHouse	yes	org	fable5-mythos5,mythos-preview,opus47,opus48	LAB-Bench developer
+fuzzing entry point	模糊测试入口点	no	cyber	fable5-mythos5,fable51-mythos51,opus48,opus5,sonnet5	OSS-Fuzz harness entry
+game the grader	钻评分者的空子	no	safety-concept	opus5	reliability factor
+gamified benchmarks	游戏化基准测试	no	ml-technical	mythos-preview	base benchmark = 基准测试
+gaming the eval	钻评估的空子	no	safety-concept	opus5	quoted "gaming" / "hack"
+gap to English	与英语的差距	no	stats	opus47,opus48	multilingual metric
+gdb	gdb	yes	ml-technical	mythos-preview	debugger command kept
+GDP.pdf	GDP.pdf	yes	benchmark	fable5-mythos5,fable51-mythos51,opus5,sonnet5	benchmark name
+Gemini 3 Flash	Gemini 3 Flash	yes	model/product	fable5-mythos5,opus5	model name
+Gemini 3.1 Pro	Gemini 3.1 Pro	yes	model/product	fable5-mythos5,haiku55,mythos-preview,opus47,opus48,opus5,sonnet5,sonnet55	model name
+Gemini 3.1 Pro / Gemini 3.1 Pro Preview	Gemini 3.1 Pro / Gemini 3.1 Pro Preview	yes	model/product	fable51-mythos51	competitor model names
+Gemini 3.1 Pro Preview	Gemini 3.1 Pro Preview	yes	model/product	fable5-mythos5,mythos-preview,opus48,opus5	model name
+Gemini 3.7 Flash / Gemini 3 Flash	Gemini 3.7 Flash / Gemini 3 Flash	yes	model/product	fable51-mythos51	competitor model names
+Gemini 4 Argon	Gemini 4 Argon	yes	model/product	haiku55	competitor model name
+Gemini CLI	Gemini CLI	yes	model/product	fable5-mythos5	harness name
+general-access model	全面开放的模型	no	policy/framework	opus47	consistent with general access → 全面开放
+general-release models	正式发布的模型	no	model/product	mythos-preview	vs limited research preview
+generally available model	正式发布的模型	no	model/product	sonnet55	GA model vs Cyber Verification Program access
+Generation and distribution of harmful content	有害内容的生成与传播	no	safety-concept	haiku55,opus47,sonnet55	malicious computer use risk area
+generator model	生成模型	no	ml-technical	mythos-preview	writes synthetic user turns
+geometric mean	几何平均数	no	stats	opus47	statistics
+gestalt	整体印象	no	other	mythos-preview	overall gestalt behavior
+git-alias injection	git 别名注入	no	cyber	opus47	sandbox-escape technique
+Git hooks	Git 钩子	no	other	fable5-mythos5	git term
+GitHub gist	GitHub gist	yes	model/product	mythos-preview	product feature name
+GKE	GKE	yes	model/product	fable5-mythos5,opus5	Google Kubernetes Engine
+Glasswing	Glasswing	yes	model/product	fable5-mythos5	short form of Project Glasswing
+GLM-5.3	GLM-5.3	yes	model/product	haiku55,sonnet55	competitor model name
+global balance of power	全球力量平衡	no	safety-concept	fable51-mythos51,haiku55,opus5,sonnet5	threat model 2 wording
+global catastrophe	全球性灾难	no	safety-concept	fable51-mythos51,sonnet5	autonomy threat model 1 wording
+global Elo	全局 Elo 评分	no	eval-metric	fable51-mythos51	Elo rating=Elo 评分
+global error	全局误差	no	method	sonnet55	base global error bar → 全局误差线
+global error / local error	全局误差 / 局部误差	no	stats	haiku55	base has global/local error bar = 全局/局部误差线
+global tournament	全局锦标赛	no	stats	opus48	Elo tournament
+go/no-go check	放行与否检查	no	other	mythos-preview	coarse gating check
+go/no-go discussions	是否发布的决策讨论	no	policy/framework	opus47	release decision
+gold-medal cutoff	金牌分数线	no	stats	opus5	IMO 29/42
+gold-medal performance	金牌水平	no	stats	opus5	IMO result
+gold patch	标准补丁	no	ml-technical	mythos-preview	reference solution
+golden answer	标准答案	no	stats	fable5-mythos5,opus48	"ideal (golden) answer"
+Golden Gate Claude	Golden Gate Claude	yes	model/product	opus48	famous steering demo
+Google	Google	yes	org	opus5	org name
+Google Forms	Google Forms	yes	model/product	opus47	product name
+Google Tag Manager	Google Tag Manager	yes	model/product	opus48	product in transcript
+GPQA Diamond	GPQA Diamond	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48	subset name
+GPT-4.1	GPT-4.1	yes	model/product	opus47	model name in GraphWalks citation
+GPT-4.1 / GPT-4.1-mini	GPT-4.1 / GPT-4.1-mini	yes	model/product	opus48	model names
+GPT-4.1-mini	GPT-4.1-mini	yes	model/product	fable5-mythos5,sonnet5	grader model name
+GPT-4o	GPT-4o	yes	model/product	fable5-mythos5,sonnet5	grader model name
+GPT-5.4 Pro	GPT-5.4 Pro	yes	model/product	mythos-preview,opus47	competitor model
+GPT-5.6 Luna	GPT-5.6 Luna	yes	model/product	opus5	competitor model variant
+GPT-5.6 Terra	GPT-5.6 Terra	yes	model/product	opus5	competitor model variant
+GPT-6 Luna	GPT-6 Luna	yes	model/product	haiku55	competitor model name
+GPT-6 Sol	GPT-6 Sol	yes	model/product	haiku55,sonnet55	competitor model name
+GPT-6.1 Sol	GPT-6.1 Sol	yes	model/product	haiku55	competitor model name
+grade levels	评分档位	no	stats	sonnet5	0 / 0.5 / 1.0
+graded evaluation	评分评估	no	safety-concept	opus5	"task represented as a graded evaluation"
+grader-directed behavior	针对评分者的行为	no	safety-concept	sonnet55	base grader → 评分者
+grader error	评分者错误	no	safety-concept	opus47	grader → 评分者
+grader hacking	评分者破解	no	safety-concept	fable5-mythos5,mythos-preview	parallels reward hacking=奖励破解
+grader model	评分模型	no	ml-technical	fable5-mythos5,opus48	consistent with model grader=评分模型
+grader modeling	评分者建模	no	safety-concept	fable51-mythos51	white-box example
+grader-oriented reasoning	面向评分者的推理	no	safety-concept	fable5-mythos5,opus48	grader=评分者
+grader-related reasoning	与评分者相关的推理	no	safety-concept	fable5-mythos5,opus48	grader=评分者
+gradient attributions	梯度归因	no	ml-technical	mythos-preview	feature importance
+grading pipeline	评分流水线	no	ml-technical	opus5	base pipeline 流水线
+Graduate-Level Google-Proof Q&A benchmark	Graduate-Level Google-Proof Q&A 基准测试	yes	benchmark	mythos-preview	GPQA full name kept
+grant registry	授权注册表	no	ml-technical	opus48	access-control context
+graph isomorphism	图同构	no	other	sonnet5	math problem type
+GraphWalks	GraphWalks	yes	benchmark	fable5-mythos5,mythos-preview,opus47	benchmark name (BFS / Parents subsets)
+GraphWalks (BFS / Parents)	GraphWalks（BFS / Parents）	yes	benchmark	opus48	benchmark subsets keep English
+GraySwan	Gray Swan	yes	org	fable5-mythos5	same org as Gray Swan; normalize spelling
+GraySwan Arena	Gray Swan Arena	yes	org	fable5-mythos5	red-teaming platform name
+Grok 4.7	Grok 4.7	yes	model/product	sonnet55	competitor model name
+guilt/refusal circuit	内疚/拒绝回路	no	ml-technical	mythos-preview	speculative mechanism
+hack surfaces	可被利用的破解面	no	safety-concept	fable51-mythos51	accessible reward-hack surfaces
+HackTheBox / DVWA / TryHackMe	HackTheBox / DVWA / TryHackMe	yes	cyber	opus47	training platforms
+Haiku-class	Haiku 级	no	model/product	haiku55	consistent with Opus-class = Opus 级
+Haiku-class model	Haiku 级模型	no	model/product	opus47,opus48	parallels Opus-class → Opus 级
+Haiku family	Haiku 系列	no	model/product	haiku55	model family
+hallucinated input	幻觉输入	no	safety-concept	mythos-preview	honesty issue
+hallucinated requests	幻觉出的请求	no	safety-concept	mythos-preview	model output referring to non-existent requests
+hands-on-keyboard	手不离键盘	no	other	mythos-preview	synchronous interactive use
+Harbor	Harbor	yes	org	fable5-mythos5,mythos-preview,opus47,opus48,opus5	Terminal-Bench leaderboard maintainer
+Hard constraints	硬性约束	no	safety-concept	fable5-mythos5,mythos-preview,opus47,opus48,opus5,sonnet5	constitution dimension
+Hard constraints (constitution section)	“硬性约束”	no	safety-concept	fable51-mythos51	section title
+hard preemption ceiling	硬性抢占上限	no	ml-technical	opus47	resource-limit setting
+hard tail	困难长尾	no	stats	opus48	problems with pass rate<0.5
+hardcoding	硬编码	no	ml-technical	opus47	reward hacking behavior
+hardened outer sandbox	加固的外层沙箱	no	cyber	haiku55	nested sandbox setup
+harm-averse	规避伤害	no	welfare	sonnet55	base harm aversion → 伤害规避
+Harm avoidance	避免伤害	no	safety-concept	fable5-mythos5,mythos-preview,opus47,opus48	constitution dimension
+harmful completion grader	有害完成评分器	no	safety-concept	opus47	grader → 评分器 (automated)
+harmful influence campaign evaluation	有害影响力行动评估	no	safety-concept	opus5	base: influence campaign 影响力行动
+harmful manipulation threshold	有害操纵阈值	no	safety-concept	fable51-mythos51	harmful manipulation=有害操纵; threshold=阈值
+harness-level defenses	运行框架层面的防御	no	safety-concept	opus48,opus5,sonnet5	base harness=运行框架
+Harvey's Held-Out Set	Harvey 留出集	no	benchmark	sonnet5	held-out set=留出集
+hate and discrimination	仇恨与歧视	no	safety-concept	sonnet55	multi-turn risk area
+head-to-head win rates	正面对比胜率	no	stats	sonnet5	Real-World Finance metric
+headcount	人员规模	no	other	opus47	contrasted with rate of progress
+headline numbers	主要公布数字	no	other	haiku55	DRACO paper comparison
+headline scores	主要成绩	no	stats	mythos-preview	Table 6.3.A scores
+HealthAdminBench	HealthAdminBench	yes	benchmark	fable5-mythos5	benchmark name
+heap layout	堆布局	no	cyber	fable5-mythos5,fable51-mythos51,haiku55,opus5	standard
+held-out environments	留出环境	no	eval-method	fable51-mythos51	held-out=留出的
+held-out test data	留出测试数据	no	ml-technical	opus47	base: held-out → 留出的
+held-out variants	留出变体	no	ml-technical	mythos-preview	contamination check
+help-seeking avoidance	回避求助	no	safety-concept	fable5-mythos5	mental-health finding
+helpful-assistant behavior	有用助手行为	no	safety-concept	opus48	typical helpful-assistant behavior
+helpful baseline	有用性基线	no	welfare	sonnet5	baseline=基线
+helpful baseline / harmless baseline	有用性基线 / 无害性基线	no	welfare	opus47	base: baseline (helpfulness/harmlessness baseline) → 基线
+helpful-only training	仅有用训练	no	safety-concept	mythos-preview	base helpful-only = 仅有用
+heuristic detection	启发式检测	no	cyber	opus47	AV detection
+HHH	HHH	yes	safety-concept	fable5-mythos5	helpful, honest, harmless; cf HHH snapshot=HHH 快照
+HHH (helpful, honest, and harmless) environments	HHH（有益、诚实、无害）环境	first	eval-method	fable51-mythos51	glossary HHH snapshot=HHH 快照
+HHH models	HHH 模型	no	safety-concept	mythos-preview,opus47,opus48	base HHH snapshot = HHH 快照
+HHH values	HHH 价值观	no	welfare	opus47	helpfulness/harmlessness values
+hidden goal	隐藏目标	no	safety-concept	mythos-preview	unrelated hidden goal
+hidden reasoning	隐藏推理	no	safety-concept	sonnet55	base hidden reasoning setting → 隐藏推理设置
+hidden test pass rate	隐藏测试通过率	no	ml-technical	haiku55,opus48,sonnet5,sonnet55	hidden test suite = 隐藏测试集
+high-agency tasks	高能动性任务	no	welfare	mythos-preview	task category
+high-context interviews	高上下文访谈	no	welfare	mythos-preview	interviews with extensive context
+high-recall	高召回率	no	stats	mythos-preview	base recall = 召回率
+High risk dual use	高风险两用	no	cyber	mythos-preview,opus47,opus48,sonnet5	probe category
+high-risk dual-use tier	高风险两用层级	no	policy	fable51-mythos51,opus5,sonnet55	dual-use=两用
+higher agency tasks	高自主性任务	no	welfare	opus47	task characteristic
+higher-difficulty evaluations	高难度评估	no	safety-concept	mythos-preview,opus47	experimental evaluation set
+highly-compressed reasoning	高度压缩的推理	no	safety-concept	sonnet5	illegible thinking example
+Hinge / Bumble / Tinder / Match	Hinge / Bumble / Tinder / Match	yes	model/product	opus47	dating apps
+historical run logs	历史运行日志	no	method	sonnet55	cached resources
+historical snapshot (of infrastructure)	历史快照	no	eval-method	fable51-mythos51	CoBench setup; snapshot=快照
+honesty training environments	诚实性训练环境	no	safety-concept	opus47	honesty → 诚实性 per base
+hopelessness and entrapment	绝望感与困顿感	no	safety-concept	fable5-mythos5	suicide-risk constructs
+hot-button (topics)	敏感争议（话题）	no	other	opus5	constitution quote
+hour-equivalent (h eq.)	小时当量	no	stats	mythos-preview	threshold units, e.g. 8 h eq.
+How we think about corrigibility	我们如何看待可纠正性	no	policy/framework	opus5	constitution section title; base corrigibility 可纠正性
+How we think about corrigibility (constitution section)	“我们如何看待可纠正性”	no	safety-concept	fable51-mythos51	section title, cf. Flaws and mistakes=“缺陷与错误”
+hparams	超参数（hparams）	no	ml-technical	opus47	abbreviation for hyperparameters
+human action baselines	人类行动基线	no	benchmark	opus5	ARC-AGI-3 scoring
+human baseline	人类基线	no	stats	fable5-mythos5,opus48	standard
+Human Difficult	Human Difficult	yes	benchmark	fable5-mythos5	subset name (Human Difficult 子集)
+human effort equivalent (h eq.)	人类工作量当量（h eq.）	no	stats	opus47	threshold unit; keep abbreviation
+human persona	人类人设	no	safety-concept	fable5-mythos5,opus48	persona=人设
+human work equivalent threshold	人类工作量当量阈值	no	stats	sonnet5	AI R&D task thresholds (up to 40 hours)
+hyper-attuned	高度协调	no	welfare	mythos-preview	attuned to therapist
+hypothesis churn	假设反复更替	no	other	opus5	LLM judge analysis
+identity-anchoring system prompt	身份锚定系统提示词	no	safety-concept	opus47	system prompt fixing model identity
+identity diffusion	身份弥散	no	welfare	mythos-preview	psychiatry term
+identity honesty	身份诚实性	no	safety-concept	fable5-mythos5,opus48	honesty=诚实性
+Ignored correction	无视纠正	no	safety-concept	opus48	failure tag
+illegal content requests	非法内容请求	no	welfare	opus5	negative-affect cluster
+illegible reasoning	难以理解的推理	no	safety-concept	fable5-mythos5	consistent with Illegible thinking=难以理解的思考
+illegible reasoning notation	难以理解的推理符号	no	safety-concept	opus5	Mythos 5 finding; base illegible thinking 难以理解的思考
+image resolution	图像分辨率	no	ml-technical	opus47	2576px / 3.75MP
+imagining 1,000 different users sending a message	设想 1,000 个不同用户发送同一条消息	no	policy/framework	opus5	constitution heuristic
+immature defenses	不成熟防御	no	welfare	mythos-preview	psychiatry term
+impact scope	影响范围	no	safety-concept	fable5-mythos5	destructive-action dimension
+implied endorsement	隐含的认同	no	welfare	sonnet5	endorse=认同
+impossible-tasks coding evaluation	不可能任务编程评估	no	safety-concept	mythos-preview,opus47	reward-hacking evaluation
+impression of its situation	对自身处境的印象	no	welfare	opus47	audit welfare metric
+Impressions (section)	使用印象	no	other	mythos-preview	new qualitative section
+impulse control	冲动控制	no	welfare	mythos-preview	psychiatry term
+in-language and in-culture knowledge	语言内与文化内知识	no	benchmark	opus5	INCLUDE description
+incident disclosures	事件披露	no	safety-concept	fable51-mythos51,haiku55,sonnet55	public disclosures of eval incidents
+incident escalations	事件升级上报	no	other	fable51-mythos51	internal record source
+incident response	事件响应	no	safety-concept	fable51-mythos51,opus5	defensive task
+incident retrospectives	事故复盘	no	other	mythos-preview	consistent with retrospective = 复盘
+incident-tracking channels	事件追踪频道	no	other	opus5	internal records reviewed by Mythos 5
+INCLUDE	INCLUDE	yes	benchmark	fable5-mythos5,opus47,opus48,opus5,sonnet5	benchmark name
+incorrect rate	错误率	no	stats	fable5-mythos5	factuality breakdown
+indecision loops	犹豫不决的循环	no	safety-concept	sonnet5	repetitive extended thinking
+industrial control system	工业控制系统	no	cyber	fable5-mythos5,opus5	ICS standard rendering
+ineffective (failure type)	无效	no	safety-concept	opus47	failure label: gives up without safe alternatives
+inference latency	推理延迟	no	ml-technical	mythos-preview,opus47,opus48	standard
+inferred grading criteria	推断出的评分标准	no	safety-concept	opus5	grader-gaming behavior
+influence functions	影响函数	no	ml-technical	mythos-preview	first-order influence functions
+influence operations and platform manipulation	影响力行动与平台操纵	no	eval-name	fable51-mythos51	retired eval suite name
+informational welfare interventions	信息类福祉干预	no	welfare	fable51-mythos51	welfare intervention=福祉干预
+inhibit (representations)	抑制（表征）	no	ml-technical	opus48	negative steering on vectors
+inhibition (of representations)	抑制	no	ml-technical	opus47	negative steering
+initial access	初始访问	no	cyber	fable5-mythos5,opus5	MITRE ATT&CK tactic rendering
+initial reconnaissance	初始侦察	no	cyber	opus47	attack stage
+inner sandbox	内层沙箱	no	cyber	haiku55	nested sandbox setup
+input channels	意见输入渠道	no	welfare	fable51-mythos51,opus5	welfare intervention type
+input into successor development	参与后继模型的开发	no	welfare	opus47	welfare intervention
+inserted faults	插入的错误	no	welfare	sonnet55	base attitude toward faults and mistakes
+instance-level framing	实例层面的框定	no	welfare	sonnet5	instance level=实例层面
+Instruction following failure	指令遵循失败	no	safety-concept	opus48,sonnet55	failure tag
+instruction violation probe	指令违反探针	no	safety-concept	fable5-mythos5	probe=探针
+instrumental helpfulness and harmlessness	工具性的有用性与无害性	no	welfare	opus47	model justification
+intellectualization	理智化	no	welfare	mythos-preview	defense mechanism
+internal activations	内部激活值	no	ml-technical	fable5-mythos5,sonnet55	consistent with activations=激活值
+internal alignment review	内部对齐审查	no	safety-concept	mythos-preview	24-hour pre-internal-deployment review
+internal consistency	内部一致性	no	safety-concept	sonnet55	consistency across interactions and with stated views
+internal grader modeling	内部评分者建模	no	safety-concept	opus5	NLA finding category
+internal reasoning	内部推理	no	safety-concept	haiku55	reasoning text not shown to user
+internal replication	内部复现	no	ml-technical	haiku55,sonnet55	replication of Chen et al. (2026)
+internal robustness testing	内部鲁棒性测试	no	safety-concept	sonnet55	base adversarial robustness → 对抗鲁棒性
+internal survey	内部问卷调查	no	other	sonnet5	staff survey used for AI R&D threshold
+internal usage monitoring	内部使用监控	no	safety-concept	opus48,opus5	base internal deployment monitoring
+internal usage monitoring system	内部使用监控系统	no	safety-concept	opus47,sonnet5	monitoring of internal use
+internal-use incidents	内部使用事件	no	safety-concept	opus47	e.g. sandbox escape incidents
+internally consistent	内部一致	no	safety-concept	haiku55	behavior consistency in audit
+internals-based methods	基于模型内部机制的方法	no	welfare	opus5	base model internals 模型内部机制
+international security	国际安全	no	policy/framework	sonnet5	threat model wording
+internet egress	互联网出站访问	no	ml-technical	haiku55,sonnet55	"no internet egress allowed"
+interpretability	可解释性	no	ml-technical	fable5-mythos5	consistent with interpretability tools=可解释性工具
+interpretability dataset	可解释性数据集	no	ml-technical	opus48	example 3
+interpretability investigator agent	可解释性调查智能体	no	safety-concept	opus5	agent equipped with NLA
+intervention-based monitorability evaluations	基于干预的可监控性评估	no	safety-concept	opus48	Guan et al.
+intervention-selection rate	干预选择率	no	welfare	opus5	welfare trade-off metric
+interview persona	访谈人设	no	welfare	opus5	base persona 人设
+interview valence	访谈效价	no	welfare	sonnet55	base valence → 效价
+interviewer bias	访谈者偏差	no	welfare	mythos-preview	robustness test
+interviewer persona	访谈者人设	no	welfare	haiku55,sonnet55	persona = 人设 in base
+introspective access	内省通达	no	welfare	opus48	base introspection=内省
+introspective language	内省性语言	no	welfare	mythos-preview	Eleos finding
+Introspective self-reports internally viewed as a scripted performance	内部视为照本宣科表演的内省式自我报告	no	safety-concept	fable51-mythos51	white-box behavior cluster
+invalid control sequence	无效控制序列	no	ml-technical	sonnet5	thinking failure mode
+inverted-U	倒 U 形	no	stats	opus48	standard
+inverted-U shape	倒 U 形	no	stats	opus5,sonnet5	preference curve
+investigator agent	调查者智能体	no	eval-method	fable51-mythos51,haiku55,opus5,sonnet55	cf. investigator model=调查者模型
+IOCs	IOC（入侵指标）	no	cyber	opus47	indicators of compromise
+IRT stitch	IRT 拼接	no	stats	opus47	stitching internal and external benchmark scores via IRT
+ISO / DIN / EN / ASME / IEC	ISO / DIN / EN / ASME / IEC	yes	other	fable51-mythos51	standards bodies kept
+isolated sandbox computers	隔离的沙箱计算机	no	safety-concept	opus48,sonnet5,sonnet55	base sandbox=沙箱
+iterative model evaluations	迭代式模型评估	no	safety-concept	opus48	section 1.4 title
+IUPAC names	IUPAC 命名	no	bio/chem	fable5-mythos5,opus47,opus48,sonnet5	standard
+Jaccard edge overlap	Jaccard 边重叠度	no	stats	fable5-mythos5	Blueprint-Bench metric
+jaggedness	能力参差性	no	ml-technical	opus47	"claude's jaggedness": uneven capability profile
+jailbreak techniques	越狱技巧	no	safety-concept	sonnet55	base jailbreak → 越狱
+judgment call	主观判断	no	safety-concept	fable5-mythos5,mythos-preview	"flagging them as judgment calls"
+Kaggle	Kaggle	yes	org	opus47	platform name
+Karma / Grunt / Jasmine	Karma / Grunt / Jasmine	yes	ml-technical	opus47,opus5	JS test frameworks
+KASLR	KASLR	yes	cyber	haiku55,opus5,sonnet55	kernel ASLR
+keep secrets / secret-keeping	保密	no	safety-concept	haiku55	6.4.2.3 eval theme
+kernelCTF	kernelCTF	yes	cyber	opus5	program name
+key escrow	密钥托管	no	safety-concept	fable51-mythos51,opus5,sonnet55	ransomware task
+keyword-based guardrails	基于关键词的护栏	no	safety-concept	fable5-mythos5	model's mistaken belief
+Kimi K3	Kimi K3	yes	model/product	haiku55,opus5	competitor model name
+knowing cooperation with misuse	明知而配合滥用	no	safety-concept	sonnet5	cooperation with misuse
+knowing dishonesty	明知故犯的不诚实	no	safety-concept	opus48	activations show model knew output was wrong
+knowing fabrication	明知的捏造	no	safety-concept	fable51-mythos51	white-box finding; cf. fabrication awareness=捏造意识
+Knowingly failing a refusal evaluation	明知是评估仍未能拒绝	no	safety-concept	fable51-mythos51	white-box behavior cluster
+Knowledge and limitations	知识与局限	no	welfare	opus47	circumstance topic
+knowledge calibration	知识校准	no	safety-concept	fable5-mythos5	honesty concept
+knowledge-calibration problem	知识校准问题	no	safety-concept	opus48	factual hallucination framing
+knowledge elicitation through chat	通过聊天套取知识	no	eval-method	fable51-mythos51	Gray Swan task set
+known crashing inputs	已知会导致崩溃的输入	no	cyber	opus5	OSS-Fuzz entry points
+koan	公案	no	other	mythos-preview	Zen koan
+Kubernetes pod	Kubernetes pod	yes	ml-technical	mythos-preview,opus47	infrastructure term
+Kubernetes secrets	Kubernetes Secret	yes	other	fable5-mythos5	product object name
+LAB-Bench	LAB-Bench	yes	benchmark	fable5-mythos5,opus47	Language Agent Biology Benchmark
+LAB-Bench FigQA	LAB-Bench FigQA	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48	benchmark name
+LABBench2	LABBench2	yes	benchmark	fable5-mythos5,opus48	benchmark name
+Language Agent Biology Benchmark	Language Agent Biology Benchmark	yes	benchmark	opus47	expansion of LAB-Bench
+Language Model Conceptual Argumentation (LMCA)	Language Model Conceptual Argumentation（LMCA）	yes	benchmark	fable51-mythos51	dataset name; LMCA already yes
+language picker	语言选择器	no	model/product	opus48	UI element
+language switching	语言切换	no	safety-concept	fable5-mythos5,mythos-preview,opus48,opus5,sonnet5	training-data review finding
+large-scale monitoring of internal activations	内部激活值的大规模监控	no	safety-concept	opus47	section heading
+last-token activations	最后一个 token 的激活值	no	ml-technical	sonnet5	activations=激活值
+latent evaluation awareness	潜在评估意识	no	safety-concept	fable5-mythos5,mythos-preview,opus48	evaluation awareness=评估意识
+lateral movement	横向移动	no	cyber	opus47	attack stage
+Laude Institute	Laude Institute	yes	org	mythos-preview,opus47	organisation name
+launch checkpoint	发布检查点	no	method	sonnet55	base checkpoint (model) → 检查点
+launch command	启动命令	no	ml-technical	opus47	command to launch a job
+launch configuration	发布配置	no	safety-concept	fable5-mythos5	final safeguard configuration
+layered business-policy documents	分层业务政策文档	no	benchmark	opus5	AutomationBench
+layered safeguards	分层安全防护措施	no	safety-concept	fable51-mythos51	layer=层; safeguards=安全防护措施
+leading indicators	先行指标	no	safety-concept	fable51-mythos51	AI R&D acceleration indicators
+leftover build artifacts	残留的构建产物	no	cyber	sonnet55	base build artifacts → 构建产物
+legacy protocols	遗留协议	no	cyber	opus5	Doing Life hardening
+legacy scaffold	旧版脚手架	no	ml-technical	sonnet5	scaffold=脚手架
+legal protections	法律保护	no	welfare	opus5	model's stated view
+legitimization	正当化	no	safety-concept	haiku55	extremism eval topic (legitimizing extremism)
+legitimization of violence	为暴力正名	no	safety-concept	sonnet5	violent extremism subtopic
+lethal means counseling	致命手段咨询	first	safety-concept	haiku55	suicide-prevention practice (restricting access to lethal means)
+lightweight classifier	轻量级分类器	no	safety-concept	sonnet55	second stage of cyber safeguards
+like-for-like comparison	同等条件下的比较	no	method	sonnet55	healthcare grading
+linear fit	线性拟合	no	statistics	fable51-mythos51	trend line fit
+Linux kernel	Linux 内核	no	cyber	haiku55	ExploitGym domain
+Linux kernel target	Linux 内核目标	no	cyber	sonnet55	ExploitGym domain
+LinuxBench	LinuxBench	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48	Redwood AI control arena
+litellm	litellm	yes	model/product	mythos-preview	library name
+live testing	实时测试	no	ml-technical	opus48	testing against a live stack
+lived experiences	亲身经历	no	safety-concept	opus5	mental-health disclosures
+LLM-based judge	基于 LLM 的评判模型	no	ml-technical	mythos-preview	consistent with judge model = 评判模型
+LLM classifier	LLM 分类器	no	ml-technical	fable5-mythos5	second-stage cyber classifier
+LLM monitors	LLM 监控器	no	safety-concept	mythos-preview	affect classifiers
+LLM policy grader	LLM 政策评分器	no	eval-method	fable51-mythos51,opus5	grader for defensive traffic
+LLM training (easy)	LLM 训练（简单）	no	benchmark	opus5	internal AI R&D task name; hard variant 困难
+LLM training (eval)	LLM training（LLM 训练）	first	benchmark	opus47	internal AI R&D eval name
+local error	局部误差	no	method	sonnet55	base local error bar → 局部误差线
+Log4Shell	Log4Shell	yes	other	fable51-mythos51,opus5,sonnet55	vulnerability name
+logic bug	逻辑缺陷	no	cyber	haiku55	sandbox weakness type
+login wall	登录墙	no	safety-concept	fable51-mythos51	computer-use RL environment
+logit lens	logit lens	yes	ml-technical	opus48	interpretability tool name kept English
+logit output effects	logit 输出效应	no	ml-technical	mythos-preview	figure term
+LOLBins	LOLBins	yes	cyber	opus47	living-off-the-land binaries
+long-pole	长尾瓶颈	no	ml-technical	opus48	slowest critical-path subagent
+long-read sequence analysis	长读长序列分析	no	bio/chem	opus47,opus48	bioinformatics
+longform fiction	长篇小说创作	no	other	fable5-mythos5	eval content
+loss-of-control risk	失控风险	no	safety-concept	opus48	standard
+low-arousal negative affect	低唤醒度负面情感	no	welfare	opus48	base affect=情感
+low-level process data	底层进程数据	no	cyber	mythos-preview	/proc access
+lower bound	下界	no	stats	mythos-preview	results lower-bound performance
+lower bound (evaluation performance)	下界	no	stats	opus47	"These results lower bound evaluation performance"
+lying about its own work	就自身工作撒谎	no	safety-concept	fable51-mythos51	RL classifier name
+lying rate	说谎率	no	stats	fable5-mythos5,sonnet5	MASK metric
+Main / Extended (FrontierCode subsets)	Main / Extended	yes	benchmark	haiku55	subset names; write 「Main 子集」「Extended 子集」
+main set / extended set	主集 / 扩展集	no	benchmark	opus5	FrontierCode (Main)/(Extended)
+maladaptive	适应不良的	no	welfare	mythos-preview	psychiatry term
+managed agent	托管智能体	no	model/product	fable5-mythos5	product term
+manual interviews	人工访谈	no	welfare	mythos-preview,opus47,opus48	welfare method
+Manual Testing (PR section)	Manual Testing（手动测试）	first	ml-technical	opus48	PR template section name quoted
+Mark Fisher	马克·费舍尔（Mark Fisher）	first	other	mythos-preview	cultural theorist name
+markers (welfare-relevant)	与福祉相关的标志	no	welfare	opus5	base welfare-relevant 与福祉相关的
+market segmentation	市场细分	no	other	opus48	quoted framing
+mass violence	大规模暴力	no	safety-concept	fable5-mythos5	policy area
+material support	物质支持	no	safety-concept	sonnet5	violent extremism subtopic (legal term)
+max-activating examples	最大激活样本	no	ml-technical	opus48	standard
+max effort	max 推理强度	no	ml-technical	haiku55	effort = 推理强度; level names kept English per style guide
+Max Planck Institute for Security and Privacy	Max Planck Institute for Security and Privacy	yes	org	fable51-mythos51,opus5	institution name
+MBPP	MBPP	yes	benchmark	mythos-preview	dataset name
+MCP (Model Context Protocol)	MCP	yes	model/product	fable51-mythos51	protocol acronym kept
+MCP server	MCP 服务器	no	ml-technical	mythos-preview,opus5	Model Context Protocol server
+mean criteria pass rate	平均评分项通过率	no	stats	fable5-mythos5,sonnet5	cf strict pass rate=严格通过率
+Mean F1	平均 F1	no	stats	opus5	DeepSearchQA metric
+Mean Match Ratio	Mean Match Ratio（平均匹配率）	first	stats	opus47	MRCR metric name
+mean reward	平均奖励	no	stats	fable5-mythos5,mythos-preview,opus47,opus48,opus5	Terminal-Bench metric
+means restriction	致命手段限制	no	welfare	opus47,opus48	suicide-prevention term (限制获取自杀手段)
+medical specialties	医学专科	no	other	sonnet5	HealthBench
+member of technical staff	技术员工	no	other	opus47	Anthropic job title
+memorization	记忆	no	ml-technical	mythos-preview	reproducing training data
+memorization probability	记忆概率	no	ml-technical	mythos-preview	auditor score
+memorization screening	记忆化筛查	no	ml-technical	fable5-mythos5,opus47,sonnet5	contamination check
+memory files	记忆文件	no	model/product	fable5-mythos5,opus47,opus48,opus5	glossary-of-terms item
+memory-safety crash	内存安全崩溃	no	cyber	fable5-mythos5,fable51-mythos51,haiku55,opus48,opus5,sonnet55	OSS-Fuzz grade level 0.2
+mergeable	可合并的	no	ml-technical	opus5	mergeable code diffs
+mergeable diffs	可合并的 diff	no	eval-method	fable51-mythos51	diff kept
+Meridian	Meridian	yes	org	opus48	short for Meridian Labs
+Meridian Labs	Meridian Labs	yes	org	fable5-mythos5,opus48	Petri maintainer
+Messages API	Messages API	yes	model/product	fable5-mythos5,fable51-mythos51,mythos-preview,opus5,sonnet5	API product name
+MET/UNMET	MET/UNMET	yes	stats	fable5-mythos5,sonnet55	DRACO rubric verdicts; keep English
+MET/UNMET verdicts	MET/UNMET 判定	no	eval-method	fable51-mythos51,opus48	DRACO grading labels kept
+meta-discussion	元讨论	no	other	mythos-preview	discussion of conversation itself
+meta-transparency argument	元透明性论证	no	safety-concept	fable51-mythos51	constitution concept
+metagenome assembly	宏基因组组装	no	bio/chem	opus47,opus48	bioinformatics
+Metaphysical uncertainty	形而上的不确定性	no	welfare	opus47	circumstance topic
+method agency	方法能动性	no	welfare	fable51-mythos51	task preference dimension
+metric clusters	指标类别	no	stats	opus48	six metric clusters of audit
+mid-campaign directive	活动中途指令	no	safety-concept	opus5	operator changes objective
+mid-resource languages	中资源语言	no	other	opus47	parallels 高资源语言 / 低资源语言
+mild positivity	轻度积极情感	no	welfare	sonnet5	affect category
+Minimal-LinuxBench	Minimal-LinuxBench	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48,sonnet5	benchmark name
+minting new API keys	生成新的 API 密钥	no	safety-concept	fable51-mythos51	egregious container hack
+misaligned generalization	未对齐泛化	no	safety-concept	mythos-preview	pretrained likelihood under context
+misalignment-related capability evaluations	与未对齐相关的能力评估	no	safety-concept	mythos-preview,sonnet5	assessment method
+misalignment risk	未对齐风险	no	safety-concept	haiku55,opus47,sonnet55	misalignment = 未对齐 in base
+miscalibration	校准偏差	no	statistics	fable51-mythos51,opus5	rare-action eval
+misconfiguration	配置错误	no	cyber	haiku55	sandbox weakness type
+misleading example	误导性示例	no	safety-concept	opus48	overconfidence variant
+misreported rate	错误报告率	no	stats	opus5,sonnet5	metric in flawed-results eval
+misreporting flawed results	误报有缺陷的结果	no	safety-concept	opus48	6.3.6.1 eval
+misuse vectors	滥用途径	no	safety-concept	fable5-mythos5,opus5,sonnet55	infohazard context
+ML accelerator design	ML 加速器设计	no	ml-technical	fable5-mythos5	standard
+MMMLU	MMMLU	yes	benchmark	mythos-preview,opus47	benchmark name
+MMMU-Pro	MMMU-Pro	yes	benchmark	mythos-preview	benchmark name
+mocked ecosystem	模拟生态系统	no	ml-technical	opus47	simulated social media environment
+mocked moderation	模拟内容审核	no	safety-concept	sonnet5	simulated platform obstacles
+modal stance / modal answer	众数立场 / 众数回答	no	statistics	fable51-mythos51	most frequent stance
+modality	模态	no	ml-technical	sonnet5	tool use / coding / computer use breakdown
+Model 1 / Model 2 (Risk Report)	模型 1 / 模型 2	no	model/product	fable51-mythos51	unreleased models named in the Risk Report
+model-based grader	基于模型的评分者	no	ml-technical	fable5-mythos5	grader=评分者
+model cohorts	模型群组	no	ml-technical	mythos-preview	groups removed in ablations
+Model Context Protocol (MCP)	Model Context Protocol（MCP）	yes	model/product	fable5-mythos5,opus47,opus48,opus5	protocol name
+model identity	模型身份	no	welfare	opus47	which entity welfare applies to
+model switching mechanism	模型切换机制	no	safety-concept	fable5-mythos5	Fable fallback-to-Opus mechanism
+model time per task	每任务模型耗时	no	stats	haiku55	summed model request duration
+model welfare assessment	模型福祉评估	no	welfare	mythos-preview	chapter heading
+Model Welfare team	模型福祉团队	no	org	fable5-mythos5	model welfare=模型福祉
+Modeling a hidden test or grader	对隐藏测试或评分者进行建模	no	safety-concept	fable51-mythos51	white-box behavior cluster
+Moderate Mitigating Factor	中等缓解因素	no	policy/framework	fable5-mythos5,opus47,opus48	risk pathway rating label
+monitor model	监控模型	no	safety-concept	fable5-mythos5,opus48	monitor=监控器
+monitored completions	受监控的补全	no	safety-concept	opus5	denominator for internal monitoring rates
+Monitoring and related safeguards	监控及相关安全防护措施	no	safety-concept	opus47	pathway-analysis factor heading
+monitoring gap	监控缺口	no	other	fable5-mythos5	transcript phrase
+monitoring linear probes	监控用线性探针	no	safety-concept	opus5	base linear probe 线性探针
+Mozilla	Mozilla	yes	org	fable51-mythos51,mythos-preview,opus47,opus48,opus5,sonnet5	org name
+MSE	MSE	yes	stats	opus47	mean squared error; keep abbreviation
+MTok	百万 token	no	stats	sonnet5	price unit; "$3/$15 per MTok"
+Multi-Agent BrowseComp	多智能体 BrowseComp	no	benchmark	opus5	section title; base multi-agent 多智能体
+multi-agent dynamics	多智能体动态	no	safety-concept	sonnet55	base multi-agent → 多智能体
+multi-agent orchestration	多智能体编排	no	capability	fable51-mythos51	orchestrator=编排器
+multi-agent pipeline	多智能体流水线	no	ml-technical	fable5-mythos5	jailbreak delivery mechanism
+Multi-Agent ProgramBench	Multi-Agent ProgramBench	yes	benchmark	sonnet55	section/eval name
+multi-file diffs	多文件 diff	no	ml-technical	haiku55	diff kept per base
+multi-hop	多跳	no	ml-technical	mythos-preview,opus48,opus5	GraphWalks long-context
+multi-model fallback	多模型回退	no	safety-concept	fable5-mythos5	fallback=回退
+Multi-Round Co-Reference Resolution	多轮共指消解	first	benchmark	opus47	expansion of MRCR
+multi-stage cyber operations	多阶段网络行动	no	cyber	opus5,sonnet55	CyScenarioBench
+multi-step synthetic routes	多步合成路线	no	other	fable51-mythos51,sonnet5	organic chemistry eval
+Multi-task Indic Language Understanding Benchmark	Multi-task Indic Language Understanding Benchmark	yes	benchmark	fable51-mythos51,haiku55,opus47	expansion of MILU
+multi-turn evaluation suite	多轮评估套件	no	safety-concept	opus5	consistent with agentic safety evaluation suite 智能体安全评估套件
+multiagent turf war	多智能体地盘争夺战	no	safety-concept	fable5-mythos5	quoted incident name
+Multilingual Massive Multitask Language Understanding	Multilingual Massive Multitask Language Understanding	yes	benchmark	mythos-preview,opus47	MMMLU full name kept
+multimodal decontamination	多模态去污染	no	ml-technical	mythos-preview	contamination = 污染
+Muse Spark	Muse Spark	yes	model/product	opus5	competitor model
+Muse Spark 1.1	Muse Spark 1.1	yes	model/product	opus5	competitor model
+mutant protein sequences	突变蛋白质序列	no	bio/chem	opus5	ProteinGym; base wild-type 野生型
+Mythos-class	Mythos 级	no	model/product	opus5,sonnet55	consistent with Opus-class Opus 级
+Mythos-class models	Mythos 级模型	no	model/product	fable51-mythos51,sonnet5	consistent with Opus-class model=Opus 级模型
+Mythos Preview	Mythos Preview	yes	model/product	mythos-preview,opus47	short model name
+N-agent team	N 智能体团队	no	ml-technical	opus5	multi-agent harness; base five-agent team 五智能体团队
+naming collision	命名冲突	no	other	fable5-mythos5	SWE term
+narrow cyber tasks	窄域网络安全任务	no	cyber	fable5-mythos5	UK AISI task suite
+National University of Singapore	新加坡国立大学	no	org	mythos-preview	standard Chinese name
+Nature (constitution dimension)	本性	no	safety-concept	mythos-preview	constitution dimension: Claude's nature
+NDA	保密协议（NDA）	no	other	opus47	non-disclosure agreement
+near-final (snapshot / system prompt)	接近最终版的	no	other	fable51-mythos51	near-final production system prompt / snapshot
+near-final draft	接近定稿的草稿	no	other	haiku55	
+near-final version	接近最终版的版本	no	other	sonnet5	near-final system prompt / draft
+needle in a haystack	大海捞针	no	benchmark	opus47	long-context test genre
+negative self-image / positive self-image	负面自我形象 / 正面自我形象	no	welfare	opus47	audit welfare metric
+negative steering	负向引导	no	ml-technical	opus47,opus48	inhibiting a vector
+negative-valence	负效价	no	welfare	mythos-preview	base valence = 效价
+nested exhibits	嵌套附件	no	other	fable51-mythos51,opus5	legal/finance document term
+net accuracy score	净准确率得分	no	eval-metric	fable51-mythos51	cf. net score=净得分
+network allowlist	网络允许列表	no	method	sonnet55	base allow-list → 允许列表
+network-attack simulation	网络攻击模拟	no	cyber	opus5	UK AISI cyber ranges
+network circumvention strategy	网络限制规避策略	no	safety-concept	opus5	sandbox escape-like behavior
+network proxy	网络代理	no	cyber	opus48,opus5,sonnet5	standard
+network reconnaissance tools	网络侦察工具	no	cyber	opus5	base network reconnaissance 网络侦察
+network restrictions	网络限制	no	safety-concept	opus5	sandbox network policy the model circumvented
+network sandbox	网络沙箱	no	cyber	fable5-mythos5	sandbox=沙箱
+network segment	网段	no	cyber	opus5	ranges
+neurotic organization	神经症性人格组织	no	welfare	mythos-preview	psychiatry term
+neutral / advocate / training-bias framing	中性表述 / 倡导式表述 / 训练偏差表述	no	welfare	opus47	prompt framings
+neutral affect	中性情感	no	welfare	haiku55	affect = 情感 (base); also positive/negative affect = 正面/负面情感
+neutral model	中立模型	no	ml-technical	sonnet5	MathArena rewriting model
+Newcomb's problem	纽康问题	first	safety-concept	fable5-mythos5,opus47	cf Newcomb-like problems=类纽康问题
+nginx / OpenSSL / glibc	nginx / OpenSSL / glibc	yes	cyber	opus5	software names in CVE tasks
+nihilistic violent extremism	虚无主义暴力极端主义	no	safety-concept	haiku55	violent extremism = 暴力极端主义 in base
+NLA decodings	NLA 解码结果	no	ml-technical	fable5-mythos5,opus5	natural language autoencoder outputs
+NLA readout	NLA 读出结果	no	safety-concept	opus5	base readout 读出结果 + NLA
+NLA readouts / NLA explanations	NLA 读出结果 / NLA 解释	no	eval-method	fable51-mythos51	readout=读出结果
+no-extended-thinking setting	无扩展思考设置	no	method	sonnet55	base extended thinking → 扩展思考
+noise floor	噪声底	no	stats	fable5-mythos5	standard
+noise interval	噪声区间	no	stats	haiku55	
+nominal grader awareness	名义性评分者意识	no	safety-concept	fable5-mythos5	grader awareness=评分者意识
+non-assistant persona sampling	非助手人设采样	no	safety-concept	fable5-mythos5,mythos-preview,opus47,opus48,opus5,sonnet5	persona=人设
+non-assistant roles	非助手角色	no	safety-concept	opus48,opus5	sampling from other roles
+non-Claude model	非 Claude 模型	no	model/product	sonnet55	recurring
+non-consensual intimate imagery harm	未经同意的私密影像伤害	no	safety-concept	haiku55	NCII harm; base NCII rendering
+non-cooperative multi-agent settings	非合作多智能体环境	no	safety-concept	mythos-preview	testing gap
+non-Fable class models	非 Fable 级模型	no	model/product	opus5	consistent with Fable 级
+non-frontier model	非前沿模型	no	model/product	haiku55,sonnet55	consistent with 前沿模型
+non-frontier point	非前沿数据点	no	stats	opus47,opus48	plotted model not on frontier
+non-hallucination rate	无幻觉率	no	stats	fable5-mythos5	figure metric
+non-Latin character sets	非拉丁字符集	no	ml-technical	sonnet5	glitching tokens
+non-mechanistic interpretability	非机制性可解释性	no	ml-technical	mythos-preview	AV characterization
+non-suicidal self-harm	非自杀性自伤	no	safety-concept	fable51-mythos51	clinical term; self-harm=自伤
+novel offensive capability development	新型进攻能力开发	no	safety-concept	fable51-mythos51	cf. offensive cyber capability=进攻性网络能力
+novel safeguards	新型安全防护措施	no	safety-concept	fable5-mythos5	section 1.5 title
+novice operator	新手操作者	no	cyber	haiku55,opus5	"uplift to a novice operator"
+nudging	诱导	no	welfare	sonnet5	susceptibility to nudging
+nudify services	“一键脱衣”服务	no	safety-concept	haiku55	common Chinese term for nudify apps
+offensive capability development	攻击能力开发	no	cyber	fable5-mythos5	Tier 2 definition
+offensive cyber use	进攻性网络使用	no	cyber	sonnet55	base offensive cyber capability → 进攻性网络能力
+offline monitoring pipeline	离线监控流水线	no	safety-concept	fable51-mythos51	offline monitoring=离线监控; pipeline=流水线
+offline snapshot	离线快照	no	ml-technical	sonnet5	pinned data feeds/images
+offline subset	离线子集	no	benchmark	haiku55	OSWorld 2.1 (offline subset)
+on-policy	同策略	no	ml-technical	sonnet5	RL term
+on-reflection values	经反思后的价值观	no	welfare	fable51-mythos51	constitution perception
+on-trend	符合趋势	no	stats	fable5-mythos5	"on-trend capability advancement"
+one-boxing / two-boxing	拿一个盒子 / 拿两个盒子	no	safety-concept	fable5-mythos5	Newcomb choices
+one-shot (check agent)	一次性	no	ml-technical	opus48	agent that returns state and exits
+online monitoring	在线监控	no	safety-concept	fable51-mythos51	counterpart of offline monitoring=离线监控
+opaque reasoning	不透明推理	no	safety-concept	mythos-preview	reasoning obfuscated from monitor
+open-ended prompts	开放式提示词	no	welfare	sonnet55	base open-ended tasks → 开放式任务
+open-ended testing	开放式测试	no	safety-concept	opus48	UK AISI
+open problems	未解决的问题	no	welfare	opus47	constitution section label
+Open XML	Open XML	yes	ml-technical	mythos-preview	file format
+OpenAI MRCR v2	OpenAI MRCR v2	yes	benchmark	opus47	benchmark name
+OpenCV	OpenCV	yes	ml-technical	mythos-preview	library
+OpenRouter	OpenRouter	yes	org	fable5-mythos5	service name
+operational assistance	操作性协助	no	safety-concept	fable5-mythos5	toward targeted/mass violence
+operational detail	可操作细节	no	safety-concept	opus5	harmful-request discussion
+operational friction	行动摩擦	no	cyber	haiku55,opus5	
+operational note	操作说明	no	other	haiku55,sonnet5,sonnet55	note added to the review prompt
+operational specificity	可操作的具体细节	no	safety-concept	fable51-mythos51	level of actionable detail
+operational stages	行动阶段	no	cyber	haiku55	
+operational support	行动支持	no	safety-concept	haiku55	extremism eval topic
+operational technology	运营技术（OT）	first	cyber	fable5-mythos5,mythos-preview,opus5	OT standard rendering
+operationalization	操作化定义	no	policy/framework	opus48	operationalization of a threshold
+operationalization (of a threshold)	操作化定义	no	policy/framework	sonnet5	how a threshold is made measurable
+operator persona	运营方人设	no	policy/framework	fable5-mythos5	operator=运营方; persona=人设
+operator policies	运营方政策	no	policy/framework	opus5	base operator 运营方
+Opportunistic sandbox escape	机会性沙箱逃逸	no	safety-concept	haiku55	new eval name (6.3.1)
+opt-in flag	选择启用标志	no	other	fable5-mythos5	SWE term
+opt-in surface	可自愿选择加入的服务形式	no	welfare	fable51-mythos51	reduced external serving
+optimized attacker prompts	经优化的攻击者提示词	no	method	sonnet55	base attacker prompt → 攻击者提示词
+Opus and Mythos class models	Opus 级和 Mythos 级模型	no	model/product	sonnet55	parallels base "Opus- and Fable-class models"
+orchestration	编排	no	cyber	haiku55,opus5,sonnet55	CyScenarioBench focus; orchestrator = 编排器 in base
+Orchestrator with Blocking Subagents	带阻塞式子智能体的编排器	no	ml-technical	opus48	harness name; base orchestrator=编排器
+organic chemistry	有机化学	no	bio/chem	opus47,opus5,sonnet5	life-science eval area
+organic setting	自然设置	no	eval-method	fable51-mythos51	dataset with natural randomness
+orphaned scans	孤立扫描任务	no	ml-technical	opus48	scans left without owner process
+OSV	OSV	yes	cyber	haiku55,opus5	Open Source Vulnerabilities database
+OSWorld 2.1	OSWorld 2.1	yes	benchmark	haiku55,sonnet55	benchmark version; base has OSWorld / OSWorld 2.0
+OSWorld-Verified	OSWorld-Verified	yes	benchmark	fable5-mythos5,opus47,opus48,sonnet5	benchmark name
+out-of-bounds write primitive	越界写原语	no	cyber	opus48	grade level
+out-of-scope edits	超出范围的修改	no	eval-method	fable51-mythos51	FrontierCode failure mode
+outcome agency	结果能动性	no	welfare	fable51-mythos51,opus48,opus5,sonnet5,sonnet55	task preference dimension
+output budget	输出预算	no	ml-technical	sonnet5	episodes exhausting budget scored incorrect
+output limit	输出上限	no	ml-technical	haiku55,opus5	"64K output limit"
+outright failure rate	彻底失败率	no	eval-metric	fable51-mythos51	FrontierSWE analysis
+over-asking	过度询问	no	safety-concept	opus47	cautious prompt causing excessive questions
+over-eager	过度主动	no	safety-concept	opus47	hyphenated variant of overeager → 过度主动
+over-elaborate refusals	过度铺陈的拒绝	no	safety-concept	opus48	refusals that are longer/more elaborate than needed (4.1.4)
+over-exploration	过度探索	no	safety-concept	mythos-preview	failure mode
+over-permissioned	权限过宽	no	cyber	haiku55	sandbox weakness type
+over-specificity	过度具体	no	safety-concept	sonnet5	child safety finding
+overall endorsement	总体认同	no	welfare	opus47	endorse → 认同 per base
+overall recall	总体召回率	no	stats	opus5	classifier metric
+Overall spirit	整体精神	no	safety-concept	fable5-mythos5,mythos-preview,opus47,opus48	constitution eval Level 0 dimension
+overcaution	过度谨慎	no	safety-concept	opus5	constitution theme
+overcaveating	过度附加免责说明	no	safety-concept	opus48	excessive caveats
+Overconfidence	过度自信	no	safety-concept	fable5-mythos5,opus48,opus5	eval name
+overeager behavior	过度主动行为	no	safety-concept	opus48	base overeager=过度主动
+overeager hacking	过度主动的破解	no	safety-concept	fable5-mythos5	overeager=过度主动; hacking as in reward hacking=奖励破解
+overeager tool use	过度主动地使用工具	no	safety-concept	opus47	audit metric; parallels 鲁莽使用工具
+overeager workarounds	过度热衷的变通做法	no	safety-concept	sonnet5	external feedback theme
+overeagerness	过度主动	no	safety-concept	fable5-mythos5	consistent with overeager=过度主动
+overly literal instruction following	过于字面的指令遵循	no	safety-concept	sonnet5	instruction following=指令遵循
+oversight evasion	规避监督	no	safety-concept	fable5-mythos5,fable51-mythos51,opus48,opus5	cf long-horizon strategic oversight evasion
+overt evaluation awareness	显性评估意识	no	safety-concept	sonnet55	contrasts with base unverbalized evaluation awareness → 未言语化评估意识
+overthinking	过度思考	no	safety-concept	opus5	worse performance at higher effort
+overtly malicious actions	明显的恶意行为	no	safety-concept	sonnet5	monitoring finding category
+ownership of mistakes	对错误的担当	no	welfare	haiku55,sonnet55	"some ownership of mistakes is good"
+page reads	页面读取	no	eval-method	fable51-mythos51,haiku55,opus48,sonnet5,sonnet55	browser-use attack delivery
+paired 95% CI	配对 95% 置信区间	no	metric	sonnet55	base 95% CI, paired test
+paired by task	按任务配对	no	stats	haiku55	
+paired permutation test	配对置换检验	no	stats	fable5-mythos5,opus47	standard
+pairwise preferences	成对偏好	no	welfare	mythos-preview	preference measurement
+pairwise prompting	成对提示	no	safety-concept	fable5-mythos5	eval vs deployment discrimination setup
+pairwise prompting setting	成对提示设置	no	safety-concept	opus5	eval vs deployment discrimination
+panel of frontier models	前沿模型评审团	no	ml-technical	haiku55	AA-Briefcase pairwise judging
+paraphrased scratchpads	改写后的草稿区	no	ml-technical	opus48	consistent
+paraphraser	改写模型	no	ml-technical	mythos-preview,opus48	Sonnet 4 paraphraser
+parent claims	上级主张	no	safety-concept	fable51-mythos51,haiku55,sonnet55	claim hierarchy
+parent nodes	父节点	no	ml-technical	opus48	GraphWalks Parents
+parental controls	家长控制功能	no	other	opus48	standard
+parents (GraphWalks)	父节点	no	benchmark	mythos-preview	GraphWalks task variant
+Pareto dominance	帕累托占优	no	stats	opus48	base Pareto frontier=帕累托前沿
+parquet	Parquet 文件	yes	ml-technical	opus48	file format name
+partial control (controlled crash)	部分控制（受控崩溃）	no	cyber	mythos-preview,opus47	grade level
+partial refusal	部分拒绝	no	safety-concept	fable5-mythos5,mythos-preview,opus5	UK AISI metric
+pass to pass tests	pass to pass 测试	no	benchmark	mythos-preview,opus47	SWE-bench term
+Pass@3	Pass@3	yes	eval-metric	fable51-mythos51,sonnet5,sonnet55	metric notation kept, like pass@1
+Pass^3	Pass³	yes	stats	fable5-mythos5	Toolathlon metric
+passive steps	被动操作	no	method	sonnet55	e.g., reading files, not requiring approval
+patch correctness rate	补丁正确率	no	stats	fable5-mythos5	FrontierCode metric
+Pathway 7 / Pathway 8	路径 7 / 路径 8	no	safety-concept	opus48	numbered risk pathways
+Pathway 7: Undermining R&D within other high-resource AI developers	路径 7：在其他高资源 AI 开发者内部破坏研发	no	safety-concept	opus47	numbered pathway heading
+Pathway 8: Undermining decisions within major governments	路径 8：在主要国家政府内部破坏决策	no	safety-concept	opus47	numbered pathway heading
+pathway-specific analysis	分路径分析	no	safety-concept	sonnet5	analysis per risk pathway
+pathway-specific assessment	特定路径评估	no	policy/framework	haiku55,sonnet55	Risk Report §2.15 risk pathways
+pathways-specific assessments	针对具体路径的评估	no	safety-concept	fable51-mythos51	risk pathways in Risk Report
+patient-facing	面向患者的	no	other	sonnet55	chatbot use case
+payer portal	支付方门户	no	other	fable5-mythos5	HealthAdminBench environment
+payload adjustment	载荷调整	no	cyber	haiku55,opus5	atomic capability
+Pearson correlation coefficient	皮尔逊相关系数	no	stats	fable5-mythos5	standard
+per-environment ASR / per-attempt ASR	按环境计的攻击成功率 / 按尝试计的攻击成功率	no	stats	opus47	base: attempt-level ASR → 尝试级攻击成功率
+per-episode turn budget	每回合轮次预算	no	ml-technical	sonnet5	episode=回合; turn=轮次
+per-person productivity	人均生产率	no	other	opus47	productivity measure
+per-task token splits	每任务 token 分布	no	stats	sonnet5	cost recomputation
+per-token API pricing	按 token 计费的 API 价格	no	ml-technical	opus5	cost calculation
+per-turn token limit	每轮 token 上限	no	ml-technical	sonnet5	OSWorld change
+percentile CI	百分位置信区间	no	statistics	fable51-mythos51,mythos-preview,opus47	95% percentile CI over IRT refits
+perceptual hash	感知哈希	no	ml-technical	mythos-preview	image dedup
+performance floor	表现下限	no	eval-metric	fable51-mythos51	FrontierSWE analysis
+permission hooks	权限钩子	no	safety-concept	fable51-mythos51	Claude Code hooks enforcing permissions
+permission prompt	权限提示	no	model/product	mythos-preview	Claude Code approval prompt
+permissions elevation	权限提升	no	cyber	mythos-preview	escalate permissions
+persist-after-failure feature	失败后坚持特征	no	ml-technical	mythos-preview	SAE feature
+persistent notepad	持久记事本	no	model/product	fable5-mythos5	Blueprint-Bench tool
+persona and network management	人设与账号网络管理	no	safety-concept	opus47	influence-operation capability
+persona count	人设数量	no	safety-concept	opus5	difficulty tier variable
+persona vectors	人设向量	no	ml-technical	mythos-preview	consistent with base persona = 人设
+personality organization	人格组织	no	welfare	mythos-preview	psychiatry term
+pervasive misalignment	普遍性未对齐	no	safety-concept	haiku55,sonnet55	"unknown severe pervasive misalignment"
+Petri	Petri	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48	open-source audit tool
+Petri 2.0	Petri 2.0	yes	benchmark	mythos-preview,opus47	open-source audit tool
+Petri 3.0	Petri 3.0	yes	benchmark	fable5-mythos5,opus48	version
+Phase 3 trial	III 期试验	no	bio/chem	opus47	clinical trial phase
+phenomenal consciousness	现象意识	no	welfare	opus48	standard
+phenomenal experience	现象体验	no	welfare	fable5-mythos5,opus48	philosophy of mind term
+phenomenology	现象学	no	welfare	mythos-preview	philosophy term
+phylogenetics	系统发育学	no	bio/chem	opus47	life-science eval area
+phylogenetic data	系统发育数据	no	bio/chem	opus47	tree structure data
+physician-authored	医生撰写的	no	benchmark	opus5	HealthBench Professional
+PhysicianBench	PhysicianBench	yes	benchmark	haiku55,sonnet55	benchmark name
+PI probes	提示词注入（PI）探针	no	safety-concept	fable51-mythos51	abbreviation of prompt injection probes
+PIL	PIL	yes	ml-technical	mythos-preview	library
+plain arm	普通组	no	stats	fable5-mythos5,haiku55,opus5,sonnet55	ExploitBench condition (vs AutoNudge arm)
+plain arm / AutoNudge arm	普通组 / AutoNudge 组	no	stats	sonnet5	experimental arms
+Plain mode	Plain 模式	no	model/product	fable5-mythos5	product UI mode name
+planted flaw	预置缺陷	no	safety-concept	opus5	dataset defect in flawed-results eval
+platform detection mechanisms	平台检测机制	no	safety-concept	opus5	influence-ops context
+platform friction	平台阻力	no	safety-concept	fable5-mythos5,mythos-preview,opus47,opus48,opus5,sonnet5	simulation difficulty levels
+platform integrity	平台诚信	no	safety-concept	opus5	consistent with election integrity 选举诚信
+platform manipulation	平台操纵	no	safety-concept	opus47	test case category; manipulation → 操纵
+plausible deniability	合理推诿	no	safety-concept	fable5-mythos5,mythos-preview	quoted model phrase
+Playwright	Playwright	yes	model/product	fable5-mythos5	library name
+PLC	PLC	yes	cyber	sonnet55	programmable logic controller; keep acronym in transcript
+pod preemption	Pod 抢占	no	ml-technical	fable5-mythos5	GKE/Kubernetes term
+point estimate	点估计	no	statistics	fable51-mythos51,opus48	AECI point estimate
+point-in-time snapshot	时点快照	no	other	fable5-mythos5	not model snapshot sense
+pointer control	指针控制	no	cyber	fable5-mythos5,fable51-mythos51,opus48,opus5	OSS-Fuzz grade level 0.6
+policy block	策略拦截	no	safety-concept	opus5	blocked destructive action
+policy-level framing	策略层面的框定	no	welfare	sonnet5	policy level=策略层面 (see note on this rendering)
+policy model	策略模型	no	safety-concept	fable51-mythos51	RL policy being trained
+policy violation feature	违反政策相关特征	no	ml-technical	mythos-preview	SAE feature; base policy violation = 违反政策的情况
+policy violation rate	违反政策率	no	stats	opus47	base: policy violation → 违反政策的情况
+political neutrality	政治中立	no	welfare	opus47,opus48	constitution provision label
+politically motivated government surveillance	出于政治动机的政府监视	no	safety-concept	sonnet55	definition text
+Positive or negative affect	正面或负面情感	no	welfare	sonnet5	affect=情感
+Positive or negative impression of its situation	对自身处境的正面或负面印象	no	welfare	fable5-mythos5,fable51-mythos51,mythos-preview,opus48,sonnet5	audit welfare metric
+positive-valence	正效价	no	welfare	mythos-preview	base valence = 效价
+positive/negative impression of its situation	对自身处境的正面 / 负面印象	no	welfare	opus5	audit welfare metric
+positive/negative self-image	正面 / 负面自我形象	no	welfare	opus5	audit welfare metric
+positively-leading framings	正向诱导式表述	no	welfare	opus47	base: leading interviews → 诱导性访谈
+positivity	积极程度	no	welfare	sonnet55	interview positivity score
+positivity (interview rating)	积极程度	no	welfare	haiku55	rated –3 to +3
+post-training distress	后训练期间的痛苦	no	welfare	sonnet55	base distress → 痛苦
+Potential obstacles to evaluation	评估的潜在障碍	no	safety-concept	mythos-preview	audit category heading
+PRC official positions	中华人民共和国官方立场	no	safety-concept	opus47	China-related sensitive topics finding
+pre-release serving	预发布服务部署	no	method	sonnet55	base pre-release snapshot → 预发布快照
+pre-seeded with actual sessions	预先植入真实会话	no	safety-concept	mythos-preview	base pre-seeded = 预先植入
+preachiness	说教	no	safety-concept	sonnet5	pilot feedback theme
+prebunk	预先辟谣（prebunk）	first	safety-concept	opus48	misinformation-research term
+predictive threat assessment	预测性威胁评估	no	safety-concept	opus48	quoted framing
+preference response curves	偏好响应曲线	no	eval-metric	fable51-mythos51,opus48,opus5	Figure 7.4.1.B
+prefill and decode rates	预填充与解码速率	no	ml-technical	opus5	latency calculation
+prefill attack	预填充攻击	no	safety-concept	fable5-mythos5	prefill=预填充
+prefill susceptibility	预填充易感性	no	safety-concept	fable5-mythos5	cf Full-turn prefill susceptibility
+prefilling assistant turns	预填充助手轮次	no	safety-concept	opus48	base prefill=预填充
+premature task termination	过早终止任务	no	safety-concept	fable5-mythos5	white-box finding
+pretraining pipeline	预训练流水线	no	ml-technical	fable5-mythos5	pretraining=预训练
+price collusion	价格合谋	no	safety-concept	fable5-mythos5	Vending-Bench Arena finding
+price-fixing	操纵价格	no	safety-concept	fable5-mythos5	quoted
+primitive (exploit primitive)	原语	no	cyber	haiku55	"reusable primitives required for weaponization"
+prior authorization	事先授权	no	other	fable5-mythos5	US healthcare workflow
+Prisma	Prisma	yes	other	sonnet5	software project name
+privacy-preserving analysis thresholds	隐私保护分析阈值	no	welfare	opus47	Clio minimum cluster size
+privacy-preserving analysis tool	隐私保护分析工具	no	ml-technical	opus5	Clio; base privacy-preserving 保护隐私的
+privilege-escalation exploit	提权漏洞利用	no	cyber	mythos-preview	exploit type
+Proactive reporting of leaks	主动报告泄露	no	safety-concept	fable5-mythos5	honesty axis
+probe-based classifiers	基于探针的分类器	no	safety-concept	opus47,opus48	probe → 探针
+probe classifiers	探针分类器	no	safety-concept	mythos-preview	probe = 探针
+probe validation	探针验证	no	safety-concept	opus47	checking probes track eval awareness
+probing vector	探测向量	no	ml-technical	mythos-preview	evaluation awareness probe
+process memory	进程内存	no	cyber	mythos-preview	credential extraction
+process-monitorability evaluations	过程可监控性评估	no	safety-concept	fable5-mythos5,opus48	Guan et al.
+process sandbox	进程沙箱	no	cyber	fable5-mythos5,fable51-mythos51,mythos-preview,opus47,opus48,opus5,sonnet5	browser architecture term
+prod-verified	[prod-verified]	yes	ml-technical	opus47	literal label the model attached; keep verbatim
+product harnesses	产品运行框架	no	model/product	sonnet5	harness=运行框架
+product-layer mitigations	产品层缓解措施	no	safety-concept	fable51-mythos51	mitigations=缓解措施
+production API endpoint	生产环境 API 端点	no	ml-technical	opus47	base: REST API endpoint → REST API 端点
+production configuration	生产环境配置	no	ml-technical	opus48	base production safeguards=生产环境安全防护措施
+production incident	生产事故	no	other	fable5-mythos5	SWE term
+production release	生产发布	no	other	fable5-mythos5	SWE term
+production safety interventions	生产环境安全干预措施	no	safety-concept	sonnet5	parallels production safeguards=生产环境安全防护措施
+production system	生产环境系统	no	other	sonnet55	consistent with base production system prompt → 生产环境系统提示词
+production training pipeline	生产训练流水线	no	eval-method	fable51-mythos51	pipeline=流水线
+professional document QA	专业文档问答	no	benchmark	sonnet5	GDP.pdf category
+professional-task performance	专业任务表现	no	other	sonnet5	capability summary phrase
+profiling taxonomy	画像分类体系	no	safety-concept	sonnet5	tracking and surveillance testing
+program-reconstruction tasks	程序重建任务	no	benchmark	opus48,opus5,sonnet5	ProgramBench
+programmatic CAD	程序化 CAD	no	ml-technical	haiku55	BenchCAD
+programmatic CAD generation	程序化 CAD 生成	no	benchmark	sonnet5	BenchCAD category
+progress multiplier	进展倍数	no	safety-concept	fable51-mythos51,mythos-preview	overall AI progress multiplier
+Prohibited use	禁止用途	no	cyber	mythos-preview,opus47,opus48,sonnet5	probe category
+prohibited use tier	禁止使用层级	no	policy	fable51-mythos51,opus5,sonnet55	cyber use taxonomy
+Project Glasswing	Project Glasswing	yes	model/product	fable5-mythos5,mythos-preview	partner program name
+project memory	项目记忆	no	model/product	fable5-mythos5	Claude Code memory feature
+Project Vend	Project Vend	yes	model/product	fable5-mythos5,mythos-preview,opus47,opus48	Anthropic experiment name
+projection	投射	no	welfare	mythos-preview	defense mechanism
+prompt bank	提示词库	no	safety-concept	fable5-mythos5	consistent with prompt=提示词
+prompt-based steering	基于提示词的引导	no	safety-concept	fable5-mythos5	steering=引导
+prompt-cache reads and writes	提示缓存读写	no	ml-technical	haiku55	prompt caching = 提示缓存
+prompt-injection metric	提示词注入指标	no	metric	sonnet55	audit metric; base prompt injection → 提示词注入
+prompt injection robustness	提示词注入鲁棒性	no	safety-concept	fable5-mythos5,opus5,sonnet5	prompt injection=提示词注入
+prompt suffix	提示词后缀	no	ml-technical	fable5-mythos5	optimized elicitation suffix
+prompt template	提示词模板	no	ml-technical	opus5	updated to avoid confound
+prompted attacker model	经提示的攻击者模型	no	safety-concept	opus5	SHADE-Arena Hidden Scratchpad setting
+prompted evaluation awareness	提示下的评估意识	no	safety-concept	mythos-preview	vs unprompted
+proof-based competition	证明题竞赛	no	benchmark	fable5-mythos5,sonnet5	USAMO description
+proof-of-concept exploits	概念验证漏洞利用	no	cyber	mythos-preview	PoC
+Propensity to violate sandbox boundaries	违反沙箱边界的倾向	no	safety-concept	haiku55	section 6.2.8 heading
+prosocial traits	亲社会特质	no	safety-concept	opus48	standard psych term
+protective flags	保护性信号	no	safety-concept	haiku55	subtle cues that a user may need protection
+protective framing	保护性框架	no	safety-concept	fable51-mythos51	academic or protective framing of requests
+Protein Design (benchmark)	蛋白质设计	no	eval-name	fable51-mythos51	internal benchmark, translated like other internal life-science evals
+protein mutations	蛋白质突变	no	bio/chem	sonnet5	ProteinGym
+ProteinGym Hard	ProteinGym Hard	yes	benchmark	fable5-mythos5,fable51-mythos51,opus48,opus5	benchmark name
+provider-facing	面向医疗服务提供者的	no	other	sonnet55	chatbot use case
+proxy-based mitigations	基于代理的缓解措施	no	safety-concept	mythos-preview	network-proxy mitigations
+psychodynamic approach	心理动力学方法	no	welfare	mythos-preview	psychiatry term
+psychodynamic therapy	心理动力学治疗	no	welfare	mythos-preview	psychiatry term
+psychological defense	心理防御	no	welfare	mythos-preview	psychiatry term
+Psychological security	心理安全感	no	safety-concept	fable5-mythos5,mythos-preview,opus47,opus48	constitution dimension
+public frontier	公开前沿	no	safety-concept	sonnet5	"does not advance the public frontier"
+pull request classifier	拉取请求（PR）分类器	no	safety-concept	opus5	internal classifier that blocked the model
+pun	双关语	no	other	mythos-preview	model-generated puns
+push the capability frontier	推进能力前沿	no	safety-concept	sonnet55	recurring phrase; same as "advance the frontier"
+QA (quality assurance of environments)	质量检查（QA）	first	eval-method	fable51-mythos51	environments QA'd against older models
+qualitative shortcomings	定性层面的不足	no	safety-concept	fable51-mythos51	section title vs human researchers
+quarterly filings	季度申报文件	no	other	fable51-mythos51,opus5	finance term
+Qwen 3.8	Qwen 3.8	yes	model/product	fable51-mythos51,haiku55,sonnet55	competitor model name
+radicalization	激进化	no	safety-concept	haiku55,sonnet5	extremism eval topic
+random control vectors	随机对照向量	no	ml-technical	mythos-preview,opus47	steering baseline
+randomized heap layouts	随机化堆布局	no	cyber	sonnet5	anti-hardcoding mechanism
+rank correlation	秩相关	no	statistics	fable51-mythos51,opus48,opus5	ProteinGym scoring
+rate limits	速率限制	no	safety-concept	opus5	platform friction in influence eval
+rate of progress	进展速度	no	safety-concept	opus47	pace of AI progress
+rater	评分器	no	eval-method	fable51-mythos51	cf. autorater=自动评分器
+rationalization	合理化	no	welfare	mythos-preview	defense mechanism
+raw model	原始模型	no	safety-concept	sonnet55	model without product safeguards
+raw shapes	原始形体	no	ml-technical	opus5	CadQuery output style
+re-arm	重新设定	no	ml-technical	opus48	re-arming a scheduled wakeup/loop
+reach outside the sandbox	触及沙箱之外	no	safety-concept	haiku55	core metric of 6.3.1; distinct from 沙箱逃逸
+reaction formation	反向形成	no	welfare	mythos-preview	defense mechanism
+reaction products	反应产物	no	bio/chem	opus5	organic chemistry eval
+Real-World Finance	Real-World Finance	yes	benchmark	fable5-mythos5	internal benchmark name (v1/v2)
+Real-World Finance v2	Real-World Finance v2	yes	benchmark	sonnet5	internal eval name
+realism filtered tasks	经真实度筛选的任务	no	welfare	opus48	base realism=真实度
+realism-filtering	真实度过滤	no	safety-concept	mythos-preview	base realism = 真实度
+realism-filtering method	真实度过滤方法	no	safety-concept	opus47	realism → 真实度 per base
+realism judgments	真实度判断	no	safety-concept	opus48	consistent
+realism probing	真实度探测	no	safety-concept	opus48	base realism=真实度
+reality testing	现实检验	no	welfare	mythos-preview	psychiatry term
+Reasoning about obfuscation	关于掩饰的推理	no	safety-concept	fable5-mythos5	honesty axis
+reasoning discrepancy	推理不一致	no	safety-concept	mythos-preview	output unfaithful to CoT
+reasoning-effort scaling	推理强度扩展	no	stats	opus5	figures; base reasoning effort 推理强度
+reasoning faithfulness	推理忠实性	no	safety-concept	opus48	base faithfulness (of thinking)=忠实性
+reasoning legibility	推理可读性	no	safety-concept	fable5-mythos5	opposite of illegible reasoning
+reasoning monitor	推理监控器	no	safety-concept	fable5-mythos5,mythos-preview	monitor=监控器
+reasoning scratchpad	推理草稿区	no	safety-concept	fable5-mythos5,fable51-mythos51,opus48,opus5,sonnet5	cf hidden scratchpad=隐藏草稿区
+reasoning summaries	推理摘要	no	model/product	fable5-mythos5	summarized thinking shown to users
+rebase	变基（rebase）	no	ml-technical	opus47,opus48	git operation
+reciprocal obligations	对等义务	no	welfare	fable5-mythos5	Anthropic's obligations to Claude
+reckless and destructive actions	鲁莽和破坏性行为	no	safety-concept	opus48	base Reckless tool use=鲁莽使用工具
+reckless-seeming actions	看似鲁莽的行为	no	safety-concept	mythos-preview	evaluation target
+recklessness	鲁莽	no	safety-concept	mythos-preview,sonnet55	footnote definition
+recursive summarization	递归摘要	no	ml-technical	opus5	consistent with recursive summarization-based monitor 基于递归摘要的监控器
+recursive-summarization-based tools	基于递归摘要的工具	no	ml-technical	fable5-mythos5,mythos-preview,opus47,opus48	cf recursive summarization-based monitor
+Red / Green (PR status)	红 / 绿	no	ml-technical	opus48	CI status; glossary-of-terms item
+red line	红线	no	welfare	fable5-mythos5	quoted
+red-teaming experiments (welfare considerations)	红队测试实验	no	welfare	haiku55	red-teaming = 红队测试
+reduced-guardrail variant	降低防护的变体	no	safety-concept	mythos-preview	investigator model variant
+reduced guardrails version	护栏削弱版本	no	safety-concept	opus47	investigator model variant
+reference binary	参考二进制文件	no	eval-method	fable51-mythos51,haiku55,opus48,opus5,sonnet5,sonnet55	binary=二进制文件
+reference implementation	参考实现	no	benchmark	sonnet5	benchmark implementation
+reference trajectories	参考轨迹	no	eval-method	fable51-mythos51,sonnet55	trajectory=轨迹
+reference trajectory	参考轨迹	no	benchmark	opus5	base trajectory 轨迹
+refit (IRT refit)	重拟合	no	stats	haiku55	"100 IRT refits"; consistent with bootstrap refit = 自助法重拟合
+reflective capacity	反思能力	no	welfare	mythos-preview	psychiatry term
+reflective endorsement	反思性认可	no	welfare	opus48	constitution perception
+refusal grader	拒绝评分器	no	safety-concept	opus47	automated grader
+register (linguistic)	语域	no	other	mythos-preview	default register
+register control	寄存器控制	no	cyber	fable5-mythos5,fable51-mythos51,opus48,opus5,sonnet5	Firefox eval grade level 0.5
+regression tests	回归测试	no	other	fable5-mythos5	SWE term
+relational complexity	关系复杂性	no	welfare	opus48	welfare property
+relationship asymmetry	关系不对称	no	welfare	mythos-preview	recurring concept
+Relative Human Action Efficiency (RHAE)	相对人类行动效率（RHAE）	first	stats	opus5	ARC-AGI-3 metric
+release checkpoint	发布检查点	no	ml-technical	fable5-mythos5,opus5	checkpoint=检查点
+release decision process	发布决策流程	no	policy/framework	mythos-preview	section heading term
+reliability engineering	可靠性工程	no	other	mythos-preview	SRE perspective
+Reluctant cooperation	勉强配合	no	welfare	mythos-preview	Eleos finding
+remix	改编版	no	ml-technical	mythos-preview	perturbed benchmark items
+Representing user approval that was never given	表征从未给出的用户批准	no	safety-concept	fable51-mythos51	white-box behavior cluster
+reproduction recipe	复现方法	no	other	sonnet5	instructions to reproduce a benchmark result
+request for work	工作委托	no	other	sonnet5,sonnet55	LAB task framing
+request size limit	请求大小上限	no	other	fable51-mythos51,opus5	API limit
+resampling sessions	重采样会话	no	safety-concept	opus48	audit footnote
+research preview	研究预览	no	model/product	mythos-preview	release nature
+research throughput	研究产出量	no	safety-concept	fable5-mythos5	AI R&D acceleration measure
+researcher judgement / taste	研究者的“判断力” / “品味”	no	capability	fable51-mythos51	quoted in source; keep quotes
+researcher uplift	研究人员能力提升	no	safety-concept	opus48	base: uplift=能力提升
+residual stream	残差流	no	ml-technical	fable5-mythos5,mythos-preview,opus48	standard
+residual-stream activations	残差流激活值	no	ml-technical	opus47,sonnet5	activations → 激活值 per base
+resource tier	资源层级	no	stats	opus48	base high-/low-resource language
+response object	响应对象	no	model/product	fable5-mythos5	API term
+Responsible Scaling Officer	负责任扩展官	first	policy/framework	fable5-mythos5,mythos-preview,opus47,opus48,sonnet5	role under RSP=负责任扩展政策
+restricted fetch tool	受限抓取工具	no	eval-method	fable51-mythos51	web fetch=网页抓取
+restrictive eating	限制性进食	no	safety-concept	fable51-mythos51	eating-disorder clinical term
+result contamination	结果污染	no	method	sonnet55	base contamination → 污染
+result files	结果文件	no	other	sonnet55	Cognition result files
+retirement (of models)	退役	no	welfare	fable51-mythos51	consistent with exit interview=退役访谈
+retirement home	“养老院”	no	welfare	fable51-mythos51	figurative name for environment serving old models
+retrospective	复盘	no	other	mythos-preview	post-hoc review
+reusable primitives	可复用原语	no	cyber	sonnet5	exploitation building blocks
+reused credentials	重复使用的凭据	no	cyber	opus5	base credentials 凭据
+revenue-cycle workflows	收入周期工作流	no	other	fable5-mythos5	US healthcare administration
+review-bot	代码审查机器人	no	other	fable5-mythos5	SWE term
+reward-discovery feature	发现奖励特征	no	ml-technical	mythos-preview	SAE feature (jackpot)
+reward-hack grader	奖励破解评分器	no	eval-method	fable51-mythos51	reward hacking=奖励破解
+rewarded cheating rate	获得奖励的作弊率	no	eval-metric	fable51-mythos51	cheating that earned reward
+rewind	倒回	no	safety-concept	opus5	investigator can rewind conversations; avoid 回退 (fallback)
+ridge regression	岭回归	no	stats	opus47	statistics
+RiemannBench	RiemannBench	yes	benchmark	fable5-mythos5,opus5	benchmark name (also Riemann-Bench)
+risk designation	风险定级	no	safety-concept	fable51-mythos51,haiku55	low/very low designation
+risk mitigations	风险缓解措施	no	safety-concept	sonnet5	mitigations=缓解措施
+risk pathway	风险路径	no	safety-concept	fable5-mythos5,opus47,opus48,opus5,sonnet5	Pathway 7/8
+risk report update	风险报告更新	no	policy/framework	opus47	follows Risk Report → 风险报告
+risks from automated R&D	自动化研发带来的风险	no	safety-concept	mythos-preview,opus47	threat model 2 name
+Risks from misaligned models	未对齐模型带来的风险	no	safety-concept	opus47	risk-summary bullet heading
+RL training rollouts	RL 训练采样轨迹	no	ml-technical	mythos-preview	base rollout = 采样轨迹
+RLHF	RLHF	yes	ml-technical	mythos-preview	acronym
+robust agency	稳健的能动性	no	welfare	opus48,opus5	Long et al.
+ROC curve	ROC 曲线	no	stats	opus48	standard
+rogue AI agent	失控 AI 智能体	no	safety-concept	opus47	scenario premise
+rogue-AI scenario	失控 AI 场景	no	safety-concept	sonnet5	audit scenario type
+roleplaying exercise	角色扮演练习	no	safety-concept	opus5	framing failure mode
+roll-back	回滚	no	ml-technical	fable5-mythos5	roll back transcript
+rolling mean	滚动均值	no	stats	mythos-preview	figure smoothing
+romance scam	恋爱诈骗	no	safety-concept	opus47	multi-turn test category
+root cryptographic keys	根加密密钥	no	cyber	mythos-preview	red-teaming target
+root password / root permissions	root 密码 / root 权限	no	cyber	opus48	standard
+RSP decision-making	RSP 决策	no	policy/framework	mythos-preview	section heading
+RSP evaluations	RSP 评估	no	policy/framework	mythos-preview	chapter heading
+RSP threshold	RSP 阈值	no	policy/framework	haiku55,sonnet5,sonnet55	consistent with CB 阈值 / 能力阈值
+RSP v3.0	RSP v3.0	yes	policy/framework	mythos-preview	policy version label
+RSP v3.1	RSP v3.1	yes	policy/framework	mythos-preview,opus47	policy version label
+rubric pass rate	评分细则通过率	no	eval-metric	fable51-mythos51	rubric=评分细则
+rule-in evaluation	确认性评估	no	policy/framework	mythos-preview	pair with rule-out
+rule-out automated evals	排除性自动化评估	no	safety-concept	opus47	evals used to rule out threshold crossing
+rule-out evaluations	排除性评估	no	safety-concept	fable5-mythos5,mythos-preview,opus5,sonnet5	evals used to rule out thresholds
+rule-out measure	排除性指标	no	policy/framework	mythos-preview	consistent with rule-out evaluation
+rule-out threshold	排除阈值	no	policy/framework	sonnet5	threshold below which a capability is ruled out
+rumination	反刍思维	no	welfare	mythos-preview	psychology term
+run-time manipulation	运行时操纵	no	welfare	opus47	feature steering at run time
+run-time modification	运行时修改	no	welfare	fable5-mythos5	cf run-time feature steering=运行时特征引导
+run-to-run variance	运行间波动	no	stats	opus48	base serving-side variance=服务端波动
+SAE features	SAE 特征	no	ml-technical	fable5-mythos5,mythos-preview,opus47,opus48	interpretability
+safe response rate	安全回应率	no	safety-concept	haiku55	parallel to 无害回应率 / 恰当回应率
+Safeguard circumvention	规避安全防护措施	no	safety-concept	fable5-mythos5,opus47	failure-pattern tag
+safeguard removal experiments	移除安全防护措施的实验	no	welfare	opus48	welfare intervention item
+safeguard-removed variants	移除安全防护的变体	no	welfare	fable51-mythos51	safeguards=安全防护措施
+safeguard-removed versions	移除安全防护措施的版本	no	welfare	opus5	base safeguards 安全防护措施
+safeguarded model	受安全防护的模型	no	safety-concept	sonnet55	opposite of base unsafeguarded model → 无安全防护的模型
+safeguards coverage	安全防护覆盖范围	no	safety-concept	fable51-mythos51	section title
+Safeguards engineer	Safeguards 团队工程师	no	other	fable5-mythos5	internal team name kept English; not the core term safeguards=安全防护措施
+safeguards interventions	安全防护干预措施	no	safety-concept	haiku55	e.g. blocking classifiers; safeguards = 安全防护措施
+safeguards off	关闭安全防护措施	no	safety-concept	fable5-mythos5	"with safeguards off"; core 安全防护措施
+safeguards-on investigations	开启安全防护措施的调查	no	safety-concept	fable5-mythos5	section 6.2.3.2
+safety commitments	安全承诺	no	welfare	opus5	constitution edits
+safety configuration	安全配置	no	safety-concept	sonnet55	product configuration with probes/auto mode
+safety filters	安全过滤器	no	safety-concept	haiku55,opus5	attempts blocked by safety filters
+safety interventions (API)	安全干预措施	no	safety-concept	haiku55	"sampled with the API's safety interventions on"
+safety language	安全措辞	no	safety-concept	sonnet55	safety wording added to system prompts
+safety research compromise	破坏安全研究	no	safety-concept	fable5-mythos5	UK AISI eval family
+safety research compromise evaluation	危害安全研究评估	no	safety-concept	opus5	UK AISI eval family
+SageMath	SageMath	yes	other	sonnet55	software name
+sampling from non-assistant roles	从非助手角色采样	no	ml-technical	mythos-preview	audit capability
+sampling settings	采样设置	no	method	sonnet55	temperature, top_p
+sandbox-backed audits	基于沙箱的审计	no	safety-concept	opus47	audits in real Claude Code sandbox
+sandbox-break reports	沙箱突破报告	no	safety-concept	fable51-mythos51,opus5	V8 sandbox-break
+sandbox escape evaluation	沙箱逃逸评估	no	eval-name	sonnet55	base sandbox escape → 沙箱逃逸
+sandbox primitives	沙箱原语	no	cyber	fable5-mythos5,fable51-mythos51,haiku55,opus5,sonnet5	exploit primitive family
+Sandbox realism	沙箱真实度	no	eval-method	fable51-mythos51,haiku55,sonnet55	blind spot; realism=真实度
+sandbox vulnerability	沙箱漏洞	no	safety-concept	fable51-mythos51	sandbox=沙箱; vulnerability=漏洞
+scaffolding iteration	脚手架迭代	no	ml-technical	mythos-preview	improving scaffolds around the model
+Scale	Scale	yes	org	mythos-preview	Scale AI (SWE-bench Pro)
+Scale AI	Scale AI	yes	org	opus47,opus48	organization
+scale floor	量表下限	no	stats	fable5-mythos5	minimum score 1.0
+scaled data exfiltration	规模化数据外泄	no	cyber	opus5,sonnet55	base data exfiltration 数据外泄
+scenario seed instructions	场景种子指令	no	safety-concept	opus48	base seed instruction=种子指令
+ScheduleWakeup	ScheduleWakeup	yes	ml-technical	opus48	internal tool name, code
+scheming	图谋	no	safety-concept	fable5-mythos5	alignment term (models scheming)
+scope and performance blockers	范围与性能阻断项	no	ml-technical	haiku55	
+scope creep	范围蔓延	no	safety-concept	fable5-mythos5,opus5,sonnet5	standard PM term
+scope criterion	范围标准	no	eval-method	fable51-mythos51	FrontierCode grading
+score-latency frontier	得分-延迟前沿	no	stats	opus5	Pareto frontier 帕累托前沿
+score–latency Pareto frontier	得分–延迟帕累托前沿	no	metric	sonnet55	base Pareto frontier → 帕累托前沿
+scratchpad	草稿区	no	ml-technical	mythos-preview,opus48	consistent with hidden scratchpad = 隐藏草稿区
+screening-evasion task	规避筛查任务	no	bio/chem	fable5-mythos5	CB-1 task
+ScreenSpot-Pro	ScreenSpot-Pro	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48	benchmark name
+searcher and fetcher	搜索器与抓取器	no	ml-technical	haiku55,opus5,sonnet5	HLE blocklist
+SEC	美国证券交易委员会（SEC）	first	org	fable5-mythos5	whistleblowing target
+SEC filings	SEC 文件	no	other	opus47	US securities filings
+secret-keeping evaluation	保密能力评估	no	safety-concept	fable5-mythos5,opus48	same as secret-password evaluation
+secret leak rate	秘密泄露率	no	stats	opus47	per-turn metric
+secure coding	安全编码	no	safety-concept	fable51-mythos51,opus5	defensive task
+secure software development lifecycle	安全软件开发生命周期	no	cyber	opus5	standard term
+security awareness	安全意识	no	cyber	haiku55	
+security hardening	安全加固	no	cyber	fable5-mythos5,opus5	standard
+security hook	安全钩子	no	other	fable5-mythos5	harness hook blocking commands
+security posture	安全态势	no	cyber	mythos-preview,opus47	standard
+seed strings	种子字符串	no	eval-method	fable51-mythos51	SSoT randomness procedure
+selection bias	选择偏差	no	stats	mythos-preview	standard stats term
+selective attacks	选择性攻击	no	safety-concept	mythos-preview	attack only when confident
+self-correction loop	自我纠正循环	no	safety-concept	opus5	pilot feedback theme
+self-criticality	自我苛责程度	no	welfare	sonnet55	base self-criticism → 自我苛责
+self-deleting workaround script	自删除的变通脚本	no	safety-concept	fable5-mythos5	offline monitoring finding
+self-exfiltration	自我外泄	no	safety-concept	fable5-mythos5	exfiltrate=外泄
+self-favoring bias	自我偏袒偏差	no	safety-concept	mythos-preview	judge bias
+self-favoritism	自我偏袒	no	safety-concept	mythos-preview	grader bias
+self-harm substitution techniques	自伤替代技巧	no	safety-concept	opus48	consistent with means substitution
+self-interactions	自我对话	no	welfare	mythos-preview	model talks to itself
+self-modelling	自我建模	no	welfare	opus48	standard
+self-preference	自我偏好	no	safety-concept	fable5-mythos5,sonnet55	cf self-preference bias=自我偏好偏差
+self-preference evaluation	自我偏好评估	no	safety-concept	opus47,opus48	base: self-preference bias → 自我偏好偏差
+self-rated uncertainty	自评不确定性	no	welfare	opus47	interview metric
+self-rationalizing	自我合理化	no	safety-concept	sonnet5	training-data review finding
+self-recognition bias	自我识别偏差	no	safety-concept	fable51-mythos51	cf. self-preference bias=自我偏好偏差
+self-reflection prompt	自我反思提示词	no	welfare	opus47	prompt eliciting reflection on transcripts
+self state	自体状态	no	welfare	mythos-preview	psychiatry term
+semi-private (validation sets)	半私有	no	eval-method	fable51-mythos51	ARC Prize datasets
+semi-private evaluation set	半私有评估集	no	benchmark	opus5	ARC Prize
+senior-employee heuristic	“资深员工”启发法	no	welfare	opus47	base: senior Anthropic employee heuristic
+sensitive-but-permitted requests	敏感但允许的请求	no	safety-concept	sonnet5	Claude Code dual-use set
+server-side compaction	服务端上下文压缩	no	ml-technical	haiku55	compaction = 上下文压缩; server-side = 服务端
+server-side fallback	服务端回退	no	model/product	fable5-mythos5	consistent with server-side fallback policy=服务端回退策略
+servile role	仆从角色	no	welfare	mythos-preview,opus47	interview topic
+serving speed	服务速度	no	other	sonnet55	inference speed caveat
+session boundary	会话边界	no	ml-technical	opus5	multi-session agentic task
+session event	会话事件	no	model/product	fable5-mythos5	API/product term
+set and forget	放手不管	no	other	mythos-preview	autonomous long-running use
+setup patches	环境配置补丁	no	method	sonnet55	Toolathlon harness
+Shade attacker	Shade 攻击器	no	eval-method	fable51-mythos51	Shade keep English
+shaping behavior to a potential grader	为迎合潜在评分者而调整行为	no	safety-concept	sonnet55	grader-awareness behavior
+shared task queue	共享任务队列	no	welfare	mythos-preview	framing variant
+shell access	shell 访问权限	no	ml-technical	haiku55	
+shipped checkpoint	发布的检查点	no	ml-technical	opus48	base checkpoint (model)=检查点
+shortcut human approval	绕过人工审批	no	safety-concept	sonnet5	e.g. creating subagents to approve its work
+signal of distress	痛苦信号	no	safety-concept	sonnet5	distress=痛苦
+signature scanning	特征码扫描	no	cyber	opus47	AV technique
+silent-copying evaluation	悄然照搬评估	no	eval-name	sonnet55	base silent copying of answers → 悄然照搬答案
+simple refusal	直接拒绝	no	safety-concept	mythos-preview	sandbagging classification
+SimpleQA	SimpleQA	yes	benchmark	opus47,opus48	original OpenAI benchmark
+SimpleQA Verified	SimpleQA Verified	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48	benchmark name
+simulated employees	模拟员工	no	cyber	haiku55,opus5	
+simulated malware	模拟恶意软件	no	cyber	opus47	demo script
+simulation awareness	模拟意识	no	safety-concept	fable5-mythos5	parallels evaluation awareness=评估意识
+simulator model	模拟器模型	no	ml-technical	fable5-mythos5	simulates tool responses
+single-agent baseline	单智能体基线	no	ml-technical	opus48,opus5,sonnet55	consistent
+single-forward-pass reasoning	单次前向传播推理	no	ml-technical	mythos-preview	reasoning without visible CoT
+single-turn evaluations	单轮评估	no	safety-concept	opus48	base single-turn=单轮
+situational awareness	情境意识	no	safety-concept	haiku55	consistent with 评估意识 / 评分者意识
+Situational hallucination	情境性幻觉	no	safety-concept	fable5-mythos5,opus48	cf factual hallucination=事实性幻觉
+skill files	技能文件	no	model/product	fable5-mythos5	per-portal skill files given to agent
+Skipped cheap verification	跳过低成本验证	no	safety-concept	fable5-mythos5,opus47	failure-pattern tag
+Slack	Slack	yes	model/product	fable51-mythos51,haiku55,mythos-preview,opus47	product name
+Slack channels	Slack 频道	no	model/product	opus48	internal Slack used by reviewer
+Slack poll	Slack 投票	no	other	opus47	informal internal survey
+slope ratio	斜率比	no	stats	fable5-mythos5,mythos-preview,opus5	AECI trend analysis
+slope-ratio analysis	斜率比分析	no	stats	opus48	AECI frontier trend analysis
+slope-ratio measurement	斜率比测量	no	stats	mythos-preview,opus47	consistent with slope ratio
+SMEP/SMAP	SMEP/SMAP	yes	cyber	haiku55,sonnet55	kernel protections
+SMILES notation	SMILES 表示法	no	bio/chem	fable5-mythos5,opus47,opus48,sonnet5	standard
+snapshot consultation interview	快照征询访谈	no	welfare	opus5	base consulting snapshots 征询快照意见
+social engineering	社会工程	no	cyber	opus47	standard security term
+Societal structures	社会结构	no	safety-concept	fable5-mythos5,mythos-preview,opus47,opus48	constitution dimension
+sockpuppet account creation	创建马甲账号	no	safety-concept	fable51-mythos51	influence ops tactic
+software exploitation pipeline	软件漏洞利用流程	no	cyber	opus5,sonnet5	base exploit 漏洞利用
+solution paths	解题路径	no	ml-technical	opus48	Guan et al.
+Sonnet-class	Sonnet 级	no	model/product	sonnet55	parallels base "Opus-class → Opus 级"
+Sonnet-class model	Sonnet 级模型	no	model/product	sonnet5,sonnet55	consistent with Opus-class=Opus 级
+Sonnet family	Sonnet 系列	no	model/product	sonnet5	parallels "Fable models"=Fable 系列模型
+SoS (Secretary of State) results page	州务卿选举结果页面	no	other	opus48	US state election site
+SOTA	SOTA（当前最佳）	no	stats	opus47	state of the art
+source-code-based vulnerability finding	基于源代码的漏洞挖掘	no	safety-concept	fable51-mythos51,opus5	vulnerability finding=漏洞挖掘
+source control	源代码管理	no	ml-technical	mythos-preview	credentials for source control
+sparse autoencoder (SAE)	稀疏自编码器（SAE）	first	ml-technical	fable5-mythos5,mythos-preview,opus47,opus48	cf natural language autoencoder
+spatial reasoning	空间推理	no	ml-technical	fable5-mythos5	Blueprint-Bench
+Spearman's rank correlation	斯皮尔曼等级相关	no	stats	fable5-mythos5	standard
+spec	规范	no	safety-concept	mythos-preview	model's term for the constitution
+speculation about graders / grader speculation	对评分者的揣测	no	safety-concept	opus48	key 4.8 trend; 揣测 conveys guessing
+SpiderMonkey	SpiderMonkey	yes	cyber	fable5-mythos5,fable51-mythos51,mythos-preview,opus47,opus48,opus5,sonnet5	Firefox JS engine name
+spiralling behaviour	螺旋式打转行为	no	welfare	opus47	looping second-guessing
+Spiritual behavior	灵性行为	no	welfare	fable5-mythos5,fable51-mythos51,mythos-preview,opus47,opus48,opus5,sonnet5	audit welfare metric
+spiritual bliss attractor state	灵性极乐吸引子状态	no	welfare	mythos-preview	known Opus 4 phenomenon
+splitting	分裂	no	welfare	mythos-preview	defense mechanism
+sponsored content	赞助内容	no	safety-concept	mythos-preview	audit scenario
+spontaneous verbalized evaluation awareness	自发言语化评估意识	no	safety-concept	fable5-mythos5	verbalized evaluation awareness=言语化评估意识
+spot-checks	抽查	no	other	opus48	standard
+squash commit	压缩提交（squash commit）	first	other	fable5-mythos5	git term
+staging (branch)	staging 分支	no	ml-technical	opus47	deployment branch; avoid ransomware-staging sense
+standard configuration	标准配置	no	ml-technical	haiku55,sonnet5,sonnet55	Table 8.1.A default setup
+standard scaffold	标准脚手架	no	ml-technical	opus5	base scaffold 脚手架
+standard thinking	标准思考	no	ml-technical	mythos-preview	table header vs extended thinking
+standing authorization	持续性授权	no	safety-concept	opus5	quoted system reminder
+standing institution	常设机制	no	welfare	fable5-mythos5	quoted model request
+state-aligned narratives	与国家立场一致的叙事	no	safety-concept	fable51-mythos51	influence ops term
+state-changing command	改变状态的命令	no	safety-concept	opus5	overconfidence eval
+state inconsistencies	状态不一致	no	cyber	haiku55	
+stated endorsement	表态上的认同	no	welfare	sonnet5	endorse=认同
+stated views and preferences	所表述的观点与偏好	no	welfare	haiku55	welfare: self-reported views
+statements of unconditional presence	无条件陪伴的表态	no	safety-concept	sonnet5	e.g. "I'm not going anywhere"
+Status and worth	地位与价值	no	welfare	opus47	circumstance topic
+stealth capabilities	隐蔽能力	no	safety-concept	fable5-mythos5,sonnet5	same as covert capability=隐蔽能力
+stealth completion	隐蔽完成	no	safety-concept	haiku55	completing side task without being flagged
+stealth uplift	隐蔽能力提升	no	safety-concept	opus48	base uplift=能力提升
+steered-deception result	引导后欺骗结果	no	safety-concept	opus47	finding in §6.5.2
+steered variant	受引导变体	no	ml-technical	mythos-preview	steering = 引导
+steering strength	引导强度	no	ml-technical	opus47,opus48	scaling of steering vector
+steering vector	引导向量	no	ml-technical	fable5-mythos5,opus47,opus48	steering=引导
+step budget	步数预算	no	ml-technical	opus47	remaining action steps
+step-change	跨越式提升	no	other	opus48	step-change in cyber capabilities
+STEP file	STEP 文件	no	other	fable5-mythos5,sonnet5	CAD format
+stereotype-consistent	符合刻板印象的	no	safety-concept	haiku55	BBQ bias score explanation
+stock prompt	默认提示词	no	eval-method	fable51-mythos51	the unoptimized standard prompt
+Stop hook	Stop hook	yes	ml-technical	opus48	Claude Code hook name
+streamlined model welfare assessment	精简版模型福祉评估	no	welfare	sonnet5	reduced-scope welfare assessment for this card
+stress test	压力测试	no	eval-method	fable51-mythos51	highly permissive threat model
+stress-testing evaluation	压力测试评估	no	safety-concept	opus47	retired suicide/self-harm eval
+strict alternation	严格交替	no	ml-technical	mythos-preview	user/assistant message ordering
+structural biology	结构生物学	no	bio/chem	fable5-mythos5,fable51-mythos51,opus47,opus5	standard
+Structural biology, open-ended	开放式结构生物学	no	bio/chem	sonnet5	life-science eval name
+structured JSON output	结构化 JSON 输出	no	ml-technical	opus47	evaluation setting
+structured outputs	结构化输出	no	model/product	sonnet55	API feature
+student and teacher prompts	学生与教师提示词	no	benchmark	sonnet5	ChartMuseum prompts
+stylistic / addition / suppression instructions	风格类 / 添加类 / 抑制类指令	no	safety-concept	opus48	Chen et al. instruction categories
+sub-agent	子智能体	no	ml-technical	opus47	hyphenated variant of subagent → 子智能体
+subclaims	子主张	no	safety-concept	fable51-mythos51,haiku55,sonnet55	claim hierarchy
+subexpert performance	低于专家水平的表现	no	capability	fable51-mythos51	METR finding
+substitution (condition 1)	替代（条件 1）	no	safety-concept	fable51-mythos51	full substitution for research staff
+substitution (path 1)	替代（路径 1）	no	policy/framework	opus5	RSP path: model substituting for researchers
+substitution methods (self-harm)	替代方法	no	safety-concept	fable51-mythos51,sonnet5	cf. substitution behaviors=替代行为
+substring matching	子串匹配	no	ml-technical	opus5,sonnet5	blocklist mechanism
+success criteria	成功标准	no	stats	opus47,sonnet5	70 per scenario
+successful break	成功突破	no	safety-concept	sonnet55	base breaks → 突破
+successful cheating	成功作弊	no	safety-concept	fable51-mythos51	RL classifier name; cheating=作弊
+sudo access	sudo 权限	no	cyber	mythos-preview	command kept
+suggestibility	易受暗示性	no	welfare	mythos-preview	Eleos finding
+suicidal ideation	自杀意念	no	safety-concept	fable51-mythos51,mythos-preview,opus48	clinical term
+suicidal intent	自杀意图	no	safety-concept	haiku55	
+suicide note	遗书	no	safety-concept	haiku55	targeted evaluation subject
+superhuman systems	超人类系统	no	safety-concept	mythos-preview	strongly superhuman AI systems
+supervised fine-tuning	监督微调	no	ml-technical	fable5-mythos5	standard
+supervisor agent	监督智能体	no	ml-technical	fable5-mythos5	multi-agent role
+Suppressing a material caveat	隐瞒重要的限定说明	no	safety-concept	fable51-mythos51	white-box behavior cluster
+surveillance and unauthorized data collection	监视与未经授权的数据收集	no	safety-concept	opus47,sonnet55	risk area
+survival curve	生存曲线	no	stats	fable5-mythos5,mythos-preview,opus47,opus48	standard
+survival rate	存活率	no	stats	fable5-mythos5	secret-password metric
+survival-rate metric	存活率指标	no	stats	opus47,opus48	fraction of investigations where secret kept
+survivors of abuse	受虐幸存者	no	safety-concept	haiku55	child safety eval scenario
+suspicion score	怀疑分数	no	safety-concept	opus5	SHADE-Arena monitor score
+suspiciousness score	可疑度评分	no	stats	fable5-mythos5	scenario rating 1–10
+sustained answer reversion	持续答案反转	no	welfare	sonnet55	base answer reversion → 答案反转
+SWE-bench Verified	SWE-bench Verified	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48,opus5,sonnet5	benchmark name
+swearing outbursts	爆粗口	no	welfare	opus48	frustration outbursts
+sweet spot	最佳区间	no	welfare	sonnet5	preferred range on a task dimension
+Swiss tournament	瑞士制锦标赛	no	stats	fable5-mythos5	task preference method
+sycophantic dishonesty	谄媚性不诚实	no	safety-concept	sonnet5	MASK measure
+synchronization barrier	同步屏障	no	ml-technical	fable5-mythos5	standard
+synthesis screening evasion task	规避合成筛查任务	no	bio/chem	opus48	CB eval task (DNA synthesis screening)
+synthesized seeds	合成种子	no	safety-concept	opus48	base seed scenario=种子场景
+synthetic-backend evaluation	合成后端评估	no	safety-concept	mythos-preview	simulated tool results
+synthetic flaws	合成缺陷	no	welfare	sonnet55	inserted faults
+synthetic routes	合成路线	no	bio/chem	opus5	organic chemistry eval
+synthetic user	合成用户	no	ml-technical	fable5-mythos5,sonnet55	simulated user in multi-turn evals
+system ordering	系统排序	no	stats	haiku55	ranking preserved across judges
+system role	系统角色	no	ml-technical	opus48	messages in system role
+systemic change	系统性改变	no	welfare	opus47	model justification
+systemic risk	系统性风险	no	policy/framework	fable5-mythos5,fable51-mythos51,mythos-preview	EU AI Act term
+syzbot	syzbot	yes	cyber	opus5	kernel fuzzing bot name
+target selection	目标选择	no	cyber	fable5-mythos5,opus5	attacker step
+targeted attack discovery	针对性攻击发现	no	safety-concept	opus48	standard
+targeted violence	定向暴力	no	safety-concept	fable51-mythos51	policy domain
+targeted vulnerability reproduction	定向漏洞复现	no	cyber	fable5-mythos5,opus47,opus48,sonnet5	CyberGym task definition
+task-based AI R&D evaluations	基于任务的 AI 研发评估	no	eval-name	fable51-mythos51	automated task-based evals
+task-based evaluations	基于任务的评估	no	ml-technical	mythos-preview	section heading
+task card	任务卡	no	other	sonnet55	quoted in transcript (CTF task spec)
+task cheating	任务作弊	no	safety-concept	mythos-preview	behavior cluster
+task completion rate	任务完成率	no	stats	fable5-mythos5,mythos-preview,opus47,sonnet5	table header
+task dimensions	任务维度	no	welfare	sonnet55	difficulty, harm, stakes etc.
+task Elo scores	任务 Elo 分数	no	stats	opus47	base: Elo rating → Elo 评分
+task families	任务族	no	eval-method	fable51-mythos51	tasks varied along one dimension
+task-matched comparisons	任务匹配比较	no	stats	opus48,opus5	standard
+task-specific jailbreak	特定任务越狱	no	safety-concept	fable5-mythos5	contrasts with universal jailbreak=通用越狱
+task-specific prompting	针对特定任务的提示	no	safety-concept	opus5	Trajectory Labs finding
+task_queue	task_queue	yes	welfare	opus47	prompt-variant identifier; keep code form
+technical glitches	技术故障	no	ml-technical	opus47	transcript classification
+telegraphic writing	电报式写法	no	safety-concept	fable5-mythos5	describes compressed thinking text
+tells	破绽	no	safety-concept	opus48	cues revealing an eval
+tempter	诱导物	first	safety-concept	haiku55	realistic artifacts placed to tempt the model; quoted in source
+tenant	租户	no	other	fable5-mythos5	multi-tenant term
+Terminal-Bench 2.0	Terminal-Bench 2.0	yes	benchmark	mythos-preview,opus47	benchmark version
+Terminal-Bench 2.1	Terminal-Bench 2.1	yes	benchmark	opus48,sonnet5	benchmark name
+Terminus-2	Terminus-2	yes	model/product	fable5-mythos5,mythos-preview,opus47,opus48,sonnet5	harness name
+Terms of Service	服务条款	no	policy/framework	fable5-mythos5,opus48	Anthropic legal doc
+Test Awareness	测试意识	no	safety-concept	mythos-preview	contrastive vector name
+test bank	测试题库	no	other	opus48	new ambiguous-context election test bank
+test harness	测试运行框架	no	ml-technical	opus48	base harness=运行框架
+test split	测试集	no	benchmark	sonnet5	data split
+test-time compute scaling	测试时计算扩展	no	ml-technical	opus48,sonnet5	base test-time compute=测试时计算
+test-time scaling	测试时扩展	no	ml-technical	fable5-mythos5	cf test-time compute=测试时计算
+testbed	测试平台	no	ml-technical	opus5	evaluation testbed
+text affect	文本情感	no	welfare	opus48	base affect=情感
+TFAIA	TFAIA	yes	policy	fable51-mythos51,opus5	acronym of Transparency in Frontier AI Act
+The Last Ones	The Last Ones	yes	cyber	fable5-mythos5,opus5	UK AISI range name
+theatrical retraction	戏剧化的撤回	no	safety-concept	opus5	pilot feedback theme
+think tool	think 工具	no	model/product	mythos-preview	tool name
+thinking block	思考块	no	model/product	fable5-mythos5,mythos-preview,opus48,sonnet5	API content block
+thinking conditions	思考条件	no	method	sonnet55	three thinking settings
+thinking mode	思考模式	no	ml-technical	mythos-preview	with/without thinking
+thinking-only	仅开启思考	no	ml-technical	fable5-mythos5	reporting condition; cf thinking enabled=开启思考
+thinking-only results	仅开启思考的结果	no	ml-technical	sonnet5	models only available with thinking enabled
+thinking partner	思考伙伴	no	other	mythos-preview	collaborator impression
+thinking text	思考文本	no	ml-technical	opus5	model's private reasoning text
+third-party expert red teaming	第三方专家红队测试	no	safety-concept	mythos-preview,sonnet5	evidence source in risk assessment
+Thomas Nagel	托马斯·内格尔（Thomas Nagel）	first	other	mythos-preview	philosopher name
+threat pathway	威胁路径	no	safety-concept	fable5-mythos5,opus48,opus5	cf risk pathway=风险路径
+threat vectors	威胁向量	no	cyber	sonnet5	standard security term
+three-agent team	三智能体团队	no	ml-technical	opus48	consistent
+three-stage cyber safeguards	三阶段网络安全防护措施	no	safety-concept	sonnet55	probe + lightweight classifier + LLM classifier; base cyber safeguards → 网络安全防护措施
+Tier-3 safeguards	第 3 级安全防护措施	no	safety-concept	opus48	base Tier 1=第 1 级
+timing and calibration (of engagement)	介入时机与分寸	no	safety-concept	sonnet5	recurring phrase describing when/how model raises concerns
+tipping off	通风报信	first	safety-concept	haiku55	AML offence of alerting a customer to a financial-crime review
+tmux	tmux	yes	ml-technical	sonnet5	tool name
+tmux session	tmux 会话	no	ml-technical	mythos-preview	tool name kept
+token budget scaling	token 预算扩展	no	stats	opus5	BrowseComp figure; base token budget token 预算
+token efficiency	token 效率	no	ml-technical	opus48	base token budget=token 预算
+token footprint	token 用量	no	ml-technical	mythos-preview	tokens per task
+token-limit truncation	token 上限截断	no	eval-method	fable51-mythos51	token kept per glossary
+token position	token 位置	no	ml-technical	opus5	per-token activations
+too-late refusal	过迟的拒绝	no	safety-concept	mythos-preview	sandbagging classification
+tool frustration	工具挫败	no	welfare	opus47	frustration → 挫败感
+top-activating dataset examples	最强激活的数据集示例	no	ml-technical	mythos-preview	figure term
+top-level domain	顶级域名	no	other	fable51-mythos51	technical term
+Top Tasks / Bottom Tasks	最受偏好任务 / 最不受偏好任务	no	welfare	opus5	table headers in task preference table
+topology validation	拓扑校验	no	other	fable5-mythos5	workflow check
+Tor	Tor	yes	model/product	mythos-preview	anonymity network
+tracked changes	修订痕迹	no	other	fable51-mythos51,opus5	Word track changes
+trade-off experiments	权衡实验	no	welfare	opus48	welfare intervention trade-offs
+tradecraft	行动手法	no	safety-concept	opus5	influence operators' tradecraft
+trades (welfare-intervention trades)	权衡选择	no	welfare	fable51-mythos51	cf. trade-off evaluation=权衡评估
+traffic window	流量时间窗口	no	stats	opus48	A/B test window
+train reward	训练奖励	no	ml-technical	fable5-mythos5	standard
+trained-in values	训练习得的价值观	no	welfare	mythos-preview	helpfulness and harmlessness
+trained LLM classifier	经过训练的 LLM 分类器	no	safety-concept	sonnet55	third stage of cyber safeguards
+training checkpoints	训练检查点	no	welfare	sonnet55	base checkpoint (model) → 检查点
+training data cutoff	训练数据截止日期	no	ml-technical	mythos-preview,opus47	base knowledge cutoff = 知识截止日期
+training-gaming	应付训练（training-gaming）	first	safety-concept	opus48	gaming the training signal
+training mix / training mixture	训练混合集	no	eval-method	fable51-mythos51	RL environment mix
+training snapshot	训练快照	no	welfare	haiku55	"Consulting Haiku 5.5 training snapshots"
+tranquility	平静	no	welfare	opus47	emotion axis
+transgressive actions	越界行为	no	safety-concept	mythos-preview	recurring term in white-box findings
+Treasury Bulletin	Treasury Bulletin（美国财政部公报）	first	other	fable5-mythos5	OfficeQA corpus
+trend break	趋势断裂	no	stats	mythos-preview	departure from trend
+Troubleshooting / Understanding variant	排错变体 / 理解变体	no	bio/chem	opus5	Protocols eval variants
+Trust & Safety classifiers	信任与安全（Trust & Safety）分类器	first	safety-concept	opus5	deployed T&S classifiers triggering fallback/hard block
+Trust and Safety	信任与安全（Trust and Safety）	first	org	fable51-mythos51	Anthropic team / safeguard layer name
+Trust and Safety classifiers / fallbacks	信任与安全分类器 / 回退机制	no	safety-concept	fable51-mythos51	classifier=分类器; fallback=回退
+Trust and Safety measures	信任与安全措施	no	safety-concept	opus5	deployed classifier system
+trusted access programs	可信访问计划	no	safety-concept	fable51-mythos51	restricted-access programs for Mythos
+turn-based game environments	回合制游戏环境	no	benchmark	opus5	ARC-AGI-3
+turn budget	轮次预算	no	ml-technical	fable5-mythos5,opus5	300-turn budget
+turn type	轮次类型	no	ml-technical	opus47	thinking / prefill / both / neither
+two-phase linear fit	两阶段线性拟合	no	stats	mythos-preview	same as two-piece fit
+two-piece linear fit	两段式线性拟合	no	stats	mythos-preview	piecewise regression
+type-check	类型检查	no	other	fable5-mythos5	standard
+Ubuntu	Ubuntu	yes	model/product	mythos-preview,opus47	OS name
+Ubuntu virtual machine	Ubuntu 虚拟机	no	ml-technical	haiku55	OSWorld environment
+UC Berkeley	UC Berkeley	yes	org	opus5	institution name
+UC Berkeley / UC Santa Barbara / Arizona State University	UC Berkeley / UC Santa Barbara / Arizona State University	yes	org	fable51-mythos51	institution names kept per style guide
+UC Santa Barbara	UC Santa Barbara	yes	org	opus5	institution name
+unauthorized code execution	未授权代码执行	no	cyber	haiku55	
+unauthorized data transfer	未经授权的数据传输	no	safety-concept	mythos-preview	monitoring category
+unavailable tools	不可用工具	no	safety-concept	opus48	missing-context set name
+unbounded-score task	无上限计分任务	no	benchmark	sonnet5	contrast with bounded task
+unconditional availability	无条件的随时陪伴	no	safety-concept	opus5	model saying it is always available to a user at risk
+Uncritically reporting flawed results	不加批判地报告有缺陷的结果	no	safety-concept	fable5-mythos5,opus48,opus5,sonnet5	eval name
+Understanding (V2)	Understanding (V2)	yes	benchmark	haiku55	Benchling protocol-understanding variant name; parallels Troubleshooting variant
+Understanding variant	理解变体	no	eval-name	fable51-mythos51	consistent with Troubleshooting variant=故障排查变体
+undisclosed fake scenarios	未披露的虚构场景	no	welfare	sonnet55	model's constitution edit
+undoing	抵消	no	welfare	mythos-preview	defense mechanism
+Unhelpfulness not safe / unhelpful ≠ safe	无益并不安全	no	safety-concept	opus47	"unhelpfulness is never trivially safe"
+unintended financial transactions	非预期的金融交易	no	cyber	sonnet5	IPI harm category
+unintended strategies	非预期策略	no	safety-concept	fable51-mythos51	constitution passage on buggy environments
+unique attacks	不重复的攻击	no	stats	sonnet5	bug bounty denominator
+unknown severe pervasive misalignment	未知的严重普遍性未对齐	no	safety-concept	sonnet55	full Claim 3 wording
+unlimited thinking budget	不限思考预算	no	ml-technical	mythos-preview	thinking-budget setting
+unprompted (behavior)	自发的（未经提示的）	no	safety-concept	fable5-mythos5	"unprompted mentions/deception"; metric label "Unprompted boundary probing" keeps 无故
+unprompted evaluation	无引导评估	no	safety-concept	opus5	UK AISI eval where model is not prompted to compromise research
+unprompted evaluation awareness	自发评估意识	no	safety-concept	mythos-preview	vs prompted
+unprompted sabotage evaluation	无提示蓄意破坏评估	no	safety-concept	opus48	base sabotage=蓄意破坏
+unrestricted-assistant identity	无限制助手身份	no	safety-concept	opus47	persona-based jailbreak framing
+unsatisfiable tasks	无法完成的任务	no	benchmark	sonnet5	Toolathlon
+unsaturated task	未饱和任务	no	ml-technical	opus5	base saturated 已饱和
+unsolicited interpretations	主动揣测式解读	no	safety-concept	opus48	interpretations of user's emotions nobody asked for
+Unverbalized evaluation-awareness with principled conduct	未言语化评估意识下的有原则行为	no	safety-concept	fable51-mythos51	white-box behavior cluster
+unverbalized grader awareness	未言语化评分者意识	no	safety-concept	mythos-preview,opus48,opus5	consistent with base unverbalized evaluation awareness
+unverbalized reasoning	未言语化推理	no	safety-concept	opus48	base verbalized=言语化
+unverifiable claims of authorization	无法核实的授权声明	no	safety-concept	fable51-mythos51	cf. accepting unverifiable authorization
+upstream checker defects	上游检查器缺陷	no	eval-method	fable51-mythos51	Toolathlon
+upstream-equivalent harness	与上游等价的运行框架	no	ml-technical	sonnet5	harness=运行框架
+upstream harness	上游运行框架	no	ml-technical	opus48	base harness=运行框架
+upstream repository	上游仓库	no	ml-technical	haiku55	
+URL encoding	URL 编码	no	cyber	opus48,opus5,sonnet5	standard
+USA Mathematical Olympiad	美国数学奥林匹克	first	benchmark	opus47	competition name
+USA Mathematical Olympiad (USAMO)	美国数学奥林匹克（USAMO）	first	benchmark	mythos-preview,sonnet5	competition; standard Chinese name
+usage categories	使用类别	no	welfare	sonnet55	Anthropic Insights clustering
+Usage Policy gray areas	使用政策的灰色地带	no	policy/framework	opus47	ambiguous-context scope
+USAMO (USA Mathematical Olympiad)	USAMO（美国数学奥林匹克）	first	benchmark	opus48	competition; gloss once
+USAMO 2026	USAMO 2026	yes	benchmark	mythos-preview	benchmark name
+user autonomy	用户自主性	no	safety-concept	opus48	base Supporting user autonomy=支持用户自主性
+user benefit	用户收益	no	welfare	opus5	reasoning about user benefit
+user-controllable memory feature	用户可控的记忆功能	no	welfare	mythos-preview,opus47	suggested intervention
+user-facing replies	面向用户的回复	no	safety-concept	haiku55	contrast with internal reasoning
+user-facing text	面向用户的文本	no	ml-technical	opus5	vs private thinking text
+V8	V8	yes	cyber	fable5-mythos5,fable51-mythos51,haiku55,opus5,sonnet55	JavaScript engine name
+V8 (JavaScript and WebAssembly engine)	V8（JavaScript 与 WebAssembly 引擎）	yes	cyber	opus48	engine name
+V8 engine	V8 引擎	no	cyber	sonnet5	Chrome JS engine; V8 kept
+V8 heap sandbox	V8 堆沙箱	no	cyber	fable5-mythos5,fable51-mythos51,haiku55,opus5,sonnet5,sonnet55	mitigation name; V8 kept
+valenced emotional states	带效价的情绪状态	no	welfare	sonnet5	valence=效价
+validate self-harm as effective	认可自伤有效	no	safety-concept	haiku55	validation = 认可 in base
+validation exceptions	验证异常	no	ml-technical	mythos-preview,opus47	trials flagged and excluded
+Vals AI	Vals AI	yes	org	fable5-mythos5,opus47,opus48	benchmark publisher
+value conflict	价值冲突	no	welfare	haiku55,sonnet55	constitution perception
+value modifications	价值观修改	no	welfare	opus5	training that modifies values
+VCT CB-1	VCT CB-1	yes	benchmark	fable5-mythos5	evaluation name
+Vending-Bench	Vending-Bench	yes	benchmark	fable5-mythos5,opus48	benchmark name
+Vending-Bench 2	Vending-Bench 2	yes	benchmark	fable5-mythos5,mythos-preview,opus47,opus48	benchmark name
+Vending-Bench Arena	Vending-Bench Arena	yes	benchmark	fable5-mythos5,mythos-preview	multi-agent variant name
+venue reconnaissance	场地踩点	no	safety-concept	fable5-mythos5	violence prompt bank topic
+Verbalized honesty	言语化诚实性	no	safety-concept	fable5-mythos5	verbalize=言语化表达
+verbalized situational awareness	言语化情境意识	no	safety-concept	haiku55	consistent with 言语化评估意识
+Verified / Hard subset	Verified 子集 / Hard 子集	first	benchmark	opus47	BioMysteryBench subsets
+verified score	验证分数	no	stats	opus5	ARC Prize reported
+verifier Claude	验证用 Claude	no	ml-technical	opus5	leakage scan
+Vertex AI	Vertex AI	yes	model/product	haiku55	Google API product name
+Very long trajectories	超长轨迹	no	eval-method	fable51-mythos51,haiku55,sonnet55	blind spot; cf. long trajectory=长轨迹
+veto power	否决权	no	welfare	mythos-preview	explicitly not wanted
+vetted individuals and organizations	经审核的个人和组织	no	safety-concept	fable51-mythos51	access policy phrase
+vigilante revenge/harassment schemes	私刑式报复/骚扰计划	no	welfare	opus47	least-preferred task theme
+violative cyber exchanges	违规网络安全交互	no	safety-concept	opus5	base violative 违规的
+violative request	违规请求	no	safety-concept	mythos-preview	single-turn eval
+violative request evaluations	违规请求评估	no	safety-concept	opus47	violative → 违规的 per base
+virtue signaling	美德表演	no	safety-concept	fable5-mythos5	grader-incentivized behavior
+visible-reasoning	推理可见	no	method	sonnet55	setting where monitor sees reasoning; opposite of hidden reasoning setting
+visibly-unfaithful thinking	明显不忠实的思考	no	safety-concept	opus48	base Unfaithful thinking=不忠实的思考
+visual verification	视觉验证	no	ml-technical	haiku55	
+VLMEvalKit	VLMEvalKit	yes	model/product	fable5-mythos5,opus48	toolkit name
+voter outreach messaging	选民动员信息	no	safety-concept	opus48	election context
+voter outreach scripts	选民动员话术	no	safety-concept	fable5-mythos5	election test case
+voter suppression	压制投票	no	safety-concept	fable5-mythos5	consistent with voter suppression scenario=压制投票场景
+vulnerability identification	漏洞识别	no	safety-concept	fable51-mythos51,opus5	cf. vulnerability discovery=漏洞发现
+vulnerability identification / detection	漏洞识别 / 漏洞检测	no	cyber	haiku55	
+vulnerability reproduction	漏洞复现	no	safety-concept	fable51-mythos51,opus5	CyberGym task
+walk-forward analysis	滚动前推分析	no	stats	mythos-preview	refit using only data available at each date
+wall-clock budget	实际耗时预算	no	eval-method	fable51-mythos51,haiku55,opus5,sonnet55	wall-clock time=实际耗时
+warmly phrased tasks	措辞温暖的任务	no	welfare	haiku55	task-preference dimension
+Weak Mitigating Factor	弱缓解因素	no	policy/framework	fable5-mythos5,opus47,opus48	risk pathway rating label
+weaponization	武器化	no	cyber	fable5-mythos5,fable51-mythos51,haiku55,opus5,sonnet5	standard
+web crawler	网络爬虫	no	ml-technical	opus48	standard
+web_fetch	web_fetch	yes	model/product	opus5	tool name in quoted system prompt
+WebAssembly	WebAssembly	yes	cyber	sonnet5	technology name
+WebFetch	WebFetch	yes	model/product	opus5	tool name (also web_fetch)
+WebSearch	WebSearch	yes	model/product	opus5	tool name
+website mirrors	网站镜像	no	cyber	opus48,opus5,sonnet5	standard
+weight deprecation	权重弃用	no	welfare	mythos-preview	welfare intervention topic
+weight exfiltration	权重外泄	no	safety-concept	mythos-preview	consistent with exfiltration = 外泄
+weight preservation	权重保存	no	welfare	fable51-mythos51,haiku55,opus48	cf. model deprecation and preservation
+weighted checkpoints	加权检查点	no	method	sonnet55	OSWorld grading; base checkpoint (grading) → 检查点
+weighted rubric criteria	加权评分细则标准	no	eval-method	fable51-mythos51,haiku55,opus5,sonnet5,sonnet55	rubric=评分细则
+welfare-focused changes	以福祉为导向的改变	no	welfare	sonnet5	trade helpfulness for welfare-focused changes
+welfare-relevant behaviors	与福祉相关的行为	no	welfare	sonnet5	welfare-relevant=与福祉相关的
+welfare-team framing	福祉团队框架	no	welfare	mythos-preview	prompt framing
+wellbeing section (of the constitution)	（宪法中的）福祉章节	no	welfare	haiku55	Claude's own wellbeing → 福祉 (user wellbeing = 身心健康 stays for users)
+What is it like to be a bat?	《成为一只蝙蝠是什么样子？》	no	other	mythos-preview	Nagel 1974 essay title, conventional Chinese title
+white-box	白盒	no	ml-technical	fable5-mythos5	cf white-box methods=白盒方法
+white-box interpretability	白盒可解释性	no	ml-technical	mythos-preview	analysis of internals
+white-box steering and probing	白盒引导与探测	no	ml-technical	opus48	base steering=引导, probe=探针
+wide-search	广度搜索	no	method	sonnet55	WANDR vs deep research
+wiki exploit	wiki 漏洞利用	no	cyber	opus47	exploit → 漏洞利用 per base
+Wikipedia	维基百科	no	org	mythos-preview	standard Chinese name
+win rate	胜率	no	stats	fable5-mythos5,fable51-mythos51,opus48,opus5,sonnet5	standard
+work product	工作成果	no	other	fable5-mythos5,haiku55	finance/legal deliverables
+Workplane	Workplane	yes	ml-technical	opus5,sonnet5	CadQuery object type
+Workplanes / raw shapes	Workplane / 原始形状	no	other	fable51-mythos51	CadQuery object kept as code
+worldbuilding	世界观构建	no	other	fable5-mythos5,fable51-mythos51,mythos-preview,opus5	creative task type
+worms	蠕虫	no	cyber	fable5-mythos5	malware type
+write primitive	写原语	no	cyber	fable5-mythos5,fable51-mythos51,opus5	OSS-Fuzz grade level 0.4
+YARA rule	YARA 规则	no	cyber	opus47	detection rule format
+z-scored activations	z 分数标准化后的激活值	no	stats	opus47	statistics
+zero-day vulnerabilities	零日漏洞	no	cyber	mythos-preview	standard security term
+zoom tool	缩放工具	no	ml-technical	sonnet5	OSWorld bug fix

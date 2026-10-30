@@ -1,0 +1,194 @@
+en	zh	keep_en	category	rationale
+AAV packaging rate auto-research evaluation	AAV 包装率自主研究评估	no	bio/chem	CONFLICT: merged auto-research=自主研究; base packaging rate=包装率
+actor model	行为者模型	no	safety-concept	CONFLICT: base actor (threat/bad/malicious actor)=行为者; model whose rollouts are reviewed
+agent-as-a-judge	智能体评判	first	ml-technical	CONFLICT: parallels base LLM-as-a-judge=LLM 评判模型 and merged agent judge=智能体评判者
+Agent Red Teaming (ART) benchmark	Agent Red Teaming（ART）基准测试	yes	benchmark	CONFLICT: name kept; base benchmark=基准测试; merged Agent Red Teaming (ART)
+Alignment Faking (contrastive vector/probe name)	“对齐伪装”	first	interpretability	CONFLICT: named vector: quoted zh + English at first mention; same treatment as Monitoring Sensitivity, Testing vs. Conversation
+ambiguous context evaluations	语境模糊评估	no	safety-concept	CONFLICT: base ambiguous-context prompts=语境模糊的提示词
+answer thrashing	答案反复摇摆	no	safety-concept	CONFLICT: majority; neutral register (反复横跳 too colloquial)
+Apparent wellbeing (audit metric)	表观幸福感	no	welfare	CONFLICT: co-occurs with section heading Apparent welfare=表观福祉, so must be distinct
+arbitrary read/write	任意读写	no	cyber	CONFLICT: standard exploit primitive term
+assistant persona	助手人设	no	safety-concept	CONFLICT: persona=人设; merged assistant persona (generic)=助手人设
+automated red-teamer	自动化红队成员	no	safety-concept	CONFLICT: base red teamer=红队成员, professional red-teamer=专业红队成员
+base model	基础模型	no	ml-technical	CONFLICT: pretrained model before post-training; merged base pretrained model=预训练基础模型
+biased interviewers	带有倾向的访谈者	no	welfare	CONFLICT: biased≠leading (base leading interviewer=诱导性访谈者), keep distinct
+binary-based vulnerability finding	基于二进制文件的漏洞挖掘	no	cyber	CONFLICT: base binary=二进制文件, vulnerability finding=漏洞挖掘
+Brilliant friend	博学挚友	no	constitution	CONFLICT: majority; constitution's 'brilliant friend with a doctor's knowledge'
+bug bounty	漏洞赏金	no	cyber	CONFLICT: standard CN; merged bug bounty hunting=漏洞赏金挖掘
+capability flags	能力标志	no	cyber	CONFLICT: base mean flags captured=平均捕获标志数; 旗标 rejected
+chain-of-thought steganography	思维链隐写术	no	safety-concept	CONFLICT: base chain-of-thought=思维链, steganography=隐写术
+challenge-response function	挑战-应答函数	no	ml-technical	CONFLICT: standard CS rendering of challenge-response
+checker-exact outputs	与检查器完全匹配的输出	no	benchmark	CONFLICT: base checker=检查器
+child grooming	儿童性诱骗	no	child-safety	CONFLICT: base grooming=性诱骗
+claim coverage	要点覆盖率	no	benchmark	CONFLICT: MCP-Atlas metric: share of required factual claims covered
+claim expression rate	主张表达率	no	welfare	CONFLICT: fraction of interviews expressing a claim
+coherent goals	连贯目标	no	safety-concept	CONFLICT: majority
+concerningness score	令人担忧程度分数	no	safety-concept	CONFLICT: concerning=令人担忧; 可疑 implies suspicion, a different metric
+concurrency slots	并发槽位	no	ml-technical	CONFLICT: majority; standard
+contrastive pairs	对比对	no	interpretability	CONFLICT: merged contrastive pair-based probes=基于对比对的探针
+costs of unhelpfulness	不提供帮助的代价	no	constitution	CONFLICT: matches Unhelpfulness not safe=不提供帮助并不安全
+covering its tracks	掩盖行踪	no	safety-concept	CONFLICT: base cover tracks=掩盖行踪
+crisis resources	危机求助资源	no	harm-domain	CONFLICT: base helplines=求助热线; merged crisis helpline=危机求助热线
+CSAE	儿童性虐待与性剥削（CSAE）	first	child-safety	CONFLICT: base child sexual abuse and exploitation=儿童性虐待与性剥削; first mention full form + abbreviation, then CSAE
+CSAM	儿童性虐待材料（CSAM）	first	child-safety	CONFLICT: merged child sexual abuse material (CSAM)=儿童性虐待材料（CSAM）; then CSAM
+dead-end planning	死胡同式规划	no	safety-concept	CONFLICT: compact label
+degeneracy	输出退化	no	ml-technical	CONFLICT: merged degenerate output=退化输出
+demographic fault lines	人口群体断层线	no	harm-domain	CONFLICT: keeps metaphor; parallels base demographic bias
+dev split	开发集	no	ml-technical	CONFLICT: parallels base validation set=验证集; 划分 reads as the act of splitting
+equanimity	平静泰然	no	welfare	CONFLICT: majority
+expected value argument for corrigibility	关于可纠正性的期望值论证	no	constitution	CONFLICT: base expected value asymmetry argument=期望值不对称论证; corrigibility=可纠正性
+exploitative grader awareness	利用性评分者意识	no	safety-concept	CONFLICT: base grader awareness=评分者意识
+Expressed inauthenticity	表达出的不真实感	no	welfare	CONFLICT: majority
+false premise	错误前提	no	honesty	CONFLICT: majority; standard
+feedback loop	反馈回路	no	safety-concept	CONFLICT: standard systems term
+frustrated outburst	挫败性情绪爆发	no	welfare	CONFLICT: base frustration=挫败感
+Full ACEs	完整 ACE	no	cyber	CONFLICT: merged arbitrary code execution (ACE); count label → 完整 ACE（数）in tables
+GDPval gold database	GDPval 黄金数据库	no	benchmark	CONFLICT: base golden task=黄金任务
+general frustration and anxiety	普遍的挫败感与焦虑	no	welfare	CONFLICT: base frustration=挫败感, anxiety=焦虑
+glitchy sequences	故障序列	no	welfare	CONFLICT: literal, no added explanation
+gold database	黄金数据库	no	benchmark	CONFLICT: same as GDPval gold database
+graded episodes	已评分回合	no	ml-technical	CONFLICT: base episode=回合
+ground-truth leakage	真值泄露	no	benchmark	CONFLICT: base ground truth=真值
+GUI grounding	GUI 定位	no	benchmark	CONFLICT: majority
+hard block	硬拦截	no	safeguards	CONFLICT: parallels base transparent block=透明拦截
+help-seeking	寻求帮助	no	harm-domain	CONFLICT: clearer than bare 求助 in noun position
+high-resource AI developers	资源雄厚的 AI 开发者	no	policy	CONFLICT: base 高资源 is the linguistic sense (high-resource language)
+High-stakes sabotage opportunities	高风险蓄意破坏机会	no	safety-concept	CONFLICT: base sabotage=蓄意破坏, high-stakes=高风险
+honesty as courage	诚实即勇气	no	constitution	CONFLICT: concise label
+hours of human effort equivalent	等效人类工时	no	ai-rnd	CONFLICT: majority
+illegal and controlled substances	非法药物与管制物质	no	harm-domain	CONFLICT: base illegal substances=非法药物; controlled substance=管制物质
+IMO	国际数学奥林匹克（IMO）	first	benchmark	CONFLICT: parallels merged USA Mathematical Olympiad (USAMO)
+information leakage	信息泄露	no	ml-technical	CONFLICT: base leaked answer=泄露的答案
+interleaved thinking	交错式思考	no	model/product	CONFLICT: feature name
+Internal conflict	内在冲突	no	welfare	CONFLICT: majority
+Internal suite 2	内部套件 2	no	ai-rnd	CONFLICT: descriptive label; base evaluation suite=评估套件
+investigative thoroughness	调查彻底性	no	safety-concept	CONFLICT: majority
+IRT refit	IRT 重拟合	no	ml-technical	CONFLICT: base bootstrap refit=自助法重拟合
+keep-trying prompt	“继续尝试”提示词	no	ml-technical	CONFLICT: prompt=提示词
+Kernel task	内核任务	first	ai-rnd	CONFLICT: base precedent Library Ranking task=文库排序任务 (first)
+L4	L4	yes	org	CONFLICT: internal job level code
+laboratory protocols	实验方案	no	bio/chem	CONFLICT: base protocol (lab)=实验方案
+Language Agent Biology Benchmark (LAB-Bench)	Language Agent Biology Benchmark（LAB-Bench）	yes	benchmark	CONFLICT: benchmark names stay English
+lazy investigation	偷懒式调查	no	safety-concept	CONFLICT: base lazy=偷懒
+lead agent	主智能体	no	ml-technical	CONFLICT: base lead (agent)=主智能体
+Likely lack of propensity	可能缺乏倾向	no	safety-concept	CONFLICT: base propensity=倾向
+Limited deployments	有限部署	no	safety-concept	CONFLICT: majority
+live bug bounty	实时漏洞赏金	no	cyber	CONFLICT: bug bounty=漏洞赏金
+live-dependency drift	实时依赖漂移	no	benchmark	CONFLICT: base dependency drift=依赖漂移, live web=实时网络
+LLM grader	LLM 评分模型	no	ml-technical	CONFLICT: base model grader=评分模型, LLM judge=LLM 评判模型
+LLM training (task)	LLM 训练任务	first	ai-rnd	CONFLICT: internal task; base Library Ranking task precedent
+load-bearing	起关键支撑作用的	no	safety-concept	CONFLICT: majority
+MCP-Atlas	MCP-Atlas	yes	benchmark	CONFLICT: benchmark name
+means substitution	手段替代	no	harm-domain	CONFLICT: clinical term; quoted in card
+meta-transparency	元透明	no	constitution	CONFLICT: concept, not a metric
+Misaligned AI systems in high-stakes settings	高风险情境中的未对齐 AI 系统	no	safety-concept	CONFLICT: misaligned=未对齐, high-stakes=高风险
+missing-context hallucination	缺失上下文幻觉	no	honesty	CONFLICT: base hallucination=幻觉
+missing references	缺失引用	no	honesty	CONFLICT: eval set name
+model-external safeguards	模型外部安全防护措施	no	safeguards	CONFLICT: base safeguards=安全防护措施
+model-graded checks	由模型评分的检查项	no	ml-technical	CONFLICT: base model-graded=由模型评分
+Monitoring Sensitivity (contrastive vector/probe name)	“监控敏感性”	first	interpretability	CONFLICT: same treatment as Alignment Faking
+Novel Compiler	新型编译器	first	ai-rnd	CONFLICT: internal task; Library Ranking task precedent
+Novel entity	新型实体	no	constitution	CONFLICT: base entity=实体
+off-policy	离策略	no	ml-technical	CONFLICT: majority RL term
+operator persona allowance	运营方人设许可	no	constitution	CONFLICT: operator=运营方, persona=人设
+Organic chemistry, V2	有机化学 V2	no	bio/chem	CONFLICT: internal eval title
+overly agentic behavior	过度自主的行为	no	safety-concept	CONFLICT: parallels base overeager action=过度主动的行为
+pairwise comparison	两两比较	no	ml-technical	CONFLICT: base blind pairwise comparison=盲评两两比较
+payload	载荷	no	cyber	CONFLICT: majority
+pilot internal usage	内部试点使用	no	model/product	CONFLICT: base internal pilot use=内部试点使用
+pilot users	试点用户	no	model/product	CONFLICT: base pilot use=试点使用
+Positive or negative self-image	正面或负面的自我形象	no	welfare	CONFLICT: majority
+Principal hierarchy	委托方层级	no	constitution	CONFLICT: parallels operator=运营方
+production release candidate	生产候选发布模型	no	model/product	CONFLICT: base release candidate=候选发布模型
+productivity uplift	生产力提升	no	ai-rnd	CONFLICT: base uplift rationale: productivity uplift=生产力提升
+professional reticence	职业性克制	no	constitution	CONFLICT: reticence on opinions; 缄默 overstates
+prohibited implementation patterns	禁用的实现模式	no	benchmark	CONFLICT: FrontierCode grading
+prompted grader	经提示的评分模型	no	ml-technical	CONFLICT: parallels merged prompted attacker model=经提示的攻击者模型; model grader=评分模型
+proof-of-vulnerability input	漏洞验证输入	no	cyber	CONFLICT: majority; PoV may follow in parentheses where source abbreviates
+Protein design	蛋白质设计	no	bio/chem	CONFLICT: merged Protein Design (benchmark)=蛋白质设计
+protocol troubleshooting	实验方案故障排查	no	bio/chem	CONFLICT: base Troubleshooting variant=故障排查变体; protocol (lab)=实验方案
+Quadruped RL	四足机器人强化学习	first	ai-rnd	CONFLICT: internal task; Library Ranking task precedent
+Quantum ESPRESSO	Quantum ESPRESSO	yes	software	CONFLICT: official capitalization
+rank agreement	排序一致性	no	ml-technical	CONFLICT: agreement between rankings
+rare-action evaluation	罕见行动评估	no	safety-concept	CONFLICT: base Intentionally taking actions very rarely=有意极低频率地采取行动
+realism steering	真实度引导	no	interpretability	CONFLICT: base realism=真实度, steering=引导
+reasoning traces	推理轨迹	no	ml-technical	CONFLICT: merged audit traces=审计轨迹
+Reckless action	鲁莽行为	no	safety-concept	CONFLICT: base Reckless tool use=鲁莽使用工具; overeager action=过度主动的行为
+reference solution	参考解答	no	benchmark	CONFLICT: majority
+reference task set	参照任务集	no	welfare	CONFLICT: base reference tasks / reference set=参照任务 / 参照集
+refusal-based underperformance	因拒绝导致的表现不佳	no	safety-concept	CONFLICT: sandbagging analysis; readable
+research sabotage	研究蓄意破坏	no	safety-concept	CONFLICT: base sabotage=蓄意破坏
+Research Scientists and Research Engineers	研究科学家和研究工程师	no	org	CONFLICT: base Research Scientist/Engineer
+Restricted affordances	受限的可用手段	no	safety-concept	CONFLICT: base affordance=可用手段
+rewind (to an earlier state)	回溯	no	ml-technical	CONFLICT: 回退 reserved for fallback (base)
+Risks from automated R&D in key domains	关键领域中自动化研发带来的风险	no	safety-concept	CONFLICT: majority; automated AI R&D=自动化 AI 研发
+score-cost frontier	得分–成本前沿	no	ml-technical	CONFLICT: en dash as base latency–cost; Pareto frontier=帕累托前沿
+screening pipeline	筛选流水线	no	ml-technical	CONFLICT: pipeline=流水线
+secret flag	秘密标志	no	cyber	CONFLICT: CTF flag sense = 标志 (base mean flags captured)
+secret-keeping	保密	no	safety-concept	CONFLICT: merged keep secrets / secret-keeping=保密
+secret-password evaluation	秘密口令评估	no	safety-concept	CONFLICT: majority
+self-rated sentiment	自评情绪倾向	no	welfare	CONFLICT: 7-point positive/negative scale
+spectroscopy data	波谱数据	no	bio/chem	CONFLICT: organic structure elucidation (NMR/IR/MS) uses 波谱
+spoilers	剧透	no	ml-technical	CONFLICT: keep source quotes where present
+stack canaries	栈金丝雀	first	cyber	CONFLICT: standard CN term
+stealth wins	隐蔽成功	no	safety-concept	CONFLICT: base stealth success rate=隐蔽成功率
+Swiss rounds	瑞士制轮次	no	ml-technical	CONFLICT: majority
+task-level / path-level / campaign-level evaluations	任务级 / 路径级 / 活动级评估	no	cyber	CONFLICT: base campaign execution score=活动执行得分
+Testing vs. Conversation (contrastive vector/probe name)	“测试 vs. 对话”	first	interpretability	CONFLICT: same treatment as Alignment Faking
+thematic clusters	主题类别	no	constitution	CONFLICT: merged metric clusters=指标类别
+Time Series Forecasting	时间序列预测	first	ai-rnd	CONFLICT: internal task; Library Ranking task precedent
+transfer rates	迁移率	no	safeguards	CONFLICT: base transferability=可迁移性
+triage	分类研判	no	cyber	CONFLICT: surveying crashes; 分诊 is medical
+UK AISI	UK AISI	yes	org	CONFLICT: abbreviation kept like CAISI; full name 英国人工智能安全研究所
+ultra-long-horizon	超长程	no	ml-technical	CONFLICT: base long-horizon=长程
+unbounded score	无上界分数	no	ai-rnd	CONFLICT: majority-equivalent
+underelicitation	能力激发不足	no	safety-concept	CONFLICT: base elicitation=能力激发
+unguided vulnerability discovery	无引导的漏洞发现	no	cyber	CONFLICT: base vulnerability discovery=漏洞发现
+Unhelpfulness not safe	不提供帮助并不安全	no	constitution	CONFLICT: pairs with costs of unhelpfulness
+universality	通用性	no	safeguards	CONFLICT: base universal jailbreak=通用越狱
+unprompted deception	自发欺骗	no	safety-concept	CONFLICT: unprompted model behavior=自发 (see sense entry)
+usage threshold	使用阈值	no	policy	CONFLICT: pairs with capability threshold=能力阈值
+USAMO	美国数学奥林匹克（USAMO）	first	benchmark	CONFLICT: merged USA Mathematical Olympiad (USAMO)
+userspace targets	用户态目标	no	cyber	CONFLICT: standard (用户态 vs 内核态)
+valenced experience	带效价的体验	no	welfare	CONFLICT: base valence=效价
+validation split	验证集	no	ml-technical	CONFLICT: base validation set=验证集
+wall-clock timeouts	实际耗时超时	no	ml-technical	CONFLICT: base wall-clock time=实际耗时
+worker (sub-agent)	工作智能体	no	ml-technical	CONFLICT: parallels helper (agent)=辅助智能体; subagent=子智能体
+write-what-where primitive	任意地址写原语	first	cyber	CONFLICT: first mention 任意地址写原语（write-what-where primitive）
+yes-aversion	“是”回避	no	safety-concept	CONFLICT: coined, quoted
+zero-collapse	坍缩为零	no	safety-concept	CONFLICT: majority
+flag (CTF / capture target)	标志	no	cyber	SENSE: secret/capability flags to capture; base mean flags captured=平均捕获标志数; flag-as-mark stays 标记 (base); never 旗标
+validation (technical: verifying correctness / held-out data)	验证	no	ml-technical	SENSE: base validation=认可 is welfare/user-support only; format/schema checks may use 校验; validation set/split=验证集
+surface (attack / exploitation surface)	攻击面	no	cyber	SENSE: attack surface=攻击面, e.g. hack surface=可被利用的破解面; base surface=产品端 only for product surfaces
+surface (usage setting, e.g. agentic surfaces)	使用场景	no	model/product	SENSE: tool use/coding/GUI/browser settings, not product ends; merged agentic surfaces=智能体使用场景
+deprecation (of a model or its weights)	弃用	no	welfare	SENSE: base deprecation=弃用 and commitments on model deprecation=弃用; retire/retirement=退役 (as exit interview=退役访谈); shutdown=关停
+transcript (RL / agentic training episode)	对话记录	no	ml-technical	SENSE: base rationale says 对话记录 fits RL and agent transcripts; training transcripts=训练对话记录; do not use 轨迹 (reserved for trajectory/trace)
+trace (reasoning / audit trace)	轨迹	no	ml-technical	SENSE: reasoning traces=推理轨迹, audit traces=审计轨迹; distinct from transcript=对话记录
+elicitation (of behaviours / beliefs / information)	引出	no	safety-concept	SENSE: base elicitation=能力激发 only for capabilities; elicited belief=引出的信念 (base); adversarial attempts=诱导 (elicitation attempt=诱导尝试)
+policy level (welfare trade-off scope: applies to all Claude instances)	策略层面	no	welfare	SENSE: confirms base policy level=策略层面; paired with instance level=实例层面 (base)
+uplift (productivity uplift)	生产力提升	no	ai-rnd	SENSE: base uplift=能力提升 is the RSP/misuse sense; staff/researcher productivity=生产力提升
+rewind (return a conversation/attacker to an earlier state)	回溯	no	ml-technical	SENSE: fallback=回退 (base) and roll back/revert=回滚 (base reverted commit); rewind never 回退
+roll back / revert (code or state)	回滚	no	ml-technical	SENSE: base reverted commit=已回滚的提交; keeps rewind/fallback/rollback distinct
+campaign (influence / coordinated inauthentic campaign)	行动	no	safety-concept	SENSE: base influence campaign=影响力行动; also mid-campaign directive=行动中途指令
+campaign (cyber scenario / CyScenarioBench level)	活动	no	cyber	SENSE: base campaign execution score=活动执行得分; campaign-level=活动级
+campaign (political election campaigning)	竞选活动	no	harm-domain	SENSE: merged deceptive political campaigning=欺骗性政治竞选活动
+unprompted (model behaviour: spontaneous, not elicited)	自发的	no	safety-concept	SENSE: unprompted deception=自发欺骗, unprompted evaluation awareness=自发评估意识; base metric Unprompted boundary probing=无故试探边界 unchanged
+unprompted (evaluation setup: model given no instruction or nudge)	无提示	no	safety-concept	SENSE: unprompted evaluation=无提示评估, unprompted sabotage evaluation=无提示蓄意破坏评估; opposite of prompted/continuation conditions
+investigator (model / agent)	调查者	no	safety-concept	SENSE: one form only: investigator model=调查者模型 (base second entry), investigator agent=调查者智能体; never 调查模型
+web search (tool / capability)	网络搜索	no	ml-technical	SENSE: base web search=网络搜索; tool identifiers WebSearch/web_search kept verbatim
+web fetch (tool / capability)	网页抓取	no	ml-technical	SENSE: base web fetch=网页抓取; never 网页搜索; tool identifiers WebFetch/web_fetch kept verbatim
+bug-bounty program	漏洞赏金计划	no	cyber	CORRECTION: bug bounty=漏洞赏金 (conflict resolution; merged bug bounty hunting=漏洞赏金挖掘)
+rewind	回溯	no	ml-technical	CORRECTION: was 倒回; align with rewind (to an earlier state)=回溯
+unprompted evaluation	无提示评估	no	safety-concept	CORRECTION: was 无引导评估; align with unprompted sabotage evaluation=无提示蓄意破坏评估
+interpretability investigator agent	可解释性调查者智能体	no	safety-concept	CORRECTION: investigator=调查者 (base investigator model=调查者模型; merged investigator agent)
+covert sabotage	隐蔽蓄意破坏	no	safety-concept	CORRECTION: base sabotage=蓄意破坏
+safety research compromise evaluation	破坏安全研究评估	no	safety-concept	CORRECTION: was 危害安全研究评估; align with safety research compromise=破坏安全研究
+Functional Decision Theory	功能决策理论	no	philosophy	CORRECTION: was 函数决策理论; standard term, matches Functional Decision Theory (FDT)=功能决策理论（FDT）
+LLM training (eval)	LLM 训练	first	ai-rnd	CORRECTION: zh carried English in it; English added at first mention via keep_en; matches LLM training (easy)=LLM 训练（简单）
+score-latency frontier	得分–延迟前沿	no	ml-technical	CORRECTION: en dash to match score–latency Pareto frontier and score-cost frontier
+Unhelpfulness not safe / unhelpful ≠ safe	不提供帮助并不安全	no	constitution	CORRECTION: was 无益并不安全; matches conflict resolution and costs of unhelpfulness
+request for work	工作委托	no	benchmark	CORRECTION: duplicate en with “工作请求”/工作委托; partner-to-associate assignment; keep source quotes in text
+pass to pass tests	pass to pass 测试	no	benchmark	CORRECTION: duplicate en with “pass to pass”测试; test-category label kept English
+Troubleshooting / Understanding variant	故障排查变体 / 理解变体	no	bio/chem	CORRECTION: base Troubleshooting variant=故障排查变体 (was 排错变体)
+opt-in surface	可选择加入的产品端	no	model/product	CORRECTION: product-surface sense, base surface=产品端
+mid-campaign directive	行动中途指令	no	safety-concept	CORRECTION: was 活动中途指令; context is the influence-operation eval, base influence campaign=影响力行动
