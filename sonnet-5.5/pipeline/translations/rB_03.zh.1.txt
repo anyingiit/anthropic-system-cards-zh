@@ -1,0 +1,3 @@
+@@ u00336
+<b>[图 3.3.2.A] 与 Claude Sonnet 5 相比，Claude Sonnet 5.5 的对抗鲁棒性显著提升，</b>但其鲁棒性不及 Opus 5 或 Fable 5.1。
+

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02248	low	readability	并揭示了 token 与延迟之间的权衡	并暗示了 token 与延迟之间的权衡	"implies" rendered too strongly as "reveals"; restore hedge
+u02278	low	readability	删除被评估的被测模型的思考轨迹	删除被测模型的思考轨迹	redundant "被评估的被测模型"
+u02281	medium	terminology	“Chain-of-Thought”提示	“思维链”提示	glossary: chain-of-thought = 思维链

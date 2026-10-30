@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u02960	low	readability	进行多步骤排序	合理安排多步骤的执行顺序	"multi-step sequencing" means ordering steps, not sorting
+u02960	low	readability	网络研究	网页调研	"web research" refers to researching on the web
+u03005	low	readability	为控制自已公开轨迹以来的实时依赖漂移和上游仓库变更	为控制已公开轨迹发布以来出现的实时依赖漂移和上游仓库变更	awkward "自已公开轨迹以来"
+u03005	low	readability	我们对这些任务保持不变	我们未对这些任务作任何改动	unidiomatic phrasing
+u03029	low	readability	以评估模型在广泛语言上的表现	以评估模型在多种语言上的表现	"在广泛语言上" is unidiomatic

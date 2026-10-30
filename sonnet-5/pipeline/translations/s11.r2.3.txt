@@ -1,0 +1,45 @@
+@@ u01610
+8.10 多模态
+
+@@ u01611
+Claude Sonnet 5 在多模态推理上缩小了与 Claude Opus 4.8 的差距，相比 Claude Sonnet 4.6 的最大提升出现在图表理解（ChartMuseum 不使用工具时 +10.8 个百分点）以及工具辅助设置中。我们报告五个基准测试，涵盖专业文档问答（GDP.pdf）、GUI 智能体（OSWorld-Verified）、程序化 CAD 生成（BenchCAD）以及科学图表推理（ChartMuseum、CharXiv Reasoning）。在运行框架支持的情况下，我们同时评估使用工具和不使用工具两种情况——工具为 Python 执行环境和图像裁剪工具——并发现使用工具能带来一致且显著的提升。
+
+@@ u01612
+8.10.1 GDP.pdf
+
+@@ u01613
+<a href="https://surgehq.ai/benchmarks/gdp-pdf">GDP.pdf</a> 是 Surge AI 推出的专家级多模态推理基准测试，由 100 个真实世界提示词和 PDF 组成，直接取自金融、医疗健康、法律、工程和保险等十个领域的专业工作流程。该基准测试检验模型能否解析、交叉比对并综合支撑企业工作的高密度文档——解读多页剂量表、找出埋藏在嵌套附件中的条款，以及核对季度申报文件中的各项数据。
+
+@@ u01617
+在 GDP.pdf 上，Claude Sonnet 5 不使用工具时的平均评分项通过率为 67.5%，使用工具时得分 81.6%。Sonnet 5 优于 Claude Sonnet 4.6，后者不使用工具时得分 66.9%，使用工具时得分 78.6%。需要指出的是，我们未能复现 Surge 报告的数值，且平均评分项通过率和严格通过率均落后于 Surge 运行得到的结果。我们认为这些分数在方向上具有代表性，能够反映 Claude 模型之间的性能差异。与此前 Claude Fable 5 和 Mythos 5 系统卡中的数值相比，我们将最大输出 token 数提高到 128k 并据此更新了这些数值，这使性能略有提升。
+
+@@ u01618
+<b>[图 8.10.1.A] GDP.pdf 分数。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。平均评分项通过率分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01621
+8.10.2 OSWorld-Verified
+
+@@ u01622
+OSWorld<sup>27</sup> 是一个多模态基准测试，评估智能体通过鼠标和键盘操作与一台运行中的 Ubuntu 虚拟机交互、完成真实世界计算机任务（如编辑文档、浏览网页和管理文件）的能力。我们遵循默认设置，分辨率为 1080p，每个任务的操作步数上限为 100。
+
+@@ u01623
+我们调整了 OSWorld-Verified 评估的运行方式，以更好地反映真实世界中的表现。如 <a href="http://anthropic.com/claude-opus-4-8-system-card">Claude Opus 4.8 系统卡</a>中所述，这些调整包括修复一个影响批量动作的缩放工具 bug，以及将每轮 token 上限从 16K 提高到 128K。随后我们在这些调整下重新评估了 Claude Sonnet 4.6，发现我们此前一直低报了它在 OSWorld 上的表现。我们在下文报告其表现。
+
+@@ u01624
+Claude Sonnet 5 的 OSWorld 得分为 81.2%（首次尝试成功率，五次运行的平均值）。
+
+@@ u01625
+<b>[图 8.10.2.A] 各模型在 max 推理强度下的外部 OSWorld-Verified 分数。</b>Claude 模型在 OSWorld-Verified（361 个任务，100 步）上以自适应思考和 max 推理强度进行评估。分数为五次运行平均的 pass@1。Gemini 和 GPT 模型的分数取自已发布的结果。
+
+@@ u01626
+<sup>27</sup> Xie, T., et al. (2024). OSWorld: Benchmarking multimodal agents for open-ended tasks in real computer environments. arXiv:2404.07972.<a href="https://arxiv.org/abs/2404.07972">https://arxiv.org/abs/2404.07972</a>
+
+@@ u01629
+8.10.3 BenchCAD
+
+@@ u01630
+BenchCAD 是一个程序化 CAD 推理基准测试，由 17,900 个经执行验证的 CadQuery 程序构建而成，涵盖 106 个工业零件族，其中大约一半以真实的 ISO、DIN、EN、ASME 和 IEC 规格表为依据。该基准测试将 CAD 能力分解为四个相互匹配的任务，我们报告 Vision2Code 任务的结果，该任务要求模型根据多视图渲染图生成 CadQuery 代码。
+
+@@ u01631
+我们内部实现的 BenchCAD 与参考实现一致，仅有若干细微修改，包括以下几项。第一，我们修正了参考系统提示词（system prompt）中的一处笔误，该笔误将提供给模型的渲染视图中左上/右上以及左下/右下的相机位置弄反了。第二，我们更新了评分方式，使其除 Workplane 外也接受原始形状。第三，我们略去了 26 条其 CadQuery 代码未能生成 STEP 文件的记录。系统提示词的修正和评分方式的更改此后均已合并到参考代码仓库中。
+

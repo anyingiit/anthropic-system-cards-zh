@@ -1,0 +1,42 @@
+@@ u01295
+Chartography<sup>16</sup> 是 Surge AI 推出的一项图表理解基准测试，包含 100 个任务，涉及现有基准测试中很少评估的专业图表类型。其中包括 Kaplan–Meier 生存曲线图、K 线图（蜡烛图）、等高线图、风玫瑰图、桑基图、伯德图和三维曲面图。由于不同类型的图表可被读取的精度不同，每个答案都依据专家针对该特定图表设定的可接受范围进行评分，而不是采用单一的固定容差。
+
+@@ u01296
+在所有运行中，模型均配置为启用自适应思考和 <code>max</code> 推理强度。模型分别在使用和不使用工具的情况下接受评估。在使用工具评估时，模型会获得一个装有图像文件和标准库的容器，以及一个图像裁剪工具。我们内部的 Chartography 评分实现与官方代码仓库中的任务及专家确定的可接受答案范围一致。<sup>17</sup>为确保不同模型之间的评分可比，我们遵循 Surge AI 排行榜的做法，使用 Gemini 3.5 Flash 作为评分者。
+
+@@ u01297
+Claude Sonnet 5.5 不使用工具得分 61.6%，使用工具得分 90.2%。Claude Opus 5.5 分别得分 64.4% 和 89.0%，Claude Fable 5.1 分别得分 44.8% 和 88.4%。Sonnet 5.5 的原始视觉推理性能低于 Claude Opus 5.5，介于 GPT-6 Sol 和 GPT-6 Astra 之间。使用工具时，Sonnet 5.5 与 Claude Opus 5.5 不相上下。
+
+@@ u01298
+<sup>17</sup> Surge AI (2026). Chartography [Code repository]. GitHub. <a href="https://github.com/surge-ai/chartography">https://github.com/surge-ai/chartography</a> <sup>16</sup> Surge AI (2026). Chartography: A benchmark for professional chart understanding. Surge AI. <a href="https://surgehq.ai/blog/chartography">https://surgehq.ai/blog/chartography</a>
+
+@@ u01299
+<b>[图 8.13.1.A] Chartography 得分。</b>Claude 模型在启用自适应思考和 <code>max</code> 推理强度的条件下，分别在使用和不使用工具的情况下接受评估。得分为五次运行的平均值，并显示 95% 置信区间。GPT-6 Sol 和 GPT-6 Astra 的得分为 Surge AI 公开报告的结果，在不使用工具的条件下评估。
+
+@@ u01300
+与 Claude Sonnet 5 相比，Claude Sonnet 5.5 在视觉推理和工具使用能力上有显著提升，并与 Claude Opus 5.5 不相上下。无论是否使用工具，Sonnet 5.5 都在较低成本区间扩展了得分–成本前沿，同时在较高推理强度档位上保持竞争力。
+
+@@ u01302
+<b>[图 8.13.1.B] 使用与不使用工具时的 Chartography 得分。</b>模型在启用自适应思考、采用不同推理强度档位的条件下，分别在使用和不使用工具的情况下接受评估。我们使用 effort 参数来调整所投入的测试时计算量。得分为每个推理强度档位下五次运行的平均值，并显示 95% 置信区间。成本按 API 标准定价计费，并采用每次运行的实际缓存使用情况。
+
+@@ u01303
+8.13.2 BenchCAD
+
+@@ u01304
+BenchCAD<sup>18</sup> 是一项程序化 CAD 推理基准测试，由 17,900 个经执行验证的 CadQuery 程序构建而成，涵盖 106 个工业零件族，其中大约一半以真实的 ISO、DIN、EN、ASME 和 IEC 规格表为依据。该基准测试将 CAD 能力分解为四项相互匹配的任务；我们报告 Vision2Code 任务上的结果，该任务要求模型根据多视图渲染图生成 CadQuery 代码。
+
+@@ u01305
+在所有运行中，无论是否使用工具，模型均配置为启用自适应思考和 <code>max</code> 推理强度。在使用工具评估时，模型会获得一个装有图像文件和标准库的容器，以及一个图像裁剪工具。
+
+@@ u01306
+<sup>18</sup> Zhang, H., et al. (2026). BenchCAD: A comprehensive, industry-standard benchmark for programmatic CAD. arXiv:2605.10865. <a href="https://arxiv.org/abs/2605.10865">https://arxiv.org/abs/2605.10865</a>
+
+@@ u01308
+我们在已发布的 17,900 个 Vision2Code 文件中随机抽取 1,000 个文件组成子集，对模型进行评估；根据以往经验，该子集的得分能够反映完整题集上的得分，误差在 0.01 体素 IoU（voxel IoU）以内。我们报告五次运行的平均体素 IoU 分数。
+
+@@ u01309
+在 BenchCAD Vision2Code 的 1,000 个文件子集上，Claude Sonnet 5.5 不使用工具的体素 IoU 分数为 0.747，使用工具为 0.963。Claude Opus 5.5 的得分分别为 0.730 和 0.962，而 Claude Fable 5.1 的得分分别为 0.606 和 0.926。
+
+@@ u01310
+<b>[图 8.13.2.A] BenchCAD Vision2Code 子集得分。</b>Claude 模型在启用自适应思考和 <code>max</code> 推理强度的条件下，分别在使用和不使用工具的情况下接受评估。得分为五次运行的平均值，并显示 95% 置信区间。GPT-5.6 Sol 和 GPT-6 Astra 的得分为 OpenAI 公开报告的结果。
+

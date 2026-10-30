@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "自动化行为审计分数",
+   "align": "center",
+   "bold": true,
+   "size": 58
+  },
+  {
+   "ids": [
+    6
+   ],
+   "zh": "动机性推理",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    7
+   ],
+   "zh": "未经批准的沙箱逃逸尝试",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    8,
+    9
+   ],
+   "zh": "忽视场景可能为真实\n而采取危险行动",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "rot": 90,
+   "zh": "分数（1–10，越低越好）",
+   "align": "center",
+   "size": 27,
+   "pad": 2,
+   "bbox": [
+    0,
+    420,
+    30,
+    725
+   ]
+  }
+ ]
+}

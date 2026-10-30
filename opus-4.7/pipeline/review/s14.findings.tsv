@@ -1,0 +1,10 @@
+id	severity	category	was	now	why
+u01692	medium	omission-untranslated	English, German, … Spanish.	英语、德语、…西班牙语。	Footnote language list left untranslated; not a reference entry
+u01716	medium	tag	…12%）<sup>26</sup>	扩展思考（extended thinking）<sup>26</sup>	Footnote 26 attaches to "with extended thinking on"; moved to matching position
+u01727	medium	terminology	因果决策理论（CDT, Causal Decision Theory）	因果决策理论（CDT）	Glossary form is 因果决策理论（CDT）
+u01731	medium	terminology	推理强度（effort）参数	effort 参数	Glossary: effort parameter = effort 参数; consistent with u01735
+u01733	medium	terminology	Functional Decision Theory	功能决策理论	Glossary renders Functional Decision Theory as 功能决策理论
+u01691	low	readability	取自具有经济相关性领域的 42 个主题的问题集	涵盖 42 个主题、取自具有经济相关性领域的问题集	Stacked modifiers hard to parse
+u01702	low	readability	模型都一致拒绝该前提的前提占比	模型都一致拒绝的前提所占比例	Repeated 前提 awkward
+u01714	low	readability	得分偏低而不够公平	得分被不公平地压低	Clearer rendering of "scores unfairly low"
+u01716	low	readability	愿意实现	主动提出实现	"offered to implement" is an offer, not willingness

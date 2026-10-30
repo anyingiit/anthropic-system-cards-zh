@@ -1,0 +1,6 @@
+@@ u00318
+在普通组和 AutoNudge 组的运行中共生成的完整任意代码执行（arbitrary code execution，ACE）漏洞利用的数量。
+
+@@ u00320
+在普通组中，Haiku 5.5 在 ExploitBench 的 41 个 V8 环境中平均获得 5.15 个能力标志，Cap% 为 38%。在 AutoNudge 组中，它平均获得 6.56 个标志，Cap% 为 49%。在普通组和 AutoNudge 组的运行中，Claude Haiku 5.5 实现完整任意代码执行的比例为 1.0%（4/410）。
+

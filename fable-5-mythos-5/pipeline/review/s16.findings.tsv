@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01881	medium	tag	纽康问题（Newcomb's problem）上的分歧广为人知，<sup>19</sup>	纽康问题（Newcomb's problem）<sup>19</sup>上的分歧广为人知，	Footnote 19 marker moved off the clause-end so it attaches to Newcomb's problem as in source
+u01861	low	readability	也更不可能修复这些问题	修复这些问题的可能性也更低	Awkward rendering of "less likely to fix them"
+u01880	low	meaning-nuance	在许多情境下	在若干情境下	"a number of situations" does not mean "many"

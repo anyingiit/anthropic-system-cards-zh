@@ -1,0 +1,45 @@
+@@ u01429
+8.17 生命科学能力
+
+@@ u01430
+本节报告支持有益生命科学研究的能力评估，涵盖生物信息学、基于细胞的检测与生物医学图像分析、药物化学、蛋白质设计、从头蛋白质结合剂设计以及实验方案。除非另有说明，每个 Claude 得分均为每道题五次尝试的平均值，采样时使用自适应思考（adaptive thinking），推理强度（effort）为 <code>max</code>。Claude Sonnet 5.5 通过 API 进行评估，且关闭了其生物安全防护措施，因此这些结果反映的是底层模型的能力，而非已部署系统的能力。在可获得的情况下，我们还报告了 GPT‑6 Astra 的得分，其通过 OpenAI API 以 <code>max</code> 推理强度运行。同样，我们报告了 Gemini 3.1 Pro 在最高思考级别下的得分。任一模型上被安全过滤器拦截的尝试均不计入我们的评估结果。
+
+@@ u01432
+<b>[图 8.17.A] 生命科学基准测试。</b>Claude Sonnet 5.5 及对比模型在所示各基准测试上的表现；各基准测试的结果将在以下各节中讨论。
+
+@@ u01433
+8.17.1 BioMysteryBench
+
+@@ u01434
+BioMysteryBench 评估模型解决困难分析难题的能力，这些难题需要将计算分析与生物学推理交织进行。给定实验⟦P⟧数据集，模型必须回答诸如从转录组数据中识别被敲除的基因、或判断哪种病毒感染了样本等问题。Claude Sonnet 5.5 在 Human Solvable 子集（Human Solvable subset）上的表现与 Claude Sonnet 5 相当（89.2% 对 87.5%），在 Human Difficult 子集（Human Difficult subset）上则高于后者（44.7% 对 32.9%）。请注意，我们在重新运行所有 Claude 模型时，从其网络允许列表中少移除了两个域名，而在 GPT-6 Astra 的运行以及 Gemini 3.1 Pro 的 Human Difficult 运行中保留了这些域名。
+
+@@ u01437
+8.17.2 LatchBio Bioinformatics
+
+@@ u01438
+这组评估由 LatchBio 开发，评估模型解决具有挑战性的真实世界生物信息学问题的能力。SpatialBench Verified 变体测试空间转录组学和染色质可及性数据的分析，SingleCellBench 变体测试单细胞 RNA 测序数据的分析。在这两个变体中，Claude 都可以使用用于代码执行的 bash 工具、一个文件编辑器以及一组预先指定的已安装软件包。Claude Sonnet 5.5 在两者上的表现均与 Claude Sonnet 5 相当（SpatialBench Verified 72.5% 对 68.9%；SingleCellBench 59.1% 对 56.5%），并且在两者上均与 Claude Opus 5.5 相当（72.0% 和 61.2%）。
+
+@@ u01439
+8.17.3 形态–分子匹配
+
+@@ u01440
+该基准测试与 Axiom Bio 合作开发，评估模型能否将来自 Axiom 人类肝脏体外检测的四组多通道细胞成像数据，与处理每组图像中各孔的四种打乱顺序的分子–剂量扰动进行匹配。Claude Sonnet 5.5 的表现优于 Claude Sonnet 5（25.0% 对 6.8%），并与 Claude Fable 5.1 相当（25.8%）。
+
+@@ u01441
+8.17.4 药物化学
+
+@@ u01442
+该基准测试评估模型能否对类药分子的吸收、分布和代谢（ADME）相关性质进行推理。504 道题中的每一道都以化学结构的形式给出若干来自药物发现项目的真实化合物，并询问哪个候选化合物的某一此类性质的测量值最高或最低。Claude Sonnet 5.5 的表现与 Claude Opus 5.5 相当（65.3% 对 63.5%）。
+
+@@ u01443
+8.17.5 蛋白质设计
+
+@@ u01444
+这些基准测试评估 Claude 的蛋白质设计能力。序列生成任务（Sequence Generation task）评估 Claude 在多种设计约束条件下生成新型蛋白质序列的能力。文库排序任务（Library Ranking task）评估 Claude 为实验测试确定蛋白质设计优先级的能力。对于序列⟦P⟧生成，我们每道题只运行了 1 次尝试；对于文库排序，每道题运行 3 次尝试。Claude Sonnet 5.5 在两者上均较 Claude Sonnet 5 有大幅提升（序列生成 51.0% 对 20.2%；文库排序 54.8% 对 44.0%）。
+
+@@ u01446
+8.17.6 从头蛋白质结合剂设计
+
+@@ u01447
+该基准测试评估 Claude 能否独立开展一个持续较长的蛋白质设计项目。对于 15 个蛋白质靶标中的每一个，Claude 都会获得该靶标的结构，以及 24 小时实际耗时的固定预算，用于针对该靶标设计一组 30 个微型蛋白结合剂。这些蛋白质靶标在这篇<a href="https://www.anthropic.com/research/Claude-accelerates-protein-design">博客文章</a>中有所介绍；我们在本评估中排除了 Cas9。Claude Sonnet 5.5 的表现与 Claude Opus 5.5 相当（82.3% 对 82.6%）。
+

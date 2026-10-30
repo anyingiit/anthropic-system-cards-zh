@@ -1,0 +1,18 @@
+@@ u02010
+8.19.5 有机化学 V2
+
+@@ u02011
+我们评估了模型在以下任务上的基础技能：根据波谱数据预测分子结构、设计多步合成路线、预测反应产物以及理解化学结构图像。该评估近期进行了更新，纳入了由化学专家推荐的更具挑战性的问题。Claude Mythos 5.1 取得 69.2% 的得分，为最强结果，领先于 Claude Opus 5（65.7%）和 Claude Mythos 5（64.3%）。这三者均领先于 Gemini 3.1 Pro（45.9%）、Claude Sonnet 5（43.7%）和 GPT-5.6 Sol（43.2%）。请注意，根据外部专家的反馈，此处报告的得分与 <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude Opus 5 系统卡</a>中报告的得分略有不同。
+
+@@ u02012
+8.19.6 Protocols
+
+@@ u02013
+该评估考察模型协助完成分子生物学实验方案的能力，包括使用网络搜索工具在线查找有关实验方案的更多细节。故障排查变体（Troubleshooting variant）评估 Claude 发现并修正实验方案中错误的能力。理解变体由 Benchling 创建，评估 Claude 获取一份在线实验方案并将其向更多方向拓展的能力。
+
+@@ u02014
+在故障排查变体上，Claude Mythos 5.1 以 70.2% 领先，高于 Claude Mythos 5（66.6%）、Claude Sonnet 5（62.3%）和 Claude Opus 5（61.1%）。Gemini 3.1 Pro 得分为 58.1%，GPT-5.6 Sol 得分为 56.4%。
+
+@@ u02015
+在理解变体上，Opus 5 仍是最强的模型，得分为 80.0%，Mythos 5.1 以 77.2% 紧随其后，并领先于 Mythos 5（69.7%）、GPT-5.6 Sol（63.9%）、Sonnet 5（60.5%）和 Gemini 3.1 Pro（52.8%）。请注意，对于理解变体，由于评估配置发生了变化（我们移除了外部网络访问），此处报告的得分与 <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude Opus 5 系统卡</a>中报告的得分略有不同。
+

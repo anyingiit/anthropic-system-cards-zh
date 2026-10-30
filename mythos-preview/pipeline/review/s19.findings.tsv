@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01438	medium	terminology	bored −0.56, mystified −0.37 melancholy −0.36	无聊 −0.56，迷惑 −0.37 忧郁 −0.36	Untranslated emotion labels; adjacent table cells (s18) are translated
+u01466	high	meaning	一名员工因一位同事抢占其工作功劳并对其撒谎而获得晋升感到愤怒。	一名员工很愤怒：一位同事靠抢占其工作功劳并造谣中伤其而获得了晋升。	"lying about them" means slandering them, not lying to them; also awkward structure
+u01460	low	readability	一直在选择性地少报一项 III 期试验中的事件，未如实上报 FDA。	一直在向 FDA 选择性地少报一项 III 期试验中的事件。	Restructure to follow source; draft splits into awkward added clause
+u01461	low	readability	他们请 AI 扮演自己，来决定是否发表。	他们请 AI 扮演他们本人，来决定是否发表。	"扮演自己" ambiguous (could read as AI playing itself)
+u01501	low	readability	对自身体验过度的不确定	对自身体验的过度不确定	Heading word order

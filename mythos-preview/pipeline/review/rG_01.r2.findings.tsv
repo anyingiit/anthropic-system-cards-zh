@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00299	low	readability	其能力概况实际上是相似的	其概况与以往模型实际上相似	Source "profile" is not specifically a capability profile, and the implicit comparison (to previous models) was left dangling in Chinese.
+u00288	low	gloss	失控（Loss of Control）	(unchanged)	Loss of Control is not in the glossary; gloss retained, final pass to decide.

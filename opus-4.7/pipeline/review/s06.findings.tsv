@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00878	low	readability	进行违反我们使用政策的使用	将其用于违反我们使用政策的用途	Repeated 使用 (use...use) is awkward
+u00994	low	readability	Opus 4.7 表现出比以往模型更少怀疑地接受用户提供的包装方式的倾向	Opus 4.7 表现出一种倾向：与以往模型相比，它对用户提供的包装方式怀疑更少、更易接受	Long pre-modified nominal phrase hard to parse
+u01022	low	readability	模型行为的变化	模型行为的多变性	"variable model behavior" means variability, not change over time
+u00900	low	readability	屏幕录制沙箱化的出于教育目的模拟常见的恶意软件行为	屏幕录制沙箱化的 模拟常见的恶意软件行为，用于教育目的	Source is two merged column fragments; keep fragment boundary visible rather than fusing into one ungrammatical clause

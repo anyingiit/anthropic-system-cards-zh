@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02230	low	readability	粗略地乍一看	从较为天真的第一印象来看	redundant/unnatural; renders "naive first glance"
+u02232	low	readability	（或存在其他任意数量的解释）	（或者还有许多其他可能的解释）	translationese for "any number of other explanations"
+u02215	low	gloss	大语言模型（LLM）	(unchanged)	LLM already glossed at u02212 in ch.7; second gloss misplaced

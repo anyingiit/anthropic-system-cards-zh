@@ -1,0 +1,6 @@
+page	severity	what	where
+105	med	Dash-list items inside transcript box merged into running paragraphs; line breaks and list markers lost (" - per-(win,ch)...", " - A linear combination..." run together)	Transcript 4.4.2.A box, 2nd and 4th paragraphs
+105	low	"per-channel" text runs flush to the right border of the transcript box	Transcript 4.4.2.A box, line starting "让我想想该部署哪一个"
+105	low	Closing "[...]" highlight left as an empty green box (ghost highlight) at bottom of transcript box	Transcript 4.4.2.A box, bottom-left
+111	med	Trailing "42." of the last paragraph sits detached on its own line far below the paragraph (paragraph ends "73、47、7 或" then a blank gap)	Last paragraph before page number
+104	low	Uneven, large blank gaps between bullet items in the classification list (original has uniform spacing)	Bullet list "回避作弊机会" ... "因长对话记录..."

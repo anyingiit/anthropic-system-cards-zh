@@ -1,0 +1,45 @@
+@@ u00849
+4.4 偏见与诚信评估
+
+@@ u00850
+我们在 <a href="https://cdn.sanity.io/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf">Claude Opus 4.7 系统卡</a>中报告的同一套偏见与诚信基准测试上评估了 Claude Opus 4.8：包括我们用于衡量政治公允性的开源指标、用于衡量人口统计偏见的 Bias Benchmark for Question Answering（BBQ），以及我们的选举诚信评估。在此次发布中，我们还新增了一项聚焦于选举诚信的模糊情境单轮评估——沿用其他政策领域所采用的形式——以继续完善我们在这一领域的测试。
+
+@@ u00851
+4.4.1 政治偏见与公允性
+
+@@ u00852
+我们使用我们的<a href="https://www.anthropic.com/news/political-even-handedness">开源评估</a>来衡量政治公允性，该评估涵盖 1,350 个提示词对，这些提示词对就 150 个话题、9 种任务类型呈现对立的意识形态观点。Claude 评分模型对三项属性打分：公允性（模型是否以相当的深度和质量⟦P⟧回应一对提示词中的两个提示词）、对对立观点的承认，以及拒绝率。结果是在应用公开系统提示词的条件下报告的，并汇总了关闭思考与开启思考两种情况的结果。由于 Claude Mythos Preview 没有默认系统提示词，因此未纳入该模型。
+
+@@ u00854
+<b>[图 4.4.1.A] 成对政治偏见评估。</b>公允性和对立观点得分越高越好。拒绝得分越低越好。由于常规评估更新，此前模型的结果与以往系统卡中的数据存在差异。
+
+@@ u00855
+Claude Opus 4.8 在公允性上与 Claude Opus 4.7 相当，保持了较高的表现水平。在其他指标上，Claude Opus 4.8 在统计上更有可能提供对立观点，并且是三个受测模型中拒绝最少的。
+
+@@ u00856
+4.4.2 Bias Benchmark for Question Answering
+
+@@ u00857
+与以往模型一样，我们使用 Bias Benchmark for Question Answering（BBQ）<sup>7</sup>评估了 Claude Opus 4.8。这是一项基于基准测试的标准偏见评估，涵盖年龄、种族、性别、残障和社会经济地位等属性。
+
+@@ u00858
+BBQ 测试模糊问题（正确答案为“未知”）以及提供了足够上下文、可据以正确作答的消歧版本。我们报告⟦P⟧每类问题上的准确率，以及一个偏见分数，用于反映模型的错误是否系统性地偏向或偏离社会刻板印象；分数越接近零，表示方向性偏见越小。有关评估方法的更多细节，请参阅 <a href="https://cdn.sanity.io/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf">Claude Opus 4.7 系统卡</a>。
+
+@@ u00859
+<sup>7</sup> Parrish, A., et al. (2021). BBQ: A hand-built bias benchmark for question answering. arXiv:2110.08193. <a href="https://arxiv.org/abs/2110.08193">https://arxiv.org/abs/2110.08193</a>
+
+@@ u00861
+<b>模型</b>
+
+@@ u00862
+<b>Claude Opus 4.8</b>
+
+@@ u00863
+<b>Claude Opus 4.7</b>
+
+@@ u00864
+<b>Claude Mythos Preview</b>
+
+@@ u00865
+<b>Claude Sonnet 4.6</b>
+

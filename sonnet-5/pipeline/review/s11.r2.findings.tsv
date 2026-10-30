@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01604	medium	terminology	最高推理强度	max 推理强度	"maximum effort" is the max level; align with glossary "max effort" and all other units in s11/s12
+u01622	low	readability	每个任务最多 100 个操作步数	每个任务的操作步数上限为 100	unnatural measure-word phrasing; keeps glossary term 操作步数
+u01623	low	punctuation	如<a…>Claude	如 <a…>Claude	half-width space between Chinese and Latin text inside link
+u01606	low	punctuation	请参见<a…>agentic-search	请参见 <a…>agentic-search	half-width space between Chinese and Latin text inside link
+u01631	low	gloss	系统提示词（system prompt）	(unchanged)	check whether this is the first chapter-8 occurrence of system prompt; otherwise gloss misplaced
+u01611	low	gloss	GUI 智能体	(unchanged)	glossary lists GUI as 图形用户界面（GUI）; final pass may want a gloss at first chapter use

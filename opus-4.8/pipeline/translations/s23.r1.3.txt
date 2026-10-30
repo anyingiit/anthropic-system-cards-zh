@@ -1,0 +1,36 @@
+@@ u02276
+随着 Mythos Preview 级别模型的推出，在剔除真值标注错误和无法回答的问题之后，CharXiv Reasoning 等基准测试已接近饱和。事实上，Claude Mythos Preview 在使用 Python 工具时于 CharXiv Reasoning 上取得了 92.5% 的分数。对于 Claude Opus 4.8，我们首次报告了两项新评估——ChartQAPro 和 ChartMuseum——的分数，以便更全面地反映 Claude 在多模态图表推理能力上的提升。
+
+@@ u02277
+CharXiv Reasoning 的图表完全取自 arXiv 论文，而 ChartQAPro 的图表来自多样的真实世界平台，问题格式也多种多样，反映了实践中人们接触和查询图表的方式。ChartMuseum 则明确针对需要真正视觉推理、无法仅靠对提取出的图表文字进行推理来解决的问题。
+
+@@ u02278
+对于 Claude Opus 4.8，我们还更新了 LAB-Bench FigQA 和 CharXiv Reasoning 的评分方式，删除被测模型的思考轨迹；而此前我们会在将对话记录交给评分模型之前保留这部分内容。我们发现这对分数的影响可以忽略不计。为了公平比较，我们使用新的评分者重新评估了所有以往模型。
+
+@@ u02279
+8.12.1 ChartQAPro
+
+@@ u02280
+ChartQAPro<sup>45</sup> 是一个图表问答基准测试，由取自 157 个多样化真实世界来源的 1,341 张图表构建而成，图表类型涵盖信息图和仪表盘等，共有 1,948 道题，覆盖多项选择、对话式、假设性和无法回答等格式。该基准测试考查的是更杂乱、更多样的图表推理任务——例如将图表与配套文字结合的问题，或图表中根本没有答案的问题——而非早期图表推理基准测试中较简单的格式。
+
+@@ u02281
+我们内部实现的 ChartQAPro 与 VLMEvalKit<sup>46</sup> 中采用“思维链”提示和基于规则评分的参考实现保持一致。我们在完整测试集上评估模型，并取五次运行的平均分。在使用自适应思考、max 推理强度且不使用工具的情况下，Claude Opus 4.8 在 ChartQAPro 上取得了 69.4% 的分数。在使用自适应思考、max 推理强度和 Python 工具的情况下，Claude Opus 4.8 取得了 72.3% 的分数。在相同设置下，Claude Opus 4.7 的得分分别为 67.6% 和 69.8%。
+
+@@ u02282
+<sup>46</sup> Duan, H., et al. (2024). VLMEvalKit: An open-source toolkit for evaluating large multi-modality models. arXiv:2407.11691. <a href="https://arxiv.org/abs/2407.11691">https://arxiv.org/abs/2407.11691</a> <sup>45</sup> Masry, A., et al. (2025). ChartQAPro: A more diverse and challenging benchmark for chart question answering. arXiv:2504.05506. <a href="https://arxiv.org/abs/2504.05506">https://arxiv.org/abs/2504.05506</a>
+
+@@ u02283
+<b>[图 8.12.1.A] ChartQAPro 分数。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02284
+8.12.2 ChartMuseum
+
+@@ u02285
+ChartMuseum<sup>47</sup> 是一个图表问答基准测试，包含 1,162 道由专家标注的问题，针对取自 184 个来源的真实世界图表图像，包括学术图表、信息图以及非常规的图表设计。该基准测试专门针对需要视觉推理的问题——例如比较无标签的视觉元素、追踪轨迹以及判断空间关系。
+
+@@ u02286
+我们内部实现的 ChartMuseum 与官方 ChartMuseum 代码仓库<sup>48</sup>中的学生与教师提示词保持一致。不过，我们使用 Claude Sonnet 4.6 作为评分者，而非 GPT-4.1-mini。我们在测试集上评估模型，并取五次运行的平均分。在使用自适应思考、max 推理强度且不使用工具的情况下，Claude Opus 4.8 在 ChartMuseum 上取得了 75.8% 的分数。在使用自适应思考、max 推理强度和 Python 工具的情况下，Claude Opus 4.8 取得了 89.7% 的分数。在相同设置下，Claude Opus 4.7 的得分分别为 70.3% 和 85.9%。
+
+@@ u02287
+<sup>48</sup> Tang, L., et al. (2025). ChartMuseum [Code repository]. GitHub. <a href="https://github.com/Liyan06/ChartMuseum">https://github.com/Liyan06/ChartMuseum</a> <sup>47</sup> Tang, L., et al. (2025). ChartMuseum: Testing visual reasoning capabilities of large vision-language models. arXiv:2505.13444. <a href="https://arxiv.org/abs/2505.13444">https://arxiv.org/abs/2505.13444</a>
+

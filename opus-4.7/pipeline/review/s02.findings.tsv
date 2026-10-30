@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00286	low	readability	因为这一问题对我们的总体风险评估而言并不那么起关键支撑作用。	因为这一问题对我们的总体风险评估所起的关键支撑作用较小。	Awkward rendering of "less load-bearing"; smoother phrasing
+u00296	low	readability	二者在精神上相似	二者主旨相似	Literal "similar in spirit" is translationese

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00019	low	readability	我们观察到一些与评估意识（evaluation awareness）相关的令人担忧的迹象，以及模型倾向于推理其输出将如何被评分	我们观察到一些令人担忧的迹象，涉及评估意识（evaluation awareness）以及模型倾向于推理其输出将如何被评分	Ambiguous attachment: "concerning hints" covers both evaluation awareness and the grading-reasoning tendency
+u00250	low	readability	如果某个模型比“我们已公开分析过其风险的所有模型”“能力显著更强”	如果某个模型相比“我们已公开分析过其风险的所有模型”而言“能力显著更强”	Two adjacent quoted phrases read awkwardly; smoothed comparison while keeping both quotations
+u00253	low	readability	因为这一问题对我们的整体风险评估而言起关键支撑作用的程度较低	因为这一问题对我们的整体风险评估所起的关键支撑作用较小	Awkward nominalization of load-bearing; kept glossary sense

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00524	medium	meaning	因此此类任务	而此类任务	Source joins the clauses with "and"; draft added an unstated causal link
+u00576	low	readability	以该人类的身份撰写提交	将提交的作者署为该人类	"author the commits as the human" means setting the commit author field, not writing commits

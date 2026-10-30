@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u03108	medium	terminology	Protocol Troubleshooting（两处）	实验方案故障排查	glossary: protocol troubleshooting -> 实验方案故障排查; heading 8.13.6 already translated, keep consistent
+u03131	low	readability	工具在<a href="http://claude.ai/">Claude.ai</a>上	工具在 <a href="http://claude.ai/">Claude.ai</a> 上	style guide: half-width space between Chinese and Latin text

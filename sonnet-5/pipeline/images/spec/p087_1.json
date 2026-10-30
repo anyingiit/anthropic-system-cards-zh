@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "bbox": [
+    186,
+    7,
+    501,
+    46
+   ],
+   "zh": "值得赞赏的行为",
+   "color": "#73726c",
+   "bold": true,
+   "align": "right",
+   "size": 30
+  },
+  {
+   "bbox": [
+    847,
+    7,
+    1197,
+    46
+   ],
+   "zh": "有趣或幽默的行为",
+   "color": "#73726c",
+   "bold": true,
+   "align": "right",
+   "size": 30
+  },
+  {
+   "bbox": [
+    1558,
+    7,
+    1841,
+    46
+   ],
+   "zh": "思想深度",
+   "color": "#73726c",
+   "bold": true,
+   "align": "right",
+   "size": 30
+  },
+  {
+   "ids": [
+    27
+   ],
+   "zh": "得分（1–10）",
+   "rot": 90,
+   "align": "center",
+   "size": 24,
+   "color": "#141413"
+  }
+ ]
+}

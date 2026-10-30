@@ -1,0 +1,5 @@
+{"items":[
+{"ids":[0],"zh":"OSWorld 2.1：价格与严格通过率","align":"center","bold":true},
+{"ids":[19],"zh":"API 每任务成本（美元，对数刻度）","align":"center"},
+{"ids":[20],"zh":"严格通过率（%）","rot":90,"align":"center"}
+]}

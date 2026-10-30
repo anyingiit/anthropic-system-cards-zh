@@ -1,0 +1,45 @@
+@@ u01882
+<sup>26</sup> Zhang, H., et al. (2026). BenchCAD [Code repository]. GitHub. <a href="https://github.com/BenchCAD/BenchCAD-main">https://github.com/BenchCAD/BenchCAD-main</a> <sup>25</sup> Zhang, H., et al. (2026). BenchCAD: A comprehensive, industry-standard benchmark for programmatic CAD. arXiv:2605.10865. <a href="https://arxiv.org/abs/2605.10865">https://arxiv.org/abs/2605.10865</a>
+
+@@ u01885
+在所有运行中（无论是否使用工具），模型均配置为启用自适应思考和 <code>max</code> 推理强度。在使用工具的评估中，我们为模型提供了一个容器（其中已安装图像文件和标准库）以及一个图像裁剪工具。我们在已公开的 17,900 个 Vision2Code 文件中随机抽取 1,000 个文件组成子集进行评估；根据以往经验，该子集上的得分与完整集合上的得分相差在 0.01 体素 IoU 以内。我们报告的是五次运行的平均体素 IoU 得分。
+
+@@ u01886
+在 BenchCAD Vision2Code 的 1,000 个文件子集上，Claude Opus 5 不使用工具时的体素 IoU 得分为 0.366，使用工具时为 0.821。Claude Opus 4.8 的得分分别为 0.277 和 0.521，Claude Mythos 5 的得分分别为 0.378 和 0.678。
+
+@@ u01887
+<b>[图 8.12.2.A] BenchCAD Vision2Code 子集得分。</b>Claude 模型在自适应思考和 max 推理强度下评估，分别在使用工具和不使用工具的条件下进行。得分为五次运行的平均值，图中显示 95% 置信区间。*GPT-5.6 Sol 的得分为 OpenAI 公开报告的数据，在完整的 17,900 个文件上评估。
+
+@@ u01888
+Claude 模型在该评估上的表现越来越明显地随测试时计算而大幅提升，尤其是当模型配备了能够对中间输出进行视觉验证的工具时——而不仅仅是依靠自适应思考。事实上，在⟦P⟧使用工具的情况下，Claude Opus 5 在 BenchCAD Vision2Code 上大幅超越了 Claude Mythos 5，在较高推理强度档位下尤为明显。
+
+@@ u01891
+<b>[图 8.12.2.B] BenchCAD Vision2Code 子集得分。</b>模型在不同推理强度档位的自适应思考下评估，分别在使用工具和不使用工具的条件下进行。我们使用 effort 参数来调整所投入的测试时计算量。得分为每个推理强度档位下五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01892
+8.12.3 OSWorld 2.0
+
+@@ u01893
+OSWorld 2.0<sup>27</sup> 是一个多模态基准测试，评估智能体通过鼠标和键盘操作与一台实时运行的 Ubuntu 虚拟机交互、完成真实世界计算机任务的能力。我们沿用默认设置，分辨率为 1080p，每个任务的操作步数上限为 500。对于需要评分模型的任务，我们使用 Opus 4.8。
+
+@@ u01894
+Opus 5 在 OSWorld 2.0 上取得了 70.57% 的得分（首次尝试成功率，五次运行的平均值）。我们还在 OSWorld 2.0 上评估了我们此前发布的模型（GPT 5.6 Sol 和 Muse Spark 1.1 的得分来自各自的发布文章）：
+
+@@ u01895
+<sup>27</sup> Yuan, M., et al. (2026). OSWorld 2.0: Benchmarking computer use agents on long-horizon real-world tasks. arXiv:2606.29537. <a href="https://arxiv.org/abs/2606.29537">https://arxiv.org/abs/2606.29537</a>
+
+@@ u01897
+<b>[图 8.12.3.A] OSWorld 2.0</b> 各模型得分。Opus 5 在这一新发布的基准测试上达到了最先进水平。
+
+@@ u01898
+Opus 5 不仅是我们迄今为止最强的计算机使用模型，在计算机使用效率上也实现了显著跃升。
+
+@@ u01899
+<b>[图 8.12.3.B] OSWorld 2.0</b> 各模型的价格与性能对比。
+
+@@ u01900
+8.12.4 GDP.pdf
+
+@@ u01901
+GDP.pdf<sup>28</sup> 是 Surge AI 推出的专家级多模态推理基准测试，由 100 个真实世界提示词及 PDF 组成，直接取材于涵盖十个⟦P⟧领域的专业工作流，包括金融、医疗健康、法律、工程和保险。该基准测试考察模型能否解析、交叉参照并综合支撑企业工作的高密度文档，包括解读多页剂量表、找出深藏于嵌套附件中的条款，以及在多份季度申报文件之间核对数字。
+

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00338	low	readability	可能为这些领域的专家也节省大量时间	甚至可能为这些领域的专家节省大量时间	'even experts' emphasis weakly conveyed by 也
+u00338	low	readability	能够进行与灾难性生物武器研发相关的显著跨领域综合	具备与灾难性生物武器研发相关的显著跨领域综合能力	awkward literal phrasing
+u00341	low	readability	已知的局限	前文所述的局限	'noted' refers to limitations noted elsewhere in the card, not 'known'

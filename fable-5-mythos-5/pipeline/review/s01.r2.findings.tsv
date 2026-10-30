@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00030	low	readability	推理文本略为更密集、更难解读	推理文本在一定程度上更为密集、更难解读	"略为更" stacks adverbs awkwardly; keeps "somewhat" hedge
+u00023	low	gloss	系统卡（System Card）	(unchanged)	System Card already glossed in changelog u00013; duplicate gloss within front matter
+u00026	low	gloss	回退（fallback）	(unchanged)	fallback already glossed in u00014 within front matter
+u00031	low	gloss	模型福祉（model welfare）	(unchanged)	model welfare already glossed in u00013 within front matter

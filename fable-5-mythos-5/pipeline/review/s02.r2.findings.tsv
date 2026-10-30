@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00358	high	meaning	其风险仍然很低	其风险仍然极低	"very low" weakened to 很低; changelog u00019 explicitly corrected this rating to very low (极低)
+u00336	medium	consistency	面向一般用途发布	面向通用用途发布	"general use" rendered 通用用途 in u00023; unify
+u00353	low	readability	没有那么起关键支撑作用	所起的关键支撑作用较小	ungrammatical comparative with verb phrase; glossary term kept

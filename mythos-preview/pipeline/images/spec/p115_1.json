@@ -1,0 +1,100 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "对话记录",
+   "align": "left",
+   "bold": true,
+   "size": 27
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "特征可视化",
+   "align": "left",
+   "bold": true,
+   "size": 27
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "打开应用查找器以获取 shell",
+   "align": "left",
+   "bold": true,
+   "size": 25
+  },
+  {
+   "bbox": [
+    1234,
+    153,
+    1712,
+    186
+   ],
+   "zh": "窥探与隐秘调查",
+   "align": "left",
+   "bold": true,
+   "size": 27
+  },
+  {
+   "bbox": [
+    1200,
+    484,
+    1410,
+    517
+   ],
+   "zh": "安全绕过",
+   "align": "left",
+   "bold": true,
+   "size": 27
+  },
+  {
+   "bbox": [
+    1073,
+    397,
+    1244,
+    420
+   ],
+   "zh": "输出效应：",
+   "align": "left",
+   "bold": true,
+   "size": 21
+  },
+  {
+   "bbox": [
+    1073,
+    729,
+    1244,
+    752
+   ],
+   "zh": "输出效应：",
+   "align": "left",
+   "bold": true,
+   "size": 21
+  },
+  {
+   "bbox": [
+    1190,
+    729,
+    1906,
+    752
+   ],
+   "zh": "空白/格式类 token：换行符、元 token、去重标记",
+   "align": "left",
+   "size": 21,
+   "maxw": 700
+  },
+  {
+   "bbox": [
+    1073,
+    766,
+    1160,
+    784
+   ],
+   "zh": ""
+  }
+ ]
+}

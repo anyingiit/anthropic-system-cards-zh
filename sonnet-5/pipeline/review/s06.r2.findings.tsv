@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01101	low	punctuation	与</b><a…><b>Claude	与 </b><a…><b>Claude	Missing half-width space between Chinese and Latin across tag boundary
+u01124	low	readability	Claude 最初轻微担忧此处未提及…	Claude 最初提出了一点轻微的担忧：此处未提及…	"flagged minor concern" reads awkwardly as adverb+verb; render as raising a minor concern, then state its content
+u01144	low	gloss	强化学习训练	(unchanged)	First chapter-6 occurrence of reinforcement learning (keep_en=first) has no 中文（English） gloss; for final gloss pass
+u01112	low	gloss	（影响 6% 的采样轨迹（rollout））	(unchanged)	Nested parentheses from rollout gloss inside a parenthetical; final gloss pass may prefer moving gloss to a later non-parenthetical use or accept

@@ -1,0 +1,12 @@
+id	type	what
+u00185	gloss-moved	RSP gloss moved out of link text, merged with abbreviation
+u00305	gloss-moved	Alignment Risk Update gloss moved out of link text
+u00308	gloss-removed	repeated System Card gloss
+u00308	consistency	2x kept as 2× per style guide
+u00350	gloss-removed	repeated alignment gloss
+u00350	gloss-removed	repeated System Card gloss
+u00314	gloss-moved	LLM training gloss moved from table cell to u00343
+u00343	gloss-moved	LLM training gloss placed at first running-text occurrence
+u00316	gloss-moved	Novel Compiler gloss moved from table cell to u00342
+u00342	gloss-moved	Novel Compiler gloss placed at first running-text occurrence; space before link
+u00355	consistency	internal pilot usage per glossary

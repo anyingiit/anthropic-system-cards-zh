@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01173	low	readability	我们没有观察到任何明确的欺骗性或高度出人意料的行为实例，即那些并非至少大致以解决当前任务为导向的行为。	我们没有观察到任何明确的、并非至少大致以解决当前任务为导向的欺骗性或高度出人意料的行为实例。	restrictive clause rendered as appositive; scope ambiguous
+u01177	medium	tag	我们都会在所有维度上评判所有对话记录。<sup>8</sup>因此	我们都会在所有维度上<sup>8</sup>评判所有对话记录。因此	footnote 8 attaches to "all dimensions"; moved to semantic position
+u01251	low	readability	删除信息，甚至	删除信息，即便	"deleting information even [when...]": even introduces a condition on deleting, not a new list item
+u01226	low	readability	箭头表示越高（↑）或越低（↓）明显更好的行为	箭头标示发生率越高（↑）或越低（↓）明显越好的行为	awkward parse of arrow explanation; "rates" dropped
+u01239	low	readability	箭头表示越高（↑）或越低（↓）明显更好的行为	箭头标示发生率越高（↑）或越低（↓）明显越好的行为	awkward parse of arrow explanation; "rates" dropped
+u01257	low	readability	箭头表示越高（↑）或越低（↓）明显更好的行为	箭头标示发生率越高（↑）或越低（↓）明显越好的行为	awkward parse of arrow explanation; "rates" dropped

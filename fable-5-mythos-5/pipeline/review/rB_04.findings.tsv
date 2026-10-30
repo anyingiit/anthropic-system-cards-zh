@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00872	low	readability	压缩的测试窗口	时间紧凑的测试窗口	translationese for "compressed testing window"
+u00882	medium	terminology	自动化红队测试智能体	自动化红队智能体	glossary automated red-teamer = 自动化红队智能体; consistent with u00884
+u00882	high	omission	像真实攻击者那样	而真实攻击者也可能这样做	modal "could" (as real attackers could) dropped

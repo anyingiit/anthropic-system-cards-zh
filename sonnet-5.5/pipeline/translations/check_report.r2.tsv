@@ -1,0 +1,4 @@
+s04	u00677	NUMBERS	missing {'1': 1, '2': 1} extra {}
+s10	u01203	NUMBERS	missing {'1': 1} extra {'100': 1}
+s11	u01255	NUMBERS	missing {'1': 1} extra {'100': 1}
+s11	u01295	NUMBERS	missing {'3': 1} extra {}

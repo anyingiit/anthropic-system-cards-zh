@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00597	medium	consistency	大量使用…似乎远不能替代…相对资深的研究人员…有充分依据的判定…定义清晰、可验证程度足以用作正式评估	广泛使用…似乎远未能够替代…相对资深的那些…有依据的判定…定义明确、可验证程度足以充当正式评估	Conclusion repeats verbatim the judgement quoted in u00523/u00526; aligned wording so the repeated statement reads identically (also removes slight strengthening informed->有充分依据)
+u00567	low	punctuation	A</a>⟦P⟧<a	A</a> ⟦P⟧ <a	Paper title "A Rosetta Stone for AI Benchmarks" would render as "ARosetta"; restored source spacing
+u00577	low	terminology	两阶段线性拟合	两段式线性拟合	Same fit as u00571 (glossary: two-piece linear fit = 两段式线性拟合); unified within figure caption

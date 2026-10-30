@@ -1,0 +1,45 @@
+@@ u02554
+我们在三个多语言基准测试上评估了 Claude Opus 4.7，即 Cohere Labs 的 Global MMLU（GMMLU）<sup>64</sup> 和 INCLUDE 基准测试<sup>65</sup>，以及 AI4Bharat 的 Multi-task Indic Language Understanding Benchmark（MILU）<sup>66</sup>，以评估该模型在广泛语言上的表现。这些评估补充了表 8.1.A 中报告的 MMMLU 汇总分数，提供了更细粒度的多语言表现视图，尤其是对于相较英语表现下降最为明显的低资源语言。
+
+@@ u02555
+GMMLU 将标准 MMLU 评估扩展到 42 种语言，涵盖不同语系和资源水平，从法语、德语等高资源语言到约鲁巴语、伊博语和齐切瓦语等低资源语言。MILU 专门
+
+@@ u02556
+<sup>66</sup> Verma, S., et al. (2024). MILU: A Multi-task Indic Language Understanding benchmark. arXiv:2411.02538.<a href="https://arxiv.org/abs/2411.02538">https://arxiv.org/abs/2411.02538</a> <sup>65</sup>Romanou, A., et al. (2024). INCLUDE: Evaluating multilingual language understanding with regional knowledge. arXiv:2411.19799.<a href="https://arxiv.org/abs/2411.19799">https://arxiv.org/abs/2411.19799</a> <sup>64</sup>Singh, S., et al. (2024). Global MMLU: Understanding and addressing cultural and linguistic biases in multilingual evaluation. arXiv:2412.03304.<a href="https://arxiv.org/abs/2412.03304">https://arxiv.org/abs/2412.03304</a>
+
+@@ u02558
+关注 10 种印度语言（孟加拉语、古吉拉特语、印地语、卡纳达语、马拉雅拉姆语、马拉地语、奥里亚语、旁遮普语、泰米尔语和泰卢固语）以及英语，测试植根文化背景的知识理解。INCLUDE 涵盖 44 种语言，题目取自各地区的学术和职业考试，强调语言内与文化内知识，而非翻译内容。
+
+@@ u02559
+所有模型均使用结构化 JSON 输出进行评估。Gemini 3.1 Pro 以默认 high 档位的动态思考进行评估。GPT-5.4 在推理强度设为 high 的情况下进行评估。Claude Opus 4.7 在开启自适应思考的情况下进行评估。Claude Opus 4.6 和 Claude Sonnet 4.6 在 INCLUDE 上使用自适应思考，在 GMMLU 和 MILU 上使用中等扩展思考预算进行评估。
+
+@@ u02560
+8.12.1 GMMLU 结果
+
+@@ u02561
+<b>[图 8.12.1.A] GMMLU 平均准确率。</b>Claude Opus 4.7 在所有评估语言上的平均准确率为 89.9%。
+
+@@ u02563
+<b>评估</b>
+
+@@ u02564
+<b>英语</b>
+
+@@ u02565
+<b>高资源语言平均</b>
+
+@@ u02566
+<b>中资源语言平均</b>
+
+@@ u02567
+<b>低资源语言平均</b>
+
+@@ u02568
+<b>伊博语</b>
+
+@@ u02569
+<b>约鲁巴语</b>
+
+@@ u02570
+<b>索马里语</b>
+

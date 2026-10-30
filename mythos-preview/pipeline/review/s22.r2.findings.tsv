@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01703	medium	consistency	最多至 3M token	最多至 300 万 token	Glossary renders 1M tokens as 100 万 and this batch uses 100 万 elsewhere; 3M left in Latin form was inconsistent
+u01707	medium	consistency	3M token 上限	300 万 token 上限	Same unit uses 100 万 token for the 1M window; align 3M to 300 万 per 1M (tokens) glossary pattern

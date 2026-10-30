@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02540	low	readability	成千上万项	数千项	"thousands" = 数千; 成千上万 slightly inflates the magnitude
+u02543	medium	terminology	ELO 评分	Elo 评分	glossary Elo rating = Elo 评分; matches Elo usage in s21/s22
+u02544	medium	terminology	ELO 评分 / ELO 分	Elo 评分 / Elo 分	same Elo normalization as u02543 (caption title and body)

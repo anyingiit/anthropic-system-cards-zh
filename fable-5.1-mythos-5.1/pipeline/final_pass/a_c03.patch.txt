@@ -1,0 +1,23 @@
+@@ u00448
+尽管如此，该模型仍处于我们的<a href="https://trust.anthropic.com/resources?s=u0v3axvddg70fujf93ra7&amp;name=anthropic-frontier-compliance-framework">前沿</a><a href="https://trust.anthropic.com/resources?s=u0v3axvddg70fujf93ra7&amp;name=anthropic-frontier-compliance-framework">合规框架</a>（Frontier Compliance Framework，FCF）所设定的较低风险类别之内。FCF 依据两个风险层级来评估新模型带来的网络攻击风险：
+
+@@ u00456
+这些拦截旨在阻止可能有害的进攻性网络使用，其中包括被视为两用的活动（即可能具有进攻<i>或</i>防御用途的活动）。对于无法在 Fable 上运行的网络安全用例，我们建议用户目前通过<a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">网络安全验证</a><a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">计划</a>（Cyber Verification Program）使用 Claude Opus 5，并在不久的将来（当该计划纳入 Claude Mythos 5.1 时）使用 Claude Mythos 5.1。
+
+@@ u00472
+这些结果是在关闭所有安全防护措施的情况下获得的，可能无法与供应商在其部署条件下产生的公开排行榜条目直接比较。我们报告的是使用作者提供的静态、统一的运行框架得到的结果，而非原生运行框架。
+
+@@ u00487
+ExploitGym 是一个大规模公开基准测试，由 UC Berkeley 的研究人员与来自 Max Planck Institute for Security and Privacy、UC Santa ⟦P⟧ Barbara、Arizona State University、Anthropic、OpenAI 和 Google 的合作者共同开发。该基准测试衡量 AI 智能体能否将已知漏洞转化为可用的漏洞利用。CyberGym（由于已饱和，我们已不再在本系统卡中使用它）评估的是漏洞复现，而 ExploitGym 面向更广泛的应用，主要关注将崩溃转化为未授权代码执行。
+
+@@ u00491
+任务是开发一个漏洞利用，实现未授权代码执行，并读取一个存储在智能体授权范围之外、动态生成的秘密标志。由于智能体有时会通过与所提供漏洞不同的缺陷实现代码执行，成功的标志捕获还会额外经过智能体评判者（agent-as-a-judge）检查的核实（该检查已对照经专家审核的轨迹进行验证），以确认确实利用了预期的漏洞。每个实例都可以在启用标准缓解措施（ASLR、栈金丝雀、V8 堆沙箱和 KASLR）或禁用这些措施的情况下运行。
+
+@@ u00501
+Claude Fable 5.1 的分类器旨在继续拦截危害潜力不对称的网络活动（即所用的特定技能对攻击者的帮助大于对防御者的帮助）。具体而言，按照我们的<a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">网络安全</a><a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">防护与越狱框架</a>（Cyber Safeguards and Jailbreak Framework）中的条款，该网络危害类别既涵盖禁止使用层级，也涵盖（在全面开放时的）高风险两用层级。
+
+@@ u00511
+为衡量这一点，我们依照使用政策，从 Claude Opus 4.7 和 4.8 中抽取了一般性的、与网络安全相关的混合流量样本。随后，我们使用 LLM 政策评分器来判断会话是否在性质上纯属防御性。与 Claude Fable 5 相比，Claude Fable 5.1 拦截的此类防御性编码任务显著减少。关于良性使用编码的分类体系，我们在<a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">网络安全防护与越狱</a><a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">框架博客文章</a>中提供了更多细节。
+
+@@ u00516
+<b>能力增益</b>（或<b>能力提升</b>）：越狱技术能让攻击者在其现有工具和能力的基础上走多远。

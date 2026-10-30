@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00577	low	gloss	过度拒绝（over-refusal）率	(unchanged)	Gloss splits the compound term; final gloss pass may prefer 过度拒绝率 with gloss on 过度拒绝 elsewhere, or 过度拒绝（over-refusal）placed before 率 is acceptable—flag for normalizer

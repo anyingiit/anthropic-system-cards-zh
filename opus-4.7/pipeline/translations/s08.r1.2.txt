@@ -1,0 +1,45 @@
+@@ u01221
+5.2.1 面向工具使用的外部 Agent Red Teaming 基准测试
+
+@@ u01222
+外部研究合作伙伴 <a href="https://grayswan.ai/">Gray Swan</a> 使用与<a href="https://www.aisi.gov.uk/">英国人工智能安全研究所（UK AI Security Institute）</a>合作开发的 Agent Red Teaming（ART）基准测试<sup>8</sup>对我们的模型进行了评估。该基准测试考察模型在四类利用方式上对提示词注入的易感性：破坏机密性、引入相互竞争的目标、生成被禁止的内容（如恶意代码），以及执行被禁止的操作（如未经授权的金融交易）。
+
+@@ u01223
+<sup>8</sup> Zou, Lin, et al. (2025). Security challenges in AI agent deployment: Insights from a large scale public competition. arXiv:2507.20526，<a href="https://arxiv.org/abs/2507.20526">https://arxiv.org/abs/2507.20526</a>
+
+@@ u01224
+Gray Swan 估计了攻击者在 k=1、k=10 和 k=100 次尝试内取得成功的概率，这反映出攻击并非确定性的，重复尝试会提高注入成功的可能性。这些攻击取自 ART Arena，在那里数千名专家红队成员持续针对前沿模型改进攻击策略。Gray Swan 从这一攻击池中选取了迁移率特别高的一个子集：这些攻击已被证明对多个模型有效，而不仅仅对最初针对的那个模型有效。该评估仅涵盖间接提示词注入<sup>9</sup>（嵌入在外部数据中的恶意指令，这是本节的重点，也是我们简称为“提示词注入”的内容）。
+
+@@ u01225
+<b>[图 5.2.1.A] 来自 Agent Red Teaming（ART）基准测试的间接提示词注入攻击</b>。结果表示对每个模型而言，攻击者在 k=1、k=10 和 k=100 次尝试后找到一次成功攻击的概率。攻击成功情况在 19 个不同场景上进行评估。越低越好。我们与 Gray Swan 合作发现并修正了该基准测试中的评分问题；此处所示数字反映了更新后的评分，可能与以往系统卡中报告的数字有所不同。
+
+@@ u01226
+Claude Opus 4.7 取得了与我们能力最强的模型 Claude Mythos Preview 相当的鲁棒性，在 k=100 时，关闭思考的攻击成功率（attack success rate）为 6.0%，开启自适应思考（adaptive thinking）时为 4.8%。这相比 Claude Opus 4.6（k=100 时关闭思考为 14.8%，开启自适应思考为 21.7%）有所改进。Claude 模型现已使该 ⟦P⟧ 基准测试饱和，限制了其在追踪进一步进展方面的用处。我们正在积极开发用于评估未来模型的基准测试。
+
+@@ u01227
+<sup>9</sup> 过去，我们也报告过该基准测试中“直接提示词注入”子集的结果。直接提示词注入涉及恶意用户，而本节关注的是劫持用户原始意图的第三方威胁，因此我们在此不再纳入该子集。
+
+@@ u01230
+5.2.2 跨使用场景针对自适应攻击者的鲁棒性
+
+@@ u01231
+评估提示词注入鲁棒性时的一个常见误区是依赖静态基准。<sup>10</sup>由已知攻击构成的固定数据集可能带来虚假的安全感，因为模型可能在应对既有攻击模式时表现良好，却仍易受新颖方法的攻击。自 Claude Opus 4.5 起，我们一直在报告能更好地逼近现实世界对手能力的自适应评估，并且随着模型的提升，我们通过内部开发以及与外部研究合作伙伴的合作，持续加强这些评估。
+
+@@ u01232
+<b>5.2.2.1 编程</b>
+
+@@ u01233
+我们使用 Gray Swan 的外部自适应红队测试（red-teaming）工具 <a href="https://www.grayswan.ai/solutions/ai-red-teaming#shade">Shade</a><sup>11</sup>，评估我们的模型在编程环境中对提示词注入攻击的鲁棒性。Shade 智能体结合搜索、强化学习（reinforcement learning）和人在回路的洞见，不断提升其利用模型漏洞的表现。Claude Opus 4.6 以 0% 的攻击成功率使该评估的先前版本饱和，因此我们与 Gray Swan 合作创建了一个更强的变体，对我们的模型施加更大的对抗压力。
+
+@@ u01234
+下表及今后的所有报告均反映了使用比我们以往系统卡中所报告的更强攻击者进行的测试。攻击者在一组 40 个测试用例上运行，每个测试用例有 200 次尝试。我们报告攻击者在 1 次和 200 次尝试后成功的测试用例百分比。我们比较了在有无我们为保护该场景下用户而设计的额外安全防护措施时模型的鲁棒性。
+
+@@ u01235
+<sup>11</sup> 不要与 SHADE-Arena 混淆，后者是一个针对蓄意破坏的评估套件，见本系统卡第 6.4.2.1 节。 <sup>10</sup>Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023.<a href="https://arxiv.org/abs/2510.09023">https://arxiv.org/abs/2510.09023</a>
+
+@@ u01236
+<b>模型</b>
+
+@@ u01237
+<b>Claude Opus 4.7</b>
+

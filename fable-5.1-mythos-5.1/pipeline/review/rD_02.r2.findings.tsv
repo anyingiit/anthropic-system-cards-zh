@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00944	low	accuracy	我们认为该模型并未确定无疑地超过	我们不认为该模型已确定无疑地超过	Source negates the belief ("do not believe that ... has conclusively surpassed"); keep hedge structure.
+u00968	medium	consistency	将第 2 级评定为无定论	将第 2 级判定为无定论	"classify Tier 2 as inconclusive" rendered 判定 in u00891; unified.

@@ -1,0 +1,33 @@
+@@ u01698
+<b>AutomationBench</b>
+
+@@ u01699
+<b>ARC-AGI-1</b>
+
+@@ u01700
+<b>ARC-AGI-2</b>
+
+@@ u01701
+<b><i>无工具</i></b>
+
+@@ u01702
+<b><i>使用工具</i></b>
+
+@@ u01703
+<b>Fable 系列模型</b>
+
+@@ u01704
+<b>Claude Fable 5.1/ Mythos 5.1</b>
+
+@@ u01719
+<b>Claude Fable 5/ Mythos 5</b>
+
+@@ u01734
+<b>其他模型</b>
+
+@@ u01735
+<b>Claude Opus 5</b>
+
+@@ u01750
+<b>GPT-5.6 Sol</b>
+

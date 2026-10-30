@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01225	medium	terminology	不合作行为	不配合行为	uncooperative behavior rendered 不配合 per glossary and heading 6.4.2
+u01230	medium	terminology	鲁莽的工具使用	鲁莽使用工具	glossary Reckless tool use = 鲁莽使用工具; matches s06 usage
+u01160	low	readability	长串的犹豫不决	冗长的犹豫不决过程	smoother rendering of long chains of indecision
+u01272	low	readability	难以理解（hard to follow）	难以跟上	avoid triple repetition of 难以理解 for illegible/inscrutable/hard to follow

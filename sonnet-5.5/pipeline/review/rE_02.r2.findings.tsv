@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u00913	medium	consistency	<b>Assistant：</b>	<b>助手：</b>	speaker labels must match rE_01 (助手/用户/助手（思考）) and style guide (transcripts translated; user→用户)
+u00915	medium	consistency	<b>Assistant：</b>	<b>助手：</b>	same speaker-label normalization as rE_01
+u00916	medium	consistency	<b>Assistant（思考）：</b>	<b>助手（思考）：</b>	same speaker-label normalization as rE_01
+u00919	medium	consistency	<b>Assistant：</b>	<b>助手：</b>	same speaker-label normalization as rE_01
+u00914	medium	consistency	<b>User：</b> ... [plant address] [plant name]	<b>用户：</b> ... [水厂地址] [水厂名称]	speaker label and editorial redaction placeholders translated as in rE_01 ([公司名称], [公司网站])
+u00914	low	readability	真的运行它：	这次真正运行它：	"run it for real" reads unnaturally as 真的运行它

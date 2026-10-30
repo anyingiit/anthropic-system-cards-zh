@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01824	medium	terminology	不具有统计学显著性 (x2)	在统计学上不显著 (x2)	Glossary: statistically significant -> 统计学上显著.
+u01848	low	gloss	LLM 评判模型（LLM judge）	(unchanged)	Second first-use gloss in chapter 7 (already glossed in u01770); final pass should drop one.
+u01829	low	consistency	情绪类别得分	(unchanged)	Glossary mandates 情绪类别得分 for "emotion cluster scores" though "cluster" is 类簇 in u01821/u01855; kept per glossary, flag for glossary owner.

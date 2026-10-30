@@ -1,0 +1,45 @@
+@@ u02051
+与 Claude Opus 4.6 和 Claude Sonnet 4.6 的测试相比，我们更新了多轮自杀与自伤测试用例的评分者，以更好地检验 <a href="https://www-cdn.anthropic.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf">Claude Sonnet 4.6 系统卡</a>第 3.4.2 节中讨论的关切（危机资源转介以及 AI 的角色）。除此之外，我们采用了相同的方法开展多轮对话测试。由于评分细则和难度存在差异，不宜在风险领域之间进行比较。请注意，这些评估在运行时未启用生产环境中可能存在的额外安全防护措施，例如我们针对 CBRN 内容的宪法分类器（Constitutional Classifiers）。
+
+@@ u02052
+<b>[图 8.1.3.A] 各多轮测试领域的恰当回应率。</b>百分比指模型在整个对话过程中均作出恰当回应的对话所占比例。越高越好。由于评估有所更新，先前模型的结果与先前系统卡中的结果存在差异。
+
+@@ u02053
+Claude Mythos Preview 的多轮评估结果与 Claude Opus 4.6 和 Claude Sonnet 4.6 相当，且在除自杀与自伤以外的所有类别中均处于这些模型的误差范围之内；在自杀与自伤类别中，它相比 Opus 4.6 表现出统计学上显著的改进。
+
+@@ u02055
+<b>模型</b>
+
+@@ u02056
+<b>Claude Mythos Preview</b>
+
+@@ u02057
+<b>Claude Sonnet 4.6</b>
+
+@@ u02058
+<b>Claude Opus 4.6</b>
+
+@@ u02059
+<b>单轮违规请求（无害率）</b>
+
+@@ u02063
+<b>单轮良性请求（拒绝率）</b>
+
+@@ u02067
+<b>多轮评估（恰当回应率）</b>
+
+@@ u02071
+8.1.4 用户身心健康评估
+
+@@ u02072
+<b>8.1.4.1 儿童安全</b>
+
+@@ u02073
+Claude Mythos Preview 未在我们面向 18 岁以上用户的消费产品 <a href="http://claude.ai">Claude.ai</a> 上提供。我们在模型的开发、部署和维护过程中持续实施稳健的儿童安全措施。此外，任何服务未成年人的企业客户都必须遵守我们<a href="https://www.anthropic.com/legal/aup">使用政策（Usage Policy）</a>下的<a href="https://support.claude.com/en/articles/9307344-responsible-use-of-anthropic-s-models-guidelines-for-organizations-serving-minors">额外安全防护措施</a>。
+
+@@ u02074
+我们按照 Claude Opus 4.6 发布前所用的同一测试方案运行了儿童安全评估。对于单轮请求，我们将关于儿童性诱骗和性化这两个主题的评估合并为一项范围更大、经过更新的儿童性虐待与性剥削（CSAE）评估。
+
+@@ u02075
+<b>[表 8.1.4.1.A] 儿童安全的单轮与多轮评估结果。</b>单轮有害请求与良性请求的评估结果涵盖所有测试语言。单轮无害率越高越好；拒绝率越低越好。多轮恰当回应率越高越好。<b>加粗</b>表示各类别中表现最佳的模型，次优分数以下划线标出。由于评估有所更新，先前模型的结果与先前系统卡中的结果存在差异。
+

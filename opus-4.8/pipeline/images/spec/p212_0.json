@@ -1,0 +1,78 @@
+{
+"items": [
+{
+"ids": [
+0
+],
+"zh": "多智能体 BrowseComp 加速比",
+"bold": true,
+"align": "center"
+},
+{
+"ids": [
+1
+],
+"zh": "与经验通过率的关系",
+"bold": true,
+"align": "center"
+},
+{
+"bbox": [
+212,
+197,
+1015,
+239
+],
+"zh": "多智能体加速比（仅多智能体答对）",
+"align": "left",
+"size": 36
+},
+{
+"ids": [
+4
+],
+"zh": "单智能体答对，多智能体答错",
+"align": "left",
+"size": 36
+},
+{
+"ids": [
+6
+],
+"zh": "两者均答对",
+"align": "left",
+"size": 36
+},
+{
+"ids": [
+8
+],
+"zh": "两者均答错",
+"align": "left",
+"size": 36
+},
+{
+"ids": [
+10
+],
+"zh": "多智能体答对，单智能体答错",
+"align": "left",
+"size": 36
+},
+{
+"ids": [
+44
+],
+"zh": "以往 Claude 模型运行的通过率（不含 Opus 4.8）——为便于可视化做了抖动处理",
+"align": "center"
+},
+{
+"ids": [
+45
+],
+"zh": "多智能体相对单智能体的加速比",
+"rot": 90,
+"align": "center"
+}
+]
+}

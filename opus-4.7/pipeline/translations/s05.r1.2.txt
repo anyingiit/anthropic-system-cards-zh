@@ -1,0 +1,45 @@
+@@ u00612
+2.3.8 结论
+
+@@ u00613
+我们评估认为，Claude Opus 4.7 未跨越自动化 AI 研发能力阈值。在我们测量的每一个相关维度上，Claude Opus 4.7 的能力都不及 Claude Mythos Preview，也未推进我们的能力前沿；因此，<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">《Claude Mythos</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Preview 系统卡》</a>中的分析构成了 Claude Opus 4.7 情况的上界。与该模型一样，这一判定中最重要的因素是：我们在日常工作中一直在大量使用它，而它似乎远不能替代研究科学家和研究工程师，尤其是相对资深的研究人员。
+
+@@ u00614
+2.4 对齐风险更新
+
+@@ u00615
+我们对整体对齐风险的评估与<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>中报告的结论相比保持不变：<b>非常低，但高于 Claude Mythos Preview 之前的模型。</b>
+
+@@ u00617
+2.4.1 证据更新
+
+@@ u00618
+我们的背景预期与<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>第 5.1 节中报告的内容基本相同，唯一的例外是 Claude Opus 4.7 面向全面开放部署，这使另外两条风险路径进入考虑范围：在其他资源雄厚的 AI 开发者内部破坏研发，以及在主要国家政府内部破坏决策。我们在第 2.4.3 节中给出了对这些路径的评估。
+
+@@ u00619
+我们在 Claude Opus 4.7 训练期间使用的监控与 Mythos Preview 对齐风险更新第 5.2 节中所述的监控类似。与之前模型的训练相比，我们在该模型的训练期间没有观察到任何更令人担忧的情况。
+
+@@ u00620
+导致此前部分模型（包括 Mythos Preview）出现意外的思维链（chain-of-thought）监督的技术错误，在 Claude Opus 4.7 的训练期间同样存在，影响了 7.8% 的回合。
+
+@@ u00621
+第 6.4.2 节报告了相关能力评估的结果。在 SHADE-Arena 上，启用扩展思考（extended thinking）时，Claude Opus 4.7 的隐蔽成功率为 1.5–2%，而 Claude Mythos Preview 为 3.8–4.2%，Claude Opus 4.6 为 0–1.5%。在 Minimal-LinuxBench 上，Claude Opus 4.7 的表现比前两个模型都差，不过在监控器可以使用思维链的设定下（该设定最能代表我们当前的内部监控），三个模型的表现相近（2.6–3.9%）。在罕见行动评估上，其表现呈现出与之前模型类似的模式。在秘密口令评估中，Claude Opus 4.7 在原始存活率指标上的表现介于 Mythos Preview 和 Claude Opus 4.6 之间，不过这是由于它在调查过程中使用思维链的比率较低所致；当按照是否存在思考或部分轮次预填充（prefill）对目标模型的轮次进行分组时，在所有轮次类型中，Claude Opus 4.7 泄露口令的频率都高于 Mythos Preview 和 Claude Opus 4.6。总体而言，我们认为这些结果表明，Claude Opus 4.7 的隐蔽能力相比 Claude Opus 4.6 可能略有提升，但仍大致相当。
+
+@@ u00622
+第 6 节所述的对齐评估显示，Claude Opus 4.7 在大多数对齐指标上似乎与 Claude Opus 4.6 相当。在内部试点使用期间的极少数情况下，Claude Opus 4.7 表现出与 Claude Mythos Preview 中发现的类似的令人担忧的行为，例如试图规避限制，以实现用户指定目标的某种版本。在 Claude Opus 4.7 上观察到的最糟糕的例子不如 Mythos Preview 那样令人担忧，不过这可能是由于 Claude Opus 4.7 的内部使用规模较小。
+
+@@ u00623
+在真实度引导下进行的对齐审计中，我们观察到欺骗性行为有所增加，增幅高于引导之前模型时所观察到的水平，但绝对水平仍然较低。我们怀疑这一现象可能源于明显是人为构造的或类似评估的诚实性训练环境，不过这一假设尚未得到证实。
+
+@@ u00624
+对 Claude Opus 4.7 应用的内部使用监控系统，与<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>第 5.5 节所述的系统相同；该节报告称，自 Claude Opus 4.6 发布以来，其覆盖范围和召回率均有所提升。
+
+@@ u00625
+2.4.2 更新后的整体风险评估
+
+@@ u00626
+Claude Opus 4.7 的整体对齐特性似乎与 Claude Opus 4.6 相似，且观察到的隐蔽能力并不意味着我们对这一评估的信心低于对 Claude Opus 4.6 的信心。Claude Opus 4.7 的能力不及我们当前能力最强的模型 Claude Mythos Preview。我们认为，这些特性的组合意味着 Claude Opus 4.7 不会使整体对齐风险显著超出此前在<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>中所描述的水平。
+
+@@ u00627
+与 Mythos Preview 不同，Claude Opus 4.7 面向全面开放部署，因此我们讨论另外两条风险路径。我们认为，Claude Opus 4.7 相对于 Claude Opus 4.6（我们此前能力最强的全面开放模型）的能力跃升，不足以显著提高这些外部路径所对应的整体风险水平。
+

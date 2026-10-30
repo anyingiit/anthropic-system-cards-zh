@@ -1,0 +1,94 @@
+{
+ "items": [
+  {
+   "ids": [
+    1
+   ],
+   "zh": "对各比较模型的胜率",
+   "size": 32,
+   "bold": true
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "（不计平局）",
+   "size": 32,
+   "bold": true
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "相同比较下的 Elo 评分",
+   "size": 32,
+   "bold": true
+  },
+  {
+   "bbox": [
+    0,
+    305,
+    27,
+    483
+   ],
+   "zh": "胜率（%）",
+   "rot": 90,
+   "size": 29,
+   "color": "#141413",
+   "bold": true
+  },
+  {
+   "bbox": [
+    1006,
+    135,
+    1038,
+    652
+   ],
+   "zh": "Elo 评分（Claude Sonnet 4.6 = 1,000）",
+   "rot": 90,
+   "size": 29,
+   "color": "#141413",
+   "bold": true
+  },
+  {
+   "ids": [
+    25
+   ],
+   "zh": "对比 Claude",
+   "size": 29,
+   "color": "#141413",
+   "bold": true
+  },
+  {
+   "ids": [
+    26
+   ],
+   "zh": "对比 Claude",
+   "size": 29,
+   "color": "#141413",
+   "bold": true
+  },
+  {
+   "ids": [
+    27
+   ],
+   "zh": "对比 Claude",
+   "size": 29,
+   "color": "#141413",
+   "bold": true
+  },
+  {
+   "bbox": [
+    1352,
+    756,
+    1530,
+    790
+   ],
+   "zh": "持平（50%）",
+   "align": "left",
+   "size": 29,
+   "color": "#141413",
+   "bold": true
+  }
+ ]
+}

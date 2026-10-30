@@ -1,0 +1,5 @@
+page	severity	what	where
+42	low	Bold run-in subheading "Updates to Claim 1" (对主张1的更新) merged into paragraph line instead of standing on its own line as in original	bottom, section 2.4.1
+43	low	Bold subheadings "Updates to Claim 2" / "Updates to Claims 3.4 and 4.4" merged inline with paragraph text instead of separate heading lines	middle of page
+56	low	Bold subheading "Internal dynamic adversarial robustness evaluation" merged inline with following paragraph instead of its own line	top, section 3.5.1
+41	low	Excessive vertical gaps between bullet items and before nested sub-bullet compared with original tight list spacing	conclusions bullet list, middle of page

@@ -1,0 +1,4 @@
+{"items":[
+ {"ids":[0],"zh":"RiemannBench 准确率","bold":true},
+ {"bbox":[0,550,30,742],"rot":90,"zh":"准确率 (%)","size":27,"pad":2}
+]}

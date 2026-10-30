@@ -1,0 +1,45 @@
+@@ u01487
+<b>完整公开集</b>
+
+@@ u01488
+<b>Harvey 留出集</b>
+
+@@ u01489
+<b>Claude 模型</b>
+
+@@ u01490
+<b>Claude Sonnet 5</b>
+
+@@ u01493
+<b>84.7</b>（单智能体）<b>86.6</b>（多智能体）
+
+@@ u01503
+<b>Claude Sonnet 4.6</b>
+
+@@ u01516
+<b>其他模型</b>
+
+@@ u01517
+<b>GPT-5.5</b>
+
+@@ u01519
+<b>83.4</b>（Codex CLI）
+
+@@ u01530
+<b>Gemini 3.5 Flash</b>
+
+@@ u01543
+<b>8 能力</b>
+
+@@ u01544
+8.1 评估总览
+
+@@ u01545
+<sup>15</sup> 截至 2026 年 6 月 17 日的 Elo 分数。<sup>14</sup>Sonnet 的 OSWorld 分数有所变化，原因是修复了缩放工具与批量动作配合使用时的一个 bug，以及将每轮最大 token 数从 16K 提高到 128K。
+
+@@ u01547
+<b>[表 8.1.A] 能力评估总览。</b>除非另有说明，所有 Claude Sonnet 5 结果均采用以下标准配置：max 推理强度（effort）下的自适应思考（adaptive thinking）、默认采样设置（temperature、top_p），取 5 次试验的平均值。上下文窗口大小因评估而异。标准配置使用 100 万 token；BrowseComp 使用 1000 万 token 的上限并启用上下文压缩（context compaction），在 200k 时触发。其他评估的范围为 300k 至 100 万 token。每行的最佳分数以<b>粗体</b>标出。竞争对手的数据取自各开发者已发布的系统卡（System Card）或基准测试排行榜。
+
+@@ u01548
+8.2 SWE-bench Verified、Pro、Multilingual 和 Multimodal
+

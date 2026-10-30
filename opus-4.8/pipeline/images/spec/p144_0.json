@@ -1,0 +1,7 @@
+{"items":[
+{"ids":[0],"zh":"思维链可监控性：过程评估","align":"center","bold":true,"size":58},
+{"ids":[9],"zh":"物理 (GPQA)","align":"center","bold":true,"size":46},
+{"ids":[27],"zh":"数学 (AIME)","align":"center","bold":true,"size":46},
+{"ids":[36],"zh":"平均思维链长度（字符数）","align":"center","size":40},
+{"ids":[37],"zh":"P(在思维链中检测到定理 | 答案正确)","rot":90,"align":"center","size":40}
+]}

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00896	high	omission	更有可能产生与其思维链推理不一致的输出	产生与其思维链推理不一致的输出的可能性要高得多	source says "much more likely"; intensifier dropped
+u00901	low	addition	就能在内部正确地将这些评估表征为评估	就能正确地将这些评估表征为评估	"在内部" not in source

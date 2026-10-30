@@ -1,0 +1,6 @@
+id	type	what
+u00382	gloss-added	first occurrence of arbitrary code execution glossed
+u00411	gloss-removed	removed repeated (ACE) not in source
+u00412	gloss-removed	removed non-glossary English gloss (Mean)
+u00413	consistency	wall-clock timeout per glossary (实际耗时超时)
+u00413	consistency	thinking effort -> 推理强度 per glossary (removed extra 思考)

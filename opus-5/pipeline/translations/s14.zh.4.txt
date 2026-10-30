@@ -1,0 +1,45 @@
+@@ u01723
+<b>其他模型</b>
+
+@@ u01724
+<b>GPT 5.6 Sol</b>
+
+@@ u01730
+34.4 (Codex)
+
+@@ u01739
+<b>97.5</b> (xhigh)
+
+@@ u01740
+<b>8 能力</b>
+
+@@ u01741
+8.1 评估总览
+
+@@ u01742
+Claude Opus 5 的智能水平明显高于 Opus 4.8，并在许多基准测试上达到最先进水平（state of the art）。
+
+@@ u01743
+<sup>11</sup> Mythos 5
+
+@@ u01744
+<b>ARC-AGI-2</b>
+
+@@ u01745
+<b>ARC-AGI-3</b>
+
+@@ u01747
+<b>30.2</b> (high)
+
+@@ u01754
+<b>[表 8.1.A] 能力评估总览。</b>除非另有说明，所有 Claude Opus 5 的结果均采用以下标准配置：自适应思考（adaptive thinking）、max 推理强度（effort）、默认采样设置（temperature、top_p），取 5 次试验的平均值。上下文窗口大小因评估而异，且不超过 100 万 token。每行的最高分以<b>粗体</b>标示。竞争对手的数据取自各开发方公开发布的系统卡或基准测试排行榜。早期 Claude 模型的评估细节请参见 <a href="https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf">Claude Fable 5 系统卡（System Card）</a>。本表中的 FrontierBench 结果来自 Harbor 的评估。
+
+@@ u01755
+8.2 SWE-bench Verified、Pro、Multilingual 和 Multimodal
+
+@@ u01756
+SWE-bench（Software Engineering Bench）在真实世界软件工程任务上测试 AI 模型。我们报告四个变体，每个得分均为五次试验的平均值：
+
+@@ u01757
+SWE-bench <b>Verified</b><sup>12</sup> 是一个包含 500 道题的子集，其中每道题均经人类工程师验证可解。Claude Opus 5 取得了 96.0% 的成绩。
+

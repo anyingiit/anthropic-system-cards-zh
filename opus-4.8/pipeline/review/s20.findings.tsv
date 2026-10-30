@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01941	low	readability	可能会作为 Claude 工作的常规组成部分而产生⟦P⟧负面状态	可能使⟦P⟧负面状态成为 Claude 工作中的常规组成部分	Awkward English word order; clarify that the negative states become routine
+u01945	low	readability	真正需要帮助的人	需要帮助的人	Added intensifier not in source ("the person who needed it")
+u01961	low	readability	在某些	在某种程度上	"is in some [tension]" means to some degree; 在某些 reads as "in some [things]" when joined with u01977

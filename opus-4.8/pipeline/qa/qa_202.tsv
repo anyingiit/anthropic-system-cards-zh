@@ -1,0 +1,4 @@
+page	severity	what	where
+206	med	Header text of last column ("正确但答案过多") is split: "正确但" spills into the previous column cell next to "完全错误", rest on second line of last column	Table 8.10.3.B header row, columns 4-5
+206	med	Table caption overlaps/is clipped by the table bottom border (top of caption glyphs cut off)	Caption [表 8.10.3.B] directly under table
+209	low	Section cross-references (§8.11.1-§8.11.4) lost their blue link styling present in the original	8.11 intro paragraph

@@ -1,0 +1,15 @@
+@@ u01876
+<sup>23</sup> Zhang, H., et al. (2026). BenchCAD [Code repository]. GitHub. <a href="https://github.com/BenchCAD/BenchCAD-main">https://github.com/BenchCAD/BenchCAD-main</a> <sup>22</sup> Zhang, H., et al. (2026). BenchCAD: A comprehensive, industry-standard benchmark for programmatic CAD. arXiv:2605.10865. <a href="https://arxiv.org/abs/2605.10865">https://arxiv.org/abs/2605.10865</a>
+
+@@ u01879
+在所有运行中，无论是否使用工具，模型均配置为启用自适应思考和 <code>max</code> 推理强度。在使用工具进行评估时，模型获得了一个容器（其中装有图像文件和标准库）以及一个图像裁剪工具。我们在已公布的 17,900 个 Vision2Code 文件中随机抽取 1,000 个文件组成的子集上评估模型；根据以往经验，该子集的分数能在 0.01 的体素 IoU（voxel IoU）误差范围内反映完整集合上的分数。我们报告五次运行的平均体素 IoU 分数。
+
+@@ u01880
+在 BenchCAD Vision2Code 的 1,000 个文件子集上，Claude Fable 5.1 在不使用工具时取得了 0.437 的体素 IoU 分数，使用工具时得分为 0.843。Claude Fable 5 的得分分别为 0.376 和 0.675，Claude Opus 5 的得分分别为 0.366 和 0.821。
+
+@@ u01881
+<b>[图 8.14.2.A] BenchCAD Vision2Code 子集得分。</b>Claude 模型在启用自适应思考和 <code>max</code> 推理强度的条件下评估，分为使用工具和不使用工具两种情况。得分为五次运行的平均值，并显示 95% 置信区间。GPT-5.6 Sol 的分数取自 OpenAI 公开报告的结果，在完整的 17,900 个文件上评估。
+
+@@ u01883
+Claude 模型在该评估上的表现随测试时计算量的增加而显著提升，尤其是当模型除自适应思考外，还配备了能够对中间输出进行视觉验证的工具时。事实上，在提供工具时，Fable 5.1 取得的体素 IoU 分数接近其不使用工具时分数的两倍。
+

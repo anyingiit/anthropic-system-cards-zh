@@ -1,0 +1,36 @@
+@@ u02289
+<b>[图 8.12.2.A] ChartMuseum 分数。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02290
+8.12.3 LAB-Bench FigQA
+
+@@ u02291
+LAB-Bench FigQA 是一个视觉推理基准测试，考查模型能否正确解读和分析生物学研究论文中复杂科学图表所含的信息。该基准测试是由 FutureHouse 开发的 Language Agent Biology Benchmark（LAB-Bench）<sup>49</sup>的一部分，后者用于评估 AI 在实际科学研究任务上的能力。
+
+@@ u02292
+我们在公开集的 181 道题上评估模型，并取五次运行的平均分。在使用自适应思考、max 推理强度且不使用工具的情况下，Claude Opus 4.8 在 FigQA 上取得了 80.4% 的分数。在使用自适应思考、max 推理强度和 Python 工具的情况下，Claude Opus 4.8 取得了 87.3% 的分数。在这两种设置下，Claude Opus 4.8 均优于 Claude Opus 4.7，后者的得分分别为 79.3% 和 85.4%。
+
+@@ u02293
+<sup>49</sup> Laurent, J. M., et al. (2024). LAB-Bench: Measuring capabilities of language models for biology research. arXiv:2407.10362. <a href="https://arxiv.org/abs/2407.10362">https://arxiv.org/abs/2407.10362</a>
+
+@@ u02295
+<b>[图 8.12.3.A] LAB-Bench FigQA 分数。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。人类专家基线按 LAB-Bench 原论文所报告的数值显示。分数为五次运行的平均值。图中显示 95% 置信区间。使用新的评分者。
+
+@@ u02296
+8.12.4 CharXiv Reasoning
+
+@@ u02297
+CharXiv Reasoning<sup>50</sup> 是一个综合性的图表理解评估套件，由取自 arXiv 论文的 2,323 张真实世界图表构建而成，涵盖八个主要科学学科。该基准测试考查模型能否综合复杂科学图表中的视觉信息，以回答需要多步推理的问题。
+
+@@ u02298
+我们在验证集的 1,000 道题上评估模型，并取五次运行的平均分。在使用自适应思考、max 推理强度且不使用工具的情况下，Claude Opus 4.8 在 CharXiv Reasoning 上取得了 80.5% 的分数。在使用自适应思考、max 推理强度和 Python 工具的情况下，Claude Opus 4.8 取得了 89.9% 的分数。在相同设置下，Claude Opus 4.7 的得分分别为 81.3% 和 90.1%。
+
+@@ u02299
+<sup>50</sup> Wang, Z., et al. (2024). CharXiv: Charting gaps in realistic chart understanding in multimodal LLMs. arXiv:2406.18521. <a href="https://arxiv.org/abs/2406.18521">https://arxiv.org/abs/2406.18521</a>
+
+@@ u02301
+<b>[图 8.12.4.A] CharXiv Reasoning 分数。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。分数为五次运行的平均值。图中显示 95% 置信区间。使用新的评分者。
+
+@@ u02302
+8.12.5 ScreenSpot-Pro
+

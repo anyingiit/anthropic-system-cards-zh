@@ -1,0 +1,45 @@
+@@ u00274
+2.3 AI 研发
+
+@@ u00275
+2.3.1 自主性评估
+
+@@ u00276
+我们的自主性评估源于 RSP 中的两个关键威胁模型：
+
+@@ u00277
+<b>自主性威胁模型 1：高风险情境中的未对齐 AI 系统。</b>该威胁模型关注的是这样一类 AI 系统：它们被高度依赖，能够广泛访问敏感资产，并具备中等程度的自主、目标导向运行能力和使用隐蔽手段的能力，以至于这些系统有可能（如果被导向这一目标，无论是有意还是无意）实施蓄意破坏，从而不可逆转地、大幅提高日后发生全球性灾难的概率。
+
+@@ u00278
+<b>自主性威胁模型 2：关键领域中自动化研发带来的风险。</b>该威胁模型关注的是这样一类 AI 系统：它们能够完全自动化或以其他方式极大加速大型顶尖人类研究团队的工作，而所涉领域的快速进展可能对国际安全构成威胁，或迅速打破全球力量平衡。此类领域的例子包括能源、机器人、武器研发以及 AI 本身。
+
+@@ u00279
+<b>2.3.1.1 Haiku 5.5 如何影响或改变我们最近一份风险报告（Risk Report）中的分析</b>
+
+@@ u00280
+我们目前的判定是：
+
+@@ u00281
+<b>自主性威胁模型 1 适用于 Claude Haiku 5.5</b>，正如它适用于我们之前的许多 AI 模型。我们将在第 2.4 节中讨论，为何我们认为该威胁模型下的风险水平仍维持在我们的<a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月风险报告</a>所评定的“低”水平。
+
+@@ u00282
+<b>自主性威胁模型 2 不适用于 Haiku 5.5。</b>我们发现，总体而言，在与 AI 研发相关的多种任务上，Haiku 5.5 的能力远低于 Claude Opus 5.5。因此，我们关于 Opus 5.5 未达到该能力阈值的结论（见<a href="https://www.anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡（System Card）</a>中的讨论）同样适用于 Haiku 5.5。
+
+@@ u00283
+2.3.2 AECI 能力轨迹
+
+@@ u00284
+我们使用 Anthropic ECI（AECI）追踪我们模型的能力随时间提升的速度；AECI 是 Epoch AI 的<a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a>的一个分支版本。有关我们方法的更多细节，请参见<a href="https://www.anthropic.com/claude-mythos-preview-system-card">Claude</a> <a href="https://www.anthropic.com/claude-mythos-preview-system-card">Mythos Preview 系统卡</a>第 2.3.6 节；有关我们更新后的误差线计算方法，请参见<a href="https://anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡</a>第 2.3.5 节。
+
+@@ u00285
+在我们最近一次拟合中，Claude Haiku 5.5 的 AECI 为 167.11，远低于 Claude Opus 5.5 的 174.56 分。
+
+@@ u00286
+<b>[图 2.3.2.A] Epoch Capabilities Index</b>（ECI）将多个基准测试上的表现综合为每个模型的一个数值。我们这一指标的版本——Anthropic ECI（AECI）——基于内部基准测试结果，因此其分数不能与 Epoch 公开的 ECI 排行榜直接比较。灰色圆点为此前的前沿 Claude 模型；彩色圆点为最新的模型。黑色细误差线为基于 100 次 IRT 重拟合得到的 95% 置信区间，每次重拟合均在随机抽取的 80% 基准测试子样本上进行（全局误差）。紫色粗误差线来自同一组重新采样的拟合，但衡量的是每个分数相对于各模型之前三个发布版本的变动（局部误差）。两条线比较了关于前沿趋势的不同假设。Claude 3.5 Sonnet（2024 年 6 月）将 ECI 量表锚定在 130，因此它没有全局置信区间（其局部误差线反映的是它之前各模型的不确定性）。图中报告了近期模型在新量表上的分数，以便直接比较。
+
+@@ u00287
+2.3.3 结论
+
+@@ u00288
+我们在<a href="https://www.anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡</a>中的评估结论是，该模型未越过我们的 Autonomy-2 能力阈值。由于 Claude Haiku 5.5 的能力远低于 Opus 5.5，且并未推进能力前沿，我们在此得出相同的结论。
+

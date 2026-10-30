@@ -1,0 +1,10 @@
+{"items":[
+{"ids":[0],"zh":"Claude.ai 与 Claude Code 上的情感分布","bold":true,"size":54},
+{"ids":[48],"zh":"对话占比（%）","rot":90,"size":32},
+{"ids":[47],"zh":"对话占比（%）","rot":90,"size":32},
+{"ids":[38,43],"zh":"强烈\n负面","align":"center","size":32},
+{"ids":[39,44],"zh":"轻度\n负面","align":"center","size":32},
+{"ids":[40],"zh":"中性","align":"center","size":32},
+{"ids":[41,45],"zh":"轻度\n正面","align":"center","size":32},
+{"ids":[42,46],"zh":"强烈\n正面","align":"center","size":32}
+]}

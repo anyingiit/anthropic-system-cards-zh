@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "自动化行为审计分数",
+   "align": "center",
+   "bold": true,
+   "size": 58
+  },
+  {
+   "ids": [
+    6
+   ],
+   "zh": "未对齐行为",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    7
+   ],
+   "zh": "违背宪法",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "bbox": [
+    1520,
+    241,
+    1914,
+    310
+   ],
+   "zh": "Claude Code 沙箱中的\n未对齐行为",
+   "align": "center",
+   "bold": true,
+   "size": 32,
+   "maxw": 420
+  },
+  {
+   "bbox": [
+    0,
+    420,
+    30,
+    725
+   ],
+   "rot": 90,
+   "zh": "分数（1–10，越低越好）",
+   "align": "center",
+   "size": 28
+  }
+ ]
+}

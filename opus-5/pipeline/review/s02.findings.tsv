@@ -1,0 +1,11 @@
+id	severity	category	was	now	why
+u00341	high	meaning-hedge	远未接近能够替代	并不接近能够替代	"not close to" intensified to "far from"
+u00347	high	meaning-hedge	似乎远未接近能够替代	似乎并不接近能够替代	"does not seem close" intensified to "seems far from"
+u00409	high	meaning-hedge	似乎远未接近能够替代	似乎并不接近能够替代	"does not seem close" intensified to "seems far from"
+u00350	medium	added-content	，因此此类任务的结果	，此类任务的结果	source joins with "and"; added causal "therefore"
+u00355	low	readability	我们不将此解读为相对于在 Mythos Preview 上已观察到的斜率变化而言的又一次斜率变化	我们不将此解读为在 Mythos Preview 上已观察到的斜率变化之外的又一次斜率变化	awkward nested comparison
+u00356	low	readability	Claude Mythos Preview 之前前沿的线性拟合	Claude Mythos Preview 之前的前沿的线性拟合	"之前前沿" reads ambiguously
+u00359	low	readability	但尚未达到使我们 AI 整体进展速度持续地、可归因于 AI 地翻倍的程度	但尚未达到可归因于 AI 的、使我们 AI 整体进展速度持续翻倍的程度	stacked adverbial "地" is unnatural
+u00406	low	readability	最后，在新型编译器任务	最后，Opus 5 在新型编译器任务	missing subject
+u00406	low	readability	的得分显著高于	的得分明显高于	"显著" can be read as statistical significance
+u00416	low	meaning-nuance	在内部试点使用期间的少数情况下	在内部试点使用期间的极少数情况下	"rare" rendered as "a few"

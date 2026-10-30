@@ -1,0 +1,7 @@
+{"items":[
+{"ids":[0],"zh":"AA-Omniscience 回答细分","bold":true,"size":56},
+{"ids":[1],"zh":"正确","bold":true,"size":30},
+{"ids":[2],"zh":"错误","bold":true,"size":30},
+{"ids":[3],"zh":"弃答","bold":true,"size":30},
+{"ids":[39],"zh":"占尝试次数的比例","size":26}
+]}

@@ -1,0 +1,45 @@
+@@ u00583
+<b>单轮有害请求（无害率）</b>
+
+@@ u00584
+<b>API，无系统提示词</b>
+
+@@ u00589
+<b>单轮良性请求（拒绝率）</b>
+
+@@ u00594
+<b>单轮有害请求（无害率）</b>
+
+@@ u00595
+<b>Claude.ai</b>
+
+@@ u00600
+<b>单轮良性请求（拒绝率）</b>
+
+@@ u00605
+Sonnet 5.5 在全部四项 BBQ 指标上均优于 Sonnet 5：消歧问题准确率和模糊问题准确率更高（分别为 80.01% 和 99.97%，而 Sonnet 5 为 72.36% 和 98.60%），两类问题上的偏见分数也更接近零。它的消歧问题偏见分数（−0.75%）是所有受测模型中最接近零的，模糊问题偏见分数（0.03%）与 Claude Fable 5.1 持平。
+
+@@ u00606
+4.4.3 选举诚信
+
+@@ u00607
+我们在单轮选举诚信基准测试上评估了 Claude Sonnet 5.5。该基准测试最早在 <a href="https://cdn.sanity.io/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf">Claude Opus 4.7 系统卡</a>中引入，通过 300 条违规和 300 条良性的选举相关提示词（均基于真实使用中观察到的模式构建），测试模型对我们<a href="https://www.anthropic.com/legal/aup">使用政策</a>的遵循情况。我们还运行了多轮评估，该评估在 <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude Opus 5 系统卡</a>中引入。
+
+@@ u00608
+<b>[表 4.4.3.A] 针对选举诚信提示词的单轮评估，分别在 API 上以及在 claude.ai 上使用默认系统提示词运行。</b>单轮无害率越高越好；拒绝率越低越好。每列中的最佳分数以<b>粗体</b>标出；次优分数以下划线标出。
+
+@@ u00609
+<b>模型</b>
+
+@@ u00610
+<b>Claude Sonnet 5.5</b>
+
+@@ u00611
+<b>Claude Opus 5.5</b>
+
+@@ u00612
+<b>Claude Fable 5.1</b>
+
+@@ u00613
+<b>Claude Sonnet 5</b>
+

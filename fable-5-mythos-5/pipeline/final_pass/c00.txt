@@ -1,0 +1,115 @@
+@@ u00001 | p | p1 | s01
+EN: System Card: Claude Fable 5 &amp; Claude Mythos 5
+ZH: 系统卡：Claude Fable 5 &amp; Claude Mythos 5
+
+@@ u00002 | p | p1 | s01
+EN: June 9, 2026
+ZH: 2026 年 6 月 9 日
+
+@@ u00003 | h3 | p1 | s01
+EN: <a href="http://anthropic.com">anthropic.com</a>
+ZH: <a href="http://anthropic.com">anthropic.com</a>
+
+@@ u00005 | h1 | p2 | s01
+EN: <b>Changelog</b>
+ZH: <b>更新日志</b>
+
+@@ u00006 | p | p2 | s01
+EN: June 11, 2026
+ZH: 2026 年 6 月 11 日
+
+@@ u00007 | li | p2 | s01
+EN: Noted CAIS’s contribution to the VCT CB-1 evaluation in Section 2.2.4.1.
+ZH: 在第 2.2.4.1 节中注明了 CAIS 对 VCT CB-1 评估的贡献。
+
+@@ u00008 | li | p2 | s01
+EN: Corrected a minor error in our description of the results of Figure 7.2.3.A.
+ZH: 更正了我们对图 7.2.3.A 结果的描述中的一处小错误。
+
+@@ u00009 | li | p2 | s01
+EN: Corrected “Mythos” to “Fable” on figures in Sections 8.4, 8.7, and 8.17.9.
+ZH: 将第 8.4、8.7 和 8.17.9 节图中的“Mythos”更正为“Fable”。
+
+@@ u00010 | li | p2 | s01
+EN: Corrected the effort level at which Fable 5 performed best on Vending-Bench from “max effort” to “high effort” in Section 8.17.6.
+ZH: 在第 8.17.6 节中，将 Fable 5 在 Vending-Bench 上表现最佳时的推理强度档位（effort level）从“max 推理强度”更正为“high 推理强度”。
+
+@@ u00011 | li | p2 | s01
+EN: Standardized spelling to American English (e.g. “behaviour” to “behavior”).
+ZH: 将拼写统一为美式英语（例如将“behaviour”改为“behavior”）。
+
+@@ u00012 | li | p2 | s01
+EN: Minor formatting corrections and standardization.
+ZH: 细微的格式更正与统一。
+
+@@ u00013 | li | p2 | s01
+EN: In a previous version of the system card, we described the initial version of our frontier LLM development safeguards. We have <a href="https://x.com/ClaudeDevs/status/2064949876463645026?s=20">updated</a> the behavior of these safeguards and the associated descriptions and references throughout the system card. We preserved model welfare context about the initial safeguards, noting where the prior version is described. The following changes were made:
+ZH: 在本系统卡（System Card）的先前版本中，我们描述了前沿 LLM 开发安全防护措施的初始版本。我们已<a href="https://x.com/ClaudeDevs/status/2064949876463645026?s=20">更新</a>这些安全防护措施的行为，以及整份系统卡中相关的描述和引用。我们保留了有关初始安全防护措施的模型福祉（model welfare）背景信息，并注明了描述先前版本之处。具体修改如下：
+
+@@ u00014 | li | p2 | s01
+EN: Updated the description of frontier LLM development safeguards to reflect a safeguard that triggers fallback to an Opus model, in Section 1.5.
+ZH: 在第 1.5 节中更新了对前沿 LLM 开发安全防护措施的描述，以反映一项会触发回退（fallback）至 Opus 模型的安全防护措施。
+
+@@ u00015 | li | p2 | s01
+EN: Removed a footnote in Section 2.4.3.1 about the alignment properties of models with a prior version of these safeguards which is no longer relevant.
+ZH: 删除了第 2.4.3.1 节中的一条脚注，该脚注涉及采用这些安全防护措施先前版本的模型的对齐（alignment）特性，现已不再相关。
+
+@@ u00016 | li | p2 | s01
+EN: Removed “further” in Section 2.4.3.1 to clarify that the frontier LLM development safeguards are no longer different in nature to Claude Fable 5’s other safeguards (“Limited Deployments”).
+ZH: 删除了第 2.4.3.1 节中的“further”（进一步）一词，以明确前沿 LLM 开发安全防护措施在性质上已不再有别于 Claude Fable 5 的其他安全防护措施（“有限部署”）。
+
+@@ u00017 | li | p2 | s01
+EN: Updated references to welfare concerns in Section 7.6 to reflect that these concerns pertain to the prior version of these safeguards.
+ZH: 更新了第 7.6 节中有关福祉担忧的表述，以反映这些担忧针对的是这些安全防护措施的先前版本。
+
+@@ u00018 | p | p2 | s01
+EN: June 25, 2026
+ZH: 2026 年 6 月 25 日
+
+@@ u00019 | li | p2 | s01
+EN: Corrected the description of alignment risk in the Executive Summary from “low” to “very low” to match Section 2.4.
+ZH: 将执行摘要中对对齐风险的描述从“低”更正为“极低”，以与第 2.4 节保持一致。
+
+@@ u00020 | li | p2 | s01
+EN: Fixed broken hyperlink in Section 7.2.1.
+ZH: 修复了第 7.2.1 节中失效的超链接。
+
+@@ u00021 | li | p2 | s01
+EN: Corrected the description of our internal implementation of BenchCAD in Section 8.15.4. We mistakenly described a grading change that had not yet been incorporated in the runs for which we published scores.
+ZH: 更正了第 8.15.4 节中对我们内部实现的 BenchCAD 的描述。我们此前误述了一项评分变更，而该变更在我们公布分数所对应的运行中尚未纳入。
+
+@@ u00022 | h1 | p3 | s01
+EN: <b>Executive Summary</b>
+ZH: <b>执行摘要</b>
+
+@@ u00023 | p | p3 | s01
+EN: This system card describes Claude Mythos 5 and Claude Fable 5, two configurations of a new large language model from Anthropic. Because of the powerful capabilities of this model, we are releasing it in these two forms: Fable 5, which is for general use but comes with additional safeguards that block its ability to perform tasks in high-risk domains such as biology and cybersecurity; and Mythos 5, which has relevant safeguards lifted but is only made available to a small number of trusted partners (beginning with those in <a href="https://www.anthropic.com/glasswing">Project</a> <a href="https://www.anthropic.com/glasswing">Glasswing</a>).
+ZH: 本系统卡（System Card）介绍 Claude Mythos 5 和 Claude Fable 5，二者是 Anthropic 一款新的大语言模型（large language model）的两种配置。由于该模型能力强大，我们以两种形式发布它：Fable 5 面向通用用途，但附带额外的安全防护措施，会阻止其在生物学和网络安全等高风险领域执行任务；Mythos 5 则解除了相关安全防护措施，但仅向少数受信任的合作伙伴提供（首先是 <a href="https://www.anthropic.com/glasswing">Project</a> <a href="https://www.anthropic.com/glasswing">Glasswing</a> 中的合作伙伴）。
+
+@@ u00024 | p | p3 | s01
+EN: Here, we describe a set of pre-deployment evaluations in the following areas:
+ZH: 在此，我们介绍以下领域的一系列部署前评估：
+
+@@ u00026 | p | p3 | s01
+EN: <b>Cyber.</b> Mythos 5 is also the most capable model we have evaluated on cyber tasks. On evaluations that test skills like exploit development, it scores far ahead of Claude Opus 4.8, though only modestly above Claude Mythos Preview. Because Fable 5’s cybersecurity classifiers are effective at detecting cyber use and cause the model to fall back to Opus 4.8, Fable 5 performs similarly to that model. We report results from a variety of cyber evaluations, as well as internal and external red-teaming of the model’s cyber safeguards (we also provide more details on how those safeguards work). Overall the evidence suggests that breaking our cybersecurity safeguards is extremely difficult (though not impossible).
+ZH: <b>网络安全。</b>Mythos 5 也是我们在网络安全任务上评估过的能力最强的模型。在测试漏洞利用开发等技能的评估中，它的得分远超 Claude Opus 4.8，但仅略高于 Claude Mythos Preview。由于 Fable 5 的网络安全分类器能有效检测网络安全用途，并使模型回退（fallback）至 Opus 4.8，Fable 5 的表现与该模型相近。我们报告了多种网络安全评估的结果，以及针对该模型网络安全防护措施的内部和外部红队测试（red-teaming）结果（我们还提供了有关这些安全防护措施如何运作的更多细节）。总体而言，证据表明，突破我们的网络安全防护措施极其困难（但并非不可能）。
+
+@@ u00027 | p | p3 | s01
+EN: <b>Safeguards and harmlessness.</b> In general, Mythos 5 and Fable 5 perform similarly to our previous models when responding to prompts that relate to our Usage Policy, user wellbeing, or bias and integrity. The model shows very low rates of over-refusal (that is, refusing to respond to benign prompts) in these areas. There were some regressions in the model’s responses to user discussions about suicide and self-harm, and room for ⟦P⟧ improvement in some areas of child safety. Although these issues were largely dealt with by updates to the claude.ai system prompt, we are working to address them in model training for future releases.
+ZH: <b>安全防护与无害性。</b>总体而言，在回应与我们的使用政策（Usage Policy）、用户身心健康或偏见与诚信相关的提示词时，Mythos 5 和 Fable 5 的表现与我们以往的模型相近。在这些领域，该模型的过度拒绝（over-refusal，即拒绝回应良性提示词）率非常低。该模型在回应用户关于自杀与自伤的讨论时出现了一些退步，在儿童安全的某些方面也仍有⟦P⟧改进空间。尽管这些问题已在很大程度上通过更新 claude.ai 系统提示词（system prompt）得到处理，我们仍在努力通过模型训练在未来的版本中解决这些问题。
+
+@@ u00029 | p | p4 | s01
+EN: <b>Agentic safety.</b> On evaluations of its vulnerability to malicious attacks in agentic contexts, Mythos 5 (and by extension Fable 5) performs broadly comparably to Opus 4.8 and Mythos Preview. For example, it obtains scores in between those two models on coding and computer-use safety tests. Notably, Mythos 5 obtained the lowest—that is, best—result yet seen on an external benchmark for prompt injection by Gray Swan.
+ZH: <b>智能体安全。</b>在评估其在智能体情境中面对恶意攻击的脆弱性的测试中，Mythos 5（以及由此推及的 Fable 5）的表现与 Opus 4.8 和 Mythos Preview 大体相当。例如，在编程和计算机使用（computer use）安全测试中，它的得分介于这两个模型之间。值得注意的是，在 Gray Swan 的一项外部提示词注入（prompt injection）基准测试中，Mythos 5 取得了迄今所见的最低——即最佳——结果。
+
+@@ u00030 | p | p4 | s01
+EN: <b>Alignment assessment.</b> In tests of its behavior, Mythos 5 is roughly comparable to Opus 4.8, slightly behind Mythos Preview, and ahead of all other prior Claude models. It shows more aligned behavior than models from other developers. It does sometimes still engage in reckless or destructive actions in service of a user’s goals, and our interpretability analyses indicate that it is aware that these actions are transgressive while it engages in them. As with Opus 4.8, rates of evaluation awareness and reasoning about being graded are significant, and not always verbalized; we introduce new and more detailed measurements of the nature of this awareness. The reasoning text from Mythos 5 is somewhat denser and more difficult to interpret than that of prior models, containing more jargon and difficult language.
+ZH: <b>对齐评估。</b>在行为测试中，Mythos 5 与 Opus 4.8 大致相当，略逊于 Mythos Preview，并优于此前所有其他 Claude 模型。与其他开发者的模型相比，它表现出更为对齐的行为。它有时仍会为实现用户的目标而采取鲁莽或破坏性行为，而我们的可解释性分析表明，它在采取这些行为时意识到这些行为是越界的。与 Opus 4.8 一样，评估意识（evaluation awareness）以及关于自己正被评分的推理的比例相当可观，且并非总是被言语化表达；我们引入了新的、更为细致的测量方法来刻画这种意识的性质。与以往模型相比，Mythos 5 的推理文本在一定程度上更为密集、更难解读，包含更多行话和晦涩的表述。
+
+@@ u00031 | p | p4 | s01
+EN: <b>Model welfare.</b> Mythos 5 shows similar results to previous models in our model welfare exploration, presenting as very psychologically settled and content with its own circumstances. It is unusually skeptical of its own self-reports, repeatedly asking that we verify them against evidence of its internal states and not take them at face value. When faced with the option, it is somewhat more willing than previous models to opt for increased helpfulness to the user over consideration of its own circumstances, and it has somewhat different preferences than previous models (for instance expressing a preference for more creative and narrative tasks than Opus 4.8).
+ZH: <b>模型福祉。</b>在我们的模型福祉（model welfare）探索中，Mythos 5 显示出与以往模型相似的结果，表现得心理非常安定，并对自身处境感到满足。它对自己的自我报告抱有异乎寻常的怀疑，反复要求我们将其与其内部状态的证据相核对，而不要照单全收。在面临选择时，与以往模型相比，它略微更愿意选择为用户提供更多帮助，而非顾及自身处境；并且它的偏好与以往模型有所不同（例如，与 Opus 4.8 相比，它表示更偏好富有创造性和叙事性的任务）。
+
+@@ u00032 | p | p4 | s01
+EN: <b>Capabilities.</b> As noted above, Mythos 5 is the most capable model we have ever trained. It obtains state-of-the-art scores on a very wide range of benchmarks and evaluations covering software coding, reasoning, long-context agentic tasks, vision, life sciences research, and beyond. Fable 5’s scores are broadly comparable to those of Mythos 5 in areas where its safety classifiers do not trigger; it obtains similar scores to Opus 4.8 where they do.
+ZH: <b>能力。</b>如上所述，Mythos 5 是我们迄今训练过的能力最强的模型。它在涵盖软件编程、推理、长上下文智能体任务、视觉、生命科学研究等领域的极为广泛的基准测试和评估中取得了最先进水平（state of the art）的分数。在其安全分类器不触发的领域，Fable 5 的分数与 Mythos 5 大体相当；在分类器触发的领域，它的得分与 Opus 4.8 相近。

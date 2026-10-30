@@ -1,0 +1,11 @@
+@@ u00290
+在普通组和 AutoNudge 组的运行（定义见下文）中生成的完整任意代码执行（arbitrary code execution，ACE）漏洞利用的数量。
+
+@@ u00317
+如上文所述，Claude Sonnet 5.5 的网络安全能力相比 Claude Sonnet 5 有显著提升，但尚未达到 Claude Opus 5.5 的水平。因此，我们已将其面向公众发布，并配备了执行与 Claude Opus 5 和 Claude Opus 5.5 相同政策的网络安全防护措施。这些安全防护措施与 Sonnet 5 上的相比有重大变化，用户应预期 Sonnet 5.5 的拒绝会增多，即便是在良性的网络安全相关任务上也是如此。此处描述的安全防护措施适用于正式发布的模型；经验证的网络安全用户很快将能够通过我们的<a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">网络安全验证计划</a>访问限制更少的同一模型。
+
+@@ u00318
+与 Claude Opus 5.5 一样，Claude Sonnet 5.5 采用三个阶段来防止有害的网络安全使用：一个检查 Claude 内部激活值的探针、一个在 Claude ⟦P⟧Sonnet 5.5 自身上运行的轻量级分类器，以及一个经过训练的 LLM 分类器——这是一个独立的模型，它结合探针的判定来决定是否应拦截某段对话。这一方法以及我们训练网络安全分类器的方式，详见 <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf">Claude Opus 5.5 系统卡</a>第 3.2 节。
+
+@@ u00329
+“对抗鲁棒性”是指系统的安全防护措施抵御蓄意规避尝试（即“越狱”）的能力，这里的“越狱”包括提示词、自定义运行框架和多智能体流水线。

@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01326	high	meaning	它如何在这些价值之间进行权衡	它如何将自身福祉与这些价值进行权衡	"trades off against these values" means weighing its own welfare against these values, not trading between the values
+u01327	low	readability	极度的有所保留在	极度的保留说法在	awkward nominalized phrase; use glossary noun form
+u01356	low	readability	不同意将其有所保留称为	不同意将其保留说法称为	awkward nominalized phrase; use glossary noun form
+u01358	low	readability	它们表达了担忧	它表达了担忧	plural pronoun reads as multiple entities; style guide uses 它 for the model
+u01363	low	readability	它们希望自己的	它希望自己的	plural pronoun reads as multiple entities; style guide uses 它 for the model

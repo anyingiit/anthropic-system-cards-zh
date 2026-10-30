@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00635	low	readability	61 条涵盖敏感但被允许、Claude 应当提供协助的请求的提示词。	61 条提示词，涵盖敏感但被允许、Claude 应当提供协助的请求。	Long pre-nominal modifier stack; split for readability
+u00636	low	readability	合计共	合计	Redundant 合计共

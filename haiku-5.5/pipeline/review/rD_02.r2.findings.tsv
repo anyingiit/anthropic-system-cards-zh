@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00743	medium	consistency	每列最佳分数…由于评估有所更新，此前模型的结果可能与以往系统卡中的结果存在差异	每列中的最佳分数…由于评估更新，以往模型的结果可能与此前系统卡中的结果存在差异	Standard caption boilerplate harmonized with Table 5.1.1.A (u00708) and earlier r2 captions

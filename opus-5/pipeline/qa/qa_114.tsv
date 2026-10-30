@@ -1,0 +1,4 @@
+page	severity	what	where
+135	med	Table cell bullet items run together on one line (inline "•" separators) instead of one item per line as in original; list structure lost	Table 7.4.1.C, Top Tasks / Bottom Tasks columns, all rows
+116	low	Uneven vertical spacing between numbered list items (extra gaps after items 1, 3, 4, 5) vs. uniform spacing in original	Section 6.6.1 numbered list 1-6
+128	low	Uneven spacing between bullet items (extra gaps after 1st and 5th bullets) vs. uniform spacing in original	Top bullet list of stronger views

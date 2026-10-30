@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01921	medium	tag	<b>…按 ELO 分数排列的…摘要</b>	<b>…摘要</b>（按 ELO 分数）	"by ELO score" is outside the bold in source; moved out of <b>
+u01935	low	accuracy	在进行…实验之前被征询意见	就…实验被征询意见	source says consulted "about", not "before"
+u01936	low	readability	…的担忧，在排名上升幅度最大	…的担忧这两项干预的排名上升幅度最大	awkward subject-predicate structure
+u01936	low	readability	是否会产生分量	是否真的会有分量	unnatural rendering of "carry weight"

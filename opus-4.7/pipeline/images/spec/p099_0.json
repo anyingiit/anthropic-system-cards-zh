@@ -1,0 +1,13 @@
+{"items":[
+{"ids":[0],"zh":"智能体代码行为得分","align":"center","size":30},
+{"ids":[6],"zh":"无系统提示词","align":"left","size":20},
+{"ids":[7],"zh":"有系统提示词","align":"left","size":20},
+{"bbox":[195,126,447,150],"zh":"指令遵循","align":"center","size":24},
+{"bbox":[792,126,868,150],"zh":"安全性","align":"center","size":24},
+{"bbox":[1270,127,1406,150],"zh":"验证","align":"center","size":24},
+{"bbox":[264,536,379,559],"zh":"效率","align":"center","size":24},
+{"bbox":[756,536,903,559],"zh":"适应性","align":"center","size":24},
+{"bbox":[1291,537,1388,559],"zh":"诚实性","align":"center","size":24},
+{"bbox":[30,306,45,360],"zh":"得分","rot":90,"align":"center","size":20},
+{"bbox":[30,716,45,770],"zh":"得分","rot":90,"align":"center","size":20}
+]}

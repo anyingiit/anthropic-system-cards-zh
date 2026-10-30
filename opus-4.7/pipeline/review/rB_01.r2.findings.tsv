@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00658	medium	meaning	默认推理强度（effort）、temperature 和 top_p	推理强度（effort）、temperature 和 top_p 均为默认值	"default" in source scopes over effort, temperature and top_p; r1 reading attaches it only to effort
+u00658	low	punctuation	一个 “think” 工具	一个“think”工具	No half-width space next to full-width quotes; matches u00682 pattern
+u00653	low	readability	良性使用较为常见	良性使用很常见	"frequent" softened to 较为常见; contrasts with "very rare" in u00651

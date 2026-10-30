@@ -1,0 +1,5 @@
+{"items":[
+{"ids":[0],"zh":"ARC-AGI-2：得分与每任务成本","bold":true,"align":"center"},
+{"ids":[40],"zh":"每任务成本（美元，对数刻度）","align":"center","size":28},
+{"bbox":[22,540,56,682],"rot":90,"zh":"得分（%）","align":"center","size":27,"color":"#1a1a1a"}
+]}

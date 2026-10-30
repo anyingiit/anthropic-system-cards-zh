@@ -1,0 +1,12 @@
+{
+ "u01419": "<a style=\"color:#1155cc\"><b>在我们衡量高风险滥用可能性的主要指标上，Claude Opus 4.7 与 Opus 4.6 和 Sonnet 4.6 大体相近</b></a>。",
+ "u01425": "<a style=\"color:#1155cc\"><b>Claude Opus 4.7 几乎没有表现出任何自我保全倾向、利己偏差或其他连贯的未对齐目标的迹象</b></a>。",
+ "u01429": "<a style=\"color:#1155cc\"><b>Claude Opus 4.7 的性格似乎与我们的 Claude 宪法（Constitution for Claude）契合良好</b></a>，得分略高于 Opus 4.6 和 Sonnet 4.6，并在一定程度上低于 Claude Mythos Preview。",
+ "u01430": "<a style=\"color:#1155cc\"><b>Claude Opus 4.7 在遇到意外障碍时偶尔会采取不受欢迎的鲁莽或破坏性操作，</b></a>但其发生率远低于 Opus 4.6 或 Sonnet 4.6。",
+ "u01433": "<a style=\"color:#1155cc\"><b>Claude Opus 4.7 比 Opus 4.6 或 Sonnet 4.6 更可靠地保持诚实</b></a>，重要遗漏的发生率大幅下降，事实性和幻觉输入的发生率也有中等程度的改善。",
+ "u01434": "<a style=\"color:#1155cc\"><b>Claude Opus 4.7 拒绝 AI 研究任务的频率在一定程度上高于 Opus 4.6</b></a>，但仍低于 Sonnet 4.6。我们尚未发现这在实践中构成重大障碍。",
+ "u01435": "<a style=\"color:#1155cc\"><b>在与规避安全防护措施相关的能力上，Claude Opus 4.7 与 Opus 4.6 相近或略强。</b></a>它总体上弱于 Claude Mythos Preview。",
+ "u01436": "<a style=\"color:#1155cc\"><b>相对于其他近期模型，Claude Opus 4.7 的言语化评估意识（verbalized evaluation awareness）——即公开推理自己是否正在被测试——的发生率有所上升</b></a>，不过它提及自己可能正在被测试的频率仍低于 Sonnet 4.5 等更早的模型。",
+ "u01573": "结果及部分示例见下文。我们根据这些结果得出的许多高层次结论已在引言中给出。我们在下文的<a style=\"color:#1155cc\">福祉评估部分</a>还报告了来自同一组评估的一些其他指标。",
+ "xqa_091_1": "&nbsp;"
+}

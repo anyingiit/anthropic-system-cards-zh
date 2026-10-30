@@ -1,0 +1,5 @@
+page	severity	what	where
+159	low	Edit-frequency column text noticeably smaller than other cells; section headings (e.g. "§ 缺陷与错误") run inline into the quote instead of on their own line	Table 7.4.3.A, columns 1-2
+164	low	Uneven vertical gaps between bullet items (extra space after some bullets)	Welfare traits bullet list
+170	low	Effort-level point labels (Low/Medium/High/Extra high/Max) left in English while axis titles were translated	Figure 8.4.A chart
+173	low	Effort-level point labels (Low/Medium/High/Extra high/Max) left in English while axis titles were translated	Figure 8.8.A chart

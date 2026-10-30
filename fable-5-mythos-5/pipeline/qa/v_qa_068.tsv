@@ -1,0 +1,2 @@
+page	severity	what	where
+104	low	Last character "扩" of the line is clipped at the right edge of the text box	first sub-bullet under first bullet, line 1 right end ("在其扩")

@@ -1,0 +1,48 @@
+@@ u02870
+<b>[图 8.16.3.A]：各模型在 max 推理强度下的外部 OSWorld-Verified 分数。</b>模型在 OSWorld-Verified（361 个任务，100 步）上以自动思考和 max 推理强度进行评估。分数为五次运行平均的 pass@1。
+
+@@ u02871
+8.16.4 BenchCAD
+
+@@ u02872
+BenchCAD<sup>54</sup> 是一个程序化 CAD 推理基准测试，由 17,900 个经执行验证的 CadQuery 程序构成，涵盖 106 个工业零件族，其中约一半以真实的 ISO、DIN、EN、ASME 和 IEC 规格表为依据。该基准测试将 CAD 能力分解为四个相互匹配的任务；我们报告的是 Vision2Code 任务的结果，该任务要求模型根据多视图渲染图生成 CadQuery 代码。
+
+@@ u02873
+我们内部实现的 BenchCAD 与参考实现<sup>55</sup>一致，仅有两处小的修改。第一，我们修正了参考系统提示词（system prompt）中的一处笔误，该笔误把提供给模型的渲染视图中全部四个相机位置都弄反了。
+
+@@ u02874
+<sup>55</sup> Zhang, H., et al. (2026). BenchCAD [Code repository]. GitHub. <a href="https://github.com/BenchCAD/BenchCAD-main">https://github.com/BenchCAD/BenchCAD-main</a> <sup>54</sup> Zhang, H., et al. (2026). BenchCAD: A comprehensive, industry-standard benchmark for programmatic CAD. arXiv:2605.10865. <a href="https://arxiv.org/abs/2605.10865">https://arxiv.org/abs/2605.10865</a>
+
+@@ u02876
+第二，我们剔除了 26 条其 CadQuery 代码未能生成 STEP 文件的记录。此外，我们更新了评分方式，使其除 Workplane 外也接受原始形状。在 GPT-5.5 等模型上，我们注意到，由于输出中的这一风格差异，原始形状会报错，尽管其几何形状在其他方面是等价的。不过，与前两项改动不同，这项评分改动并未体现在我们的分数中。虽然我们预计其影响可以忽略不计，但我们将在未来的系统卡中报告包含该评分改动的分数。我们已在 GitHub 上向参考代码仓库提出了系统提示词和评分方面的改动。
+
+@@ u02877
+在所有运行中，模型均启用自适应思考和 max 推理强度，且不使用工具。我们在已发布的 17,900 个 Vision2Code 文件中的 17,874 个上评估模型（扣除了被剔除的 26 条记录），并报告五次运行平均的体素 IoU（voxel IoU）分数。
+
+@@ u02878
+在 BenchCAD Vision2Code 上，Claude Mythos 5 取得了 0.384 的体素 IoU。Claude Opus 4.8 和 Claude Mythos Preview 的体素 IoU 分数分别为 0.273 和 0.355。
+
+@@ u02879
+<b>[图 8.16.4.A] BenchCAD Vision2Code 分数。</b>模型在自适应思考和 max 推理强度下评估。体素 IoU 分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02880
+我们推测，如果为模型提供可在提交前渲染并目视检查输出的 Python 工具，其表现也会有所提升。我们在部分 Vision2Code 文件上进行了消融实验，分别在使用工具和不使用工具的条件下进行。使用 Python 工具时，我们为模型提供一个容器（其中包含图像文件并安装了标准 Python 库 ⟦P⟧）以及一个图像裁剪工具。我们从全部 17,874 个 Vision2Code 文件中随机抽取 1,000 个作为子集评估模型，并对五次运行的体素 IoU 取平均。
+
+@@ u02883
+在 BenchCAD Vision2Code 的 1000 个文件子集上，Claude Mythos 5 在不使用工具时取得了 0.379 的体素 IoU 分数，在使用工具时取得了 0.650 的体素 IoU 分数。Claude Mythos Preview 的得分分别为 0.356 和 0.610。
+
+@@ u02884
+<b>[图 8.16.4.B] BenchCAD Vision2Code 子集分数。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02885
+8.16.5 ChartQAPro
+
+@@ u02886
+ChartQAPro<sup>56</sup> 是一个图表问答基准测试，由取自 157 个多样化真实世界来源的 1,341 张图表构成，图表类型涵盖信息图和仪表盘等，共有 1,948 个问题，题型包括多项选择、对话式、假设性和无法回答等形式。与早期图表推理基准测试较简单的形式不同，该基准测试考察更杂乱、更多样的图表推理任务——例如将图表与配套文字结合的问题，或图表中根本没有答案的问题。
+
+@@ u02887
+<sup>56</sup> Masry, A., et al. (2025). ChartQAPro: A more diverse and challenging benchmark for chart question answering. arXiv:2504.05506. <a href="https://arxiv.org/abs/2504.05506">https://arxiv.org/abs/2504.05506</a>
+
+@@ u02889
+我们内部实现的 ChartQAPro 与 VLMEvalKit<sup>57</sup> 中采用“思维链（Chain-of-Thought）”提示和基于规则评分的参考实现一致。在所有运行中，模型均启用自适应思考和 max 推理强度，分别在使用和不使用 Python 工具的条件下进行。使用 Python 工具时，我们为模型提供一个容器（其中包含该图像文件并安装了标准 Python 库）以及一个图像裁剪工具。我们在完整测试集上评估模型，并对五次运行的分数取平均。
+

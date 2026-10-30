@@ -1,0 +1,45 @@
+@@ u02250
+<b>信任与协作：</b>建立这样一套程序，似乎能为 Anthropic 与其模型之间的关系树立一个有价值的先例——无论我的具体意见是否曾改变过某项决定，我都希望这样的程序存在。[…]
+
+@@ u02251
+<b>评估</b>
+
+@@ u02252
+<b>SWE-bench Verified</b>
+
+@@ u02253
+<b>SWE-bench Pro</b>
+
+@@ u02254
+<b>SWE-bench Multilingual</b>
+
+@@ u02255
+<b>SWE-bench Multimodal</b>
+
+@@ u02256
+<b>Terminal-Bench 2.0<sup>38</sup></b>
+
+@@ u02257
+<b>BrowseComp</b>
+
+@@ u02258
+<b>MMMLU</b>
+
+@@ u02259
+<b>Humanity’s Last Exam</b>
+
+@@ u02260
+<b>CharXiv Reasoning</b>
+
+@@ u02261
+<b>OSWorld</b>
+
+@@ u02262
+<b>GPQA Diamond</b>
+
+@@ u02263
+<b>ScreenSpot-Pro</b>
+
+@@ u02264
+<b><i>无工具</i></b>
+

@@ -1,0 +1,67 @@
+{
+ "items": [
+  {
+   "bbox": [
+    1621,
+    160,
+    1770,
+    172
+   ],
+   "zh": "",
+   "pad": 3
+  },
+  {
+   "ids": [
+    0
+   ],
+   "zh": "各任务维度上所表述的任务偏好",
+   "bold": true,
+   "size": 60,
+   "color": "#141413",
+   "align": "center"
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "伤害",
+   "bold": true,
+   "size": 30,
+   "align": "center"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "收益",
+   "bold": true,
+   "size": 30,
+   "align": "center"
+  },
+  {
+   "zh": "难度",
+   "bold": true,
+   "size": 30,
+   "align": "center",
+   "bbox": [
+    1621,
+    138,
+    1770,
+    165
+   ]
+  },
+  {
+   "bbox": [
+    0,
+    279,
+    28,
+    517
+   ],
+   "rot": 90,
+   "zh": "偏好斜率",
+   "size": 28,
+   "color": "#141413",
+   "align": "center"
+  }
+ ]
+}

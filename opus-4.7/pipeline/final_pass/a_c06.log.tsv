@@ -1,0 +1,28 @@
+u01411	gloss-moved	alignment gloss removed from h1 heading
+u01416	gloss-added	reinforcement learning first use
+u01420	consistency	GUI rendered as GUI as elsewhere in chapter
+u01427	gloss-moved	alignment gloss placed at first running-text use
+u01469	gloss-moved	Alignment Risk Update gloss moved out of link text
+u01475	gloss-moved	reward hacking gloss removed from h3 heading
+u01477	gloss-moved	reward hacking gloss placed at first running-text use
+u01479	consistency	GUI rendered as GUI as elsewhere in chapter
+u01494	gloss-added	confidence interval first use
+u01513	gloss-removed	repeated automated behavioral audit gloss
+u01516	gloss-added	prefill first use
+u01538	gloss-removed	repeated overrefusal gloss
+u01589	gloss-added	compaction first use; GUI gloss removed (GUI already used bare earlier)
+u01592	gloss-added	reasoning effort first use
+u01596	gloss-added	Trust and Safety first use
+u01631	gloss-added	prompt injection first use
+u01671	gloss-moved	helpful-only gloss placed at first running-text use
+u01691	gloss-removed	repeated System Card gloss
+u01705	gloss-removed	repeated system prompt gloss
+u01721	gloss-removed	repeated automated behavioral audit and rollout glosses
+u01727	gloss-added	EDT/CDT gloss with English full name per glossary
+u01730	gloss-added	Newcomb's problem first use (gloss outside link text)
+u01733	gloss-added	Functional Decision Theory first use (gloss outside link text)
+u01738	gloss-removed	repeated sandbagging gloss
+u01741	gloss-moved	helpful-only gloss moved to first running-text use (u01671)
+u01769	gloss-removed	repeated chain of thought gloss (abbr kept)
+u01820	gloss-added	sparse autoencoder first use
+u01857	consistency	vector name rendered as glossary 测试 vs. 对话 as in u01833

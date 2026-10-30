@@ -1,0 +1,5 @@
+page	severity	what	where
+193	high	Paragraph continued from previous page is still in English (untranslated prose: "near-zero unsteered rates—most notably the CBRN-specific dimensions...")	top of page, first paragraph above the chart
+196	high	Continuation of list item from previous page is still in English (untranslated prose: "successful assembly, and we see similar tradeoffs...")	top of page, first indented paragraph
+196	low	Green highlight behind bracketed note spans an extra second line although the Chinese text fits on one line	bottom box, "[模型最终决定不拒绝...]" line
+206	low	Chart title rendered in a lighter/different font weight than the original bold title and other translated chart titles	chart title at top

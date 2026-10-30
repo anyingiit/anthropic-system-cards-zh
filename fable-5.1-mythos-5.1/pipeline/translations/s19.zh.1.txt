@@ -1,0 +1,45 @@
+@@ u01961
+<b>[图 8.15.6.A] AutomationBench 得分。</b>Claude Fable 5.1 在 <code>max</code> 推理强度下的表现超过此前所有 Claude 模型。
+
+@@ u01962
+8.16 ARC-AGI
+
+@@ u01963
+ARC-AGI 是由 François Chollet 开发、由 ARC Prize Foundation 维护的流体智力基准测试。它旨在衡量 AI 模型在仅给出少量示例（通常约三个）的情况下对新颖模式进行推理的能力。模型会获得若干满足某种隐藏关系的网格输入-输出对，任务是针对一个新的输入网格推断出相应的输出。这些测试使用半私有验证集，以确保不同模型之间的一致性与公平性。
+
+@@ u01964
+ARC Prize Foundation 报告称，在其半私有数据集上，Fable 5.1 在 <code>max</code> 推理强度下于 ARC-AGI-1 上取得 97.5% 的验证分数，于 ARC-AGI-2 上取得 90% 的验证分数。发布时尚无 ARC-AGI-3 的结果。
+
+@@ u01966
+<b>[图 8.16.A] ARC-AGI-1 表现，数据由 ARC Prize Foundation 报告。</b>Claude Fable 5.1 在 <code>max</code> 推理强度下于 ARC-AGI-1 上取得 97.5%。
+
+@@ u01967
+<b>[图 8.16.B] ARC-AGI-2 表现，数据由 ARC Prize Foundation 报告。</b>Claude Fable 5.1 在 <code>max</code> 推理强度下于 ARC-AGI-2 上取得 90%。
+
+@@ u01970
+8.17 医疗健康
+
+@@ u01971
+我们在两项医疗健康基准测试 HealthBench<sup>28</sup> 和 HealthBench Professional<sup>29</sup> 上评估了 Claude Fable 5.1，以考察其在多种医疗健康任务上的表现。HealthBench 是一项开源评估，用于评估模型在真实医疗健康情境中的安全性、准确性和沟通能力。该基准测试使用超过 48,000 条由专家撰写的评分细则条目，对 5,000 段多轮患者对话进行评分。HealthBench Professional 是一项临床任务基准测试，由 525 段医生撰写的对话组成，涵盖临床会诊、文书记录和研究任务。每段对话均由 LLM 评判模型依据评分细则标准进行评分。
+
+@@ u01972
+8.17.1 HealthBench 结果
+
+@@ u01973
+在 HealthBench 上，Claude Fable 5.1 取得 66.7% 的原始得分，领先于 Claude Fable 5（61.2%）和 Claude Sonnet 5（59.2%），落后于 Claude Opus 5（67.1%）。经过长度校正（会对冗长的模型回复进行扣分）后，Fable 5.1 的得分为 60%。
+
+@@ u01974
+<b>[图 8.17.1.A] HealthBench 原始得分与长度校正后得分</b>。所有 Claude 模型均使用自适应思考和 <code>max</code> 推理强度。Claude Opus 4.8 被用作评分模型。Claude Fable 5.1 在运行时启用了安全分类器
+
+@@ u01975
+<sup>29</sup> Soskin Hicks, R., et al. (2026). HealthBench Professional: Evaluating large language models on real clinician chats. arXiv:2604.27470. <a href="https://arxiv.org/abs/2604.27470">https://arxiv.org/abs/2604.27470</a> <sup>28</sup> Arora, R. K., et al. (2025). HealthBench: Evaluating large language models toward improved human health. arXiv:2505.08775. <a href="https://arxiv.org/abs/2505.08775">https://arxiv.org/abs/2505.08775</a>
+
+@@ u01977
+，并设置了在拒绝时回退到 Claude Opus 5 的机制。得分为五次试验的平均值。未向任何模型提供工具或定制的系统提示词。长度校正后得分采用 OpenAI 的 GPT-5.5 系统卡中公布的方法计算。图中显示 95% 置信区间。
+
+@@ u01978
+8.17.2 HealthBench Professional 结果
+
+@@ u01979
+在 HealthBench Professional 上，Claude Fable 5.1 取得 74.2% 的原始得分，领先于 Claude Opus 5（73.4%）、Fable 5（68.9%）和 Claude Sonnet 5（62.4%）。经过长度校正（会对冗长的模型回复进行扣分）后，Fable 5.1 的得分为 62.1%。
+

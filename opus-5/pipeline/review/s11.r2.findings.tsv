@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01484	medium	terminology	评判者平均评分	评判模型平均评分	judge rating refers to the LLM judge introduced in Figure 7.2.1.A (LLM 评判模型); align with glossary judge (LLM judge)
+u01459	low	gloss	模型福祉（model welfare）概述	(unchanged)	First chapter-7 occurrence of model welfare is the chapter heading u01458; gloss sits on 7.1 heading instead; leave to gloss pass

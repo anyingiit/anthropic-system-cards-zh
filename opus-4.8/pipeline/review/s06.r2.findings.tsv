@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00850	medium	terminology	模糊情境单轮评估	语境模糊单轮评估	glossary: ambiguous context evaluations = 语境模糊评估; consistent with s04/s05
+u00928	medium	terminology	模糊情境评估	语境模糊评估	same as u00850
+u00847	low	consistency	始终随时可用	随时可用	"always available" rendered 随时可用 in u00812; redundant 始终随时
+u00931	low	gloss	脚手架（scaffold）	(unchanged)	first-use gloss attaches the ML term "scaffold" (agent scaffold) to a web-dev verb inside a quoted user prompt; final gloss pass should place first-use gloss on a technical occurrence instead

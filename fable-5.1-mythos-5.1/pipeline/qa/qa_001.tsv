@@ -1,0 +1,4 @@
+page	severity	what	where
+6	med	TOC entry 2.3.1.1 is truncated ("...改变我们最近一份风险"), rest of title missing; second line left blank with only page number 34	TOC, entry 2.3.1.1
+6	med	TOC entry 2.3.3 has no page number (35 missing) and its leader line is absent	TOC, entry 2.3.3
+7	low	Page/heading number duplicated: "3.3.3 Firefox 147 147"	TOC, entry 3.3.3

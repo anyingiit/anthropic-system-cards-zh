@@ -1,0 +1,6 @@
+page	severity	what	where
+5	low	TOC entries 2.3.1.1 and 2.3.3.1 fit on one line but leave an empty line gap below them, giving uneven row spacing	TOC middle-lower, after 2.3.1.1 and 2.3.3.1
+6	low	Empty line gap left after the single-line 2.3.3.5 entry, uneven TOC spacing	TOC top, between 2.3.3.5 and 2.3.4
+37	low	Failure-pattern chips stretched much wider than labels and the description text butts directly against the chip with no space	bullet list at bottom of page
+39	low	Green highlight boxes on bracketed placeholders ([...], [Error 1], [Error 2], [Error 3]) are lost in transcript boxes (also on pp. 40-42)	transcript box
+43	low	Connector word between category chips is rendered small and grey, and the following sentence starts on a new line instead of continuing after the chips	chip row under 2.3.4 intro

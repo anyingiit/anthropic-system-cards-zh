@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01234	low	readability	它们选择的只是完成任务	它们只是选择完成任务	smoother word order; same meaning
+u01253	low	readability	开放了大得多的潜在奖励破解行为攻击面	为潜在的奖励破解行为敞开了大得多的攻击面	stacked modifier read awkwardly
+u01274	low	terminology	有害性内容	有害性内容 (unchanged)	glossary-mandated rendering of "harmful sexual content" can be misread as "harmfulness content"; suggest glossary review (e.g. 有害的性内容)

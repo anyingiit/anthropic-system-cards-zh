@@ -1,0 +1,11 @@
+page	severity	what	where
+5	low	TOC entry 2.3.1.1 leaves an empty line below it (original wrapped title removed but the line slot kept), creating a gap before 2.3.2	TOC, entry 2.3.1.1
+5	low	TOC entries 2.1.3.2 and 2.2.1-2.2.6 (incl. 2.2.5.1/2.2.5.2) remain in English while neighbouring entries are translated	TOC, middle block
+33	med	Robot emoji missing in transcript, leaving blank gaps; green check emoji replaced by plain check marks	transcript box, Assistant turn 1384
+33	low	Green highlight boxes around [PR_1], [PR_2], [Image #33], [...] are lost	transcript box, User turn 1329 / Assistant turns 1330, 1384
+34	med	Robot emoji missing leaving blank gaps in text	Assistant turns 1426, 1430, 1525, 1526
+34	low	Green highlight boxes around [PR_1], [internal term], [internal system] are lost	User turn 1463, Assistant turns 1525, 1526, 1682
+35	low	Green highlight around [object] lost	User turn 1057
+36	low	Green highlight boxes around [permission], [permission strings], [...] lost	User turn 1097, Assistant blocks
+38	low	Green highlight boxes around [interpretability], [files], [...], [colleague_1] lost	Assistant turns 46 and 48
+39	low	Green highlight boxes around [...], [Opus4.7], [Mythos Preview], [Haiku 4.5] lost	Assistant turns 56, 58, User turn 81

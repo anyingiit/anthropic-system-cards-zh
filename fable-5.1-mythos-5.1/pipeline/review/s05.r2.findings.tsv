@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00767	medium	consistency	<b>粗体</b>表示每个类别中表现最佳的模型	<b>加粗</b>表示各类别中表现最好的模型	Glossary "Bold indicates" = 加粗; align caption boilerplate with s04/s06 (各类别中表现最好的模型)
+u00809	medium	consistency	以<b>粗体</b>标出	以<b>加粗</b>标出	Unify bold-marking wording across s05/s06 per glossary (加粗)
+u00825	medium	consistency	以<b>粗体</b>标出	以<b>加粗</b>标出	Same as u00809
+u00862	medium	consistency	以<b>粗体</b>标出	以<b>加粗</b>标出	Same as u00809
+u00861	low	readability	通过 300 个违规的和 300 个良性的、基于真实使用中所观察到模式的选举相关提示词	使用 300 个违规的和 300 个良性的选举相关提示词（均基于真实使用中观察到的模式）	Long pre-nominal modifier chain was hard to parse; meaning unchanged

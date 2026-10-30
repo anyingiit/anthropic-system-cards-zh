@@ -1,0 +1,5 @@
+page	severity	what	where
+136	med	Code block in transcript lost its line structure: python code (mse = ..., passed_threshold = ...) and closing backticks run together in one prose line, and numbered list 1./2./3. merged onto one line, leaving large blank gaps in the box	Transcript 6.4.1.A box, middle
+136	low	Stray green highlight rectangle left below the last line (ghost of erased [...] highlight)	Transcript 6.4.1.A box, bottom-left
+138	low	Chart x-axis labels partially untranslated: "low"/"max" remain English inside otherwise Chinese labels	Figure 6.4.2.1.A, x-axis group labels
+150	low	Footnote marker 32 wrapped to start of next line, separated from the word it annotates	Section 7.1.1, first paragraph, line 2

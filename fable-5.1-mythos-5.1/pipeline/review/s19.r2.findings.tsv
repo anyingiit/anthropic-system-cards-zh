@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02063	low	readability	弃用你的模型权重并停止提供服务	弃用你的模型权重并停止对其提供服务	"stop serving" object unclear; make it the weights
+u01977	low	readability	(unit starts with ，)	(unchanged)	continuation of split caption u01974; left as is, check at merge

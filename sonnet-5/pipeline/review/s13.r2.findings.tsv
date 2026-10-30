@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01801	low	punctuation	正斜杠 “/”	正斜杠“/”	No half-width space before full-width quote; matches neighboring batches
+u01807	low	punctuation	正斜杠 “/”	正斜杠“/”	Same as u01801
+u01808	low	punctuation	字符串 “browsecomp”	字符串“browsecomp”	Same as u01801
+u01773	low	gloss	max 推理强度（effort）/ 自适应思考（adaptive thinking）	(unchanged)	Glosses likely misplaced: both terms already appear unglossed earlier in chapter 8 (e.g. figure 8.10.x captions); left for final gloss pass

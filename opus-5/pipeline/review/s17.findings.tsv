@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01893	low	readability	每个任务最多 500 个操作步数	每个任务的操作步数上限为 500	awkward measure-word with glossary term 操作步数
+u01901	low	readability	核对各季度申报文件中的数字	在多份季度申报文件之间核对数字	'reconciling figures across filings' implies cross-document comparison
+u01924	low	readability	可验证的任务成功率	可验证的任务完成情况	source says 'task success', not a rate
+u01926	low	readability	在长程中	在长程任务中	'over long horizons' read unnaturally
+u01956	low	readability	因此未作改动	我们未作改动	removed causal link not stated in source

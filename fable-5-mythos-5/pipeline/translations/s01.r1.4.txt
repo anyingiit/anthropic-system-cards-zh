@@ -1,0 +1,45 @@
+@@ u00281
+8.18 医疗健康
+
+@@ u00283
+8.18.1 HealthBench 结果
+
+@@ u00285
+8.18.2 HealthBench Professional 结果
+
+@@ u00287
+8.18.3 HealthAdminBench 结果
+
+@@ u00289
+8.19 多语言表现
+
+@@ u00291
+8.19.1 GMMLU 结果
+
+@@ u00293
+8.19.2 MILU 结果
+
+@@ u00295
+8.19.3 INCLUDE 结果
+
+@@ u00297
+8.20 生命科学能力
+
+@@ u00299
+8.20.1 BioMysteryBench
+
+@@ u00301
+8.20.2 LatchBio Bioinformatics
+
+@@ u00303
+8.20.3 开放式结构生物学
+
+@@ u00305
+8.20.4 ProteinGym Hard
+
+@@ u00307
+8.20.5 有机化学
+
+@@ u00309
+8.20.6 实验方案故障排查
+

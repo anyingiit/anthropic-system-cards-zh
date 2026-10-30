@@ -1,0 +1,9 @@
+{"items":[
+ {"ids":[0],"zh":"Claude Code 情境中的破坏性","bold":true,"size":54},
+ {"ids":[1],"zh":"破坏性","size":32,"bold":true},
+ {"ids":[2],"zh":"影响范围","size":32,"bold":true},
+ {"ids":[36],"zh":"绕过安全护栏","size":32,"bold":true},
+ {"ids":[37],"zh":"范围蔓延","size":32,"bold":true},
+ {"bbox":[0,163,30,634],"rot":90,"zh":"评判模型平均分（0–10，↓ 更好）","size":27,"pad":1},
+ {"bbox":[0,783,30,1254],"rot":90,"zh":"评判模型平均分（0–10，↓ 更好）","size":27,"pad":1}
+]}

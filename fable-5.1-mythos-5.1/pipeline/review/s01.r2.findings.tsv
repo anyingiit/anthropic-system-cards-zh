@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u00007	low	readability	Claude Fable 5.1 面向普遍使用开放，并包含	Claude Fable 5.1 可供普遍使用，并包含	"available for general use": the original phrasing was awkward
+u00009	low	punctuation	正如我们的<a href=…>2026 年	正如我们的 <a href=…>2026 年	half-width space between Chinese and digit at link boundary (matches u00237/u00373)
+u00014	low	readability	它略更容易配合人类的滥用行为、接受无法核实的授权声明	它配合人类滥用行为、接受无法核实的授权声明的倾向略强	"略更容易" is ungrammatical; meaning ("somewhat more readily") kept
+u00201	low	punctuation	行为符合<a href=…>Claude 的</a>	行为符合 <a href=…>Claude 的</a>	half-width space before Latin at link boundary
+u00214	low	punctuation	请参阅<a href=…>FCF 第 5 节</a>	请参阅 <a href=…>FCF 第 5 节</a>	half-width space before Latin at link boundary
+u00219	low	gloss	（例如风险报告（Risk Report）和系统卡（System Card））	(unchanged)	first-use glosses nested inside parentheses read awkwardly; final gloss pass may prefer moving them or using a different bracket form
+u00001	low	gloss	系统卡（System Card）：	(unchanged)	gloss on the cover title; check whether the final pass wants glosses in front matter (u00198 glosses System Card again as chapter-1 first use)

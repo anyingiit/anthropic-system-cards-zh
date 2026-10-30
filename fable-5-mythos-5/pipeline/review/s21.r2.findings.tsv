@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02207	low	wording	显著提升	明显提升	"notable" should not read as statistical significance
+u02176	low	gloss	推理强度（reasoning effort）	(unchanged)	reasoning effort already glossed earlier in ch.6 (s20, as 推理强度（effort）); repeat gloss likely misplaced

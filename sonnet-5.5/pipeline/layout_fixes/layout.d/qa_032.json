@@ -1,0 +1,8 @@
+{"units": {
+  "u00642": {"size": 11.0},
+  "u00763": {"bbox": [72.0, 569.5, 534.0, 636.0]}
+ },
+ "add": [
+  {"id": "xqa_032_1", "page": 51, "kind": "cell", "bbox": [180.75, 402.0, 277.5, 423.8], "lines": [], "size": 11.0, "font": "Lora-Bold", "color": 0, "align": "left", "after": "u00684"},
+  {"id": "xqa_032_2", "page": 51, "kind": "cell", "bbox": [282.75, 511.7, 339.7, 533.4], "lines": [], "size": 11.0, "font": "Lora-Regular", "color": 0, "align": "left", "after": "u00692"}
+ ]}

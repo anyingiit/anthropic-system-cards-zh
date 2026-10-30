@@ -1,0 +1,6 @@
+page	severity	what	where
+75	high	Both column headers ("消歧问题准确率（%）" and "模糊问题准确率（%）") crammed into the 2nd header cell in small text; 3rd header cell left empty, so the Ambiguous column is unlabeled	Table 4.5.2.A header row (top of table)
+71	low	Header sub-labels (无害率)/(拒绝率) rendered much smaller than original (harmless rate)/(refusal rate) and wrap awkwardly	Table 4.4.2.A header row
+72	low	Header sub-label (无害率) tiny and split across lines next to column title	Table 4.4.3.A header row
+77	low	Header sub-labels (无害率)/(拒绝率) much smaller than original parenthetical labels	Table 4.5.3.A header row
+79	low	Column 2 header "恶意（%）（拒绝率）" in much smaller font than other headers; model-name row labels shrunk with italic sub-line merged into one small line	Table 5.1.1.A header and first column

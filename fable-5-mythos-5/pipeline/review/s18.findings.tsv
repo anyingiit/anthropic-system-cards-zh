@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02019	low	readability	以及替换进部署运行框架的元素	以及换入部署运行框架中的元素	awkward rendering of "swapping in"
+u02029	low	readability	强调为后加。	强调为我们所加。	unidiomatic rendering of "Emphasis added"

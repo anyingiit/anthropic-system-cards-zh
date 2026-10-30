@@ -1,0 +1,45 @@
+@@ u01758
+SWE-bench <b>Pro</b><sup>13</sup> 是一个更难的变体，由取自活跃维护的代码仓库的问题组成，这些问题涉及规模更大的多文件 diff，且公开的真值泄露更少。Claude Opus 5 取得了 79.2% 的成绩。
+
+@@ u01759
+SWE-bench <b>Multilingual</b> 将这一形式扩展到涵盖 9 种编程语言的 300 个问题。Claude Opus 5 取得了 89.5% 的成绩。
+
+@@ u01760
+SWE-bench <b>Multimodal</b><sup>14</sup> 在 issue 描述中加入了视觉上下文（截图、设计稿）（关于内部运行框架（harness）的详情，见第 9.3 节）。Claude Opus 5 取得了 59.4% 的成绩。
+
+@@ u01761
+8.3 DeepSWE v1.1
+
+@@ u01762
+DeepSWE 是一套包含 113 个长程软件工程任务的测试集，旨在衡量前沿编程智能体的能力。这些任务种类多样，反映真实世界的复杂性，并且从零编写，以避免基准污染。Claude Opus 5 在五次试验中的平均得分为 68.8%。
+
+@@ u01763
+<sup>14</sup> Yang, J., et al. (2024). SWE-bench Multimodal: Do AI systems generalize to visual software domains? arXiv:2410.03859. <a href="https://arxiv.org/abs/2410.03859">https://arxiv.org/abs/2410.03859</a> <sup>13</sup> Deng, X., et al. (2025). SWE-bench Pro: Can AI agents solve long-horizon software engineering tasks? arXiv:2509.16941. <a href="https://arxiv.org/abs/2509.16941">https://arxiv.org/abs/2509.16941</a> <sup>12</sup> Jimenez, C. E., et al. (2024). SWE-bench: Can language models resolve real-world GitHub issues? arXiv:2310.06770. <a href="https://arxiv.org/abs/2310.06770">https://arxiv.org/abs/2310.06770</a>
+
+@@ u01764
+<b>[图 8.3.A] DeepSWE v1.1</b> 在不同推理强度（reasoning effort）档位下的得分与每任务平均成本的关系。
+
+@@ u01765
+8.4 FrontierCode
+
+@@ u01766
+FrontierCode 是由 Cognition 创建的智能体编程基准测试，包含 150 个软件工程任务。任务源自开源代码仓库中的真实拉取请求（pull request），例如修复 <code>aiohttp</code> 中的 websocket 缺陷、加固 Prisma 的浏览器打包产物，或扩展 JSON schema 的 lint 规则。每个任务为智能体提供一个已检出的代码仓库和一条 issue 描述；随后智能体在容器化环境中自主工作，产出最终补丁，过程中没有人工干预，也不提供任何超时信息。补丁依据阻断性功能标准（主要是留出的单元测试）以及加权评分细则标准进行评分，其中包括由模型评分的检查项，用于检查所需的测试覆盖率和禁止的实现模式。任务由底层代码仓库的维护者编写，并经 Cognition 研究人员逐一审核，其中随机抽取的一部分任务经人工求解，以验证公平性。我们以 mean@5 报告 FrontierCode 的总分，这是一个综合指标，依据阻断性功能标准（留出的单元测试）以及加权的代码质量评分细则标准对每个补丁进行评分。
+
+@@ u01767
+注：在 high 推理强度以上，FrontierCode 得分出现下降。这反映出 Opus 5 在这些推理强度档位下倾向于做出超出任务所需的修改（例如重构或进行其他改进代码库的编辑）。该评估的设计围绕⟦P⟧编写无需人工修改即可合并的代码 diff 展开，因此其评分模型会惩罚可能不必要的超出范围的修改，即使这些修改质量很高或有所帮助。我们发现，在提示词中加入一条简短指令、告诉模型保持在任务范围之内，就能在大多数此类任务上恢复表现，这表明这主要并非模型自身的局限。不过，我们在此基准上报告的 Opus 5 得分既未采用这一提示词修改，也未对官方评估做任何改动。
+
+@@ u01770
+Opus 5 在 FrontierCode（Main）上排名第 2，得分 53.4%（每个模型均采用其最佳推理强度），优于 Claude Opus 4.8（46.5%），并领先 GPT-5.6 Sol（47.5%）。Opus 5 在 FrontierCode（Extended）上同样排名第 2，得分 63.6%，优于 Claude Opus 4.8（59.6%），并领先 GPT-5.6 Sol（60.6%）。
+
+@@ u01771
+<b>[图 8.4.A] FrontierCode（主集）。</b>Claude Opus 5、Claude Opus 4.8、Claude Fable 5 和 GPT-5.6 Sol 在 FrontierCode v1.1 主集上、于各模型五种推理强度设置下的得分；FrontierCode v1.1 是一项由 Cognition 运行并评分的编程评估。Claude Opus 5 在 medium 推理强度下取得其最佳主集得分 53.4。
+
+@@ u01773
+<b>[图 8.4.B] FrontierCode（扩展集）。</b>Claude Opus 5、Claude Opus 4.8、Claude Fable 5 和 GPT-5.6 Sol 在 FrontierCode v1.1 扩展集上、于各模型五种推理强度设置下的得分；FrontierCode v1.1 是一项由 Cognition 运行并评分的编程评估。Claude Opus 5 在 medium 推理强度下取得其最佳扩展集得分 63.6。
+
+@@ u01774
+8.5 FrontierBench v0.1
+
+@@ u01775
+FrontierBench v0.1 是 Terminal-Bench 2.1 的后继基准，由同一团队开发。它是一套更新的测试集，包含 74 个更难的任务，更加侧重科学与工程问题，例如计算生物学、物理仿真、CAD、形式化证明以及 GPU 性能优化工作。它在终端和命令行容器化环境中测试 AI 模型完成真实世界工作的能力。除表 8.1.A 中由 Harbor 运行的评估外，我们在此还报告我们自己在 GKE 后端上使用 <a href="https://github.com/swe-agent/mini-swe-agent">mini-SWE-agent</a> 运行框架进行的评估。
+

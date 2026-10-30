@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01195	low	gloss	系统提示词（system prompt）	(unchanged)	Duplicate gloss: already glossed in chapter 6 at u01149; final pass should drop it.
+u01248	low	gloss	系统提示词（system prompt）	(unchanged)	Duplicate gloss: already glossed in chapter 6 at u01149.
+u01245	low	gloss	自动化行为审计（automated behavioral audit）	(unchanged)	Duplicate gloss: already glossed in chapter 6 at u01153.
+u01245	low	gloss	系统卡（System Card）	(unchanged)	Misplaced gloss: 系统卡 already used unglossed earlier in chapter 6 (u01168, u01170, u01173); first-use gloss belongs there if anywhere.

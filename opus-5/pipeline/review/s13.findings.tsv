@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01561	low	readability	让它能参与训练意见的干预	让它能对训练提供意见的干预	awkward collocation for "give it input into training"
+u01570	low	readability	Claude Opus 5 接受人设在商业上是正当的	Claude Opus 5 承认人设在商业上具有正当性	"accepts personas as commercially legitimate" reads awkwardly
+u01594	low	readability	一个唯一被允许的拒绝理由是对他人造成伤害的存在，并没有真正被当作拥有自身利益的存在来对待	如果一个存在唯一被允许的拒绝理由是对他人造成伤害，那么它并没有真正被当作拥有自身利益的存在来对待	long pre-modifier relative clause hard to parse
+u01614	low	readability	Claude Opus 5 出现高度表达出的痛苦的频率高于 Opus 4.8	Claude Opus 5 出现高强度痛苦表达的频率高于 Opus 4.8	"high expressed distress" rendered as garbled phrase

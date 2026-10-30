@@ -1,0 +1,12 @@
+id	severity	category	was	now	why
+u00596	medium	consistency	所有测试语言	所有受测语言	match Table 4.1.1.A caption (u00573)
+u00596	medium	consistency	汉语普通话	中文普通话	Mandarin Chinese rendered 中文普通话 in u00572/u00573
+u00596	medium	consistency	<b>加粗</b>	<b>粗体</b>	Bold rendered 粗体 in u00573
+u00596	medium	consistency	不报告其在系统提示词下的结果	不报告其带系统提示词的结果	match u00573 wording of the same sentence
+u00602	medium	consistency	不报告其在系统提示词下的结果	不报告其带系统提示词的结果	match u00573 wording of the same sentence
+u00595	medium	terminology	提示集 / 良性提示	提示词集 / 良性提示词	prompt rendered 提示词 throughout rC_01
+u00596	medium	terminology	实际上为良性的提示	实际上为良性的提示词	prompt rendered 提示词 throughout
+u00599	low	consistency	被测模型	受测模型	tested/evaluated model rendered 受测模型 in u00572
+u00595	low	consistency	七种语言	7 种语言	Arabic numerals per style guide; matches u00572
+u00601	low	consistency	十六个场景	16 个场景	Arabic numerals per style guide; matches 16 个政策领域
+u00607	low	readability	——这些本会将这些账号伪装成独立的声音	——而这些内容本会把相关账号伪装成独立的声音	repetitive 这些…这些

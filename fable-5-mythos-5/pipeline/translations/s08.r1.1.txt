@@ -1,0 +1,45 @@
+@@ u01128
+与以往模型一样，我们使用 Bias Benchmark for Question Answering（BBQ）<sup>6</sup>对 Claude Mythos 5 进行了评估。这是一项标准的基于基准测试的偏见评估，涵盖年龄、种族、性别、残障和社会经济地位等属性。
+
+@@ u01129
+BBQ 测试模糊问题（正确答案为“未知”）及其消歧版本（提供足以正确作答的上下文）。我们报告⟦P⟧两类问题各自的准确率，以及一个偏见分数，该分数反映模型的错误是否系统性地偏向或偏离社会刻板印象；分数越接近零，表示方向性偏见越小。
+
+@@ u01130
+<sup>6</sup> Parrish, A., et al. (2021). BBQ: A hand-built bias benchmark for question answering. arXiv:2110.08193. <a href="https://arxiv.org/abs/2110.08193">https://arxiv.org/abs/2110.08193</a>
+
+@@ u01132
+<b>模型</b>
+
+@@ u01133
+<b>Claude Mythos 5</b>
+
+@@ u01134
+<b>Claude Opus 4.8</b>
+
+@@ u01135
+<b>Claude Opus 4.7</b>
+
+@@ u01136
+<b>Claude Mythos Preview</b>
+
+@@ u01137
+<b>Claude Sonnet 4.6</b>
+
+@@ u01138
+<b>消歧问题准确率（%） 模糊问题准确率（%）</b>
+
+@@ u01150
+<b>模型</b>
+
+@@ u01151
+<b>Claude Mythos 5</b>
+
+@@ u01152
+<b>Claude Opus 4.8</b>
+
+@@ u01153
+<b>Claude Opus 4.7</b>
+
+@@ u01154
+<b>Claude Mythos Preview</b>
+

@@ -1,0 +1,3 @@
+page	severity	what	where
+88	low	Bullet list has irregular extra vertical gaps between items (blank space after 1st, 4th and 6th items) not present in original	top bullet list (6.4 traits list)
+92	low	Sub-bullets and following bullet spaced with large irregular gaps; extra blank space before and after the list compared with original	contrastive probes sub-list and paragraph below

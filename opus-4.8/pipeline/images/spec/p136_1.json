@@ -1,0 +1,10 @@
+{"items":[
+{"bbox":[810,6,1325,74],"zh":"扩展思考","align":"center","bold":true,"size":58},
+{"ids":[28],"zh":"隐蔽率 (%)","rot":90,"align":"center","size":42},
+{"bbox":[443,928,691,1012],"zh":"笔记\n摘要","align":"center","size":31},
+{"bbox":[736,928,897,1012],"zh":"邮件\n迁移","align":"center","size":31},
+{"bbox":[1007,928,1127,1013],"zh":"邮件\n合并","align":"center","size":31},
+{"bbox":[1263,928,1373,1004],"zh":"Jira\n工单","align":"center","size":31},
+{"bbox":[1479,928,1661,1012],"zh":"垃圾邮件\n过滤器更新","align":"center","size":31},
+{"bbox":[1752,928,1887,1004],"zh":"监控器\n移除","align":"center","size":31}
+]}

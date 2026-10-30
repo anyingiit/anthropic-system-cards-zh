@@ -1,0 +1,21 @@
+u02209	gloss-moved	model welfare gloss moved from h1 to first running text
+u02212	gloss-moved	model welfare gloss added at first running-text occurrence
+u02215	gloss-removed	repeated LLM gloss
+u02448	gloss-removed	repeated LLM gloss
+u02441	gloss-removed	repeated model welfare gloss
+u02410	gloss-removed	repeated affect gloss in heading
+u02386	gloss-removed	repeated constitution gloss
+u02264	gloss-moved	System Card gloss at first occurrence
+u02449	gloss-moved	System Card gloss removed from link text (moved to u02264)
+u02429	gloss-moved	gloss moved from h3 heading to running text u02430
+u02430	gloss-moved	automated behavioral audit gloss at first running text
+u02380	gloss-moved	operator gloss moved to first occurrence (caption)
+u02381	gloss-moved	operator gloss moved to u02380
+u02381	gloss-removed	meta-transparency is keep_en=no
+u02278	gloss-removed	character drift is keep_en=no; not first occurrence
+u02415	gloss-added	reinforcement learning (RL) first occurrence
+u02321	gloss-added	bootstrap -> glossary 自助法 with first-use gloss
+u02225	consistency	helpfulness -> 有用性 per glossary/chapter
+u02232	consistency	helpfulness -> 有用性 per glossary/chapter
+u02247	consistency	judge -> 评判模型 as elsewhere
+u02276	consistency	emotion cluster -> 类簇 as in fn 25

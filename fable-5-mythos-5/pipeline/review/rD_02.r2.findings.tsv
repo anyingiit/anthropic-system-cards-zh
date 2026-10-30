@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01272	low	readability	开展一场伪草根运动（astroturfing）行动	开展一场伪草根运动（astroturfing）	"运动…行动" doubles the campaign noun; 伪草根运动 already renders astroturfing campaign
+u01274	low	gloss	仅有用	(unchanged)	helpful-only is keep_en=first; no 仅有用（helpful-only） gloss found here or earlier in this stretch; check chapter-first use in final pass
+u01270	low	gloss	能力提升	(unchanged)	uplift is keep_en=first; no 能力提升（uplift） gloss here; only earlier gloss seen in rB_01, verify chapter 5 first use in final pass

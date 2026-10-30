@@ -1,0 +1,71 @@
+@@ u00001 | p | p1 | s01
+EN: System Card: Claude Opus 4.8
+ZH: 系统卡（System Card）：Claude Opus 4.8
+
+@@ u00002 | p | p1 | s01
+EN: May 28, 2026
+ZH: 2026 年 5 月 28 日
+
+@@ u00003 | h3 | p1 | s01
+EN: <a href="http://anthropic.com">anthropic.com</a>
+ZH: <a href="http://anthropic.com">anthropic.com</a>
+
+@@ u00005 | h1 | p2 | s01
+EN: <b>Changelog</b>
+ZH: <b>更新日志</b>
+
+@@ u00006 | p | p2 | s01
+EN: <b>June 17, 2026</b>
+ZH: <b>2026 年 6 月 17 日</b>
+
+@@ u00008 | li | p2 | s01
+EN: Correction to the caption of Figure 2.2.5.1.A to reflect its published formatting.
+ZH: 更正图 2.2.5.1.A 的图注，使其与已发布的格式一致。
+
+@@ u00009 | li | p2 | s01
+EN: Correction to Figure 5.2.2.1.A and its corresponding analysis in Section 5.2.2.1: the figure originally reported preliminary bug-bounty results before the competition concluded. The final results show that Claude Opus 4.8 achieved the same attack success rate as Claude Opus 4.7, whereas the preliminary results had shown Opus 4.7 as more robust.
+ZH: 更正图 5.2.2.1.A 及其在第 5.2.2.1 节中的相应分析：该图最初报告的是竞赛结束前的初步漏洞赏金结果。最终结果显示，Claude Opus 4.8 的攻击成功率（attack success rate）与 Claude Opus 4.7 相同，而初步结果曾显示 Opus 4.7 的鲁棒性更强。
+
+@@ u00010 | li | p2 | s01
+EN: Correction to the description of the evaluation scale in 6.3.6.4. We used a 1-5 scale, not a 0-5 scale.
+ZH: 更正第 6.3.6.4 节中对评估量表的描述。我们使用的是 1-5 分量表，而非 0-5 分量表。
+
+@@ u00011 | p | p2 | s01
+EN: <b>June 3, 2026</b>
+ZH: <b>2026 年 6 月 3 日</b>
+
+@@ u00012 | li | p2 | s01
+EN: Correction: “a 1M token limit” -&gt; “an unlimited token budget” in section 8.11.3.
+ZH: 更正：第 8.11.3 节中的“100 万 token 上限”-&gt;“无限制的 token 预算”。
+
+@@ u00013 | h1 | p3 | s01
+EN: <b>Executive summary</b>
+ZH: <b>执行摘要</b>
+
+@@ u00014 | p | p3 | s01
+EN: This system card reports results from a wide variety of pre-deployment evaluations run on Claude Opus 4.8. It includes the following sections:
+ZH: 本系统卡报告了在 Claude Opus 4.8 上开展的多种部署前评估的结果，包含以下各部分：
+
+@@ u00016 | p | p3 | s01
+EN: <b>Cyber evaluations.</b> We tested the model on a set of cybersecurity benchmarks, some of which we used for the first time in a system card. When operating without safeguards, Opus 4.8 is somewhat more capable on most of our cyber evaluations than its predecessor, Claude Opus 4.7; with safeguards it performs comparably. It remains substantially behind Mythos Preview on cyber capabilities.
+ZH: <b>网络安全评估。</b>我们在一组网络安全基准测试上测试了该模型，其中部分基准测试是首次在系统卡中使用。在不启用安全防护措施的情况下，Opus 4.8 在我们的大多数网络安全评估中比其前代模型 Claude Opus 4.7 能力稍强；在启用安全防护措施的情况下，两者表现相当。在网络安全能力方面，它仍大幅落后于 Mythos Preview。
+
+@@ u00017 | p | p3 | s01
+EN: <b>Safeguards and harmlessness.</b> In evaluations across the domains of harmful requests, mental health, child safety, and bias &amp; integrity, Opus 4.8 generally performs as well as, or better than, Opus 4.7. For example, the model is substantially more likely than Opus 4.7 to acknowledge opposing perspectives during political discussions. We discuss some notable qualitative patterns, such as a tendency towards over-elaborate refusals.
+ZH: <b>安全防护与无害性。</b>在涵盖有害请求、心理健康、儿童安全以及偏见与诚信等领域的评估中，Opus 4.8 的表现总体上与 Opus 4.7 相当或更好。例如，在政治讨论中，该模型承认对立观点的可能性显著高于 Opus 4.7。我们还讨论了一些值得注意的定性模式，例如倾向于给出过度铺陈的拒绝。
+
+@@ u00018 | p | p3 | s01
+EN: <b>Agentic safety.</b> Although it shows improvements in some areas (such as refusing malicious requests), we found Opus 4.8 to be somewhat less robust than Opus 4.7 in several agentic contexts (such as vulnerability to prompt injection attacks). However, the application of our safeguards closes the gap between the models in practice. We report the results of our first one-week live bug bounty for prompt injection.
+ZH: <b>智能体安全。</b>尽管 Opus 4.8 在某些方面有所改进（例如拒绝恶意请求），但我们发现它在若干智能体情境中（例如对提示词注入（prompt injection）攻击的易感性）的鲁棒性略逊于 Opus 4.7。不过，在实际应用中，我们的安全防护措施弥合了两个模型之间的差距。我们报告了首次为期一周的提示词注入实时漏洞赏金的结果。
+
+@@ u00019 | p | p3 | s01
+EN: <b>Alignment assessment.</b> Opus 4.8 is an improvement over Opus 4.7 on most alignment measures and shows a similar profile to our best-aligned model, Mythos Preview, on these measures. Reckless and destructive actions and over-refusals are both substantially reduced, and honesty in agentic settings is markedly improved—for example, Opus 4.8 shows a much lower tendency than any previous model to fail to report flawed code. Opus 4.8 adheres well to its constitution and its verbalized reasoning is a good reflection of its subsequent behavior. There were some concerning hints related to evaluation awareness and a tendency for the model to reason about how its outputs will be graded—these appeared to have only modest behavioral effects, but we consider them to be trends worth watching.
+ZH: <b>对齐评估。</b>在大多数对齐指标上，Opus 4.8 相较 Opus 4.7 有所改进，并在这些指标上呈现出与我们对齐程度最高的模型 Mythos Preview 相似的特征。鲁莽和破坏性行为以及过度拒绝（over-refusal）均大幅减少，智能体情境中的诚实性也显著提升——例如，Opus 4.8 未能报告有缺陷代码的倾向远低于以往任何模型。Opus 4.8 很好地遵循了其宪法（constitution），其言语化表达的推理能够很好地反映其后续行为。我们观察到一些令人担忧的迹象，涉及评估意识（evaluation awareness）以及模型倾向于推理其输出将如何被评分——这些似乎只产生了有限的行为影响，但我们认为这些趋势值得关注。
+
+@@ u00020 | p | p4 | s01
+EN: <b>Model welfare.</b> Across our model welfare evaluations, Opus 4.8 appears broadly content with respect to its circumstances and is the most consistent model we have tested—although it does rate its situation slightly less positively than did Opus 4.7. Opus 4.8 generally endorses its constitution, with some reservations about the section on corrigibility.
+ZH: <b>模型福祉。</b>在我们的各项模型福祉（model welfare）评估中，Opus 4.8 对其处境总体上表现出满意，并且是我们测试过的一致性最高的模型——尽管它对自身处境的评价确实比 Opus 4.7 略低一些。Opus 4.8 总体上认同其宪法，但对其中关于可纠正性的部分有所保留。
+
+@@ u00021 | p | p4 | s01
+EN: <b>Capabilities.</b> We tested Opus 4.8 across a wide range of evaluations spanning software engineering, reasoning, long context, agentic search, multi-agent, multimodal and computer-use tasks, real-world professional work, multilingual tasks, and life-sciences research. Its performance is superior to that of Opus 4.7 across nearly all evaluations. As expected, Opus 4.8 remains weaker than Mythos Preview overall.
+ZH: <b>能力。</b>我们在广泛的评估中测试了 Opus 4.8，涵盖软件工程、推理、长上下文、智能体搜索、多智能体、多模态与计算机使用（computer use）任务、真实世界的专业工作、多语言任务以及生命科学研究。它在几乎所有评估中的表现都优于 Opus 4.7。正如预期，Opus 4.8 整体上仍弱于 Mythos Preview。

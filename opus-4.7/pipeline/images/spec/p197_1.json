@@ -1,0 +1,27 @@
+{
+"items": [
+{
+"ids": [
+0
+],
+"zh": "Humanity's Last Exam：推理强度",
+"bold": true,
+"size": 40
+},
+{
+"ids": [
+25
+],
+"zh": "得分 (%)",
+"rot": 90,
+"size": 24
+},
+{
+"ids": [
+24
+],
+"zh": "每个任务平均使用的 token 数（千）",
+"size": 25
+}
+]
+}

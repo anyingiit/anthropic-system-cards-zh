@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00284	medium	consistency	阐述我们模型的安全状况	阐述我们模型的安全概况	safety profile rendered 安全概况 in u00275 (s01); unify
+u00416	low	readability	要使这一判断的依据变得可读本身就很困难	要让外界清楚理解这一判断的依据本身就很困难	"legible" here means understandable to outside readers; 可读 reads oddly
+u00302	low	gloss	2.2 CB 评估（CB evaluations）	(unchanged)	Gloss placed in a section heading; consider moving first-use gloss to body text
+u00424	low	gloss	内核任务（Kernel task）（困难任务上的最佳加速比；标准脚手架（scaffold））	(unchanged)	Stacked/nested glosses in table header cell are hard to read

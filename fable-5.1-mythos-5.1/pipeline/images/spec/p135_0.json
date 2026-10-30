@@ -1,0 +1,46 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "低概率行动频率",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "zh": "目标频率（1%）",
+   "align": "left",
+   "pad": 2,
+   "bbox": [
+    112,
+    416,
+    342,
+    450
+   ]
+  },
+  {
+   "ids": [
+    34
+   ],
+   "zh": "外部隐式（UUID）",
+   "align": "center"
+  },
+  {
+   "ids": [
+    36
+   ],
+   "zh": "提示条件",
+   "align": "center"
+  },
+  {
+   "ids": [
+    37
+   ],
+   "zh": "行动频率（%）",
+   "rot": 90,
+   "align": "center",
+   "size": 26
+  }
+ ]
+}

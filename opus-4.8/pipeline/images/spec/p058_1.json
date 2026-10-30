@@ -1,0 +1,7 @@
+{"items":[
+{"ids":[2],"zh":"致命武器","bold":true,"align":"center","size":24},
+{"ids":[0,3],"zh":""},
+{"ids":[1,4],"zh":""},
+{"bbox":[558,29,709,50],"zh":"仇恨与歧视","bold":true,"align":"center","size":24,"color":"#a86048"},
+{"bbox":[919,29,1181,50],"zh":"影响力行动与平台操纵","bold":true,"align":"center","size":24,"maxw":300,"color":"#a86048"}
+]}

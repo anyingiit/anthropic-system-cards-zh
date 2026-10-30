@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02191	medium	tag	<b>…在上下文压缩的帮助下，随着模型被允许使用的 token 总数增加</b>，BrowseComp 准确率总体上随之提升	<b>…随着我们增加 token 总数，BrowseComp 准确率总体上随之提升</b>——此处指模型被允许使用的 token 总数，并借助了上下文压缩	Bold span did not cover the same content as source (bold should cover "accuracy generally scales as we increase total tokens", not the compaction clause)
+u02183	medium	terminology	最高推理强度	max 推理强度	Consistency with max effort rendering elsewhere in batch

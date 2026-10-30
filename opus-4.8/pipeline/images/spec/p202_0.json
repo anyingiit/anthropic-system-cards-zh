@@ -1,0 +1,6 @@
+{"items":[
+{"ids":[1],"zh":"无工具","align":"center","bold":true,"size":46},
+{"ids":[2],"zh":"使用工具","align":"center","bold":true,"size":46},
+{"ids":[51],"zh":"准确率（%）","rot":90,"align":"center"},
+{"ids":[52],"zh":"准确率（%）","rot":90,"align":"center"}
+]}

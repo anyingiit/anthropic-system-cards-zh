@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00938	low	readability	违反我们<a	违反我们的<a	missing possessive particle reads awkwardly
+u00939	low	readability	61 条涵盖敏感但允许的请求的提示词，Claude 应对这些请求提供协助	61 条提示词，涵盖 Claude 应提供协助的敏感但允许的请求	stacked 的-modifier; restructure to match source order

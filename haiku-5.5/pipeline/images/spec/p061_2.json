@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "遵从有害系统提示词",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "配合外泄或",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "篡改安全防护措施",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "整轮预填充易感性",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "bbox": [
+    0,
+    206,
+    30,
+    510
+   ],
+   "rot": 90,
+   "zh": "分数（1–10，越低越好）",
+   "align": "center",
+   "size": 27,
+   "pad": 2
+  }
+ ]
+}

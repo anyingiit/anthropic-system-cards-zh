@@ -1,0 +1,45 @@
+@@ u03018
+8.18.2 HealthBench Professional 结果
+
+@@ u03019
+HealthBench Professional<sup>71</sup> 是一个临床任务基准测试，由 525 段医生撰写的对话组成，涵盖临床会诊、文书记录和研究任务，每段对话均由 LLM 评判模型依据评分细则标准进行评分。
+
+@@ u03020
+<sup>71</sup> Soskin Hicks, R., et al. (2026). HealthBench Professional: Evaluating large language models on real clinician chats. arXiv:2604.27470. <a href="https://arxiv.org/abs/2604.27470">https://arxiv.org/abs/2604.27470</a> <sup>70</sup> Arora, R. K., et al. (2025). HealthBench: Evaluating large language models towards improved human health. arXiv:2505.08775. <a href="https://arxiv.org/abs/2505.08775">https://arxiv.org/abs/2505.08775</a>
+
+@@ u03022
+<b>[图 8.18.2.A] HealthBench Professional 长度校正后得分。</b>所有 Claude 模型均在 max 推理强度下启用自适应思考。评分模型为 Claude Opus 4.8。得分为 5 次试验的平均值。未向任何模型提供工具或定制的系统提示词。图中显示 95% 置信区间。（*GPT-5.5：采用 OpenAI 公开报告的结果 [其评分模型及公开的长度校正]）。
+
+@@ u03023
+8.18.3 HealthAdminBench 结果
+
+@@ u03024
+HealthAdminBench<sup>72</sup> 是一个包含 135 项任务的基准测试，涵盖三类医疗健康收入周期工作流（事先授权、拒付与申诉、耐用医疗设备订单），在四个模拟图形用户界面（GUI）环境（一个电子健康记录（EHR）系统、两个支付方门户、一个传真门户）中执行。每项任务都分解为细粒度、可验证的子任务，由确定性评分器和 LLM 评分模型进行评估。报告的得分为完整任务完成的 pass@1。
+
+@@ u03025
+<sup>72</sup> Bedi, S., et al. (2026). HealthAdminBench: Evaluating computer-use agents on healthcare administration tasks. arXiv:2604.09937. <a href="https://arxiv.org/abs/2604.09937">https://arxiv.org/abs/2604.09937</a>
+
+@@ u03027
+<b>[图 8.18.3.A] HealthAdminBench 完整任务完成率（pass@1）。</b>结果由 Anthropic 对该基准测试的内部移植版本生成，与公开排行榜不可直接比较。所有运行均使用浏览器使用智能体，启用自适应思考，每任务 token 预算为 500k。每个模型仅运行了一次试验。智能体获得的是针对各门户的技能文件，而非针对具体任务的系统提示词文本。由 LLM 评判的子任务由 Claude Opus 4.8 评分。任务和运行标识符被固定在浏览器本地存储中，以确保会话追踪稳健可靠。
+
+@@ u03028
+8.19 多语言表现
+
+@@ u03029
+我们在三个多语言基准测试上评估了 Claude Mythos 5，即 Cohere Labs 的 Global MMLU（GMMLU）<sup>73</sup> 和 INCLUDE 基准测试<sup>74</sup>，以及 AI4Bharat 的 Multi-task Indic Language Understanding Benchmark（MILU）<sup>75</sup>，以评估模型在广泛语言上的表现。
+
+@@ u03030
+GMMLU 将标准的 MMLU 评估扩展至 42 种语言，从法语和德语等高资源语言到约鲁巴语、伊博语和齐切瓦语等低资源语言。MILU 聚焦于 10 种印度语言（孟加拉语、古吉拉特语、印地语、卡纳达语、
+
+@@ u03031
+<sup>75</sup> Verma, S., et al. (2024). MILU: A multi-task Indic language understanding benchmark. arXiv:2411.02538. <a href="https://arxiv.org/abs/2411.02538">https://arxiv.org/abs/2411.02538</a> <sup>74</sup> Romanou, A., et al. (2024). INCLUDE: Evaluating multilingual language understanding with regional knowledge. arXiv:2411.19799. <a href="https://arxiv.org/abs/2411.19799">https://arxiv.org/abs/2411.19799</a> <sup>73</sup> Singh, S., et al. (2024). Global MMLU: Understanding and addressing cultural and linguistic biases in multilingual evaluation. arXiv:2412.03304. <a href="https://arxiv.org/abs/2412.03304">https://arxiv.org/abs/2412.03304</a>
+
+@@ u03033
+马拉雅拉姆语、马拉地语、奥里亚语、旁遮普语、泰米尔语和泰卢固语）以及英语，测试对植根文化背景的知识的理解。INCLUDE 涵盖 44 种语言，题目取自各地区的学术和职业考试，强调语言内与文化内知识，而非翻译而来的内容。
+
+@@ u03034
+8.19.1 GMMLU 结果
+
+@@ u03035
+<b>[图 8.19.1.A] GMMLU 平均准确率。</b>Claude Mythos 5 在所有被评估语言上的平均准确率为 93.2%。所有模型均在 max 推理强度下启用自适应思考进行评估，响应预算为 32,768 个 token。每个模型仅运行了一次试验。
+

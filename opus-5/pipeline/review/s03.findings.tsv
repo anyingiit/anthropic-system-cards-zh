@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00418	low	readability	这些素材取自那些代表着破坏 Anthropic 及其安全工作的特别有利机会的真实会话	这些素材取自真实会话，而这些会话恰好提供了破坏 Anthropic 及其安全工作的特别有利的机会	awkward stacked attributive clause; split for readability
+u00552	low	readability	多轮行为与 Opus 4.8 一致，存在一些下文所述的定性差异	多轮行为与 Opus 4.8 一致，但存在一些下文所述的定性差异	missing contrastive connective between "in line with" and "qualitative differences"
+u00680	low	readability	可能带来潜在风险的单轮请求	存在潜在风险的单轮请求	double hedge (可能+潜在) not in source "posing potential risk"

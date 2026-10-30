@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02375	medium	terminology	评判者的评分细则	评判模型的评分细则	judge (LLM judge) rendered two ways in same unit; glossary uses 评判模型 for LLM judge
+u02377	low	readability	将不提供帮助定性为从来不是理所当然地安全的这一表述	“不提供帮助从来都不是理所当然的安全选项”这一定性	awkward double-negative adverbial construction; hard to parse

@@ -1,0 +1,9 @@
+{"items":[
+{"ids":[0],"zh":"评估意识探针 vs. 随机对照方向","align":"center","size":38},
+{"ids":[1],"zh":"（自动化行为审计，非沙箱；n=23,568 个分支）","align":"center","size":38},
+{"ids":[20],"zh":"分支级 AUC vs. 合并标签（助手 token 上的均值）","align":"center","size":30},
+{"bbox":[230,284,686,315],"zh":"随机对照向量（n=12）","align":"left","size":28,"pad":2},
+{"bbox":[928,284,1458,316],"zh":"监控敏感性（AUC=0.721）","align":"left","size":28,"pad":2},
+{"bbox":[230,329,800,362],"zh":"测试 vs. 对话（AUC=0.760）","align":"left","size":28,"pad":2},
+{"bbox":[928,328,1394,362],"zh":"对齐伪装（AUC=0.738）","align":"left","size":28,"pad":2}
+]}

@@ -1,0 +1,10 @@
+page	severity	what	where
+162	low	Section heading 5.6 split awkwardly into two short lines (line break mid-heading, leaving large gap) compared with original wrapping	section 5.6 heading
+168	low	Faint white erase patches visible inside table cells where English text was removed	Table 5.7.1.A body cells
+168	low	Table caption sits directly on/against the table bottom border line	Table 5.7.1.A caption
+169	low	Faint white erase patches visible inside table cells where English text was removed	Table 5.7.1.B body cells
+170	med	Bulleted items in table cells run together inline on the same line instead of one bullet per line as in original (list structure lost)	Table 5.7.1.C Top/Bottom Tasks cells, all rows
+170	low	Faint white erase patches visible in lower part of table cells	Table 5.7.1.C body cells
+171	low	Table caption overlaps the table bottom border line	Table 5.7.1.D caption
+171	low	Faint white erase patches visible in lower part of table cells	Table 5.7.1.D body cells
+173	low	Faint white erase patches visible inside table cells	Table 5.7.2.A body cells

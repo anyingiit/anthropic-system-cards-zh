@@ -1,0 +1,12 @@
+id	severity	category	was	now	why
+u02897	medium	consistency	在使用 Python 工具进行评估时，模型会获得一个容器（其中装有图像文件和标准 Python 库）	使用 Python 工具时，我们为模型提供一个容器（其中包含该图像文件并安装了标准 Python 库）	same English sentence rendered differently in s29 (u02889/u02880/u02853); unified to s29 wording
+u02905	medium	consistency	在使用 Python 工具进行评估时，模型会获得一个容器（其中装有图像文件和标准 Python 库）	使用 Python 工具时，我们为模型提供一个容器（其中包含该图像文件并安装了标准 Python 库）	unify recurring container sentence across batches
+u02912	medium	consistency	在使用 Python 工具进行评估时，模型会获得一个容器（其中装有图像文件和标准 Python 库）	使用 Python 工具时，我们为模型提供一个容器（其中包含该图像文件并安装了标准 Python 库）	unify recurring container sentence across batches
+u02921	medium	consistency	在使用 Python 工具进行评估时，模型会获得一个容器（其中装有图像文件和标准 Python 库）	使用 Python 工具时，我们为模型提供一个容器（其中包含该图像文件并安装了标准 Python 库）	unify recurring container sentence across batches
+u02899	medium	consistency	ChartMuseum 得分。…得分为五次运行的平均值	ChartMuseum 分数。…分数为五次运行的平均值	caption pattern "X scores." is 分数 in s29 and earlier batches
+u02907	medium	consistency	LAB-Bench FigQA 得分。…得分为	LAB-Bench FigQA 分数。…分数为	caption pattern unified to 分数
+u02916	medium	consistency	CharXiv Reasoning 得分。…Claude 模型的得分为	CharXiv Reasoning 分数。…Claude 模型的分数为	caption pattern unified to 分数
+u02924	medium	consistency	ScreenSpot-Pro 得分。…得分为	ScreenSpot-Pro 分数。…分数为	caption pattern unified to 分数
+u02929	low	consistency	取得了当前最佳的 57.9%	以 57.9% 达到最先进水平	state-of-the-art rendered 最先进水平 elsewhere (u02850, u02860)
+u02938	low	readability	该评估的评分者偏好 Claude Fable 5</b>，在 74% 的两两比较中更偏好它而非 Claude Opus 4.8。	在 74% 的两两比较中，该评估的评分者更偏好 Claude Fable 5</b>，而非 Claude Opus 4.8。	removed redundant double 偏好; bold span still covers the source's bold clause content
+u02955	low	gloss	对齐（alignment）	对齐（alignment）	not changed; check per-chapter rule: alignment first-use gloss in chapter 8 may duplicate an earlier ch.8 occurrence (none found in s25–s28 r2)

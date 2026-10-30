@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00264	medium	consistency	能力有一定程度的提升	能力有中等程度的提升	"moderately more capable" rendered as 中等程度 in the identical sentence in s02 u00437; unified
+u00264	low	punctuation	超出<a href=…>Claude Mythos	超出 <a href=…>Claude Mythos	half-width space between Chinese and Latin link text
+u00235	low	punctuation	符合<a href=…>Claude 的宪法	符合 <a href=…>Claude 的宪法	half-width space between Chinese and Latin link text
+u00433	low	punctuation	大型、⟦P⟧顶尖	大型⟦P⟧顶尖	stray enumeration comma; matches u00265 rendering 大型顶尖人类研究团队
+u00272	low	gloss	2.2 CB 评估（CB evaluations）	(unchanged)	English gloss "CB evaluations" adds nothing; glossary sense is chemical and biological; final gloss pass should reconsider

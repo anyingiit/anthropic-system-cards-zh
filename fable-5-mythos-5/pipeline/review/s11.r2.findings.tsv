@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01584	low	readability	作为 Opus 4.8 中已有的一项新功能	作为 Opus 4.8 中具备的一项新功能的一部分	"existing new feature" is self-contradictory; source says "as part of a new feature present in"
+u01580	low	gloss	6.2.3 自动化行为审计（automated behavioral audit）	(unchanged)	first-use gloss sits in a heading; final gloss pass should check whether chapter 6 used the term earlier

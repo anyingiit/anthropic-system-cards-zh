@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01399	high	meaning	基于其自身模型拟合得到的	基于 OpenAI 自家模型拟合得到的	"its own models" refers to OpenAI models; draft 其 reads as HealthBench Professional
+u01343	low	readability	网络研究	网页调研	"web research" task category; 网络研究 reads as network research
+u01389	low	readability	数据分别比…（分别为…）高	数据比…（分别为…）分别高	duplicated 分别 made the comparison clumsy

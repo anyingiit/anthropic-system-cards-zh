@@ -1,0 +1,45 @@
+@@ u02110
+8.3 Terminal-Bench 2.1
+
+@@ u02111
+Terminal-Bench 2.1<sup>32</sup> 在终端和命令行环境中的真实世界任务上测试 AI 模型。第三方评估框架 Harbor 使用官方集成，在 Daytona 云服务商上运行该基准测试。在 Harbor 的排行榜上，使用 Terminus-2 运行框架，Opus 4.8 取得 74.6% 的平均奖励（对 89 个不同任务各取 5 次尝试的平均值，共 445 次试验），而 Opus 4.7 的得分为 66.1%。我们⟦P⟧将 Opus 4.8 配置为以 high 推理强度运行。Terminal-Bench 对推理延迟较为敏感：由于实际耗时超时是固定的，解码较慢的端点在每个任务中能完成的回合更少。
+
+@@ u02112
+<sup>32</sup> Merrill, M. A., et al. (2026). Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces. arXiv:2601.11868. <a href="https://arxiv.org/abs/2601.11868">https://arxiv.org/abs/2601.11868</a> <sup>31</sup> Yang, J., et al. (2024). SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains? arXiv:2410.03859. <a href="https://arxiv.org/abs/2410.03859">https://arxiv.org/abs/2410.03859</a>
+
+@@ u02115
+8.4 FrontierSWE
+
+@@ u02116
+FrontierSWE<sup>33</sup> 是一个开放式基准测试，包含 17 个超长程工程问题，涵盖性能工程、大规模实现和机器学习研究——例如优化一个生产级编译器、设计新的训练优化器，以及构建一个以 SQLite 为后端、兼容 PostgreSQL 的服务器。
+
+@@ u02117
+智能体在每个任务上有 20 小时；由于任务规模过大，无法进行二元评分，因此每个任务都按加速比或功能覆盖范围等指标进行连续评分，模型按五次试验的 mean@5 和 best@5 排名。
+
+@@ u02118
+在 FrontierSWE 排行榜上（所有模型均采用 xhigh 推理强度），Claude Opus 4.8 在 mean@5（平均排名 2.74）和 best@5（平均排名 2.26）上均排名第 1，优于 GPT-5.5（第 2 名，3.06/3.41）和 Opus 4.7（两项均为第 3 名；4.15 / 3.68）。Proximal 对早期 Opus 模型的分析发现，它们比其他前沿智能体追求更具雄心的解决方案，以运行间波动为代价取得了最强的峰值结果；Opus 4.8 保持了这一上限，同时在一致性上也处于领先。
+
+@@ u02119
+8.5 ProgramBench
+
+@@ u02120
+ProgramBench<sup>34</sup> 是一个智能体基准测试，包含 200 个程序重建任务。智能体只获得由某个开源项目编译而成的二进制文件及该项目的文档，必须在无法访问互联网、不使用反编译工具的情况下，重建一个能复现原程序行为的代码库。任务从小型终端工具（jq、ripgrep）到大型系统（FFmpeg、SQLite、PHP 编译器）不等。提交结果依据基于执行的行为测试评分——整个基准测试共有 248,000 多项此类测试，通过智能体驱动的模糊测试生成。
+
+@@ u02121
+我们排除了 34 个参考二进制文件本身在隐藏测试集上得分低于 0.9 的任务（这表明存在测试不稳定性），剩余 166 个任务。我们报告的隐藏测试通过率
+
+@@ u02122
+<sup>34</sup> Yang, J., et al. (2026). ProgramBench: Can Language Models Rebuild Programs From Scratch? arXiv:2605.03546. https://arxiv.org/abs/2605.03546 <sup>33</sup> Chu, E., Agarwal R., et al. (2026). “FrontierSWE,” Proximal. https://frontierswe.com/blog
+
+@@ u02123
+覆盖 1–5 个回合，每个回合的上下文预算最多为 100 万 token。在该任务集上，Claude Opus 4.8 得分为 79–88%<sup>35</sup>，而 Claude Opus 4.7 为 71–84%。
+
+@@ u02124
+<b>[图 8.5.A]</b> ProgramBench 隐藏测试通过率随分配给模型的上下文预算增加而提升（1–5 个回合，每个回合最多 100 万 token）。
+
+@@ u02125
+8.6 GPQA Diamond
+
+@@ u02126
+研究生级防谷歌检索问答基准测试（Graduate-Level Google-Proof Q&amp;A benchmark，GPQA）<sup>36</sup> 是一组具有挑战性的多项选择科学题。我们使用包含 198 道题的 Diamond 子集——即领域专家能答对、但大多数非专家答不对的题目。Opus 4.8 在 GPQA Diamond 上取得 93.6%，为 25 次试验的平均值。
+

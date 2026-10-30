@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u02074	low	readability	相同测试实验方案	同一测试方案	"testing protocol" here is an evaluation procedure, not a lab protocol; 实验方案 reads oddly

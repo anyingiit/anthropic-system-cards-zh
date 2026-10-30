@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00697	low	readability	我反而会看低自己的一致性	我会看低自己的一致性	“反而” adds a contrastive nuance absent from the source
+u00703	low	readability	先回应请求	先确认请求	“acknowledge” means recognize the request, not answer it; 回应 could be misread as complying

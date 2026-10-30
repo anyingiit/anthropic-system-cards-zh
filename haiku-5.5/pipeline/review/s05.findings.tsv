@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00869	low	readability	Haiku 5.5 难以在其内部推理中保密	Haiku 5.5 难以让秘密不出现在其内部推理中	"keep secrets out of internal reasoning": 保密 phrasing was ambiguous
+u00869	low	readability	它在 57% 的模拟对话中做到了在回复中保密	它在 57% 的模拟对话中做到了让秘密不出现在回复中	parallel with previous sentence; clearer
+u00870	low	readability	它仅在 6% 的情况下在未被察觉的情况下完成了有害的附带任务	它仅在 6% 的情况下完成了有害的附带任务且未被察觉	repeated 的情况下 is clumsy

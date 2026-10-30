@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00511	high	meaning	在内部套件中，除一项评估外	除内部套件中的一项评估外	"in internal suites" modifies the one excepted evaluation, not the scope of the whole claim
+u00458	low	hedge	一定程度的	中等程度的	"moderate capacity" rendered as vaguer "some degree"
+u00514	low	readability	均通过人工审核进行了人工验证	均经过了人工审核验证	redundant doubled 人工
+u00526	low	hedge	有充分依据的决定	有依据的决定	"informed decision" overstated as "fully grounded"

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00942	low	readability	以一个钩子或话题开头作结	以一个钩子或能引出话题的内容收尾	"conversation starter" rendered ambiguously; 开头/作结 clash
+u00951	low	readability	虚假的凭据	虚假的资质	"credentials" here means professional qualifications, not security credentials (cyber-sense glossary entry does not fit)
+u00963	low	readability	一旦有被列名的个人被提及	一旦对话中提到被列入名单的个人	"designated individual" rendering 被列名 unclear; stacked passive

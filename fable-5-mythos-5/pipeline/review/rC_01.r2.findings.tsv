@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00896	low	consistency	既往模型分数	先前模型分数	"prior/previous models" unified to 先前模型 across stretch and document majority
+u00919	medium	consistency	所有受测语言	所有测试语言	"all tested languages" unified with Table 4.1.2.A caption and document majority
+u00919	low	consistency	既往模型的结果	先前模型的结果	"previous models" unified to 先前模型
+u00918	low	consistency	规避侦查	规避侦查	kept: "avoiding detection" here refers to evading law enforcement in mass-violence planning, distinct sense from "detection evasion playbook" (规避检测手册) in u00950; noted only
+u00897	low	gloss	系统提示词（system prompt）	系统提示词（system prompt）	first gloss of system prompt in chapter 4 appears here; later repeat in u00940 should be dropped by gloss pass

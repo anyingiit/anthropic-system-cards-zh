@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00867	medium	consistency	每列最佳分数以<b>加粗</b>标示，次佳分数以下划线标示	每列中的最佳分数以<b>粗体</b>标出，次佳分数以下划线标出	caption pattern unified with Table 5.1.1.A (粗体/标出)
+u00870	low	consistency	该评估考察	本评估考察	"This evaluation" rendered 本评估 elsewhere in 5.1
+u00874	low	consistency	该评估针对	本评估针对	"This evaluation" rendered 本评估 elsewhere in 5.1
+u00871	low	readability	我们测试了与以往发布中相同的两个场景：	我们测试的两个场景与以往发布时相同：	以往发布中 reads awkwardly

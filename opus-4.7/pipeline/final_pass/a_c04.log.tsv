@@ -1,0 +1,28 @@
+id	type	what
+u00686	gloss-moved	Usage Policy gloss moved out of link text to first running-text occurrence (u00878)
+u00689	gloss-removed	repeated Usage Policy gloss in link text
+u00878	gloss-moved	Usage Policy gloss placed at first running-text occurrence
+u00690	gloss-removed	repeated System Card gloss
+u00757	gloss-removed	repeated adaptive thinking gloss
+u00757	gloss-removed	repeated System Card gloss
+u00873	gloss-removed	repeated over-refusal gloss
+u00873	gloss-removed	repeated adaptive thinking gloss
+u00873	gloss-removed	repeated System Card gloss
+u00915	gloss-removed	repeated system prompt gloss
+u00731	consistency	Chinese -> 汉语 to match u00799 and captions
+u00782	consistency	prompt -> 提示词 (caption pattern)
+u00914	consistency	prompt -> 提示词
+u00991	consistency	prompt -> 提示词
+u00991	consistency	prompt -> 提示词
+u00995	consistency	prompt -> 提示词
+u00999	consistency	prompt -> 提示词
+u00999	consistency	prompt -> 提示词
+u01031	consistency	same cell text as u01006
+u01048	consistency	framed -> 包装方式 as in Section 4.3 (u00965)
+u00990	consistency	caption pattern Bold -> 加粗
+u01023	consistency	caption pattern Bold -> 加粗
+u01045	consistency	caption pattern Bold -> 加粗
+u01045	consistency	caption pattern second-best -> 次优分数
+u01105	consistency	caption pattern second-best -> 次优分数
+u01106	consistency	caption pattern second-best -> 次优分数
+u01141	consistency	caption pattern second-best -> 次优分数

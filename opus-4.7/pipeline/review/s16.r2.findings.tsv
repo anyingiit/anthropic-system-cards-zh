@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01851	medium	meaning	使言语化评估意识显著下降，并使未对齐行为增加	使言语化评估意识显著下降、未对齐行为显著增加	"significant decreases in X and increases in Y": significant qualifies both; r1 dropped it for the increase
+u01857	low	consistency	“对话 vs. 测试”	(unchanged)	source names the vector "Conversation vs Testing" here but "Testing vs. Conversation" in u01833; kept as source, flag for editor

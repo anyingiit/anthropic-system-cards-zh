@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01670	low	consistency	评判者在模型思维链中	评判模型在模型思维链中	Same LLM judge as u01669 (LLM 评判模型); glossary judge (LLM judge) = 评判模型

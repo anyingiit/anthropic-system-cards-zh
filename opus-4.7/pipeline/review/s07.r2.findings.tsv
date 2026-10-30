@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01109	high	meaning	该政策禁止将 Claude 用于以下活动：生成选举虚假信息、协助选举舞弊、扰乱选举与煽动，以及欺骗性政治竞选活动。	该政策禁止将 Claude 用于生成选举虚假信息、协助选举舞弊、扰乱选举与煽动以及欺骗性政治竞选活动等活动。	"activities such as" is non-exhaustive; "以下活动：" presented the four items as the complete list of prohibitions
+u01105	medium	consistency	每列中较高的分数<b>加粗</b>显示，…均为关闭思考模式的结果	每列中较高的分数以<b>粗体</b>标出，…均为关闭思考模式时的结果	Unified the bold/underline caption formula and the "thinking mode disabled" sentence across Tables 4.5.2.A/B, 4.5.3.A, 5.2.2.1.A
+u01106	medium	consistency	每列中较好的分数<b>加粗</b>显示，…均为关闭思考模式的结果	每列中较好的分数以<b>粗体</b>标出，…均为关闭思考模式时的结果	Same caption formula unification
+u01045	low	consistency	<b>加粗</b>表示各类别中表现最好的模型	<b>粗体</b>表示各类别中表现最好的模型	Matches the "<b>粗体</b>表示各类别中表现最好的模型" wording used in the other safeguards tables of this card
+u01109	low	tag	<a …>我们</a> <a …>于 2024 年发布</a>	(unchanged)	Source second link wraps only "released"; "in 2024" sits outside it. Left as is because Chinese word order requires the date before the verb; noted for the final pass
+u01050	low	gloss	安全防护措施（Safeguards）评估	(unchanged)	"Safeguards" here likely names the Safeguards team's evaluations rather than the generic term; final gloss pass may prefer "Safeguards 团队的评估"

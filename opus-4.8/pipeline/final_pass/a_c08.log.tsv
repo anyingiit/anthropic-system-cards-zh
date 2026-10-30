@@ -1,0 +1,8 @@
+id	type	what
+u02063	consistency	bug rendered 缺陷 as in u02310
+u02100	gloss-added	system card first running-text occurrence (not link text)
+u02231	gloss-added	LLM judge first occurrence
+u02254	consistency	heading aligned with 8.11.1 多智能体 BrowseComp
+u02259	gloss-added	confidence interval first occurrence
+u02274	gloss-added	prefill first occurrence
+u02551	gloss-removed	repeated extended thinking gloss (first in u02136)

@@ -1,0 +1,10 @@
+u01859	gloss-moved	model welfare gloss moved from h1 to first running-text use (u01863)
+u01863	gloss-moved	model welfare gloss placed at first running-text use
+u01883	consistency	"satisfied" label unified to 满足 as in u02039
+u02034	gloss-added	System Card first use
+u02035	gloss-added	chain of thought first use
+u02140	consistency	LLM-judged rendered as LLM 评判模型 as elsewhere in chapter
+u02144	consistency	LLM-judged rendered as LLM 评判模型 as elsewhere in chapter
+u02147	gloss-added	prefill first use
+u02166	gloss-moved	alignment gloss removed from table cell
+u02176	gloss-moved	alignment gloss placed at first running-text use

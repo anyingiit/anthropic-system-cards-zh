@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u02818	low	readability	分数表示在 Multi-task Indic Language Understanding Benchmark 上 10 种印度语言加英语的准确率	分数表示 Multi-task Indic Language Understanding Benchmark 中 10 种印度语言及英语上的准确率	awkward 在…上…的 nesting; smoother phrasing, same meaning

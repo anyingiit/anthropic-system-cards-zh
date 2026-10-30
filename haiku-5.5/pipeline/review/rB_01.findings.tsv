@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00321	medium	terminology	“Full ACEs”	“完整 ACE”	Glossary: Full ACEs -> 完整 ACE
+u00321	medium	terminology	自动催促组 (x2)	AutoNudge 组	Glossary: AutoNudge arm -> AutoNudge 组; arm name rendered inconsistently with u00319/u00320
+u00325	low	readability	真实的操作系统、真实的服务配置	贴近现实的操作系统、真实的服务配置	Source distinguishes realistic vs authentic; repeated 真实的 collapses the distinction

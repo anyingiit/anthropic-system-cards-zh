@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00608	low	punctuation	对<a>Epoch Capabilities Index (ECI)</a>的实现	对 <a>Epoch Capabilities Index (ECI)</a> 的实现	Missing half-width space between Chinese and Latin link text
+u00623	low	readability	增幅高于引导之前模型时所观察到的水平	增幅高于对此前模型进行引导时所观察到的水平	"引导之前" can be misparsed as "before steering"; source means steering prior models
+u00686	medium	terminology	用户福祉	用户身心健康	"user well-being" must match glossary (user wellbeing → 用户身心健康) and heading 4.4 in s06
+u00686	low	gloss	本系统卡（System Card）	(unchanged)	Gloss attached to second occurrence of 系统卡 in the unit; 《Claude Opus 4.6 系统卡》 appears earlier in same sentence group — final gloss pass should check placement
+u00608	low	terminology	Epoch Capabilities Index	(unchanged)	Source spells "Epoch Capability Index"; glossary deliberately maps to official name "Epoch Capabilities Index" — kept per glossary, noted for awareness

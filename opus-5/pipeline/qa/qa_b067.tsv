@@ -1,0 +1,2 @@
+page	severity	what	where
+67	low	Body paragraph left in English under a brown translator note that justifies it as chemical/biological-risk content, but the paragraph is ordinary election-integrity prose (note reason does not match content; English retention may be unintended)	Section 4.4.3 first body paragraph ("We evaluated Claude Opus 5 on the single-turn election integrity benchmark...") and top-of-page note

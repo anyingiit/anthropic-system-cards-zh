@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01153	low	readability	随着早期的测试攻击集在后续模型上已饱和	随着后续模型相继使早期的测试攻击集饱和	Source subject is successive models saturating attack sets; aligns with 使…饱和 pattern used in 5.2
+u01154	low	readability	由于只有 14 个测试用例	由于共有 14 个测试用例	Source says With 14 test cases; 只有 adds emphasis not in source
+u01225	low	punctuation	以及<b>Opus 4.8	以及 <b>Opus 4.8	Half-width space between Chinese and Latin text
+u01223	low	gloss	安全与对齐（alignment）	(unchanged)	对齐 already appears unglossed in chapter heading u01214 (6 对齐评估); gloss pass should check first-use placement in ch.6
+u01230	low	terminology	误报有缺陷的结果	(unchanged)	Glossary-mandated, but 误报 is also used for false positives (u01096); left as glossary specifies, flagged for awareness

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02582	high	meaning	在特定的恶意辱骂用户的极端情形下，它会希望拥有这种能力	在用户进行辱骂的特定极端情形下，它会希望拥有这种能力	"abusive-user edge cases" = cases where the user is abusive; 恶意辱骂用户 can be read as abusing users (reversed agent)
+u02581	low	hedge	Claude 总体上表示对此感觉还好	Claude 总体上声称对此感觉还好	source "claims it feels OK"; keep the reporting hedge

@@ -1,0 +1,45 @@
+@@ u00642
+除 ECI 轨迹外，我们还维护着一些内部指标，用于衡量 AI 辅助在多大程度上加速了我们自身的研究和工程工作。这些指标将直接的生产力估计与基于使用量和产出的指标结合起来，以反映我们的⟦P⟧研究产出量中有多大比例是由 AI 辅助完成的。出于竞争方面的原因，我们难以完全公开这些内部指标，但我们已在<a href="https://www.anthropic.com/institute/recursive-self-improvement">近期</a><a href="https://www.anthropic.com/institute/recursive-self-improvement">一篇关于递归自我改进（recursive self-improvement）的文章</a>中公布了其中一部分。根据我们目前对这些指标的解读，AI 辅助正在为我们的工作带来有意义的加速，在具体且范围明确的任务上加速幅度相当大，但远未达到可归因于 AI 的、使我们 AI 整体进展速度持续翻倍的程度。这种加速主要集中在工程执行方面，而非研究判断方面。
+
+@@ u00645
+2.3.7 基于任务的评估
+
+@@ u00646
+以往的系统卡将一套自动化研究任务作为针对 AI 研发能力的“排除性”评估进行报告。如果某个模型在这些任务上失败，我们就可以确信它缺乏实现有意义的研发加速很可能所需的能力。但 Claude Mythos 5 与 Claude Mythos Preview 和 Claude Opus 4.7 一样，在这些任务中除一项以外的所有任务上都超过了人类最高表现阈值。因此，这套任务已不再能提供证据，证明该模型的能力低于我们的风险阈值。我们在此报告这些结果，是为了将 Claude Mythos 5 的能力与先前模型进行比较，但我们的风险阈值分析已不再依赖这些结果。
+
+@@ u00647
+有关这些评估任务的详细说明，请参见 <a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Claude Opus 4.6 系统</a><a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">卡</a>第 8.3 节。在此，我们只纳入一个未饱和任务——新型编译器（Novel Compiler），以及分数无上限的任务，因为其他采用有上限 [0–1] 分数的任务已无法区分近几代模型。
+
+@@ u00648
+<b>评估</b>
+
+@@ u00649
+<b>内核任务（Kernel task）（困难任务上的最佳加速比；标准脚手架（scaffold））</b>
+
+@@ u00650
+<b>时间序列预测（Time Series Forecasting）（困难变体上的 MSE）</b>
+
+@@ u00651
+<b>LLM 训练（LLM training）<sup>3</sup>（平均加速比）</b>
+
+@@ u00652
+<b>四足机器人强化学习（Quadruped RL）（最高分；不提供超参数（hparams））</b>
+
+@@ u00653
+<b>新型编译器（复杂测试上的通过率）</b>
+
+@@ u00654
+<b>Claude Mythos Preview</b>
+
+@@ u00660
+<b>Claude Opus 4.7</b>
+
+@@ u00666
+<b>Claude Mythos 5</b>
+
+@@ u00672
+<b>阈值（等效人类工时）</b>
+
+@@ u00673
+4× = 1 h eq. 200× = 8 h eq. 300× = 40 h eq.
+

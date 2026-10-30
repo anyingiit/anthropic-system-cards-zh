@@ -1,0 +1,5 @@
+page	severity	what	where
+243	med	Edit-frequency column text rendered much smaller than original (about 60 percent of original size), cramped	table column 2 (Edit frequency), all rows
+244	low	Edit-frequency cell text rendered much smaller than original, cramped	table row Hard constraints, column 2
+251	low	Sub-row labels "Human"/"Hard" left in English while sibling labels (No tools/With tools) were translated	table rows BioMystery Bench
+262	low	Table caption sits flush against / touches table bottom border	caption Table 8.13.A under GraphWalks table

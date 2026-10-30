@@ -1,0 +1,45 @@
+@@ u00993
+<sup>6</sup> Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023. <a href="https://arxiv.org/abs/2510.09023">https://arxiv.org/abs/2510.09023</a>
+
+@@ u00994
+<b>模型</b>
+
+@@ u00995
+<b>Claude Fable 5.1</b>
+
+@@ u00996
+<b>Claude Fable 5</b>
+
+@@ u00997
+<b>Claude Opus 5</b>
+
+@@ u00998
+<b>Claude Sonnet 5</b>
+
+@@ u00999
+<b>开启思考</b>
+
+@@ u01000
+<b>开启思考</b>
+
+@@ u01001
+<b>开启思考</b>
+
+@@ u01002
+<b>关闭思考</b>
+
+@@ u01003
+<b>开启思考</b>
+
+@@ u01004
+<b>关闭思考</b>
+
+@@ u01005
+<b>未启用 PI 探针时的攻击成功率</b>
+
+@@ u01006
+<b>尝试</b>
+
+@@ u01013
+<b>场景</b>
+

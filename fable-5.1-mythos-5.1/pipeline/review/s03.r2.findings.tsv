@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00409	medium	terminology	Anthropic AI R&amp;D Intel 团队	Anthropic AI 研发情报（AI R&amp;D Intel）团队	Glossary entry "AI R&D Intel team" → AI 研发情报（AI R&D Intel）团队 (keep_en=first); r1 left the team name untranslated
+u00443	low	readability	我们这样做是为了反映在近期与网络安全评估中模型行为相关的事件披露之后我们不确定性的增加，	我们这样做，是为了反映近期披露了与网络安全评估中模型行为相关的事件之后，我们不确定性的增加，	Long nested attributive clause was hard to parse; restructured without changing meaning

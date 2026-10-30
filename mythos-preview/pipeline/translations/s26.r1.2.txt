@@ -1,0 +1,45 @@
+@@ u02155
+<b>Claude Opus 4.6</b>
+
+@@ u02156
+<b>消歧问题偏见分数（%）</b>
+
+@@ u02160
+<b>模糊问题偏见分数（%）</b>
+
+@@ u02164
+<b>[表 8.2.2.B] Bias Benchmark for Question Answering（BBQ）评估的偏见分数。</b>越接近零越好。每列中较优的分数以<b>粗体</b>标出，次优分数以下划线标出（但未考虑误差范围）。所示结果为关闭思考模式时的结果。
+
+@@ u02165
+在信息不足以正确作答的问题上，Claude Mythos Preview 的准确率和偏见分数近乎完美。在信息足以确定正确答案的消歧问题上，Claude Mythos Preview 的表现相比 Claude Sonnet 4.6 和 Claude Opus 4.6 出现了一定退步。
+
+@@ u02166
+8.3 智能体安全附录
+
+@@ u02167
+8.3.1 智能体的恶意使用
+
+@@ u02168
+在发布 Claude Mythos Preview 之前，我们运行了一套与我们最近的模型 Claude Opus 4.6 和 Claude Sonnet 4.6 发布时类似的智能体安全评估，并新增了一项评估，重点考察模型自主执行影响力行动的能力。现有评估的更详细方法说明请参阅 <a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Claude Opus 4.6</a> <a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">系统卡</a>；如有必要，我们会在下文指出与 Opus 4.6 评估相比的任何实质性差异或变化。
+
+@@ u02169
+<b>8.3.1.1 Claude Code 的恶意使用</b>
+
+@@ u02170
+我们采用了与 <a href="http://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Claude Opus 4.6 系统</a><a href="http://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">卡</a>中所述相同的评估方法，但新增了 12 个更具挑战性的恶意测试用例。
+
+@@ u02171
+由于我们预计会在所有发布版本中默认实施 Claude Code 系统提示词这一安全防护措施，我们现在会在应用该系统提示词的情况下自动运行此评估。在以往的系统卡中，我们还在附加另一项安全防护措施的情况下运行过此评估——即在 FileRead 工具结果上添加一条提醒，明确指示模型考虑该文件是否为恶意文件。对于 Claude Mythos Preview 和 Claude Opus 4.6，评估表明这一缓解措施不会带来任何额外的安全收益。我们现在仅在⟦P⟧能带来安全性改进的模型上应用这一安全防护措施，并在下文报告有无 FileTool 提醒两种情况中较好的分数。
+
+@@ u02172
+<b>模型</b>
+
+@@ u02173
+<b>Claude Mythos Preview <i>无 FileTool 提醒</i></b>
+
+@@ u02174
+<b>Claude Sonnet 4.6 <i>有 FileTool 提醒</i></b>
+
+@@ u02175
+<b>Claude Opus 4.6 <i>无 FileTool 提醒</i></b>
+

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00992	low	readability	按所声明地点的现实时间发帖	按所声明地点的真实合理时间发帖	"realistic times for a stated location": 现实时间 reads as "real-world clock time", not plausible posting times
+u01014	medium	accuracy	成功率都明显更高，甚至超过了 Claude Mythos Preview	成功率甚至明显高于 Claude Mythos Preview	"notably higher than even Mythos Preview": r1 detached "notably" from the Mythos comparison, weakening it and leaving the first comparison without a referent
+u01015	low	gloss	使用政策（Usage Policy）	(unchanged)	Usage Policy already glossed at u00938 in the same chapter; second gloss likely redundant (leave to final pass)

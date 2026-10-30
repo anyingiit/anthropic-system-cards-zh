@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00550	low	readability	在没有我们在生产环境中所施加的额外安全防护措施……情况下的行为	在未启用我们在生产环境中施加的额外安全防护措施……时的行为	stacked 在…在… construction hard to parse
+u00572	low	readability	普通话中文	中文普通话	unnatural word order for Mandarin Chinese
+u00573	low	readability	普通话中文	中文普通话	unnatural word order for Mandarin Chinese; consistent with u00572

@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00541	medium	terminology	对抗性网络安全有害任务集	对抗性网络危害任务套件	Glossary entry 'adversarial cyber-harmful task suite' is binding
+u00541	medium	consistency	稳健性	鲁棒性	'robust(ness)' rendered 鲁棒 throughout section 3.5 (heading 3.5, 3.5.1, 对抗鲁棒性 glossary)
+u00540	low	readability	与 Fable 5 的效果相近	与 Fable 5 的安全防护措施效果相近	Shortened form was ambiguous (could read as Fable 5 model's effect); restore explicit comparison of safeguards to safeguards
+u00540	low	gloss	攻击成功率	(unchanged)	keep_en=first term; this appears to be its first occurrence in chapter 3 with no （attack success rate） gloss; for final gloss pass
+u00543	low	gloss	红队测试	(unchanged)	keep_en=first term red-teaming; check whether first chapter-3 occurrence carries （red-teaming） gloss in final pass

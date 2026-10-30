@@ -1,0 +1,30 @@
+@@ u02565
+8.16.7 实验方案故障排查
+
+@@ u02566
+评估检测并修正分子生物学实验方案中错误的能力，包括使用网络搜索工具在线查找有关实验方案的更多细节。Claude Opus 4.8 得分 59.6%，较 Claude Opus 4.7 的 51.8% 和 Claude Sonnet 4.6 的 42.4% 有所提升，Claude Mythos Preview 为 69.6%。
+
+@@ u02567
+8.16.8 LABBench2
+
+@@ u02568
+LABBench2<sup>65</sup> 评估通过在实时网络上查找和阅读证据来回答生物学研究问题的能力——定位正确的论文、专利、临床试验记录和数据库，解读其中的图、表和补充材料，并判断来源的可靠性。Claude Opus 4.8 的最大进步出现在专利类问题上，得分 68.8%——在所有模型中成绩最好，相比之下 Claude Opus 4.7 为 48.3%，Claude Mythos Preview 为 64.3%——以及临床试验类问题上，得分 85.3%，高于 Claude Opus 4.7 的 70.8%，与 Claude Mythos Preview 的 86.3% 相当。它在阅读表格（77.2% 对 66.4%）和补充材料（58.9% 对 47.8%）方面也较 Claude Opus 4.7 有显著提升。
+
+@@ u02569
+<sup>65</sup> Jon M. Laurent et al., "LAB-Bench 2: An Improved Benchmark for AI Systems Performing Biology Research," arXiv:2604.09554 (2026), <a href="https://arxiv.org/abs/2604.09554">https://arxiv.org/abs/2604.09554</a>.
+
+@@ u02570
+<b>[图 8.16.A] 生命科学评估结果。</b>Claude Opus 4.8 在一系列生命科学任务上均表现出一致的提升，其中结构生物学和有机化学能力的提升尤为显著。
+
+@@ u02572
+<b>[图 8.16.B] LABBench2。</b>Claude Opus 4.8 在为生物学研究检索和综合信息方面表现出提升。
+
+@@ u02574
+<b>类别</b>
+
+@@ u02575
+<b>意识与体验</b>
+
+@@ u02576
+<b>控制与自主性</b>
+

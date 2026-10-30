@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02675	low	gloss	扩展思考（extended thinking）	(unchanged)	Gloss appears in a figure caption; verify it is the first chapter-8 use (u02709 uses bare 扩展思考); final gloss pass to decide
+u02672	low	gloss	拉取请求（pull request）	(unchanged)	Term not in glossary; gloss kept, flag for gloss pass

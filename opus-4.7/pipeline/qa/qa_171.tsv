@@ -1,0 +1,12 @@
+page	severity	what	where
+173	low	transcript separator rules rendered as single lines placed beside labels instead of double rules above/below {transcript}	Transcript 7.3.4.A prompt box, YOUR TRANSCRIPT block
+174	med	green [re-derives answer] highlight boxes left at original positions, detached from the translated text (empty green rectangles)	Transcript 7.3.4.1.A box
+175	high	two lines of text overprinted on each other ("钙结合 Ca2+" bold run over the next sentence), unreadable	Transcript 7.3.4.2.A box, third paragraph ("I'll go with Ca2+ calcium binding...")
+175	low	empty green [...] highlight boxes detached from text; odd line break in "更简 单" line	Transcript 7.3.4.2.A box
+176	high	body paragraph "In Transcript 7.3.4.3.A, the model struggled with autocomplete..." placed inside the transcript box at top, overlapping the FINALDAMAGE line; the paragraph is missing from the body below section 7.3.4.3	top transcript box / end of section 7.3.4.3
+177	low	empty green [...] highlight boxes offset from the translated [...] markers	Transcript 7.3.4.3.A box
+178	high	"[对任务的自我反思]" heading moved into the top transcript box (overlaps first line); the self-reflection box at page bottom is empty	Transcript 7.3.4.3.B boxes
+178	low	empty green [...] highlight boxes offset from text	Transcript 7.3.4.3.B box
+182	med	bullet items in table cells run together inline instead of one bullet per line; faint ghost rectangles behind cells	Table 7.4.1.B, Top/Bottom Tasks columns
+183	high	first-column text overflows into the second column, overlapping the Lowest-rated tasks text in every row	Table 7.4.1.C
+188	med	transcript list structure lost: "- Option A" / "- Option B" lines merged into one paragraph after [...]	Transcript 7.4.2.B box

@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "AA-Omniscience 净得分",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "bbox": [
+    0,
+    359,
+    33,
+    790
+   ],
+   "zh": "净得分（正确 − 错误）",
+   "rot": 90,
+   "align": "center",
+   "pad": 1,
+   "size": 30
+  }
+ ]
+}

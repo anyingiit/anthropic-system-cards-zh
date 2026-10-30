@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01294	low	readability	假设缓存命中率为完美命中	假设缓存完全命中	awkward literal rendering of "perfect cache hit rate"
+u01296	low	readability	假设缓存命中率为完美命中	假设缓存完全命中	awkward literal rendering of "perfect cache hit rate"
+u01307	low	readability	假设缓存命中率为完美命中	假设缓存完全命中	awkward literal rendering of "perfect cache hit rate"
+u01317	low	readability	假设缓存命中率为完美命中	假设缓存完全命中	awkward literal rendering of "perfect cache hit rate"

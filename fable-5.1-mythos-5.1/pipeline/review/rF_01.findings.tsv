@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02006	low	readability	对一组突变蛋白质序列相对于野生型序列进行排序	将部分突变蛋白质序列与野生型序列进行比较排序	"a subset of" rendered loosely; clarify ranking against wild type
+u02009	low	readability	要求它对来自同一项目的一个留出集中的序列进行排序	要求它对来自同一项目的一组留出序列进行排序	awkward phrasing of "rank a held-out set of sequences"

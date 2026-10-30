@@ -1,0 +1,23 @@
+{"items":[
+{"ids":[0],"zh":"多智能体 BrowseComp：准确率与延迟","bold":true,"size":66},
+{"bbox":[209,159,968,190],"zh":"Claude Mythos 5，单智能体（1M/3M/10M token 上限）","align":"left","size":29},
+{"bbox":[209,204,640,233],"zh":"Claude Mythos 5，3 智能体团队","align":"left","size":29},
+{"bbox":[209,248,640,277],"zh":"Claude Mythos 5，5 智能体团队","align":"left","size":29},
+{"bbox":[1094,159,1540,190],"zh":"Claude Mythos 5，10 智能体团队","align":"left","size":29},
+{"bbox":[1094,204,1578,233],"zh":"Claude Mythos 5，异步子智能体","align":"left","size":29},
+{"bbox":[1094,248,1866,277],"zh":"Claude Mythos 5，带阻塞式子智能体的编排器","align":"left","size":29},
+{"bbox":[255,420,435,447],"zh":"10 智能体团队","align":"right","size":26},
+{"ids":[16],"zh":"（总计 10M token 上限）","align":"right","size":26},
+{"ids":[13],"zh":"异步子智能体","align":"left","size":26},
+{"bbox":[1526,687,1726,713],"zh":"带阻塞式子智能体","align":"right","size":26},
+{"ids":[27],"zh":"的编排器","align":"right","size":26},
+{"ids":[31],"zh":"5 智能体团队","align":"right","size":26},
+{"ids":[33],"zh":"（总计 5M token 上限）","align":"right","size":26},
+{"ids":[34],"zh":"3 智能体团队","align":"left","size":26},
+{"ids":[35],"zh":"（总计 3M token 上限）","align":"left","size":26},
+{"bbox":[1558,950,1768,978],"zh":"（10M token 上限）","align":"left","size":26},
+{"bbox":[1325,1084,1525,1112],"zh":"（3M token 上限）","align":"left","size":26},
+{"bbox":[656,1104,851,1132],"zh":"（1M token 上限）","align":"left","size":26},
+{"ids":[45],"zh":"每任务平均延迟（秒）","size":30},
+{"bbox":[0,712,29,904],"zh":"准确率（%）","rot":90,"size":28}
+]}

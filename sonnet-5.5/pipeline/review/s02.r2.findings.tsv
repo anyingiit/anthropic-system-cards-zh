@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00270	low	gloss	风险报告（Risk Report）	(unchanged)	Chapter-2 first use of Risk Report is earlier (u00255/u00258); gloss should move there in the gloss pass
+u00259	low	gloss	Claude Opus 5.5 系统卡</a>（System Card））	(unchanged)	Gloss directly after a closing parenthesis creates nested brackets; consider placing gloss elsewhere or dropping for this linked title
+u00414	low	tag	(note)	(unchanged)	Link order differs from source due to Chinese word order; kind/count/href match

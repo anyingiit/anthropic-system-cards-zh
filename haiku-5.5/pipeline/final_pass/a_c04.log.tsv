@@ -1,0 +1,28 @@
+id	type	what
+u00348	gloss-moved	Usage Policy gloss moved out of link text to u00351
+u00351	gloss-moved	Usage Policy gloss placed at first running-text occurrence
+u00434	gloss-removed	repeated Usage Policy gloss
+u00348	gloss-moved	System Card gloss moved out of link text to u00352
+u00352	gloss-moved	System Card gloss placed at first running-text occurrence
+u00436	gloss-removed	repeated System Card gloss (also caption wording unified)
+u00444	gloss-removed	repeated system prompt gloss in table cell
+u00458	gloss-moved	over-refusal gloss moved to first occurrence u00349
+u00349	gloss-moved	over-refusal gloss at first running-text occurrence
+u00348	consistency	prompt rendered 提示词 as in rest of chapter
+u00349	consistency	prompt rendered 提示词 as in rest of chapter
+u00351	consistency	prompt rendered 提示词 as in rest of chapter
+u00352	consistency	prompt rendered 提示词 as in rest of chapter
+u00393	consistency	prompt rendered 提示词 as in rest of chapter
+u00394	consistency	prompt rendered 提示词 as in rest of chapter
+u00458	consistency	prompt rendered 提示词 as in rest of chapter
+u00372	consistency	caption Bold → 粗体 as in other captions
+u00372	consistency	caption variance sentence unified
+u00394	consistency	caption Bold → 粗体 as in other captions
+u00394	consistency	caption variance sentence unified
+u00398	consistency	caption variance sentence unified
+u00436	consistency	caption top-performing → 表现最佳
+u00457	consistency	caption top-performing → 表现最佳
+u00457	consistency	caption variance sentence unified
+u00436	consistency	caption variance sentence unified
+u00532	consistency	cell label matched to identical 4.2 table label
+u00545	consistency	cell label matched to identical 4.2 table label

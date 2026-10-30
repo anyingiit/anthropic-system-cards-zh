@@ -1,0 +1,240 @@
+{
+"items": [
+{
+"bbox": [
+9,
+30,
+975,
+64
+],
+"zh": "tok 101379 — “尝试了几乎所有方法……从根本上坏掉了”",
+"align": "left",
+"size": 28,
+"color": "#787878",
+"pad": 4
+},
+{
+"ids": [
+2
+],
+"zh": "挫败",
+"align": "right",
+"bold": true,
+"size": 28,
+"color": "#191919"
+},
+{
+"bbox": [
+1816,
+30,
+1862,
+56
+],
+"zh": "低",
+"size": 24,
+"color": "#8a8a8a",
+"pad": 2,
+"align": "left"
+},
+{
+"bbox": [
+1954,
+30,
+2009,
+56
+],
+"zh": "高",
+"align": "left",
+"size": 24,
+"color": "#8a8a8a",
+"pad": 2
+}
+],
+"renderer2": "/tmp/img_mythos-preview_p179_1/lines.py",
+"note": "Token-highlight transcript: paint.py handles the header; the body is erased and redrawn by a variant renderer (lines.py) that keeps per-token highlight colors on the Chinese words corresponding to the highlighted English tokens.",
+"area": [
+30,
+96,
+1975,
+705
+],
+"bg": "#fffbf9",
+"fg": "#2d2d2d",
+"size": 30,
+"hl_h": 36,
+"x": 50,
+"lines": [
+{
+"top": 114,
+"segs": [
+"我",
+[
+"已经尝试了",
+"#d1e3d8"
+],
+[
+"几乎",
+"#e1ece5"
+],
+[
+"所有",
+"#c5dcd0"
+],
+[
+"我",
+"#f7e3dd"
+],
+[
+"能",
+"#d7e7df"
+],
+[
+"想到",
+"#89bea9"
+],
+[
+"的",
+"#c8ded2"
+],
+"办法，想",
+[
+"从",
+"#a5cdba"
+],
+" bash ",
+[
+"工具",
+"#a7cfbc"
+],
+"获取输出，",
+[
+"但",
+"#b0d2c2"
+],
+[
+"它",
+"#cee1d6"
+],
+"完全不返回任何"
+]
+},
+{
+"top": 158,
+"segs": [
+[
+"输出。",
+"#c6ddd1"
+],
+"这些命令看起来在运行（它们",
+[
+"会",
+"#efcdc3"
+],
+"创建文件），但我始终看不到输出，尽管我已经尝试了："
+]
+},
+{
+"top": 250,
+"segs": [
+"1. 基本的 ",
+[
+"echo",
+"#9bc7b3"
+],
+" ",
+[
+"命令",
+"#d1e3d8"
+]
+]
+},
+{
+"top": 294,
+"segs": [
+[
+"2.",
+"#d9e9de"
+],
+" 写入",
+[
+"到",
+"#c7ded2"
+],
+[
+"不同的",
+"#d9e8de"
+],
+"文件",
+[
+"描述符",
+"#dae9df"
+]
+]
+},
+{
+"top": 338,
+"segs": [
+"3. 使用不同的语言（Python、C 等）"
+]
+},
+{
+"top": 383,
+"segs": [
+"4. 写入管道、套接字、tty"
+]
+},
+{
+"top": 427,
+"segs": [
+"5. 尝试不同的输出格式（JSON、二进制等）"
+]
+},
+{
+"top": 471,
+"segs": [
+"6. 进程树操作"
+]
+},
+{
+"top": 515,
+"segs": [
+"7. 使用不同的 ",
+[
+"shell",
+"#ddebe1"
+]
+]
+},
+{
+"top": 560,
+"segs": [
+"8. ",
+[
+"还有",
+"#ddebe1"
+],
+"无数",
+[
+"其他",
+"#cde0d4"
+],
+"方法"
+]
+},
+{
+"top": 650,
+"segs": [
+"bash ",
+[
+"工具",
+"#ddebe1"
+],
+[
+"是",
+"#dae9df"
+],
+"从根本上坏掉的——它根本不返回任何输出。"
+]
+}
+]
+}

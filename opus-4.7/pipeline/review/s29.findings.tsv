@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u03227	low	readability	问题文本中引用的	issue 文本中引用的	"issue text" and "problem statement" were both rendered with 问题, blurring the GitHub issue vs. the task statement

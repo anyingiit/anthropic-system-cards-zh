@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00645	high	meaning	表现随所用 token 上限持续提升	表现在所用的 token 上限之内持续提升	Source says performance keeps scaling up to (within) the token limit used, not that it varies with the limit
+u00634	low	readability	表现反而更高	表现反而更好	Collocation: 表现 pairs with 更好
+u00639	low	readability	以及评估沙箱逃逸能力的评估	以及沙箱逃逸能力评估	Removes redundant repetition of 评估

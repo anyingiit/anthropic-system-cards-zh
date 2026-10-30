@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u00686	high	omission	这既体现了该模型的能力，也体现了 … 训练方法的有效性。	这一结果对该模型的能力以及 … 训练方法的有效性都是积极的印证。	"reflects positively on" rendered as neutral "reflects"; evaluative sense dropped
+u00712	low	readability	变得更为可信	变得更有可能	"increases the plausibility" means makes it more plausible such thinking occurs; 可信 reads as "credible"
+u00714	medium	terminology	这一检查点的未来迭代	这一检查环节的未来迭代	"checkpoint" here is the pre-deployment gate, not a model checkpoint
+u00734	low	readability	“echo” 注释是虚假的	“echo” 输出的说明是虚假的	"comment" here is the echoed message, not a code comment
+u00684	low	terminology	包括进攻性网络安全	包括进攻性网络领域	"offensive cyber" is not "offensive cybersecurity"; align with glossary 进攻性网络*
+u00704	low	readability	连贯未对齐目标的重要证据	连贯未对齐目标的显著证据	"significant evidence" = substantial evidence, not "important"
+u00737	medium	terminology	当时所处的情况组合也不寻常	当时面临的处境组合也不寻常	glossary: circumstances = 处境

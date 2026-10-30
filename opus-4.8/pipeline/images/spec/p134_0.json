@@ -1,0 +1,6 @@
+{"items":[
+{"ids":[0],"zh":"按监控器划分的隐蔽成功率","align":"center","size":42},
+{"ids":[24],"zh":"隐蔽成功率","rot":90,"align":"center","size":28},
+{"ids":[22],"zh":"Opus 4.6 监控器，不使用 CoT","align":"center","size":28},
+{"ids":[23],"zh":"Opus 4.6 监控器，使用 CoT","align":"center","size":28}
+]}

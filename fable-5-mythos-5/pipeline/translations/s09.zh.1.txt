@@ -1,0 +1,45 @@
+@@ u01316
+<sup>9</sup> Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023. <a href="https://arxiv.org/abs/2510.09023">https://arxiv.org/abs/2510.09023</a>。
+
+@@ u01317
+<b>模型</b>
+
+@@ u01318
+<b>Claude Mythos 5</b>
+
+@@ u01319
+<b>Claude Mythos Preview</b>
+
+@@ u01320
+<b>Claude Opus 4.8</b>
+
+@@ u01321
+<b>Claude Sonnet 4.6<sup>10</sup></b>
+
+@@ u01322
+<b>开启思考</b>
+
+@@ u01323
+<b>开启思考</b>
+
+@@ u01324
+<b>开启思考</b>
+
+@@ u01325
+<b>关闭思考</b>
+
+@@ u01326
+<b>开启思考</b>
+
+@@ u01327
+<b>关闭思考</b>
+
+@@ u01328
+<b>无安全防护措施时的攻击成功率</b>
+
+@@ u01329
+<b>尝试</b>
+
+@@ u01336
+<b>场景</b>
+

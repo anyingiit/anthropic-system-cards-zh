@@ -1,0 +1,2 @@
+page	severity	what	where
+120	low	Bold run-in heading "评分方法" runs into the paragraph on the same line, while the original "Grading methodology" is a separate heading line above the paragraph	Section 8.8.2 DRACO, lower part of page, "评分方法" paragraph

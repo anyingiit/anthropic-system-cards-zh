@@ -1,0 +1,6 @@
+page	severity	what	where
+91	low	Bullet lead-in lost blue underlined link styling (Constitution for Claude bullet) while sibling bullets keep it	third top-level bullet
+92	low	First two bullet lead-ins lost blue underlined link styling present in original	first and second bullets
+94	low	Chinese text runs flush against the right border of the shaded transcript box	second paragraph in Claude assessment box
+102	low	Footnote marker 20 wrapped onto its own line below the paragraph	end of second paragraph
+105	low	Link to welfare assessment section lost (plain text, not blue/underlined)	last paragraph

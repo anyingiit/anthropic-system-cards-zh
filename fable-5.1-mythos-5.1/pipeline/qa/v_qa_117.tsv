@@ -1,0 +1,2 @@
+page	severity	what	where
+119	low	Extra-large vertical gap between first and second body paragraphs (about two blank lines vs one paragraph space in original)	Section 6.4.8, between paragraph 1 and paragraph 2

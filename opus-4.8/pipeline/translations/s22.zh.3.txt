@@ -1,0 +1,45 @@
+@@ u02194
+DeepSearchQA<sup>42</sup> 是“一个包含 900 个提示词的基准测试，用于评估智能体在横跨 17 个不同领域的高难度多步信息检索任务上的表现”。其任务要求模型进行大量搜索，以汇编出一份详尽的答案列表。
+
+@@ u02195
+Claude 模型在启用网络搜索、网页抓取、程序化工具调用、max 推理强度和自适应思考的条件下运行。我们使用 100 万 token 预算，并且没有使用上下文压缩（而在先前的系统卡中我们使用了）。
+
+@@ u02196
+<b>[图 8.10.3.A] DeepSearchQA F1 分数</b>。
+
+@@ u02197
+<sup>42</sup> Gupta, N., et al. (2026). DeepSearchQA: Bridging the Comprehensiveness Gap for Deep Research Agents. arXiv:2601.20975. <a href="https://arxiv.org/abs/2601.20975">https://arxiv.org/abs/2601.20975</a>
+
+@@ u02199
+<b>模型</b>
+
+@@ u02200
+<b>Claude Mythos Preview</b>
+
+@@ u02201
+<b>Claude Opus 4.6</b>
+
+@@ u02202
+<b>Claude Opus 4.7</b>
+
+@@ u02203
+<b>Claude Opus 4.8</b>
+
+@@ u02209
+<b>完全正确</b>
+
+@@ u02214
+<b>完全错误 正确但</b>
+
+@@ u02219
+<b>答案过多</b>
+
+@@ u02224
+<b>[表 8.10.3.B] Claude 模型的 DeepSearchQA 结果，按结果类别细分。</b>
+
+@@ u02225
+<b>推理强度</b> 我们在 Claude Opus 4.6、Opus 4.8 和 Mythos Preview 可用的所有推理强度档位上运行了 DeepSearchQA。这些运行使用 100 万 token 预算且未使用上下文压缩，这也是我们为较早模型报告的分数略低于先前系统卡中所报告分数的原因。
+
+@@ u02226
+<b>[图 8.10.3.B] 不同推理强度档位下的 DeepSearchQA F1 分数</b>。
+

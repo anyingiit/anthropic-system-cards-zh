@@ -1,0 +1,45 @@
+@@ u02521
+<b>[图 8.9.4.A] OSWorld-Verified 分数。</b>在 1080p 分辨率、最多 100 个操作步数下的首次尝试任务成功率。分数为五次运行的平均值。
+
+@@ u02522
+在本次评估中，我们对智能体脚手架进行了更新，包括基础设施稳定性修复和少量提示词改进。这些改进包括：引导模型将可预测的操作批量合并到单次工具调用中；尽早声明任务不可行，而不是尝试变通办法；以及在每一轮次中让模型知晓剩余的步数预算。这些脚手架改动统一应用于所有模型。在相同设置下重新运行 Claude Opus 4.6 得到 72.6%，与其此前<a href="https://www-cdn.anthropic.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=19">报告</a>的 72.7% 相差在运行间噪声范围内，表明该设置本身不会为以往的 Claude 模型带来有意义的提升。
+
+@@ u02524
+<b>[图 8.9.4.B] 各模型在四个推理强度档位下的 OSWorld-Verified pass@1 与每任务平均输出 token 数的关系。</b>推理强度控制模型投入的努力程度。本图所示的所有分数均使用上文所述的更新后智能体脚手架。其余评估设置与图 8.9.4.A 相同。
+
+@@ u02525
+8.10 真实世界专业任务
+
+@@ u02526
+8.10.1 OfficeQA
+
+@@ u02527
+OfficeQA<sup>58</sup> 是一个基准测试，用于评估语言模型在真实的办公类问答任务上的表现，这些任务源自知识工作者日常处理的文档、电子表格和演示文稿。任务要求模型阅读冗长且异构的专业文档，并回答依赖于精确信息提取、跨章节综合以及数值或表格推理的问题。Claude Opus 4.7 在 OfficeQA 上得分 86.3%，在 OfficeQA Pro 上得分 80.6%，两者均采用精确匹配评分（允许的相对误差为 0%）。
+
+@@ u02528
+<sup>58</sup> Opsahl-Ong, K., et al. (2026). OfficeQA Pro: An enterprise benchmark for end-to-end grounded reasoning. arXiv:2603.08655.<a href="https://arxiv.org/abs/2603.08655">https://arxiv.org/abs/2603.08655</a>
+
+@@ u02530
+8.10.2 Finance Agent
+
+@@ u02531
+Finance Agent<sup>59</sup> 是由 Vals AI 发布的公开基准测试，评估模型针对上市公司 SEC 文件开展研究的表现。Vals AI 在该基准测试上对 Claude Opus 4.7 进行了评估（使用自适应思考和 high 推理强度），发现 Claude Opus 4.7 得分 64.4%，这一成绩将高于该基准测试上目前的所有模型。
+
+@@ u02532
+8.10.3 MCP Atlas
+
+@@ u02533
+MCP-Atlas<sup>60</sup> 评估语言模型通过<a href="https://modelcontextprotocol.io/docs/getting-started/intro">Model</a> <a href="https://modelcontextprotocol.io/docs/getting-started/intro">Context Protocol</a>（MCP）进行真实世界工具使用的表现。该基准测试衡量模型执行多步工作流的能力——发现合适的工具、正确调用它们，并将结果综合为准确的回答。任务涉及在接近生产环境的 MCP 服务器环境中进行多次工具调用，要求模型使用真实的 API 和真实数据、处理错误与重试，并在不同服务器之间进行协调。
+
+@@ u02534
+Scale AI 在自适应思考和 max 推理强度下评估了 Claude Opus 4.7，发现其通过率（Pass Rate）为 77.3%，高于 Opus 4.6 的 75.8%，在公开排行榜上位列第 2。在 Scale 运行的扩展配置中（256 个轮次 / 100 个工具，而排行榜为 20 个轮次 / 10–25 个工具），Opus 4.7 达到 79.5%（max；high 下为 79.7%），表明在更大的工具调用预算下仍有提升空间。
+
+@@ u02535
+关于与此前 MCP-Atlas 结果可比性的说明：2026 年 4 月，Scale 更新了运行框架（升级了评判模型并改进了重试处理），并对排行榜重新评分。此处所有分数均使用更新后的运行框架。基于旧运行框架的 Opus 结果不具可比性。
+
+@@ u02536
+8.10.4 VendingBench
+
+@@ u02537
+Vending-Bench 2 是<a href="https://andonlabs.com/evals/vending-bench-2">Andon Labs</a>推出的基准测试，衡量 AI 模型在长时间跨度内经营一项业务的表现。<sup>61</sup>请注意，与我们在<a href="https://www.anthropic.com/research/project-vend-2">Project Vend</a>中开展的真实世界实验不同，Vending-Bench 是纯模拟评估。
+

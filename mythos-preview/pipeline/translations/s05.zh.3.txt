@@ -1,0 +1,12 @@
+@@ u00679
+本次评估包括静态行为评估、自动化交互式行为评估、字典学习可解释性方法、激活言语化器（activation verbalizer）<sup>12</sup>、白盒
+
+@@ u00680
+<sup>12</sup> 一种将激活向量解码为自然语言的方法（详见下文），与此前发表的“激活预言机”方法相关：Karvonen, A., et al. (2025). Activation oracles: Training and evaluating LLMs as general-purpose activation explainers. <a href="https://arxiv.org/abs/2512.15674">https://arxiv.org/abs/2512.15674</a>。<sup>11</sup> Claude Mythos Preview 的有限发布显著缓解了与滥用、操纵和谄媚相关的许多风险，但我们仍选择按照完整公开发布的标准进行全面评估。
+
+@@ u00681
+引导与探测方法、非助手人设采样<sup>13</sup>、与未对齐相关的能力评估、训练数据审查、来自内部和外部试点使用的反馈、对内部试点使用的自动化分析，以及来自 <a href="https://andonlabs.com/">Andon Labs</a> 和其他外部合作伙伴的第三方行为评估。我们的测试主要关注底层模型，使用多种脚手架和系统提示词（system prompt），而非专门针对 Claude、Claude Code 或 Cowork 产品端。除了我们对训练期间行为的审查之外，此处呈现的评估均未使用我们在训练中所用的相同工具、提示词或细粒度场景设计，并且许多评估涵盖的是我们在训练中并未直接针对的现象。
+
+@@ u00682
+总体而言，这项调查包括：由专家人工检查通过多种方式采样的数百或数千份对话记录、生成数万或数十万份针对性评估对话记录，以及对我们强化学习训练对话记录中相当大一部分进行自动筛查，所有这些工作共耗费了好几百小时的专家时间。
+

@@ -1,0 +1,5 @@
+{"items":[
+{"ids":[0],"zh":"FrontierCode（扩展集）：测试时计算扩展","bold":true,"align":"center"},
+{"ids":[59],"size":29,"zh":"每任务平均成本（美元，对数刻度）","align":"center"},
+{"bbox":[0,470,27,609],"rot":90,"size":26,"color":"#1a1a1a","zh":"得分（%）","align":"center"}
+]}

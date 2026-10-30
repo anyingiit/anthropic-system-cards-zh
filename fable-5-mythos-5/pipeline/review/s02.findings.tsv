@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00336	low	readability	拦截分类器，它已随	拦截分类器，这类分类器已随	singular pronoun for plural "classifiers" is ambiguous
+u00353	low	readability	不那么起关键支撑作用	没有那么起关键支撑作用	smoother comparative phrasing of "less load-bearing"

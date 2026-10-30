@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00828	low	readability	退役这些特定的提示词集	停用这些特定的提示词集	"retire" of prompt sets; 退役 is the model-retirement term, 停用 reads naturally for datasets

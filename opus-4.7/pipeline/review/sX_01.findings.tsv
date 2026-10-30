@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u90038	low	readability	针对该模型的能力及其安全状况开展的极为广泛的评估的结果	覆盖面极广的一系列评估的结果，涉及该模型的能力及其安全概况	Stacked 的-modifiers hard to parse; "safety profile" aligned to 安全概况 as used in u00275/u00284

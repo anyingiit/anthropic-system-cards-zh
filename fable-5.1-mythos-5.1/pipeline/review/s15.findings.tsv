@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01653	low	readability	因此 Claude	而 Claude	Source uses "and"; "therefore" adds a causal link not in the English
+u01669	low	readability	提出好奇的问题	出于好奇提问	Translationese ("curious questions" attached to the question rather than the user)

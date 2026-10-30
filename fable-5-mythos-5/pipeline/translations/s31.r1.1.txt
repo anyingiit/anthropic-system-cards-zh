@@ -1,0 +1,45 @@
+@@ u02958
+GDPval-AA<sup>68</sup> 由 <a href="https://artificialanalysis.ai/">Artificial Analysis</a> 开发，是一个独立的评估框架，用于在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用来自 OpenAI <a href="https://huggingface.co/datasets/openai/gdpval">GDPval 黄金数据库</a>的 220 项任务，覆盖 9 个主要行业的 44 种职业。任务模拟实际的专业工作成果，包括文档、幻灯片、图表和电子表格。模型在智能体循环中获得 shell 访问权限和网页浏览能力来完成任务，表现以 Elo 评分衡量，该评分来自对模型输出的盲评两两比较。Claude Fable 5 在排行榜上取得最高分，前五名中有四个席位由 Claude 模型占据。Claude Fable 5 领先 Opus 4.8 约 42 个 Elo 分（两两比较胜率 56%），同时使用了更少的轮次和 token。该评估由 Artificial Analysis 独立运行。
+
+@@ u02959
+8.17.8 Toolathlon
+
+@@ u02960
+Toolathlon 是一个智能体基准测试，包含 108 项真实世界工具使用任务，涵盖办公生产力、电子商务与运营、数据分析以及网页调研。任务以真实的应用状态为初始状态，并由基于执行的检查器评分，检查器会核验产生的产出物及其副作用。该基准测试在 32 个应用中提供 604 个工具；任务平均约 20 个轮次，要求正确选择工具、合理安排多步骤的执行顺序，并产出与检查器要求完全一致的输出。
+
+@@ u02961
+我们使用内部运行框架，在 max 推理强度下启用自适应思考进行运行。按照 Toolathlon 论文的实验方案，我们报告全部 108 项任务上 3 次试验平均的 Pass@1，同时报告 Pass@3（三次试验中至少一次正确）、Pass³（三次试验全部正确）以及每条轨迹的平均轮次。
+
+@@ u02962
+Claude Mythos 5 取得了 61.7% 的 Pass@1（各次试验间 ±0.5），优于 Claude Opus 4.8（59.9%）和 Claude Opus 4.7（59.3%）。Claude Mythos 5 还在可靠性上创下新高：其 Pass³ 为 58.3%（即在全部三次试验中均被解决的任务比例），比此前最好的 Claude 结果高出 5 个百分点以上；而其 Pass@1 与 Pass@3（66.7%）之间的差距很小，表明 Claude Mythos 5 能解决的任务，它都能稳定地解决。并且，它所用的轮次少于其前代模型。
+
+@@ u02963
+<sup>68</sup> Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374. <a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+
+@@ u02964
+<b>模型</b>
+
+@@ u02965
+<b>Claude Fable 5</b>
+
+@@ u02966
+<b>Claude Mythos 5</b>
+
+@@ u02967
+<b>Claude Opus 4.8</b>
+
+@@ u02968
+<b>Claude Opus 4.7</b>
+
+@@ u02969
+<b>Claude Mythos Preview</b>
+
+@@ u02970
+<b>Claude Opus 4.6</b>
+
+@@ u02971
+<b>Claude Sonnet 4.5</b>
+
+@@ u02972
+<b>Pass@1</b>
+

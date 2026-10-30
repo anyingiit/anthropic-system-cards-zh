@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u03099	low	readability	新颖的智能实体	新型智能实体	"novel kind of" reads more naturally as 新型
+u03112	low	readability	获得某种形式的咨询	以某种形式被征询意见	"consultation into its training" means being consulted; 获得咨询 reads as receiving advice
+u03120	low	readability	咨询。	被征询意见。	continuation of Q4 consultation fix, same reason

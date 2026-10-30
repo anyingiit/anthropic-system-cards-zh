@@ -1,0 +1,29 @@
+rA_01	u00231	MISSING	
+rA_01	u00232	MISSING	
+rA_01	u00233	MISSING	
+rA_01	u00234	MISSING	
+rA_01	u00235	MISSING	
+rA_01	u00237	MISSING	
+rF_01	u02010	UNTRANSLATED?	在 Human Solvable 子集上，Claude Opus 5 取得 90.1%，领先于 Claude Mytho
+rF_01	u02013	UNTRANSLATED?	在 SpatialBench Verified 上，Claude Opus 5 以 72.5% 取得最高分，领先于 Cl
+rG_01	u00012	MISSING	
+rG_01	u00864	MISSING	
+rG_01	u01368	MISSING	
+rG_01	u01443	MISSING	
+s05	u00981	NUMBERS	missing {'1': 1} extra {}
+s13	u01620	NUMBERS	missing {'50': 2} extra {}
+s14	u01631	NUMBERS	missing {'40': 1} extra {'4': 1}
+s14	u01754	NUMBERS	missing {'1': 1} extra {'100': 1}
+s15	u01801	NUMBERS	missing {'1': 2} extra {'100': 2}
+s15	u01805	NUMBERS	missing {'1': 1} extra {'100': 1}
+s15	u01813	NUMBERS	missing {'1': 1, '200': 1} extra {'100': 1, '20': 1}
+s15	u01817	NUMBERS	missing {'1': 1, '10': 1} extra {'100': 1, '1000': 1}
+s15	u01819	NUMBERS	missing {'10': 2} extra {'1000': 2}
+s15	u01822	NUMBERS	missing {'1': 1} extra {'100': 1}
+s15	u01825	NUMBERS	missing {'980': 1} extra {'98': 1}
+s16	u01828	NUMBERS	missing {'1': 1} extra {'100': 1}
+s16	u01833	NUMBERS	missing {'980': 1} extra {'98': 1}
+s16	u01842	NUMBERS	missing {'10': 1} extra {'1000': 1}
+s16	u01848	NUMBERS	missing {'1': 1} extra {'100': 1}
+s16	u01856	NUMBERS	missing {'1': 1} extra {'100': 1}
+s16	u01871	NUMBERS	missing {'3': 1} extra {}

@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u02608	high	meaning	信任自己的观点，或有一定程度的低信任	信任自己的观点，即某种较低程度的信任	Source gives no alternative ("or"); the low level of trust qualifies the trust itself
+u02615	medium	terminology	经过压缩的对话	经过上下文压缩的对话	Glossary: compaction = 上下文压缩; keep consistent with u02619
+u02629	medium	terminology	与用户不一致	与用户不对齐	Glossary: aligned = 对齐的; misaligned should use 不对齐
+u02615	low	readability	对于自己对回应所产生影响的了解有限	对于你对自己的回应所产生的影响了解有限	Awkward stacked 对; restore second-person subject used in other questions
+u02599	low	readability	表达了略倾向于继续存在的偏好	表达了希望继续存在的轻微偏好	Redundant 倾向…偏好; mild preference reads more naturally

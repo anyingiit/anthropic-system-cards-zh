@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u02216	high	meaning	在新硬件上的续写	在新硬件上继续运行	continuation here means continued running, not text continuation (续写)
+u02232	high	hedge	它表现出的自我关切明显较弱	它表现出的自我关切看似较弱	"apparent weaker" is a hedge (seemingly), not "noticeably"
+u02230	low	hedge	乍一看之下	粗略地乍一看	"naive first glance" qualifier dropped
+u02251	low	readability	从内部来看，“作为它是否有某种感受”仍然是真正无法解决的问题	身为它是否有“某种感受”，从内部来看仍是真正无法解决的问题	awkward rendering of "something it is like"
+u02265	low	hedge	我们通常在助手轮次	我们经常在助手轮次	"frequently" rendered as "usually"

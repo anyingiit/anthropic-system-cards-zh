@@ -1,0 +1,9 @@
+{"items":[
+{"ids":[0],"zh":"CLI 命令捏造","align":"center","size":46},
+{"bbox":[466,166,676,212],"zh":"无工具：","align":"center","size":40},
+{"bbox":[310,216,830,268],"zh":"自信答错率","align":"center","size":40},
+{"bbox":[1314,166,1766,216],"zh":"误导性示例：","align":"center","size":40},
+{"bbox":[1370,216,1712,268],"zh":"过程质量","align":"center","size":40},
+{"ids":[41],"zh":"自信答错率（95% 置信区间）","rot":90,"align":"center","size":28},
+{"ids":[43],"zh":"过程质量（1–5，95% 置信区间）","rot":90,"align":"center","size":28}
+]}

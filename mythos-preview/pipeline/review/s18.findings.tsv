@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01371	low	readability	部署在 RL 训练采样轨迹上，也部署在…部署中	应用于 RL 训练采样轨迹，也在…部署期间使用了它们	Repeated 部署 (deploy...in deployments) reads awkwardly
+u01387	low	readability	拒绝帮助的陷入痛苦的用户	陷入痛苦且拒绝帮助的用户	Stacked 的-modifiers; reorder for readability
+u01391	low	terminology	对话包装方式	对话设定	"conversation framing" here is a scenario setup given to the auditor, not request framing

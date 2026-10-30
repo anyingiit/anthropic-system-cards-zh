@@ -1,0 +1,6 @@
+page	severity	what	where
+90	low	leftover green highlight blocks extend below/beside the translated bracketed scenario text and the [助手] line (empty green rectangles)	second transcript box (6.3.C), under the scenario header and under the [助手] line
+97	low	stray empty green highlight square left after the [⋯] marker	system-reminder box, right of last line
+108	med	sub-bullet "o" lost its list structure: the sub-item text is merged into the bold item-1 paragraph with a literal "o" in the middle	numbered item 1, after the bold lead sentence
+108	med	item 2a bold heading breaks oddly ("Opus" alone at line end, then "5 在这方面..."), with a trailing "Opus" fragment in a different sans font	numbered item 2, sub-item a, bottom of page
+91	low	uneven vertical gaps between bullet items (list spacing irregular vs. original)	bullet list at top of page

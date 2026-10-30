@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00267	high	omission	更令人担忧的	令人担忧得多的	Dropped intensifier "much" in "much more concerning behavioral propensities"
+u00267	low	readability	在高风险情境中，即使一个模型…因未对齐（misalignment）行为	即使一个模型…因在高风险情境中的未对齐（misalignment）行为	"in high-stakes settings" modifies misaligned actions; fronting it blurred the scope
+u00196	low	readability	对 Sonnet 5.5 与我们…相关的灾难性风险所作的评估	针对与我们…相关的灾难性风险对 Sonnet 5.5 所作的评估	Draft could be read as Sonnet 5.5 being related to the RSP

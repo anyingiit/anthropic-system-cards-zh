@@ -1,0 +1,45 @@
+@@ u01353
+8.10 真实世界专业任务
+
+@@ u01354
+8.10.1 OfficeQA
+
+@@ u01355
+OfficeQA 是 Databricks 推出的公开基准测试，评估在大量历史美国《财政部公报》文档语料上的端到端有据推理。OfficeQA Pro 是其中难度更高、包含 133 道题的子集，推荐用于前沿模型。我们以智能体方式进行评估，相关文档已预先选定，并以提取后的文本形式提供。
+
+@@ u01356
+在 <code>max</code> 推理强度下（五次运行的平均值），Claude Haiku 5.5 在 OfficeQA 上得分 73.5%，在 OfficeQA Pro 上得分 60.3%，高于 Claude Haiku 4.5 的 63.0% 和 47.1%。它落后于 Claude Sonnet 5.5，后者得分为 76.9% 和 65.6%。Claude Haiku 4.5 没有推理强度设置，因此改为以 128k token 的思考预算运行。
+
+@@ u01358
+8.10.2 GDPval-AA v2.1
+
+@@ u01359
+GDPval-AA v2.1 由 <a href="https://artificialanalysis.ai/">Artificial Analysis</a> 开发，是一个独立的评估框架，用于在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用来自 OpenAI <a href="https://huggingface.co/datasets/openai/gdpval">GDPval 黄金数据库</a><sup>21</sup>的 220 项任务，涵盖九大行业中的 44 种职业。任务模拟实际的专业工作成果，包括文档、幻灯片、图表和电子表格。模型在智能体循环中获得 shell 访问权限和网页浏览能力来完成任务，表现通过 Elo 评分衡量；该评分来自对模型输出的盲评两两比较，并以 DeepSeek V4.1 Flash（<code>max</code>）的 1600 分为锚点。
+
+@@ u01360
+在 <code>max</code> 推理强度下，Claude Haiku 5.5 的 Elo 评分为 1620，高于 Claude Haiku 4.5 的 735。它落后于 Claude Sonnet 5.5（1840），领先于 GPT-6 Luna（1437）和 Gemini 3.8 Flash（1435）。在默认推理强度（<code>medium</code>）下，它得分 1277，所用输出 token 约为 <code>max</code> 下的十分之一。评估由 Artificial Analysis 独立运行。
+
+@@ u01361
+8.10.3 AA-Briefcase v1.1
+
+@@ u01362
+<a href="https://artificialanalysis.ai/articles/aa-briefcase">AA-Briefcase</a> v1.1 由 Artificial Analysis 开发，是一个由行业专家构建的新基准测试，用于衡量复杂项目中的长程知识工作。模型需要完成为期数周的项目，其中包含许多相互关联的任务和数千份输入源文件。评分结合了评分细则打分和由前沿模型评审团进行的成对评判，以衡量可验证的任务成功率、分析质量和呈现质量。
+
+@@ u01363
+在 <code>max</code> 推理强度下，Claude Haiku 5.5 的 Elo 评分为 1578，高于 Claude Haiku 4.5 的 614。它落后于 Claude Sonnet 5.5（1824），领先于 GPT-6 Luna（1336）和 Gemini 3.8 Flash（1203）。在默认推理强度（<code>medium</code>）下，它得分 1372，所用输出 token 不到 <code>max</code> 下的四分之一。评估由 Artificial Analysis 独立运行。
+
+@@ u01364
+8.11 医疗健康
+
+@@ u01365
+8.11.1 医疗健康评估
+
+@@ u01366
+与 <a href="https://www.anthropic.com/claude-sonnet-5-5-system-card">Claude Sonnet 5.5 系统卡</a>中一样，我们在启用安全分类器的情况下，在 HealthBench、HealthBench Professional 和 PhysicianBench 上评估了 Claude Haiku 5.5。以下所有得分均为 <code>max</code> 推理强度下的结果，但 Claude Haiku 4.5 除外，它没有推理强度设置，以扩展思考模式运行。在每项评估中，我们对所有模型使用同一个评分模型（HealthBench 和 HealthBench Professional 使用 Claude Opus 4.8，PhysicianBench 使用 Claude Opus 5），⟦P⟧因此 GPT-6 Luna 的得分来自我们通过 OpenAI 公开 API 进行的运行，而非 OpenAI 公布的数据。HealthBench 和 HealthBench Professional 的得分为长度校正后得分，括号内为原始得分。<a href="https://www.anthropic.com/claude-sonnet-5-5-system-card">Claude Sonnet 5.5 系统卡</a>第 8.15 节给出了校正公式以及关于实验设置的更多细节。
+
+@@ u01367
+<sup>21</sup> Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374. <a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+
+@@ u01369
+<b>[图 8.11.1.A] 医疗健康评估得分随时间的变化。</b>图中所有模型均以 <code>max</code> 推理强度运行。在两个 HealthBench 面板中，实线为长度校正后得分，点线为原始得分，每条线追踪截至当时 Claude 的最高得分。这两个面板的 y 轴在 0 到 40 之间截断。
+

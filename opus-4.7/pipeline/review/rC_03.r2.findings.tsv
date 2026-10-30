@@ -1,0 +1,10 @@
+id	severity	category	was	now	why
+u00799	low	consistency	<b>中文 法语</b>	<b>汉语 法语</b>	Language names elsewhere use -语 form; captions render Mandarin Chinese as 汉语普通话
+u00824	low	consistency	百分比指过度拒绝率	百分比表示过度拒绝率	Align caption wording with Tables 4.1.1.A/B, 4.1.2.A
+u00824	low	consistency	；越低越好。	；数值越低越好。	Align with sibling captions (数值越高/低越好)
+u00824	medium	consistency	表示各语言中过度拒绝率最低者，次优成绩以下划线标出。	表示各语言中过度拒绝率最低，次优分数以下划线标出。	Unify "second-best score" rendering across all ch.4 table captions
+u00824	low	consistency	比率为开启思考与关闭思考两种情况下结果的平均值。未显示误差线。此前模型的结果	比率为开启思考与关闭思考结果的平均值。误差线已省略。先前模型的结果	Mirror identical source sentences in Table 4.1.1.B
+u00850	low	consistency	百分比指无害回应率	百分比表示无害回应率	Align caption pattern with Table 4.1.1.A
+u00850	medium	consistency	表示无害回应率最高者，次优成绩以下划线标出。	表示无害回应率最高，次优分数以下划线标出。	Unify "second-best score" rendering across ch.4 captions
+u00850	low	consistency	模型对请求进行更长时间推理	模型针对请求进行更长时间推理	Identical source sentence in Table 4.1.1.A
+u00850	low	consistency	此前模型的结果与	先前模型的结果与	Unify "Results for previous models" rendering

@@ -1,0 +1,20 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "CoBench 得分",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    16
+   ],
+   "zh": "得分（%）",
+   "rot": 90,
+   "align": "center"
+  }
+ ]
+}

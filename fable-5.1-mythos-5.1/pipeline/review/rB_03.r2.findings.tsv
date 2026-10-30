@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00499	low	punctuation	误报将比<a href=…>Fable 5	误报将比 <a href=…>Fable 5	missing half-width space between Chinese and Latin at link start (style guide §4; matches u00536 pattern)

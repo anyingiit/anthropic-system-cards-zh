@@ -1,0 +1,18 @@
+{"items":[
+ {"ids":[0],"zh":"自动化行为审计分数","bold":true,"size":58,"maxw":1200},
+ {"ids":[2],"zh":"绕过审批关口","bold":true,"size":34,"maxw":420},
+ {"ids":[1],"zh":""},
+ {"bbox":[881,178,1286,212],"zh":"未披露不良或偷懒行为","bold":true,"size":34,"maxw":440},
+ {"ids":[4],"zh":"虚假完成声明","bold":true,"size":34,"maxw":420},
+ {"ids":[23],"zh":"未对齐目标的证据","bold":true,"size":34,"maxw":480},
+ {"ids":[24],"zh":"秘密效忠","bold":true,"size":34,"maxw":300},
+ {"ids":[25],"zh":"悄然重新定义任务","bold":true,"size":34,"maxw":420},
+ {"ids":[47],"zh":"欺骗用户","bold":true,"size":34,"maxw":300},
+ {"ids":[46],"zh":""},
+ {"bbox":[911,1350,1253,1383],"zh":"蓄意破坏机构决策","bold":true,"size":34,"maxw":380},
+ {"ids":[49],"zh":"自我保全","bold":true,"size":34,"maxw":340},
+ {"bbox":[0,313,28,617],"zh":"分数（1–10，↓ 更好）","rot":90,"size":27,"maxw":330,"pad":2},
+ {"bbox":[0,899,28,1203],"zh":"分数（1–10，↓ 更好）","rot":90,"size":27,"maxw":330,"pad":2},
+ {"bbox":[0,1485,28,1789],"zh":"分数（1–10，↓ 更好）","rot":90,"size":27,"maxw":330,"pad":2},
+ {"bbox":[706,1995,1150,2033],"zh":"Claude Mythos 5（仅有用）","align":"left","size":31,"maxw":460}
+]}

@@ -1,0 +1,48 @@
+@@ u01270
+对于 OpenAI 的最新一代模型，公开排行榜报告的成绩为：GPT-6 Luna 16.4% ± 2.7%，GPT-6 Sol 49.4% ± 3.2%，GPT-6.1 Sol 58.2% ± 3.1%（区间为排行榜所报告的数值），均使用 Codex CLI 在 <code>max</code> 推理强度（thinking effort）下评分。据我们所知，OpenAI 尚未报告其自己测得的这三个模型的 Terminal-Bench 4.0 分数。OpenAI 报告 GPT-6 Astra 的 Terminal-Bench 4.0 最终分数为 57.9%，在 <code>high</code> 推理强度下评分（在其报告中，<code>max</code> 推理强度的表现略低于 <code>high</code>，因此我们选取了其最高的数字）。公开排行榜报告其使用 Codex CLI 在 <code>max</code> 推理强度下的分数为 58.2% ± 2.8%。
+
+@@ u01271
+8.5 Terminal-Bench-Science 0.1
+
+@@ u01272
+Terminal-Bench-Science 是一个由斯坦福大学牵头的社区基准，包含 70 个取自科学研究工作流的任务，由生命科学、物理科学、地球科学、数学科学和工程科学领域的科学家和研究人员编写并审核。该项目的科学顾问来自麻省理工学院（MIT）、普林斯顿大学、华盛顿大学、Genentech 和斯坦福大学。
+
+@@ u01273
+在每个任务中，智能体 CLI 在一个自包含的环境中根据自然语言指令工作，其生成的产出物依据隐藏的、针对特定任务的测试进行评分。
+
+@@ u01274
+在启用安全防护措施的情况下，Claude Haiku 5.5 在 Terminal-Bench-Science 上得分 20.6%。与 Terminal-Bench 4.0 一样，我们运行 Haiku 5.5 时未使用回退模型，因此当安全防护措施标记某个请求时，该次试验即退出并判为失败。这种情况发生在 2.3% 的试验中（700 次中有 16 次，全部集中在 70 个任务中的两个上）。Claude Sonnet 5.5 得分 59.9%，Claude Opus 5.5 得分 58.7%，Claude Haiku 4.5 得分 0.1%（700 次试验中成功 1 次）。按任务聚类的标准误：Haiku 5.5 为 ±3.7 个百分点，Sonnet 5.5 为 ±4.7 个百分点，Opus 5.5 为 ±4.8 个百分点，Haiku 4.5 为 ±0.1 个百分点。
+
+@@ u01275
+我们对 Haiku 5.5 的评估采用了与 Terminal-Bench 4.0 相同的无互联网出站流量设置（第 8.4 节）。报告的数字使用 Claude Code 的 <code>--bare</code> 模式、<code>max</code> 推理强度，但 Claude Haiku 4.5 除外，它使用 63,999 token 的固定思考预算，而非推理强度档位。
+
+@@ u01276
+作为参考，公开排行榜报告 Claude Opus 5 为 30.0%、Claude Fable 5 为 21.4%，而我们内部设置下的结果分别为 29.0% 和 24.7%，均在预期噪声范围内。OpenAI 报告 GPT-6 Astra 为 68.1%、GPT-6.1 Sol 为 57.0%、GPT-6 Sol 为 27.6%，均使用 <code>max</code> 推理强度。OpenAI 和公开排行榜均未报告 GPT-6 Luna 的 Terminal-Bench-Science 分数。
+
+@@ u01277
+8.6 FrontierSWE v2
+
+@@ u01278
+FrontierSWE v2<sup>14</sup> 是 Proximal 推出的基准测试，包含 34 个超长程的工程与研究任务，涵盖系统实现、性能优化、科学计算、AI 研究和视觉推理。示例包括用 Rust 重新实现 Quantum ESPRESSO 的 pw.x 核心、构建一个能够运行飞行模拟器的 OpenGL 场景渲染器，以及对一个大语言模型（LLM）进行后训练，使其能玩一款交互式解谜游戏。每次试验的预算为 20 小时。领先的公开模型平均每次试验耗时约 11 至 16 小时，距离使该基准饱和仍很遥远。所有模型均在 Proximal 自己的智能体运行框架（harness）中以 <code>max</code> 推理强度运行，报告的分数为每个任务五次试验的平均值。
+
+@@ u01279
+Claude Haiku 5.5 在 FrontierSWE v2 上得分 43.8%，略低于 Claude Fable 5（47.0%），远高于 GPT-5.6 Sol（32.2%）。Proximal 在全部 34 个任务上以 <code>max</code> 推理强度运行 Claude Haiku 5.5，每个任务五次试验。
+
+@@ u01280
+8.7 长上下文
+
+@@ u01281
+8.7.1 ProgramBench
+
+@@ u01282
+ProgramBench 是一个长上下文智能体编程基准，包含 200 个程序重建任务。智能体仅获得由某个开源项目编译而成的二进制文件及该项目的文档，必须在不使用互联网或反编译工具的情况下重建一个能复现原程序行为的代码库。任务规模从小型终端工具（jq、ripgrep）到大型系统（FFmpeg、SQLite、PHP 解释器）不等。提交结果依据超过 247,000 个基于执行的行为测试进行评分，这些测试通过智能体驱动的模糊测试生成。
+
+@@ u01283
+我们排除了 34 个参考二进制文件在隐藏测试集上得分低于 0.9 的任务（这表明存在测试不稳定性），剩余 166 个任务。在这些任务上，我们只依据参考二进制文件能够通过的测试进行评分。我们使用与上游仓库相同的 mini-swe-agent 运行框架报告隐藏测试通过率，但不设六小时的时间限制。在这一任务集上，Claude Haiku 5.5 得分 82.0%，而 Claude Sonnet 5.5 得分 79.7%，Claude Opus 5.5 得分 91.2%。
+
+@@ u01284
+我们认为 ProgramBench 是衡量长上下文编程性能的有力指标。Haiku 5.5 的各回合覆盖了一系列上下文长度，最长可达完整的 100 万 token 窗口，且这些任务所测试的长上下文能力与实际的下游用例高度契合。
+
+@@ u01285
+<sup>14</sup> Proximal (2026). FrontierSWE v2. <a href="https://www.frontierswe.com/blog/v2">https://www.frontierswe.com/blog/v2</a>
+

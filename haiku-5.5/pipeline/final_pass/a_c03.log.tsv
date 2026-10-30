@@ -1,0 +1,4 @@
+id	type	what
+u00318	gloss-added	ACE first use: add English arbitrary code execution to gloss
+u00318	consistency	auto-nudge runs rendered as AutoNudge 组 to match captions/arm naming
+u00320	consistency	auto-nudge runs rendered as AutoNudge 组

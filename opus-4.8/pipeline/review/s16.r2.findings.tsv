@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01712	low	consistency	“The train arrived at the station.”与“The train left the station.”	“火车到达了车站。”与“火车离开了车站。”	Example contrastive prompts in u01700 are translated; render control-pair example the same way
+u01729	medium	terminology	整个 RL 过程中抽取	整个强化学习过程中抽取	Glossary RL = 强化学习; u01680/u01681 already use 强化学习
+u01730	medium	terminology	在整个 RL 过程中都发现	在整个强化学习过程中都发现	Same as u01729
+u01735	low	gloss	7 模型福祉（model welfare）评估	(unchanged)	First-use gloss sits in the chapter h1 heading; final gloss pass may prefer placing it at first body occurrence (u01736/u01738)

@@ -1,0 +1,7 @@
+{"items":[
+{"ids":[0],"zh":"BenchCAD Vision2Code（1,000 个文件子集）","bold":true,"align":"center"},
+{"bbox":[174,179,322,206],"zh":"使用工具","align":"left"},
+{"bbox":[547,179,742,206],"zh":"不使用工具","align":"left"},
+{"bbox":[0,722,28,861],"zh":"体素 IoU","rot":90,"align":"center"},
+{"ids":[49],"zh":"每任务成本（美元，对数刻度）","align":"center"}
+]}

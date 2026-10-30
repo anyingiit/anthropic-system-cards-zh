@@ -1,0 +1,131 @@
+@@ u00194 | h1 | p12 | s02
+EN: <b>2 RSP evaluations</b>
+ZH: <b>2 RSP 评估</b>
+
+@@ u00195 | h2 | p12 | s02
+EN: 2.1 Introduction
+ZH: 2.1 引言
+
+@@ u00196 | p | p12 | s02
+EN: In this section, we describe our assessment of Sonnet 5.5 for catastrophic risks relevant to our <a href="https://cdn.sanity.io/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf">Responsible Scaling Policy</a> (RSP). As evidenced both by the evaluations in this section and by the broad capability evaluations shown in Section 8, Sonnet 5.5 is not at the capability frontier, and is less capable than Claude Opus 5.5 on most evaluations we report.
+ZH: 在本节中，我们介绍针对与我们<a href="https://cdn.sanity.io/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf">负责任扩展政策</a>（Responsible Scaling Policy，RSP）相关的灾难性风险对 Sonnet 5.5 所作的评估。本节中的评估以及第 8 节所示的广泛能力评估均表明，Sonnet 5.5 并不处于能力前沿，并且在我们报告的大多数评估中能力不及 Claude Opus 5.5。
+
+@@ u00197 | p | p12 | s02
+EN: As such, our determination that Opus 5.5 does not cross our CB-2 or Autonomy-2 RSP thresholds also applies to Sonnet 5.5. We <i>do</i> treat Sonnet 5.5 as meeting our CB-1 and Autonomy-1 thresholds and apply the corresponding mitigations from our RSP.
+ZH: 因此，我们关于 Opus 5.5 未跨越 CB-2 或 Autonomy-2 RSP 阈值的判定同样适用于 Sonnet 5.5。我们<i>确实</i>将 Sonnet 5.5 视为达到我们的 CB-1 和 Autonomy-1 阈值，并采用 RSP 中相应的缓解措施。
+
+@@ u00198 | p | p12 | s02
+EN: We present a relatively compact assessment of these risks below, focusing on results from automated evaluations.
+ZH: 下面我们对这些风险进行相对精简的评估，重点关注自动化评估的结果。
+
+@@ u00199 | h2 | p12 | s02
+EN: 2.2 CB evaluations
+ZH: 2.2 CB 评估（CB evaluations）
+
+@@ u00250 | h2 | p20 | s02
+EN: 2.3 AI R&amp;D
+ZH: 2.3 AI 研发
+
+@@ u00251 | h3 | p20 | s02
+EN: 2.3.1 Autonomy evaluations
+ZH: 2.3.1 自主性评估
+
+@@ u00252 | p | p20 | s02
+EN: Our autonomy assessments are motivated by two key threat models from our RSP:
+ZH: 我们的自主性评估源于 RSP 中的两个关键威胁模型：
+
+@@ u00253 | li | p20 | s02
+EN: <b>Autonomy threat model 1: misaligned AI systems in high-stakes settings.</b> This threat model concerns AI systems that are highly relied upon and have extensive access to sensitive assets, as well as moderate capacity for autonomous, goal-directed operation and subterfuge, such that it is plausible these systems could (if directed toward this goal, either deliberately or inadvertently) carry out sabotage, leading to irreversibly and substantially higher odds of a later global catastrophe.
+ZH: <b>自主性威胁模型 1：高风险情境中的未对齐 AI 系统。</b>该威胁模型关注的是这样一类 AI 系统：它们被高度依赖，能够广泛访问敏感资产，并具备中等程度的自主、目标导向运作及使用隐蔽手段的能力，以至于这些系统有可能（若被有意或无意地引向这一目标）实施蓄意破坏，从而不可逆转地、大幅提高日后发生全球性灾难的几率。
+
+@@ u00254 | li | p20 | s02
+EN: <b>Autonomy threat model 2: risks from automated R&amp;D in key domains.</b> This threat model concerns AI systems that can fully automate, or otherwise dramatically accelerate, the work of large, top-tier teams of human researchers in domains where fast progress could cause threats to international security and/or rapid disruptions to the global balance of power. Examples of such domains include energy, robotics, weapons development, and AI itself.
+ZH: <b>自主性威胁模型 2：关键领域自动化研发带来的风险。</b>该威胁模型关注的是能够完全自动化、或以其他方式大幅加速大型顶尖人类研究团队工作的 AI 系统，所涉领域中的快速进展可能对国际安全构成威胁和/或导致全球力量平衡的迅速颠覆。此类领域的例子包括能源、机器人、武器研发以及 AI 本身。
+
+@@ u00255 | h4 | p20 | s02
+EN: <b>2.3.1.1 How Claude Sonnet 5.5 affects or changes analysis from our most recent Risk</b>
+ZH: <b>2.3.1.1 Claude Sonnet 5.5 如何影响或改变我们最近一份风险</b>
+
+@@ u00256 | p | p20 | s02
+EN: <b>Report</b>
+ZH: <b>报告中的分析</b>
+
+@@ u00257 | p | p20 | s02
+EN: Our current determination is that:
+ZH: 我们目前的判定是：
+
+@@ u00258 | li | p20 | s02
+EN: <b>Autonomy threat model 1 is applicable to Claude Sonnet 5.5</b>, as it is to many of our previous AI models. We discuss in Section 2.4 why we believe the level of risk under this threat model remains at the “low” level assessed in our <a href="https://anthropic.com/aug-2026-risk-report">August 2026 Risk Report</a>.
+ZH: <b>自主性威胁模型 1 适用于 Claude Sonnet 5.5</b>，正如它适用于我们许多先前的 AI 模型一样。我们将在第 2.4 节中讨论，为何我们认为该威胁模型下的风险水平仍维持在我们<a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月风险报告</a>所评定的“低”水平。
+
+@@ u00259 | li | p20 | s02
+EN: <b>Autonomy threat model 2 is not applicable to Sonnet 5.5.</b> We find that Sonnet 5.5 is broadly similar to or less capable than Opus 5.5 across a variety of tasks relevant to AI R&amp;D, so our conclusion (detailed further in the <a href="https://anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 System Card</a>) that Opus 5.5 does not meet this capability threshold also applies to Sonnet 5.5.
+ZH: <b>自主性威胁模型 2 不适用于 Sonnet 5.5。</b>我们发现，在与 AI 研发相关的多种任务上，Sonnet 5.5 与 Opus 5.5 大体相当或能力较弱，因此我们关于 Opus 5.5 未达到该能力阈值的结论（详见 <a href="https://anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡</a>（System Card））同样适用于 Sonnet 5.5。
+
+@@ u00260 | h3 | p20 | s02
+EN: 2.3.2 AECI capability trajectory
+ZH: 2.3.2 AECI 能力轨迹
+
+@@ u00261 | p | p20 | s02
+EN: We track the rate of capability improvement of our models over time using the Anthropic ECI (AECI), a fork of Epoch AI’s Epoch <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Capabilities Index</a>. See Section 2.3.6 of the <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Mythos Preview System Card</a> for more details on our methodology, and Section 2.3.5 of the <a href="https://anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 System Card</a> for details on our updated error bar computation.
+ZH: 我们使用 Anthropic ECI（AECI）追踪我们模型的能力随时间提升的速度；AECI 是 Epoch AI 的 Epoch <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Capabilities Index</a> 的一个分支版本。有关我们方法的更多细节，请参阅 <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Mythos Preview 系统卡</a>第 2.3.6 节；有关我们更新后的误差线计算方法，请参阅 <a href="https://anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡</a>第 2.3.5 节。
+
+@@ u00262 | p | p21 | s02
+EN: On our most recent fit, Claude Sonnet 5.5’s AECI of 167.93 is lower than Claude Opus 5.5’s score of 169.12.
+ZH: 在我们最近一次拟合中，Claude Sonnet 5.5 的 AECI 为 167.93，低于 Claude Opus 5.5 的 169.12。
+
+@@ u00263 | caption | p21 | s02
+EN: <b>[Figure 2.3.2.A] The Epoch Capabilities Index</b> (ECI) synthesizes performance across many benchmarks into one number per model. Our version of this metric, the Anthropic ECI (AECI), is powered by internal benchmark results, so scores are not directly comparable to Epoch’s public ECI leaderboard. Gray dots are previous frontier Claude models; colored dots are the most recent models. Thin black error bars are 95% CI over 100 IRT refits, each on a random 80% subsample of benchmarks (global error). Thick violet error bars come from the same resampled fits but measure each score’s movement relative to the three preceding releases for each model (local error). The two lines compare different hypotheses for the frontier trend. Claude Sonnet 3.5 (June 2024) anchors the ECI scale at 130, so it has no global CI (its local error bar reflects uncertainty in the models before it). Scores of recent models on the new scale are reported for direct comparison.
+ZH: <b>[图 2.3.2.A] Epoch Capabilities Index</b>（ECI）将多项基准测试上的表现综合为每个模型的单一数值。我们版本的该指标，即 Anthropic ECI（AECI），基于内部基准测试结果，因此其分数不能与 Epoch 公开的 ECI 排行榜直接比较。灰色圆点为先前的前沿 Claude 模型；彩色圆点为最新模型。细黑色误差线为 100 次 IRT 重拟合的 95% 置信区间，每次重拟合基于随机抽取的 80% 基准测试子样本（全局误差）。粗紫色误差线来自同一组重采样拟合，但衡量的是每个模型的分数相对于其之前三个版本的变动（局部误差）。两条线比较了关于前沿趋势的不同假设。Claude Sonnet 3.5（2024 年 6 月）将 ECI 量表锚定在 130，因此它没有全局置信区间（其局部误差线反映的是它之前各模型的不确定性）。图中报告了近期模型在新量表上的分数，以便直接比较。
+
+@@ u00264 | h3 | p21 | s02
+EN: 2.3.3 Conclusion
+ZH: 2.3.3 结论
+
+@@ u00265 | p | p21 | s02
+EN: Our assessment from the Claude Opus 5.5 System Card was that the model did not cross our Autonomy-2 capability threshold. As Claude Sonnet 5.5 is less capable than Opus 5.5 and does not push the capability frontier, we draw the same conclusion in this case.
+ZH: 我们在 Claude Opus 5.5 系统卡中的评估结论是，该模型未跨越我们的 Autonomy-2 能力阈值。由于 Claude Sonnet 5.5 能力不及 Opus 5.5，且并未推进能力前沿，我们在此得出相同的结论。
+
+@@ u00266 | h2 | p21 | s02
+EN: 2.4 Alignment risk update
+ZH: 2.4 对齐风险更新
+
+@@ u00267 | p | p21 | s02
+EN: Unlike with our CB and AI R&amp;D evaluations, a model could pose new higher levels of risk from misaligned actions in high-stakes settings even if it were generally less capable than a ⟦P⟧ prior model, if it were specifically stronger at deceptive capabilities or had much more concerning behavioral propensities to take damaging actions.
+ZH: 与我们的 CB 评估和 AI 研发评估不同，即使一个模型总体上能力弱于某个⟦P⟧先前模型，只要它在欺骗能力方面特别强，或具有令人担忧得多的采取破坏性行动的行为倾向，它也可能因在高风险情境中的未对齐（misalignment）行为而带来新的、更高水平的风险。
+
+@@ u00270 | p | p22 | s02
+EN: As such, we re-assess the risks from this threat model in comparison to the analysis in our most recent Risk Report for all of our models capable enough to meet our Autonomy-1 threshold of performing autonomous, goal-directed operation with access to sensitive resources (which includes Claude Sonnet 5.5), although our level of concern is generally lower for non-frontier models.
+ZH: 因此，对于所有能力足以达到我们 Autonomy-1 阈值（即能够在可访问敏感资源的情况下进行自主、目标导向运作）的模型（包括 Claude Sonnet 5.5），我们都会对照最近一份风险报告（Risk Report）中的分析，重新评估该威胁模型带来的风险，不过我们对非前沿模型的担忧程度通常较低。
+
+@@ u00271 | h3 | p22 | s02
+EN: 2.4.1 Updates to claims and core argument
+ZH: 2.4.1 对各项主张及核心论证的更新
+
+@@ u00272 | p | p22 | s02
+EN: We believe that the core argument and defense of claims described in Sections 2.6 to 2.14 of the <a href="https://anthropic.com/aug-2026-risk-report">August 2026 Risk Report</a> largely still apply to misalignment risks from Claude Sonnet 5.5. We describe updates to some specific claims below.
+ZH: 我们认为，<a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月风险报告</a>第 2.6 至 2.14 节所述的核心论证及对各项主张的论证，在很大程度上仍适用于 Claude Sonnet 5.5 的未对齐风险。下面我们介绍对部分具体主张的更新。
+
+@@ u00273 | p | p22 | s02
+EN: <b>Updates to Claim 1</b> Claim 1 in our Risk Report is that “models are unlikely to have strong covert capabilities.” On our covert capabilities evaluations described in Section 6.4.2 of this system card, Claude Sonnet 5.5 performs below Claude Opus 5.5 and Claude Mythos 5.1, though above Claude Sonnet 5 when its reasoning is hidden from the monitor. Performance is very low when its reasoning is visible. We do not believe Sonnet 5.5 is significantly more capable of undermining our current levels of oversight than prior models at the time they were deployed, and thus we do not believe that Claim 1 is significantly weaker now than in our most recent Risk Report.
+ZH: <b>对主张 1 的更新</b> 我们风险报告中的主张 1 为“模型不太可能具备很强的隐蔽能力”。在本系统卡第 6.4.2 节所述的隐蔽能力评估中，当推理对监控器隐藏时，Claude Sonnet 5.5 的表现低于 Claude Opus 5.5 和 Claude Mythos 5.1，但高于 Claude Sonnet 5。当其推理可见时，表现非常低。我们认为，与先前模型在各自部署时相比，Sonnet 5.5 削弱我们当前监督水平的能力并没有显著更强，因此我们认为主张 1 现在并不比我们最近一份风险报告中显著更弱。
+
+@@ u00274 | p | p22 | s02
+EN: <b>Updates to Claim 2</b> Claim 2 argues that “expected harm from known misalignment is low.” We do not believe that any of the observations about Claude Sonnet 5.5’s alignment properties presented in Section 6 imply elevated risk beyond that posed by other recent Claude models. Thus, we believe that the strength of Claim 2 is unchanged.
+ZH: <b>对主张 2 的更新</b> 主张 2 认为“已知未对齐造成的预期危害较低”。我们认为，第 6 节中关于 Claude Sonnet 5.5 对齐（alignment）特性的任何观察，都不意味着其风险高于其他近期 Claude 模型。因此，我们认为主张 2 的强度保持不变。
+
+@@ u00275 | p | p22 | s02
+EN: <b>Updates to Claims 3.4 and 4.4</b> Claim 3.4 is “The presence of unknown severe pervasive misalignment is unlikely given our alignment assessment.” Claim 4.4 is “The presence of unknown severe context-dependent misalignment is somewhat unlikely given our alignment assessment.” The strength of the evidence provided by our alignment assessment for Claude Sonnet 5.5 is somewhat lower than that presented for Claude Mythos 5 in the August 2026 Risk Report because Sonnet 5.5 is a more recent model that has seen less internal usage than Claude Mythos 5 had at the time of that report. This does not significantly change our overall confidence in the parent Claims 3 (“Unknown severe pervasive misalignment is very unlikely”) and 4 ⟦P⟧ (“Expected harm from unknown severe context-dependent misalignment is low”), since they are each supported by several convergent subclaims.
+ZH: <b>对主张 3.4 和 4.4 的更新</b> 主张 3.4 为“根据我们的对齐评估，存在未知的严重普遍性未对齐是不太可能的”。主张 4.4 为“根据我们的对齐评估，存在未知的严重依赖情境的未对齐在一定程度上是不太可能的”。我们对 Claude Sonnet 5.5 的对齐评估所提供的证据强度，略低于 2026 年 8 月风险报告中针对 Claude Mythos 5 所呈现的证据，因为 Sonnet 5.5 是较新的模型，其内部使用量少于 Claude Mythos 5 在该报告发布时的使用量。这并未显著改变我们对上级主张 3（“存在未知的严重普遍性未对齐是非常不可能的”）和 4⟦P⟧（“未知的严重依赖情境的未对齐造成的预期危害较低”）的总体信心，因为它们各自都得到若干相互印证的子主张的支持。
+
+@@ u00277 | p | p23 | s02
+EN: We do not believe that any updates are required to Claims 5, 6, 7, or 8, nor to the pathway-specific assessments provided in Section 2.15 of the Risk Report.
+ZH: 我们认为，主张 5、6、7 或 8 均无需更新，风险报告第 2.15 节中提供的特定路径评估也无需更新。
+
+@@ u00278 | h3 | p23 | s02
+EN: 2.4.2 Updated overall assessment of alignment risk
+ZH: 2.4.2 更新后的对齐风险总体评估
+
+@@ u00279 | p | p23 | s02
+EN: In the August 2026 Risk Report, we increased our alignment risk assessment to “low.” We did this to reflect our increased uncertainty in light of recent incident disclosures related to model behavior in cybersecurity evaluations, even though we believed our arguments likely still supported a lower risk designation for the covered models. Given that none of the updates to specific claims described above imply a significant increase in risk, our overall assessment is that the risk of catastrophic harm caused by misalignment of Claude Sonnet 5.5 is also low.
+ZH: 在 2026 年 8 月风险报告中，我们将对齐风险评估上调为“低”。这样做是为了反映我们因近期与网络安全评估中模型行为相关的事件披露而增加的不确定性，尽管我们当时认为，我们的论证很可能仍支持对所涵盖的模型给出更低的风险定级。鉴于上述对具体主张的更新均不意味着风险显著增加，我们的总体评估是：Claude Sonnet 5.5 的未对齐导致灾难性危害的风险同样较低。

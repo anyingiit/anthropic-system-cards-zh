@@ -1,0 +1,48 @@
+@@ u03106
+8.13 生命科学能力
+
+@@ u03107
+针对 Claude Opus 4.7，我们继续扩展评估，以衡量我们模型在计算生物学、结构生物学、有机化学、系统发育学和实验方案故障排查等领域的生命科学能力。这些评估由领域专家在内部开发，重点关注能够推动基础研究和药物研发中有益应用的能力，与第 2.2 节中侧重滥用潜力的 CB 风险评估（CB risk assessment）形成互补。
+
+@@ u03108
+尽管这些评估未公开发布，我们在下文对每项评估作简要介绍。除 Protocol Troubleshooting 外，在所有任务中 Claude 都可使用用于代码执行的 bash 工具以及用于安装所需库的包管理器，且评估时未开启扩展思考（extended thinking）。在 Protocol Troubleshooting 中，Claude 可使用 bash 工具和网络搜索工具。
+
+@@ u03109
+8.13.1 计算生物学
+
+@@ u03110
+<b>8.13.1.1 BioPipelineBench Verified</b>
+
+@@ u03111
+评估执行生物信息学工作流的能力，涵盖靶向序列分析和长读长序列分析、宏基因组组装以及染色质谱分析等领域。我们已更新该评估，使其仅包含通过外部审阅人员验证检查的问题。Claude Opus 4.7 取得了 83.6% 的得分，相比 Claude Opus 4.6 的 78.8% 和 Claude Sonnet 4.6 的 73.5% 有显著提升。Claude Mythos Preview 取得了 88.1% 的高分。
+
+@@ u03112
+<b>8.13.1.2 BioMysteryBench Verified</b>
+
+@@ u03113
+评估解决困难分析难题的能力，这些难题需要将计算分析与生物学推理交织进行。给定未经处理的数据集，模型必须回答诸如从转录组数据中识别被敲除的基因、或判断样本感染了何种病毒等问题。对于该基准测试，我们报告独立人类专家能够解决的问题子集（“Verified”），以及人类尚未解决但具有客观真值答案的问题子集（“Hard”）。在 Verified 子集（Verified subset）上，Claude Opus 4.7 取得了 78.9%，相比之下 Claude Opus ⟦P⟧ 4.6 为 77.4%，Claude Sonnet 4.6 为 71.8%，Claude Mythos Preview 为 82.6%。在 Hard 子集（Hard subset）上，Claude Opus 4.7 得分为 20.9%，与 Claude Opus 4.6 的 23.5% 和 Claude Sonnet 4.6 的 19.1% 均在噪声范围内，而 Claude Mythos Preview 达到了 29.6%。
+
+@@ u03115
+8.13.3 结构生物学
+
+@@ u03116
+评估理解生物分子结构与功能之间关系的能力。仅给定结构数据和基础工具，模型必须回答有关某个生物分子功能的问题。我们采用两种形式进行评估：一种是带有大量干扰选项的多项选择变体，另一种是开放式变体。在多项选择变体上，Claude Opus 4.7 取得了 98.3%，相比 Claude Opus 4.6 的 88.3% 和 Claude Sonnet 4.6 的 85.3% 有大幅提升，并与 Claude Mythos Preview 的 98.7% 相当。在开放式变体上，Claude Opus 4.7 得分为 74.0%，表现是 Claude Opus 4.6（30.9%）和 Claude Sonnet 4.6（31.3%）的两倍以上，并接近 Claude Mythos Preview 的 80.6%。
+
+@@ u03117
+8.13.4 有机化学
+
+@@ u03118
+评估基础化学技能，涵盖的任务包括根据波谱数据预测分子结构、设计多步合成路线、预测反应产物，以及在 IUPAC 命名、SMILES 表示法和化学结构图像之间进行转换。Claude Opus 4.7 取得了 77.2% 的得分，相比 Claude Opus 4.6 的 57.9% 和 Claude Sonnet 4.6 的 53.1% 有明显提升，Claude Mythos Preview 为 86.5%。
+
+@@ u03119
+8.13.5 系统发育学
+
+@@ u03120
+评估分析和解读表示进化关系的系统发育数据的能力，既测试关于树结构的定量推理，也测试对树状图的视觉解读。Claude Opus 4.7 取得了 79.6% 的得分，相比 Claude Opus 4.6 的 61.3% 和 Claude Sonnet 4.6 的 49.1% 有显著提升。Claude Mythos Preview 取得了 85.4% 的得分。
+
+@@ u03121
+8.13.6 实验方案故障排查
+
+@@ u03122
+评估检测并修复分子生物学实验方案中错误的能力，包括使用网络搜索工具在线查找有关实验方案的更多细节。Claude Opus 4.7 取得了 51.8% 的得分，相比之下 Claude Opus 4.6 为 48.3%，Claude Sonnet 4.6 为 40.0%，Claude Mythos Preview 为 65.7%。
+

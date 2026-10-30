@@ -1,0 +1,9 @@
+{"items":[
+{"ids":[0],"zh":"生命科学能力评估","align":"center","bold":true},
+{"ids":[55],"zh":"开放式结构生物学","align":"center","bold":true},
+{"ids":[97],"zh":"有机化学","align":"center","bold":true},
+{"ids":[98],"zh":"实验方案故障排查","align":"center","bold":true},
+{"bbox":[0,358,23,493],"zh":"得分（0–1）","rot":90,"align":"center","pad":1},
+{"bbox":[0,1006,23,1140],"zh":"得分（0–1）","rot":90,"align":"center","pad":1},
+{"bbox":[0,1653,23,1787],"zh":"得分（0–1）","rot":90,"align":"center","pad":1}
+]}

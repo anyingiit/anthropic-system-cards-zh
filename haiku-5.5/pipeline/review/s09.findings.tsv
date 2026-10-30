@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01113	low	readability	因其所受的对待而遭受不当对待	因其所受的对待而受到亏待	"wronged" rendered redundantly (对待…对待); smoother wording
+u01154	low	readability	与 Claude Opus 5.5 相同的自动化多轮访谈	与针对 Claude Opus 5.5 所做的相同的自动化多轮访谈	draft could read as Opus 5.5 conducting interviews; source means interviews run on Opus 5.5

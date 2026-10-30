@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00994	low	readability	没有任何 Claude 模型遭受成功的计算机使用攻击。	在计算机使用方面，针对任何 Claude 模型的攻击均未成功。	Literal "suffered successful attacks" phrasing is translationese
+u01050	low	readability	我们比较了在有和没有我们为保护该场景下用户而设计的额外安全防护措施时的模型鲁棒性。	我们为保护该场景下的用户设计了额外的安全防护措施，并比较了模型在启用和不启用这些措施时的鲁棒性。	Nested modifier with English word order is hard to parse
+u01099	low	readability	Claude Opus 5 的每种配置都恰好被突破了 14 个场景中的一个；	在 Claude Opus 5 的每种配置下，14 个场景中都恰好有一个被突破；	Awkward subject: configuration "was broken one of the scenarios"
+u01101	low	readability	从而使这两层防护相互独立地失效	从而使这两层防护的失效相互独立	Clarify that failures are independent, not that layers fail

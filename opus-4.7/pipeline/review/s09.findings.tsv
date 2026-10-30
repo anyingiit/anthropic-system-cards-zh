@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01407	medium	number-format	降低了 13 倍以上	降低了 13× 以上	Style guide keeps "N×"; "降低 N 倍" is ambiguous for a reduction
+u01345	low	hedge	可能会更低	很可能会更低	"would likely be lower" hedge strength
+u01415	low	tag-placement	非助手人设采样、<sup>14</sup>	非助手人设采样<sup>14</sup>、	Footnote 14 attaches to non-assistant persona sampling
+u01422	low	readability	识别和规避高风险滥用的企图	识别和化解高风险滥用的企图	"circumventing attempts" means thwarting them; 规避 reads as the model evading

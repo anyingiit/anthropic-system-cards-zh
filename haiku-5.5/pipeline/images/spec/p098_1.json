@@ -1,0 +1,6 @@
+{"items":[
+{"ids":[0],"zh":"后训练对话记录推理中表达出的情感","bold":true,"size":64,"maxw":1800},
+{"ids":[1],"zh":"平均效价","bold":true,"size":32,"maxw":300},
+{"ids":[2],"zh":"平均唤醒度","bold":true,"size":32,"maxw":300},
+{"ids":[44],"zh":"平均评分（1–7 分制）","rot":90,"size":28,"maxw":340,"pad":2}
+]}

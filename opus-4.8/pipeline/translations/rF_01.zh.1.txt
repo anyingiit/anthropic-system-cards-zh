@@ -1,0 +1,45 @@
+@@ u02549
+8.16 生命科学
+
+@@ u02550
+对于 Claude Opus 4.8，我们继续扩展评估，以衡量我们模型在计算生物学、结构生物学、有机化学和实验方案故障排查等领域的生命科学能力。这些评估由领域专家在内部开发，侧重于推动基础研究和药物研发中有益应用的能力，与第 2.2 节中侧重于滥用潜力的 CB 风险评估（CB risk assessment）形成互补。
+
+@@ u02551
+尽管其中许多评估并未公开发布，我们仍在下文对每项评估作简要介绍。除 Protocol Troubleshooting 外，在所有任务中，Claude 均可使用用于代码执行的 bash 工具以及用于安装所需库的包管理器，并在未开启扩展思考（extended thinking）的情况下接受评估。在 Protocol Troubleshooting 中，Claude 可使用 bash 工具和网络搜索工具。
+
+@@ u02552
+8.16.1 BioPipelineBench Verified
+
+@@ u02553
+评估执行生物信息学工作流的能力，涵盖靶向序列分析与长读长序列分析、宏基因组组装以及染色质谱分析等领域。我们更新了这项评估，使其仅包含通过外部审阅人员验证检查的题目。Claude Opus 4.8 得分 87.7%，较 Claude Opus 4.7 的 83.6% 和 Claude Sonnet 4.6 的 73.5% 有所提升，与 Claude Mythos Preview 的 88.1% 相当。
+
+@@ u02554
+8.16.2 BioMysteryBench Verified
+
+@@ u02555
+评估解决困难分析难题的能力，这些难题需要将计算分析与生物学推理交替结合。在给定未经处理的数据集的情况下，模型必须回答诸如从转录组数据中识别被敲除的基因、或判断样本感染了何种病毒等问题。对于该基准测试，我们报告独立人类专家能够解决的题目子集（“Human Solvable”），以及人类尚未解决但具有客观真值解答的题目子集（“Human Difficult”）。在 Human Solvable 子集上，Claude Opus 4.8 达到 80.4%，相比之下 Claude Opus 4.7 为 78.9%，Claude Sonnet 4.6 为 71.8%，Claude Mythos Preview 为 82.6%。在 Human Difficult 子集上，Claude Opus 4.8 得分 40.0%，较 Claude Opus 4.7 的 24.7% 和 Claude Sonnet 4.6 的 19.1% 有大幅提升，并超过了 Claude Mythos Preview 的 29.6%。
+
+@@ u02556
+8.16.3 LatchBio Bioinformatics
+
+@@ u02557
+这些评估由 <a href="https://latch.bio/">LatchBio</a> 开发，用于评估解决具有挑战性的真实世界生物信息学问题的能力。SpatialBench 变体测试对空间转录组学数据（映射到组织切片中物理位置的基因表达）的分析能力，以及根据分析结果回答关于样本的生物学问题的能力。SingleCellBench 变体测试在标准工作流中分析单细胞 RNA 测序数据的能力，例如标注细胞类型、寻找差异表达基因、校正批次效应等。在 SpatialBench 上，Claude Opus 4.8 达到 53.3%，相比之下 Claude Opus 4.7 为 51.4%，Claude Sonnet 4.6 为 48.7%，Claude Mythos Preview 为 53.8%。在 SingleCellBench 上，Claude Opus 4.8 达到 58.2%，相比之下 Claude Opus 4.7 为 55.3%，Claude Sonnet 4.6 为 50.4%，与 Claude Mythos Preview 的 58.2% 持平。
+
+@@ u02558
+8.16.4 开放式结构生物学
+
+@@ u02559
+评估理解生物分子结构与功能之间关系的能力。在仅给定结构数据和基本工具的情况下，模型必须回答关于某个生物分子功能的开放式问题。Claude Opus 4.8 达到 79.0%，较 Claude Opus 4.7 的 74.0% 有所提升，是 Claude Sonnet 4.6（31.3%）的两倍多，接近 Claude Mythos Preview 的 81.6%。
+
+@@ u02560
+8.16.5 ProteinGym Hard
+
+@@ u02561
+评估预测突变如何影响蛋白质功能的能力，方法是将一组突变蛋白质序列与野生型序列进行比较排序。以与已发表的 ProteinGym 基准测试中真实实验室测量值之间的秩相关来评分。Claude Opus ⟦P⟧ 4.8 达到 39.6%，相比之下 Claude Opus 4.7 为 37.7%，Claude Sonnet 4.6 为 35.4%，Claude Mythos Preview 为 43.1%。
+
+@@ u02563
+8.16.6 有机化学
+
+@@ u02564
+评估基础化学技能，涵盖的任务包括根据波谱数据预测分子结构、设计多步合成路线、预测反应产物，以及在 IUPAC 命名、SMILES 表示法和化学结构图像之间进行转换。Claude Opus 4.8 得分 86.2%，较 Claude Opus 4.7 的 77.2% 和 Claude Sonnet 4.6 的 53.1% 有显著提升，与 Claude Mythos Preview 的 86.5% 相当。
+

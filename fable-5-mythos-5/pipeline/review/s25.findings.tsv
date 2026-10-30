@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u02402	medium	terminology	报告明显的缺陷或可被利用之处	报告看似存在的缺陷或漏洞利用途径	'apparent' is a hedge (seeming), not 'obvious'; 'exploit' per glossary = 漏洞利用
+u02385	low	readability	认出为自身所有	认出是其自身所有	awkward collocation
+u02448	low	readability	针对大语言模型（LLM）开发的	针对大语言模型（LLM）开发用途的	avoid misreading as 'safeguards we developed for LLMs'; source = safeguards against use for LLM development
+u02382	low	readability	也仅在	仅在	spurious 也 implies parallel with Mythos Preview's 0%

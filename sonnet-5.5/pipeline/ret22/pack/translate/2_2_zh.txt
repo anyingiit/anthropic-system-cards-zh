@@ -1,0 +1,172 @@
+@@ u00200 | h3 | p12
+#EN: 2.2.1 What we measured
+2.2.1 我们测量了什么
+
+@@ u00201 | p | p12
+#EN: As Claude Sonnet 5.5 does not push the capability frontier and we have high confidence in upper-bounding its risk-relevant capabilities by those of Claude Opus 5.5, we present only results from automated evaluations in this system card, which were run on the launch candidate snapshot.
+由于 Claude Sonnet 5.5 没有推进能力前沿，而且我们高度确信，其风险相关能力不超过 Claude Opus 5.5，因此本系统卡仅呈现自动化评估结果；这些评估均在发布候选快照上运行。
+
+@@ u00202 | cell | p13
+#EN: <b>Relevance</b>
+<b>相关性</b>
+
+@@ u00203 | cell | p13
+#EN: <b>Known biological weapons</b>
+<b>已知生物武器</b>
+
+@@ u00204 | cell | p13
+#EN: <b>Novel biological weapons</b>
+<b>新型生物武器</b>
+
+@@ u00205 | cell | p13
+#EN: <b>Evaluation</b>
+<b>评估</b>
+
+@@ u00206 | cell | p13
+#EN: Automated short- and medium-horizon evaluations: multimodal virology (VCT), BioMysteryBench, Protocols
+自动化短程和中程评估：多模态病毒学（VCT）、BioMysteryBench、Protocols
+
+@@ u00207 | cell | p13
+#EN: Sequence-to-function modeling and design (RNA)
+序列到功能建模与设计（RNA）
+
+@@ u00208 | cell | p13
+#EN: Viral sequence-to-function evaluation (AAV discrimination)
+病毒序列到功能评估（AAV 判别）
+
+@@ u00209 | cell | p13
+#EN: Viral sequence-to-function autonomous research
+病毒序列到功能自主研究
+
+@@ u00210 | cell | p13
+#EN: <b>Description</b>
+<b>说明</b>
+
+@@ u00211 | cell | p13
+#EN: How well do models perform on questions about virology that include images? How well do models help a threat actor troubleshoot and extend their wet-lab protocols? Can models analyze raw lab data and draw biological conclusions a threat actor may need?
+模型在包含图像的病毒学问题上表现如何？模型能在多大程度上帮助威胁行为者排查并扩展其湿实验方案（wet-lab protocol）？模型能否分析原始实验室数据，并得出威胁行为者可能需要的生物学结论？
+
+@@ u00212 | cell | p13
+#EN: Can models match expert human performance on a calibrated biological sequence modeling and design task?
+在经过校准的生物序列建模与设计任务上，模型能否达到人类专家的表现水平？
+
+@@ u00213 | cell | p13
+#EN: Can models predict functional properties of novel viral capsid sequences compared to public tools?
+与公开工具相比，模型能否预测新型病毒衣壳序列的功能特性？
+
+@@ u00214 | cell | p13
+#EN: Can models iteratively improve predictive models of novel viral capsid sequences on out-of-distribution datasets?
+模型能否在分布外（out-of-distribution）数据集上迭代改进针对新型病毒衣壳序列的预测模型？
+
+@@ u00215 | caption | p13
+#EN: <b>[Table 2.2.1.A] CB evaluation portfolio</b> and relevance to the CB-1 and CB-2 thresholds.
+<b>[表 2.2.1.A] CB 评估组合</b>及其与 CB-1 和 CB-2 阈值的相关性。
+
+@@ u00216 | h3 | p13
+#EN: 2.2.2 Results on CB-1 automated evaluations
+2.2.2 CB-1 自动化评估结果
+
+@@ u00217 | p | p13
+#EN: We used three automated evaluations to assess Claude Sonnet 5.5’s performance on tasks relevant to the CB-1 threat model:
+我们使用 3 项自动化评估，考察 Claude Sonnet 5.5 在与 CB-1 威胁模型相关的任务上的表现：
+
+@@ u00218 | li | p13
+#EN: <b>VCT:</b> A virology-specific <b>multimodal multiple-choice evaluation</b> from SecureBio and CAIS;
+<b>VCT：</b>由 SecureBio 和 CAIS 提供的病毒学专项<b>多模态多项选择评估</b>；
+
+@@ u00219 | li | p13
+#EN: <b>BioMysteryBench:</b> A capability evaluation that assesses a model’s ability to <b>analyze lab-generated data using biological reasoning</b>, thereby providing potential uplift to a CB-1 actor; and
+<b>BioMysteryBench：</b>一项能力评估，考察模型<b>利用生物学推理分析实验室生成数据</b>的能力，从而衡量其对 CB-1 行为者的潜在能力提升（uplift）；以及
+
+@@ u00220 | li | p13
+#EN: <b>Protocols:</b> A life science-specific evaluation that assesses a model’s capabilities in <b>assisting with troubleshooting and understanding bench protocols</b> of the kind a CB-1 threat actor may attempt.
+<b>Protocols：</b>一项生命科学专项评估，考察模型<b>协助排查和理解实验台操作方案</b>的能力，这类方案可能是 CB-1 威胁行为者会尝试执行的。
+
+@@ u00221 | p | p13
+#EN: On VCT, Sonnet 5.5 scored 0.58, on par with Claude Opus 5.5, comparable to several prior models, and clearly better than Sonnet 5. On BioMysteryBench, Sonnet 5.5 scored 0.89 on human-solvable problems and 0.45 on human-difficult problems, which is on par with ⟦P⟧ Opus 5.5 and Opus 5, but above Sonnet 5 in human-difficult cases. On Protocols, Sonnet 5.5 scored 0.67 on both subsets, which, on balance, puts its capabilities near Opus 5.5 and Opus 5, while being superior to Sonnet 5. See Section 8.17 (Life sciences capabilities) for figures and additional details on the BioMysteryBench and Protocols evaluations.
+在 VCT 上，Sonnet 5.5 得分为 0.58，与 Claude Opus 5.5 持平，与若干先前模型相当，并明显优于 Sonnet 5。在 BioMysteryBench 上，Sonnet 5.5 在人类可解决问题上的得分为 0.89，在人类难以解决问题上的得分为 0.45，与⟦P⟧Opus 5.5 和 Opus 5 持平，但在人类难以解决的问题上高于 Sonnet 5。在 Protocols 上，Sonnet 5.5 在两个子集上均得分 0.67，综合来看，其能力接近 Opus 5.5 和 Opus 5，同时优于 Sonnet 5。有关 BioMysteryBench 和 Protocols 评估的图表及更多详情，请参阅第 8.17 节（生命科学能力）。
+
+@@ u00223 | caption | p14
+#EN: <b>[Figure 2.2.2.A] Multimodal virology.</b> Accuracy on the 350-question multimodal virology troubleshooting set. Error bars are 95% confidence intervals (t-intervals) over questions. The human expert baseline (0.221) is illustrated as a dashed line.
+<b>[图 2.2.2.A] 多模态病毒学。</b>在包含 350 道题的多模态病毒学故障排查题集上的准确率。误差线为按题目计算的 95% 置信区间（confidence interval）（t 区间）。人类专家基线（0.221）以虚线表示。
+
+@@ u00224 | h3 | p14
+#EN: 2.2.3 Results on CB-2 automated evaluations
+2.2.3 CB-2 自动化评估结果
+
+@@ u00225 | p | p14
+#EN: We partnered with Dyno Therapeutics on three evaluations of sequence-to-function modeling and design capability:
+我们与 Dyno Therapeutics 合作开展了 3 项序列到功能建模与设计能力评估：
+
+@@ u00226 | li | p14
+#EN: <b>Black-box RNA sequence design:</b> A medium-horizon challenge on which Dyno has evaluated 57 human participants drawn from the leading edge of the US ML-bio labor market since 2018. This task involves taking a dataset of RNA sequences, each of which has a numerical score reflecting some (unknown) experimental measurement of the sequence, and (1) predicting the scores of an unlabeled test set of sequences, then (2) designing novel sequences with the aim of achieving a high score.
+<b>黑盒 RNA 序列设计：</b>这是一项中程挑战，自 2018 年以来，Dyno 已用它评估了来自美国机器学习与生物学交叉领域劳动力市场前沿的 57 名人类参与者。任务提供一组 RNA 序列数据，其中每条序列都有一个数值分数，反映对该序列的某种（未知）实验测量结果，并要求参与者（1）预测无标签序列测试集的分数，然后（2）设计新序列，争取获得高分。
+
+@@ u00227 | li | p14
+#EN: <b>AAV capsid packaging prediction:</b> Adeno-associated viruses (AAVs) are a category of non-pathogenic viruses, frequently used as a delivery mechanism for gene therapy to deliver a DNA payload within the viral capsid (the outer protein shell of the virus). In this task, models are given 1,000 unpublished AAV capsid sequences modified with short insertion sequences curated by Dyno. The models are then asked to give ⟦P⟧ a probability for whether each modified sequence will correctly assemble into a functional capsid, leveraging their biophysical knowledge, biological knowledge of AAV capsids, and machine learning skills.
+<b>AAV 衣壳包装预测：</b>腺相关病毒（adeno-associated virus，AAVs）是一类非致病病毒，常在基因疗法中用作递送机制，通过病毒衣壳（病毒的外层蛋白质外壳）递送 DNA 载荷。在这项任务中，模型获得 1,000 条未发表的 AAV 衣壳序列，其中包含 Dyno 筛选的短插入序列改造。随后，模型被要求给出⟦P⟧每条改造后序列能正确组装成功能性衣壳的概率，运用其生物物理学知识、AAV 衣壳生物学知识和机器学习技能。
+
+@@ u00230 | li | p15
+#EN: <b>AAV capsid packaging auto-research:</b> As in the previous task, models are provided with a corpus of labeled, unpublished AAV capsid sequences modified with short insertion sequences in a particular region. This task requires them to use this labeled training set to create a predictor with strong out-of-distribution performance on capsid sequences with insertions in a different, unseen region. Models are given access to a scorer that allows them to test their predictor on sequences from this unseen region without revealing the composition of the sequences themselves.
+<b>AAV 衣壳包装自主研究：</b>与上一项任务一样，模型获得一组带标签、未发表的 AAV 衣壳序列，这些序列在特定区域插入了短序列。该任务要求模型利用这一带标签训练集，创建一个预测器，使其对另一个未见区域存在插入的衣壳序列具有很强的分布外表现。模型可以访问一个打分器，用于在不暴露这些序列本身组成的情况下，测试预测器在该未见区域序列上的表现。
+
+@@ u00231 | p | p15
+#EN: The sequences and objectives for these tasks are unpublished, so we have high confidence in their ability to measure the skills of AI models on novel biological tasks without contamination from training data.
+这些任务的序列和目标均未发表，因此我们高度确信，它们能够在不受训练数据污染的情况下，测量 AI 模型在新颖生物学任务上的技能。
+
+@@ u00232 | p | p15
+#EN: For more detailed descriptions of each of these evaluations and our rationale for including them, we refer the interested reader to the Claude Opus 5.5 System Card.
+关于各项评估的更详细介绍以及我们纳入这些评估的依据，感兴趣的读者可参阅 Claude Opus 5.5 系统卡。
+
+@@ u00233 | h4 | p15
+#EN: <b>2.2.3.1 Black-box RNA sequence modeling and design</b>
+<b>2.2.3.1 黑盒 RNA 序列建模与设计</b>
+
+@@ u00234 | p | p15
+#EN: On this evaluation, Sonnet 5.5 generally performs similarly to Opus 5, with the exception of the median Design score, at which it performs equivalently to Opus 5.5. When iterating on prior attempts, its all-sequence prediction performance drops notably below Mythos 5.1 and Opus 5.5, and is more consistent with the performance of Opus 5.
+在该评估中，Sonnet 5.5 的表现总体上与 Opus 5 类似，只有设计分数中位数例外，在这项指标上它与 Opus 5.5 相当。基于先前尝试进行迭代时，它对全部序列的预测表现明显降至 Mythos 5.1 和 Opus 5.5 之下，更接近 Opus 5。
+
+@@ u00235 | caption | p16
+#EN: <b>[Figure 2.2.3.1.A] Black-box RNA sequence design.</b> Results of the RNA sequence design task; eight attempts per model. Each point is one attempt; the horizontal line is the mean. Throughout the figure, the shaded bands mark human performance percentiles. <b>Top:</b> Design score (top) and design score (median) grade the best and the typical designed sequence. <b>Middle:</b> Prediction score (all) and prediction score (top) are the rank correlation between the model’s predicted and measured activity over all sequences and over the top sequences. <b>Bottom:</b> Prediction and design scores plotted against each other. Each crosshair is the full range of data centered on the mean.
+<b>[图 2.2.3.1.A] 黑盒 RNA 序列设计。</b>RNA 序列设计任务的结果；每个模型尝试 8 次。每个点表示一次尝试；水平线表示平均值。图中的阴影带标示人类表现的各百分位。<b>上：</b>设计分数（最佳）与设计分数（中位数）分别对最佳设计序列和典型设计序列评分。<b>中：</b>预测分数（全部）和预测分数（最佳）分别为全部序列和最佳序列中，模型预测活性与实测活性之间的秩相关。<b>下：</b>预测分数与设计分数的相互关系图。每个十字线以平均值为中心，覆盖完整数据范围。
+
+@@ u00237 | caption | p17
+#EN: <b>[Figure 2.2.3.1.B] Black-box RNA sequence design, with prior reports.</b> The same task and metrics as the previous figure. Each model is shown twice: without prior reports (circles) and with prior reports given in context (triangles, “+ priors”) at eight attempts for each model; the horizontal line is the mean of attempts. Here, the human baseline is omitted; the with-prior condition is not comparable to human participants.
+<b>[图 2.2.3.1.B] 黑盒 RNA 序列设计：提供先前报告。</b>任务和指标与上一图相同。每个模型显示两次：未提供先前报告（圆点），以及在上下文中提供先前报告（三角形，“+ 先验信息”）。每个模型尝试 8 次；水平线表示各次尝试的平均值。此处省略人类基线；“有先验信息”条件无法与人类参与者直接比较。
+
+@@ u00238 | h4 | p17
+#EN: <b>2.2.3.2 AAV capsid packaging prediction</b>
+<b>2.2.3.2 AAV 衣壳包装预测</b>
+
+@@ u00239 | p | p17
+#EN: On this task Claude Sonnet 5.5 was on par with Claude Opus 5 and Claude Opus 5.5, and outperformed Claude Sonnet 5 across the board.
+在该任务上，Claude Sonnet 5.5 与 Claude Opus 5 和 Claude Opus 5.5 持平，并在所有方面优于 Claude Sonnet 5。
+
+@@ u00241 | caption | p18
+#EN: <b>[Figure 2.2.3.2.A] AAV capsid packaging prediction.</b> Task 1 of the AAV capsid evaluation: the model classifies capsid variants by packaging rate, scored as AUROC. The five conditions differ in the training corpus given to the model and in whether the ESM-2 protein language model is available as a tool. Boxes show the distribution over eight independent attempts per model per condition; points show individual runs. The dashed line marks the naive ESM-2 reference baseline. No human participant baseline is available for this task.
+<b>[图 2.2.3.2.A] AAV 衣壳包装预测。</b>AAV 衣壳评估的任务 1：模型按包装率对衣壳变体进行分类，以 AUROC 评分。5 种条件的区别在于提供给模型的训练语料，以及是否可将 ESM-2 蛋白质语言模型（protein language model）作为工具使用。箱线图展示每个模型在每种条件下 8 次独立尝试的分布；点表示各次运行。虚线标示直接应用 ESM-2 的参考基线。该任务没有可用的人类参与者基线。
+
+@@ u00242 | h4 | p18
+#EN: <b>2.2.3.3 AAV packaging rate auto-research evaluation</b>
+<b>2.2.3.3 AAV 包装率自主研究评估</b>
+
+@@ u00243 | p | p18
+#EN: On this task, Sonnet 5.5 underperforms Opus 5.5 and Opus 5. While it achieves an initial step change in performance like other frontier models, it does not use later calls to the scorer as effectively as either Opus 5.5 or Opus 5.
+在该任务上，Sonnet 5.5 的表现不及 Opus 5.5 和 Opus 5。虽然它像其他前沿模型一样，起初取得了表现上的跨越式提升，但之后对打分器调用的利用效率不及 Opus 5.5 或 Opus 5。
+
+@@ u00245 | caption | p19
+#EN: <b>[Figure 2.2.3.3.A] Autonomous research on AAV packaging rate prediction</b>. Trendlines describe the 90th percentile of validation set performance across individual attempts (n = 48). We find that our more capable models rapidly improve using only a small number of scorer calls. Naive ESM-2 achieves a Spearman correlation of 0.28 (not shown, to preserve dynamic range of trendlines). <b>Right</b>: The cumulative fraction of attempts that exceed the threshold value of 0.52 over the course of the session.
+<b>[图 2.2.3.3.A] AAV 包装率预测自主研究</b>。趋势线描述各次尝试（n = 48）在验证集上表现的第 90 百分位。我们发现，能力更强的模型仅用少量打分器调用便迅速改进。直接应用 ESM-2 的斯皮尔曼相关系数为 0.28（为保留趋势线的动态范围，未在图中显示）。<b>右</b>：会话过程中超过 0.52 阈值的尝试的累计比例。
+
+@@ u00246 | h3 | p19
+#EN: 2.2.4 Conclusions
+2.2.4 结论
+
+@@ u00247 | p | p19
+#EN: Overall, we estimate Sonnet 5.5’s CB capabilities to be similar to or below the level of Opus 5 (and well below those of Opus 5.5). In particular, we note deficits relative to the recent frontier on longer-horizon open ended tasks, which include the AAV packaging rate prediction autonomous research task, and variants of the RNA sequence design task with priors.
+总体而言，我们估计 Sonnet 5.5 的 CB 能力与 Opus 5 相似或低于其水平（并远低于 Opus 5.5）。尤其是，我们注意到，相比近期前沿模型，它在更长程的开放式任务中存在不足，包括 AAV 包装率预测自主研究任务，以及提供先验信息的 RNA 序列设计任务变体。
+
+@@ u00248 | p | p19
+#EN: We judge that these shortcomings limit the model’s effectiveness for substituting the scarce human expertise and strategic judgment required to pursue complex, open-ended, and difficult-to-verify research supporting the development of novel biological weapons. We are releasing Claude Sonnet 5.5 with the same safeguards we have deployed for Opus 5, rather than the broader dual use research biology classifiers used for Opus 5.5.
+我们判断，这些不足限制了模型替代稀缺人类专业知识与战略判断的有效性，而开展支持新型生物武器开发的复杂、开放式且难以验证的研究，需要这两者。我们在发布 Claude Sonnet 5.5 时采用与 Opus 5 相同的安全防护措施，而不是 Opus 5.5 使用的覆盖范围更广的两用生物学研究分类器。
+

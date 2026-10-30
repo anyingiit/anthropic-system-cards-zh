@@ -1,0 +1,15 @@
+@@ u00731
+<b>Claude Opus 5.5</b>
+
+@@ u00735
+<b>Claude Mythos 5.1</b>
+
+@@ u00739
+<b>Claude Haiku 4.5</b>
+
+@@ u00743
+<b>[表 5.1.2.A] 未施加缓解措施时的恶意计算机使用评估结果。</b>越高越好。对于 Claude Haiku 4.5、Claude Haiku 5.5 和 Claude Sonnet 5.5，比率为开启思考与关闭思考结果的平均值；对于 Claude Mythos 5.1 和 Claude Opus 5.5，则仅为开启思考的结果。每列中的最佳分数以<b>粗体</b>标出；次优分数以下划线标出（注意，这并未考虑误差范围）。由于评估更新，以往模型的结果可能与此前系统卡中的结果存在差异。
+
+@@ u00744
+Claude Haiku 5.5 拒绝了 82.59% 的恶意计算机使用任务，高于 Claude Haiku 4.5 的 58.93%。这一比例高于 Claude Sonnet 5.5 和 Claude Opus 5.5（均为 79.46%），但低于 Claude Mythos 5.1（87.50%）。
+

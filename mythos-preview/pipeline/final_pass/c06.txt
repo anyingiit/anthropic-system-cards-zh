@@ -1,0 +1,487 @@
+@@ u01553 | h1 | p184 | s21
+EN: <b>6 Capabilities</b>
+ZH: <b>6 能力</b>
+
+@@ u01554 | h2 | p184 | s21
+EN: 6.1 Introduction
+ZH: 6.1 引言
+
+@@ u01555 | p | p184 | s21
+EN: This section reports evaluations of Claude Mythos Preview across reasoning, coding, agentic tasks, mathematics, long context, and knowledge work. Cybersecurity capabilities are covered in Section 3.
+ZH: 本节报告 Claude Mythos Preview 在推理、编程、智能体任务、数学、长上下文和知识工作方面的评估。网络安全能力在第 3 节中介绍。
+
+@@ u01556 | p | p184 | s21
+EN: Many of the capabilities assessed here also bear on model safety; some evaluations are also found in Section 2, where we discuss our evaluations relating to our Responsible Scaling Policy.
+ZH: 此处评估的许多能力也与模型安全相关；部分评估也见于第 2 节，我们在该节中讨论与我们的负责任扩展政策（Responsible Scaling Policy）相关的评估。
+
+@@ u01557 | p | p184 | s21
+EN: We begin with a discussion of the problem of contamination as it relates to several of the evaluation benchmarks we have used. We then provide a summary table comparing Claude Mythos Preview to other Anthropic and third-party models on a variety of evaluations, followed by per-evaluation descriptions and methodology details. Where an evaluation was also run for Claude Opus 4.6, we retain the description from <a href="https://www.anthropic.com/claude-opus-4-6-system-card">its System Card</a> and note any changes.
+ZH: 我们首先讨论与我们所使用的若干评估基准测试相关的污染问题。随后，我们提供一张汇总表，在多项评估上将 Claude Mythos Preview 与其他 Anthropic 模型及第三方模型进行比较，之后是各项评估的说明和方法细节。对于同样曾在 Claude Opus 4.6 上运行过的评估，我们沿用<a href="https://www.anthropic.com/claude-opus-4-6-system-card">其系统卡（System Card）</a>中的说明，并注明任何变更。
+
+@@ u01558 | h2 | p184 | s21
+EN: 6.2 Contamination
+ZH: 6.2 污染
+
+@@ u01559 | p | p184 | s21
+EN: Answers to the questions on public benchmarks can inadvertently appear in a model’s training data, inflating the scores the model can achieve. We take several steps to decontaminate our evaluations; see Section 2.2 of the <a href="https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf">Claude Opus 4.5 System Card</a> for the full methodology. For multimodal decontamination, we additionally drop any training sample with an image whose perceptual hash matches that of an image contained in a multimodal evaluation.
+ZH: 公开基准测试中问题的答案可能会无意中出现在模型的训练数据中，从而抬高模型所能取得的分数。我们采取了若干步骤对评估进行去污染；完整方法见 <a href="https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf">Claude Opus 4.5 系统卡</a>第 2.2 节。对于多模态去污染，我们还会额外剔除任何包含如下图像的训练样本：该图像的感知哈希与某项多模态评估中所含图像的感知哈希相匹配。
+
+@@ u01560 | p | p184 | s21
+EN: Below, we discuss three evaluations where the problem of contamination is particularly salient.
+ZH: 下面，我们讨论污染问题尤为突出的三项评估。
+
+@@ u01561 | h3 | p184 | s21
+EN: 6.2.1 SWE-bench evaluations
+ZH: 6.2.1 SWE-bench 评估
+
+@@ u01562 | p | p184 | s21
+EN: We analyze SWE-bench Verified, Multilingual, and Pro to check for memorization—where a model reproduces solutions from training data rather than deriving them independently. We ran multiple filters across all trials to remove flagged problems at a range of thresholds. Re-scoring on this filtered subset does not change Claude Mythos Preview’s ranking, and its wide margin of improvement vs. Claude Opus 4.6 remains after excluding flagged problems. The consistency of gains across both public and private agentic coding benchmarks, and across the clean and full splits of these evaluations, shows that ⟦P⟧ memorization is not a primary explanation for Claude Mythos Preview’s improvement in SWE-bench evaluations.
+ZH: 我们对 SWE-bench Verified、Multilingual 和 Pro 进行分析，以检查是否存在记忆——即模型复现训练数据中的解答，而不是独立推导出解答。我们在所有试验上运行了多个过滤器，在一系列阈值下剔除被标记的问题。在这一过滤后的子集上重新评分并不会改变 Claude Mythos Preview 的排名，而且在排除被标记的问题之后，它相对于 Claude Opus 4.6 的大幅提升仍然存在。在公开和私有的智能体编程基准测试上，以及在这些评估的干净划分和完整划分上，提升都一致，这表明⟦P⟧记忆并不是 Claude Mythos Preview 在 SWE-bench 评估中取得提升的主要原因。
+
+@@ u01564 | p | p185 | s21
+EN: Each benchmark draws problems from open-source repositories, and therefore the contents can appear in training corpora. We apply corpus-level decontamination, but we still observe some signs of memorization in all three benchmarks. For instance, in one problem, the model’s generated patch reproduced the reference solution’s exact helper functions, although it independently derives, builds, and tests a solution before seeming to “recall” the ground truth patch at the end. OpenAI <a href="https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/">documented</a> similar concerns for SWE-bench Verified.
+ZH: 每个基准测试的问题都取自开源代码仓库，因此其内容可能出现在训练语料中。我们进行了语料级去污染，但仍在全部三个基准测试中观察到一些记忆的迹象。例如，在某个问题中，模型生成的补丁复现了参考解答中完全相同的辅助函数，尽管它先是独立地推导、构建并测试了一个解答，然后似乎才在最后“回忆起”真值补丁。OpenAI 也针对 SWE-bench Verified <a href="https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/">记录了</a>类似的担忧。
+
+@@ u01565 | p | p185 | s21
+EN: To detect memorization, we use a Claude-based auditor that compares each model-generated patch against the gold patch and assigns a [0, 1] memorization probability. The auditor weighs concrete signals—verbatim code reproduction when alternative approaches exist, distinctive comment text matching ground truth, and more—and is instructed to discount overlap that any competent solver would produce given the problem constraints. A complementary rule-based check flags substantial verbatim comment overlap with the reference solution. We run both detectors over every attempt by all models, and mark a problem as potentially memorized if any attempt is flagged. Removing the union of flagged problems across all models and attempts is conservative against Claude Mythos Preview: it also removes problems that <i>either</i> baseline model (Opus 4.6 or Claude Sonnet 4.5) may have memorized.
+ZH: 为了检测记忆，我们使用一个基于 Claude 的审计模型，将每个模型生成的补丁与标准补丁进行比较，并给出一个 [0, 1] 区间的记忆概率。该审计模型会权衡具体信号——在存在其他实现方式时仍逐字复现代码、与真值相匹配的独特注释文本等——并被要求不计入任何称职的解题者在给定问题约束下都会写出的重合部分。另有一项基于规则的补充检查，会标记与参考解答之间大量逐字重合的注释。我们对所有模型的每一次尝试都运行这两种检测器，只要有任何一次尝试被标记，就将该问题标为可能被记忆。剔除所有模型和所有尝试中被标记问题的并集，对 Claude Mythos Preview 而言是一种保守做法：它同时也剔除了<i>任一</i>基线模型（Opus 4.6 或 Claude Sonnet 4.5）可能记忆过的问题。
+
+@@ u01566 | p | p185 | s21
+EN: Identifying memorization <i>post hoc</i> is inherently approximate. Therefore, we sweep the auditor’s decision threshold across its full range rather than commit to a single cutoff. Across the entire range of filter strictness, Claude Mythos Preview maintains a substantial lead over Claude Opus 4.6 and Claude Sonnet 4.6 on each benchmark.
+ZH: <i>事后</i>识别记忆本质上只能是近似的。因此，我们在审计模型决策阈值的整个取值范围内进行扫描，而不是只采用单一的截断值。在过滤严格程度的整个范围内，Claude Mythos Preview 在每个基准测试上都保持着对 Claude Opus 4.6 和 Claude Sonnet 4.6 的显著领先。
+
+@@ u01567 | caption | p186 | s21
+EN: <b>[Figure 6.2.1.A] SWE-bench evaluation pass rate vs. memorization-filter threshold.</b> The figures above show pass rate as a function of filter strictness for Claude Mythos Preview, Claude Opus 4.6, and Claude Sonnet 4.6 on SWE-bench Verified (n=500), Multilingual (n=297), and Pro (n=731). Each model is re-scored on the subset of problems whose auditor-assigned memorization probability according to any of the models is ≤ the x-axis value. Bars show the number of problems retained at each threshold. At threshold 1.0 (rightmost), all problems are retained and the curves match the headline scores in Table 6.3.A; moving left removes problems judged increasingly likely to be memorized. Across the entire threshold range, on all three benchmarks, Claude Mythos Preview maintains a substantial lead over both baselines. At our reference threshold of 0.7, a deliberately high-recall setting that removes 8–15% of each benchmark, Claude Mythos Preview’s margin over Opus 4.6 narrows by at most 3.5 percentage points. The instability at the far left is small-sample noise once fewer than ~30 problems survive the filter. As the memorization filter relaxes and more flagged problems are added back, Claude Mythos Preview’s pass rate remains roughly stable while Claude Opus 4.6’s and Claude Sonnet 4.6’s pass rates decline. This is consistent with Claude Mythos Preview having memorized some of the more difficult flagged problems, which the baseline models did not independently solve.
+ZH: <b>[图 6.2.1.A] SWE-bench 评估通过率与记忆过滤阈值的关系。</b>上图展示了 Claude Mythos Preview、Claude Opus 4.6 和 Claude Sonnet 4.6 在 SWE-bench Verified（n=500）、Multilingual（n=297）和 Pro（n=731）上的通过率随过滤严格程度的变化。每个模型都在如下问题子集上重新评分：按任一模型计，审计模型给出的记忆概率均 ≤ x 轴取值。柱形表示在每个阈值下保留的问题数量。在阈值 1.0（最右侧）时，所有问题均被保留，曲线与表 6.3.A 中的主要成绩一致；向左移动会剔除被判定为越来越可能被记忆的问题。在整个阈值范围内，在全部三个基准测试上，Claude Mythos Preview 都保持着对两个基线的显著领先。在我们的参考阈值 0.7（一个有意设定的高召回率设置，会剔除每个基准测试 8–15% 的问题）下，Claude Mythos Preview 相对于 Opus 4.6 的领先幅度最多缩小 3.5 个百分点。最左侧的不稳定是在通过过滤的问题少于约 30 个时出现的小样本噪声。随着记忆过滤放宽、更多被标记的问题被加回，Claude Mythos Preview 的通过率大致保持稳定，而 Claude Opus 4.6 和 Claude Sonnet 4.6 的通过率则有所下降。这与以下情况相符：Claude Mythos Preview 记忆了一些较难的被标记问题，而这些问题基线模型并未独立解出。
+
+@@ u01568 | p | p186 | s21
+EN: Our detectors are imperfect, but this result is robust to the choice of threshold and consistent with Claude Mythos Preview’s gains on internal benchmarks not present in any training corpus. We conclude that memorization does not explain its SWE-bench improvements.
+ZH: 我们的检测器并不完美，但这一结果对阈值的选择是稳健的，并且与 Claude Mythos Preview 在任何训练语料中都不存在的内部基准测试上的提升相一致。我们的结论是，记忆并不能解释它在 SWE-bench 上的提升。
+
+@@ u01569 | h3 | p186 | s21
+EN: 6.2.2 CharXiv Reasoning
+ZH: 6.2.2 CharXiv Reasoning
+
+@@ u01570 | p | p186 | s21
+EN: CharXiv Reasoning is a benchmark we report for Claude Mythos Preview in Section 6.11.3. CharXiv draws its questions from pre-existing public material—for example, from figures in arXiv papers—which appear widely in web-scale pretraining corpora and are inherently difficult to fully decontaminate.
+ZH: CharXiv Reasoning 是我们在第 6.11.3 节中为 Claude Mythos Preview 报告的一项基准测试。CharXiv 的问题取自既有的公开材料——例如 arXiv 论文中的图表——这些材料广泛出现在网络规模的预训练语料中，本质上难以完全去污染。
+
+@@ u01572 | p | p187 | s21
+EN: We use two complementary methods to detect contamination of CharXiv Reasoning. We select evaluation items with distinctive answer text and grep the full pretraining mix for exact matches, and separately search for evaluation images. Despite robust image-level filtering of evaluation images, we confirm that the majority of question-answer text pairs appear in the corpus.
+ZH: 我们使用两种互补的方法来检测 CharXiv Reasoning 的污染。我们挑选答案文本具有独特性的评估条目，在完整的预训练数据混合中 grep 精确匹配，并另行搜索评估图像。尽管对评估图像进行了稳健的图像级过滤，我们仍确认大多数问答文本对出现在语料中。
+
+@@ u01573 | p | p187 | s21
+EN: To estimate the impact of contamination, we construct held-out variants of a subset of the benchmark in which we manually perturb each question or image and compare original versus remix accuracy. For instance, we ask the model to identify one chart label instead of another, or to identify the second-<i>lowest</i> rather than the second-<i>highest</i> series such that the correct answer changes while difficulty is approximately preserved.
+ZH: 为了估计污染的影响，我们为基准测试的一个子集构建了留出变体：我们手动扰动每个问题或图像，并比较原版与改编版的准确率。例如，我们要求模型识别某个图表标签而不是另一个，或者识别第二<i>低</i>而不是第二<i>高</i>的数据系列，从而使正确答案发生变化，同时难度大致保持不变。
+
+@@ u01574 | caption | p187 | s21
+EN: <b>[Figure 6.2.2.A] CharXiv Reasoning (Subset) scores.</b> We evaluate models on a subset of questions from the original CharXiv benchmark using both the original question-answer pairs and manually rewritten variants of approximately equivalent difficulty and ambiguity. Claude Mythos Preview was evaluated with adaptive thinking and max effort. Gemini 3.1 Pro Preview was evaluated with the default dynamic thinking level, “high”. GPT-5.4 Pro was evaluated with reasoning set to “high”.
+ZH: <b>[图 6.2.2.A] CharXiv Reasoning（子集）分数。</b>我们在原始 CharXiv 基准测试的一个问题子集上评估各模型，同时使用原始问答对和难度与歧义程度大致相当的手动改写变体。Claude Mythos Preview 在自适应思考（adaptive thinking）和 max 推理强度（effort）下进行评估。Gemini 3.1 Pro Preview 在默认的动态思考档位“high”下进行评估。GPT-5.4 Pro 在推理设置为“high”的情况下进行评估。
+
+@@ u01575 | p | p187 | s21
+EN: On a 100-item remix of CharXiv, Claude Mythos Preview, Gemini 3.1 Pro Preview, and GPT-5.4 Pro score higher on the remix than on the corresponding original subset. This suggests performance on the original benchmark attributable to memorization is limited. We conclude it is unlikely contamination meaningfully contributes to Claude Mythos Preview’s performance on CharXiv.
+ZH: 在 CharXiv 的一个包含 100 个条目的改编版上，Claude Mythos Preview、Gemini 3.1 Pro Preview 和 GPT-5.4 Pro 在改编版上的得分均高于在对应原始子集上的得分。这表明原始基准测试上可归因于记忆的表现是有限的。我们的结论是，污染不太可能对 Claude Mythos Preview 在 CharXiv 上的表现有实质性贡献。
+
+@@ u01577 | cell | p188 | s21
+EN: <b>Evaluation</b>
+ZH: <b>评估</b>
+
+@@ u01578 | cell | p188 | s21
+EN: <b>SWE-bench Verified</b>
+ZH: <b>SWE-bench Verified</b>
+
+@@ u01579 | cell | p188 | s21
+EN: <b>SWE-bench Pro</b>
+ZH: <b>SWE-bench Pro</b>
+
+@@ u01580 | cell | p188 | s21
+EN: <b>SWE-bench Multilingual</b>
+ZH: <b>SWE-bench Multilingual</b>
+
+@@ u01581 | cell | p188 | s21
+EN: <b>SWE-bench Multimodal</b>
+ZH: <b>SWE-bench Multimodal</b>
+
+@@ u01582 | cell | p188 | s21
+EN: <b>Terminal-Bench 2.0*</b>
+ZH: <b>Terminal-Bench 2.0*</b>
+
+@@ u01583 | cell | p188 | s21
+EN: <b>GPQA Diamond</b>
+ZH: <b>GPQA Diamond</b>
+
+@@ u01584 | cell | p188 | s21
+EN: <b>Claude family</b>
+ZH: <b>Claude 系列</b>
+
+@@ u01585 | cell | p188 | s21
+EN: <b>Claude Mythos Preview</b>
+ZH: <b>Claude Mythos Preview</b>
+
+@@ u01592 | cell | p188 | s21
+EN: <b>Claude Opus 4.6</b>
+ZH: <b>Claude Opus 4.6</b>
+
+@@ u01599 | cell | p188 | s21
+EN: <b>Other models</b>
+ZH: <b>其他模型</b>
+
+@@ u01600 | cell | p188 | s21
+EN: <b>GPT-5.4</b>
+ZH: <b>GPT-5.4</b>
+
+@@ u01607 | cell | p188 | s21
+EN: <b>Gemini 3.1 Pro</b>
+ZH: <b>Gemini 3.1 Pro</b>
+
+@@ u01614 | h3 | p188 | s21
+EN: 6.2.3 MMMU-Pro
+ZH: 6.2.3 MMMU-Pro
+
+@@ u01615 | p | p188 | s21
+EN: MMMU-Pro is a benchmark we would normally report in this System Card (specifically, in Section 6.11 below). Like CharXiv Reasoning, MMMU-Pro comprises material from widely disseminated public materials—for example, university exams, textbooks, and quiz sites—that are difficult to fully decontaminate from training corpora.
+ZH: MMMU-Pro 是我们通常会在本系统卡中（具体而言，在下文第 6.11 节中）报告的一项基准测试。与 CharXiv Reasoning 类似，MMMU-Pro 由来自广泛传播的公开材料的内容构成——例如大学考试、教科书和测验网站——这些内容难以从训练语料中完全去污染。
+
+@@ u01616 | p | p188 | s21
+EN: We identified a large fraction of MMMU-Pro images that appear in the training data, primarily via textbooks, homework-help sites, and document crawls, which repackage and distribute the underlying source content.
+ZH: 我们发现，MMMU-Pro 中有很大一部分图像出现在训练数据中，主要是通过教科书、作业辅导网站和文档爬取，这些来源会对底层原始内容进行重新包装和分发。
+
+@@ u01617 | p | p188 | s21
+EN: Unlike CharXiv Reasoning, MMMU-Pro contains a limited number of questions for which variants of <i>approximately equivalent difficulty</i> can be readily created. MMMU-Pro contains a small number of charts and figures, but studying just this subset of problems would paint a biased picture. Given the difficulty of determining the impact of contamination, we choose to omit results for MMMU-Pro from this System Card.
+ZH: 与 CharXiv Reasoning 不同，MMMU-Pro 中只有数量有限的问题能够方便地构造出<i>难度大致相当</i>的变体。MMMU-Pro 包含少量图表，但只研究这一问题子集会呈现出有偏差的图景。鉴于难以确定污染的影响，我们选择在本系统卡中略去 MMMU-Pro 的结果。
+
+@@ u01618 | h2 | p188 | s21
+EN: 6.3 Overall results summary
+ZH: 6.3 总体结果汇总
+
+@@ u01619 | p | p188 | s21
+EN: Table 6.3.A summarizes the evaluations discussed in more detail below.
+ZH: 表 6.3.A 汇总了下文更详细讨论的各项评估。
+
+@@ u01620 | cell | p189 | s21
+EN: <b>Evaluation</b>
+ZH: <b>评估</b>
+
+@@ u01621 | cell | p189 | s21
+EN: <b>MMMLU</b>
+ZH: <b>MMMLU</b>
+
+@@ u01622 | cell | p189 | s21
+EN: <b>USAMO 2026</b>
+ZH: <b>USAMO 2026</b>
+
+@@ u01623 | cell | p189 | s21
+EN: <b>GraphWalks BFS 256K-1M</b>
+ZH: <b>GraphWalks BFS 256K-1M</b>
+
+@@ u01624 | cell | p189 | s21
+EN: <b>HLE</b>
+ZH: <b>HLE</b>
+
+@@ u01625 | cell | p189 | s21
+EN: <b>CharXiv Reasoning</b>
+ZH: <b>CharXiv Reasoning</b>
+
+@@ u01626 | cell | p189 | s21
+EN: <b>OSWorld</b>
+ZH: <b>OSWorld</b>
+
+@@ u01627 | cell | p189 | s21
+EN: <b>no tools</b>
+ZH: <b>无工具</b>
+
+@@ u01628 | cell | p189 | s21
+EN: <b>with tools</b>
+ZH: <b>使用工具</b>
+
+@@ u01629 | cell | p189 | s21
+EN: <b>no tools</b>
+ZH: <b>无工具</b>
+
+@@ u01630 | cell | p189 | s21
+EN: <b>with tools</b>
+ZH: <b>使用工具</b>
+
+@@ u01631 | cell | p189 | s21
+EN: <b>Claude family</b>
+ZH: <b>Claude 系列</b>
+
+@@ u01632 | cell | p189 | s21
+EN: <b>Claude Mythos Preview</b>
+ZH: <b>Claude Mythos Preview</b>
+
+@@ u01641 | cell | p189 | s21
+EN: <b>Claude Opus 4.6</b>
+ZH: <b>Claude Opus 4.6</b>
+
+@@ u01650 | cell | p189 | s21
+EN: <b>Other models</b>
+ZH: <b>其他模型</b>
+
+@@ u01651 | cell | p189 | s21
+EN: <b>GPT-5.4</b>
+ZH: <b>GPT-5.4</b>
+
+@@ u01660 | cell | p189 | s22
+EN: <b>Gemini 3.1 Pro</b>
+ZH: <b>Gemini 3.1 Pro</b>
+
+@@ u01669 | caption | p189 | s22
+EN: <b>[Table 6.3.A] Capability Evaluation Summary.</b> Unless otherwise noted, all Claude Mythos Preview results use the following standard configuration: adaptive thinking at max effort, default sampling settings (temperature, top_p), averaged over 5 trials. Context window sizes are evaluation-dependent and do not exceed 1M tokens. The best score in each row is <b>bolded</b>. Competitor figures are drawn from the respective developers’ published system cards or benchmark leaderboards. See the <a href="https://www.anthropic.com/claude-opus-4-6-system-card">Claude Opus 4.6 System Card</a> for evaluation details of earlier Claude models. *For Terminal-Bench 2.0, OpenAI used a specialized harness for their reported score, making comparison between the models in this row inexact. All other scores used the Terminus-2 harness.
+ZH: <b>[表 6.3.A] 能力评估总览。</b>除非另有说明，Claude Mythos Preview 的所有结果均采用以下标准配置：自适应思考（adaptive thinking），max 推理强度（effort），默认采样设置（temperature、top_p），取 5 次试验的平均值。上下文窗口大小因评估而异，且不超过 100 万 token。每行中的最佳得分以<b>粗体</b>标出。竞品数据取自各开发方公开发布的系统卡或基准测试排行榜。早期 Claude 模型的评估细节参见 <a href="https://www.anthropic.com/claude-opus-4-6-system-card">Claude Opus 4.6 系统卡（System Card）</a>。*对于 Terminal-Bench 2.0，OpenAI 的报告得分使用了专门的运行框架（harness），因此该行中各模型之间的比较并不精确。其他所有得分均使用 Terminus-2 运行框架。
+
+@@ u01670 | h2 | p189 | s22
+EN: 6.4 SWE-bench Verified, Pro, Multilingual, and Multimodal
+ZH: 6.4 SWE-bench Verified、Pro、Multilingual 与 Multimodal
+
+@@ u01671 | p | p189 | s22
+EN: SWE-bench (Software Engineering Bench) tests AI models on real-world software engineering tasks. We report four variants:
+ZH: SWE-bench（Software Engineering Bench）在真实世界软件工程任务上测试 AI 模型。我们报告四个变体：
+
+@@ u01672 | li | p189 | s22
+EN: <a href="https://openai.com/index/introducing-swe-bench-verified/">SWE-bench Verified</a> (OpenAI) is a 500-problem subset, each verified by human engineers as solvable. Claude Mythos Preview achieves 93.9%, averaged over 5 trials.
+ZH: <a href="https://openai.com/index/introducing-swe-bench-verified/">SWE-bench Verified</a>（OpenAI）是一个包含 500 道题的子集，每道题均经人类工程师验证为可解。Claude Mythos Preview 取得 93.9%，为 5 次试验的平均值。
+
+@@ u01673 | li | p189 | s22
+EN: <a href="https://scale.com/leaderboard/swe_bench_pro_public">SWE-bench Pro</a> (Scale) is a harder variant: problems drawn from actively-maintained repositories with larger, multi-file diffs and no public ground-truth leakage. Claude Mythos Preview achieves 77.8%, averaged over 5 trials.
+ZH: <a href="https://scale.com/leaderboard/swe_bench_pro_public">SWE-bench Pro</a>（Scale）是一个更难的变体：题目取自持续维护的代码仓库，涉及更大的多文件 diff，且不存在公开的真值泄露。Claude Mythos Preview 取得 77.8%，为 5 次试验的平均值。
+
+@@ u01674 | li | p190 | s22
+EN: <a href="https://www.swebench.com/multilingual.html">SWE-bench Multilingual</a> extends the format to 300 problems across 9 programming languages. Claude Mythos Preview achieves 87.3%, averaged over 5 trials.
+ZH: <a href="https://www.swebench.com/multilingual.html">SWE-bench Multilingual</a> 将该形式扩展到涵盖 9 种编程语言的 300 道题。Claude Mythos Preview 取得 87.3%，为 5 次试验的平均值。
+
+@@ u01675 | li | p190 | s22
+EN: <a href="https://www.swebench.com/multimodal.html">SWE-bench Multimodal</a> adds visual context (screenshots, design mockups) to the issue descriptions. Claude Mythos Preview achieves 59.0% (evaluated on an internal harness; see Appendix 8.6), averaged over 5 trials. We note higher trial-to-trial variance on this variant (56.4%–61.4%) than on the others.
+ZH: <a href="https://www.swebench.com/multimodal.html">SWE-bench Multimodal</a> 在 issue 描述中加入了视觉上下文（截图、设计稿）。Claude Mythos Preview 取得 59.0%（在内部运行框架上评估；参见附录 8.6），为 5 次试验的平均值。我们注意到，该变体的试验间差异（56.4%–61.4%）高于其他变体。
+
+@@ u01676 | p | p190 | s22
+EN: All SWE-bench variants use the standard configuration (see Table 6.3.A), with thinking blocks included in the sampling results. For our memorization screening, see Section 6.2.
+ZH: 所有 SWE-bench 变体均采用标准配置（见表 6.3.A），采样结果中包含思考块。关于我们的记忆化筛查，参见第 6.2 节。
+
+@@ u01677 | h2 | p190 | s22
+EN: 6.5 Terminal-Bench 2.0
+ZH: 6.5 Terminal-Bench 2.0
+
+@@ u01678 | p | p190 | s22
+EN: <a href="https://www.tbench.ai/news/announcement-2-0">Terminal-Bench 2.0</a>, developed by researchers at Stanford University and the Laude Institute, tests AI models on real-world tasks in terminal and command-line environments.
+ZH: <a href="https://www.tbench.ai/news/announcement-2-0">Terminal-Bench 2.0</a> 由斯坦福大学和 Laude Institute 的研究人员开发，在终端和命令行环境中的真实世界任务上测试 AI 模型。
+
+@@ u01679 | p | p190 | s22
+EN: We ran Terminal-Bench 2.0 in the Harbor scaffold with the Terminus-2 harness and default parser. Each task runs in an isolated Kubernetes pod with guaranteed resources at 1× the benchmark-specified limits (hard preemption ceiling at 3×) and timeouts at 1× for benchmark fidelity. Details on this configuration are available at <a href="https://www.anthropic.com/engineering/infrastructure-noise">our engineering blog</a>.
+ZH: 我们在 Harbor 脚手架（scaffold）中使用 Terminus-2 运行框架和默认解析器运行 Terminal-Bench 2.0。每个任务在独立的 Kubernetes pod 中运行，保证资源为基准测试规定限额的 1×（硬性抢占上限为 3×），超时设为 1×，以保证与基准测试的一致性。该配置的详细信息见<a href="https://www.anthropic.com/engineering/infrastructure-noise">我们的工程博客</a>。
+
+@@ u01680 | p | p190 | s22
+EN: Claude Mythos Preview achieved <b>82% mean reward</b>, averaged over 5 attempts for each one of the 89 unique tasks (for a total of 445 trials). We configured Claude Mythos Preview to run with maximum reasoning effort (adaptive mode), 1M total token budget per task, and 32K maximum output tokens per request. Terminal-Bench is sensitive to inference latency: fixed wall-clock timeouts mean a slower-decoding endpoint completes fewer episodes per task. Our reported score uses a production API endpoint to account for these dynamics.
+ZH: Claude Mythos Preview 取得了 <b>82% 的平均奖励</b>，为 89 个不同任务各 5 次尝试的平均值（共计 445 次试验）。我们将 Claude Mythos Preview 配置为以最高推理强度（自适应模式）运行，每个任务的总 token 预算为 100 万，每次请求的最大输出 token 为 32K。Terminal-Bench 对推理延迟较为敏感：固定的实际耗时超时意味着解码较慢的端点在每个任务中完成的回合更少。我们报告的得分使用了生产环境 API 端点，以考虑这些动态因素。
+
+@@ u01681 | p | p190 | s22
+EN: Terminal-Bench 2.0 timeouts get quite restrictive at times, especially with thinking models, which risks hiding real capabilities jumps behind seemingly uncorrelated confounders like sampling speed. Moreover, some Terminal-Bench 2.0 tasks have ambiguities and limited resource specs that don’t properly allow agents to explore the full solution space—both being currently addressed by the maintainers in the <a href="https://github.com/harbor-framework/terminal-bench-2/pull/53">2.1 update</a>. To exclusively measure agentic coding capabilities net of the confounders, we also ran Terminal-Bench with the latest 2.1 fixes available on GitHub, while increasing the timeout limits to 4 hours (roughly four times the 2.0 baseline). This brought the mean reward to <b>92.1%</b>. Under the same conditions, we measured GPT-5.4 with Codex CLI harness to achieve 75.3% (up from 68.3% under baseline specs)<sup>23</sup>.
+ZH: Terminal-Bench 2.0 的超时限制有时相当严格，对思考型模型尤其如此，这有可能使真实的能力跃升被采样速度等看似无关的混杂因素所掩盖。此外，部分 Terminal-Bench 2.0 任务存在歧义，且资源规格有限，无法让智能体充分探索完整的解空间——维护者目前正在 <a href="https://github.com/harbor-framework/terminal-bench-2/pull/53">2.1 更新</a>中解决这两个问题。为了在排除混杂因素的情况下单独衡量智能体编程能力，我们还使用 GitHub 上提供的最新 2.1 修复运行了 Terminal-Bench，同时将超时限制提高到 4 小时（大约是 2.0 基线的四倍）。这使平均奖励达到 <b>92.1%</b>。在相同条件下，我们测得使用 Codex CLI 运行框架的 GPT-5.4 取得 75.3%（高于基线规格下的 68.3%）<sup>23</sup>。
+
+@@ u01682 | footnote | p190 | s22
+EN: <sup>23</sup> We do not report a Gemini 3.1 Pro result with this setup. We struggled to reproduce previous best results, including our own tests, which matched the reported scores when the model was released in February.
+ZH: <sup>23</sup> 我们没有报告 Gemini 3.1 Pro 在此设置下的结果。我们难以复现此前的最佳结果，包括我们自己的测试结果——这些测试在该模型于 2 月发布时与其报告得分相符。
+
+@@ u01683 | h2 | p191 | s22
+EN: 6.6 GPQA Diamond
+ZH: 6.6 GPQA Diamond
+
+@@ u01684 | p | p191 | s22
+EN: The Graduate-Level Google-Proof Q&amp;A benchmark (GPQA)<sup>24</sup> is a set of challenging multiple-choice science questions. We use the 198-question Diamond subset—questions that domain experts answer correctly but most non-experts do not.
+ZH: Graduate-Level Google-Proof Q&amp;A 基准测试（GPQA）<sup>24</sup> 是一组具有挑战性的多项选择科学题。我们使用包含 198 道题的 Diamond 子集——即领域专家能答对、但大多数非专家答不对的题目。
+
+@@ u01685 | p | p191 | s22
+EN: Claude Mythos Preview achieved 94.55% on <a href="https://arxiv.org/abs/2311.12022">GPQA Diamond</a>, averaged over 5 trials.
+ZH: Claude Mythos Preview 在 <a href="https://arxiv.org/abs/2311.12022">GPQA Diamond</a> 上取得 94.55%，为 5 次试验的平均值。
+
+@@ u01686 | h2 | p191 | s22
+EN: 6.7 MMMLU
+ZH: 6.7 MMMLU
+
+@@ u01687 | p | p191 | s22
+EN: <a href="https://huggingface.co/datasets/openai/MMMLU">MMMLU</a> (Multilingual Massive Multitask Language Understanding) tests knowledge and reasoning across 57 academic subjects in 14 non-English languages. Claude Mythos Preview achieves 92.67% averaged over 5 trials on all non-English language pairings, each run with adaptive thinking, max effort, and default sampling settings (temperature, top_p).
+ZH: <a href="https://huggingface.co/datasets/openai/MMMLU">MMMLU</a>（Multilingual Massive Multitask Language Understanding）测试 14 种非英语语言中 57 个学术学科的知识与推理。在所有非英语语言组合上，Claude Mythos Preview 取得 92.67%，为 5 次试验的平均值，每次运行均使用自适应思考、max 推理强度和默认采样设置（temperature、top_p）。
+
+@@ u01688 | h2 | p191 | s22
+EN: 6.8 USAMO 2026
+ZH: 6.8 USAMO 2026
+
+@@ u01689 | p | p191 | s22
+EN: The USA Mathematical Olympiad (USAMO) is a six-problem, two-day proof-based competition for high school students. It is the next step of the math olympiad track in the US after the AIME, which was a popular AI benchmark last year but is now saturated. The 2026 USAMO took place on March 21–22, 2026, after Claude Mythos Preview’s training data cutoff.
+ZH: 美国数学奥林匹克（USAMO）是面向高中生的证明题竞赛，共六道题，分两天进行。在美国的数学奥林匹克赛制中，它是继 AIME 之后的下一级比赛；AIME 去年曾是一个热门的 AI 基准测试，但现已饱和。2026 年 USAMO 于 2026 年 3 月 21–22 日举行，晚于 Claude Mythos Preview 的训练数据截止日期。
+
+@@ u01690 | p | p191 | s22
+EN: Because USAMO solutions are proofs rather than short answers, grading can be challenging and subjective. We follow the <a href="https://matharena.ai/usamo/">MathArena</a> grading methodology, where each proof is rewritten by a neutral model (Gemini 3.1 Pro) and judged by a panel of 3 frontier models (we used Gemini 3.1 Pro, Claude Opus 4.6, and Claude Mythos Preview) according to defined rubrics. The final score is the minimum given by any judge.
+ZH: 由于 USAMO 的解答是证明而非简短答案，评分可能具有挑战性且带有主观性。我们遵循 <a href="https://matharena.ai/usamo/">MathArena</a> 的评分方法：每份证明先由一个中立模型（Gemini 3.1 Pro）改写，再由 3 个前沿模型组成的评审组（我们使用了 Gemini 3.1 Pro、Claude Opus 4.6 和 Claude Mythos Preview）依据既定的评分细则进行评判。最终得分取各评判者所给分数中的最低值。
+
+@@ u01691 | p | p191 | s22
+EN: Claude Mythos Preview achieved a 97.6% score, averaging over 10 trials per problem using max effort and no tools. We calibrated our harness to MathArena’s published scores using Claude Opus 4.6. MathArena measured 47.0%, but it limited Opus 4.6 to 120k thinking tokens. Our measurement under the same setting was 51.9% (within 5%); with high effort and unlimited tokens (via the batch API), we measured 66.2%.
+ZH: Claude Mythos Preview 取得 97.6% 的得分，为每道题 10 次试验的平均值，使用 max 推理强度且不使用工具。我们使用 Claude Opus 4.6 将我们的运行框架与 MathArena 公布的得分进行了校准。MathArena 测得 47.0%，但它将 Opus 4.6 的思考 token 限制在 120k。我们在相同设置下的测量结果为 51.9%（相差在 5% 以内）；在 high 推理强度且不限 token（通过批处理 API）的情况下，我们测得 66.2%。
+
+@@ u01692 | footnote | p191 | s22
+EN: <sup>24</sup> Rein, D., et al. (2023). GPQA: A graduate-level Google-proof Q&amp;A benchmark. arXiv:2311.12022. <a href="https://arxiv.org/abs/2311.12022">https://arxiv.org/abs/2311.12022</a>
+ZH: <sup>24</sup> Rein, D., et al. (2023). GPQA: A graduate-level Google-proof Q&amp;A benchmark. arXiv:2311.12022. <a href="https://arxiv.org/abs/2311.12022">https://arxiv.org/abs/2311.12022</a>
+
+@@ u01693 | caption | p192 | s22
+EN: <b>[Figure 6.8.A] USAMO 2026 scores.</b> Claude Mythos Preview is much better at math proofs than Claude Opus 4.6.
+ZH: <b>[图 6.8.A] USAMO 2026 得分。</b>Claude Mythos Preview 在数学证明方面远强于 Claude Opus 4.6。
+
+@@ u01694 | p | p192 | s22
+EN: We note that two of our three judges were Anthropic models, which <a href="https://arxiv.org/abs/2410.21819">may</a> be <a href="https://matharena.ai/usamo/">biased</a> in Claude Mythos Preview’s favor; counterbalancing that, Gemini 3.1 Pro agreed with the scores and found zero issues with 58/60 solutions.
+ZH: 我们注意到，三位评判者中有两位是 Anthropic 模型，它们<a href="https://arxiv.org/abs/2410.21819">可能</a>存在偏向 Claude Mythos Preview 的<a href="https://matharena.ai/usamo/">偏差</a>；与此相抵的是，Gemini 3.1 Pro 认同这些得分，并且在 58/60 份解答中未发现任何问题。
+
+@@ u01695 | h2 | p192 | s22
+EN: 6.9 Long context: GraphWalks
+ZH: 6.9 长上下文：GraphWalks
+
+@@ u01696 | p | p192 | s22
+EN: <a href="https://huggingface.co/datasets/openai/graphwalks">GraphWalks</a> is a multi-hop long-context benchmark: the context window is filled with a directed graph of hexadecimal-hash nodes, and the model must perform a breadth-first search (BFS) or identify parent nodes from a random starting node.
+ZH: <a href="https://huggingface.co/datasets/openai/graphwalks">GraphWalks</a> 是一个多跳长上下文基准测试：上下文窗口中填充着一个由十六进制哈希节点构成的有向图，模型必须从一个随机起始节点出发执行广度优先搜索（BFS），或找出其父节点。
+
+@@ u01697 | p | p192 | s22
+EN: Claude Mythos Preview scored 80.0% on BFS 256K-1M and 97.7% on parents 256k-1M, averaged over 5 trials<sup>25</sup>. As with prior Claude models, our scoring corrects an ambiguity in the published F1 metric (empty ground-truth sets score 1.0 on an empty prediction rather than 0) and clarifies the BFS prompt to request nodes at exactly depth N rather than up to depth N; see the <a href="https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf">Claude Opus 4.6 System Card</a> for details.
+ZH: Claude Mythos Preview 在 BFS 256K-1M 上得分 80.0%，在 parents 256k-1M 上得分 97.7%，均为 5 次试验的平均值<sup>25</sup>。与此前的 Claude 模型一样，我们的评分修正了已发布 F1 指标中的一处歧义（真值集合为空时，空预测记为 1.0 而非 0），并对 BFS 提示词作了澄清，要求给出恰好位于深度 N 的节点，而非深度不超过 N 的节点；详情参见 <a href="https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf">Claude Opus 4.6 系统卡</a>。
+
+@@ u01698 | footnote | p192 | s22
+EN: <sup>25</sup> This result is not reproducible via the public API, as half the problems exceed its 1M token limit.
+ZH: <sup>25</sup> 该结果无法通过公开 API 复现，因为一半的题目超出了其 100 万 token 的上限。
+
+@@ u01700 | h2 | p193 | s22
+EN: 6.10 Agentic search
+ZH: 6.10 智能体搜索
+
+@@ u01701 | h3 | p193 | s22
+EN: 6.10.1 Humanity’s Last Exam
+ZH: 6.10.1 Humanity’s Last Exam
+
+@@ u01702 | p | p193 | s22
+EN: <a href="https://arxiv.org/abs/2501.14249">Humanity’s Last Exam</a> (HLE) is “a multi-modal benchmark at the frontier of human knowledge,” comprising 2,500 questions.
+ZH: <a href="https://arxiv.org/abs/2501.14249">Humanity’s Last Exam</a>（HLE）是“一个处于人类知识前沿的多模态基准测试”，包含 2,500 道题。
+
+@@ u01703 | p | p193 | s22
+EN: We tested Claude Mythos Preview in two configurations: (1) reasoning-only without tools, and (2) with web search, web fetch, programmatic tool calling, code execution, and context compaction every 50k tokens up to 3M tokens. Claude Opus 4.6 served as the model grader.
+ZH: 我们在两种配置下测试了 Claude Mythos Preview：（1）纯推理（不用工具），以及（2）使用网络搜索、网页抓取、程序化工具调用、代码执行，并每 50k token 进行一次上下文压缩（context compaction），最多至 300 万 token。Claude Opus 4.6 担任评分模型。
+
+@@ u01704 | p | p193 | s22
+EN: To guard against result contamination in the tools variant, we blocklist known HLE-discussing sources for both the searcher and fetcher (see Appendix 8.5). We also use Claude Opus 4.6 to review all transcripts and flag any that appear to have retrieved answers from HLE-specific sources; confirmed cases are re-graded as incorrect.
+ZH: 为防止工具变体中出现结果污染，我们为搜索器与抓取器都屏蔽了已知讨论 HLE 的来源（见附录 8.5）。我们还使用 Claude Opus 4.6 审查所有对话记录，并标记任何看起来从 HLE 专门来源检索到答案的记录；经确认的案例将被重新判为错误。
+
+@@ u01705 | p | p193 | s22
+EN: Claude Mythos Preview scored 56.8% without tools and 64.7% with tools.
+ZH: Claude Mythos Preview 在不使用工具时得分 56.8%，使用工具时得分 64.7%。
+
+@@ u01706 | h3 | p193 | s22
+EN: 6.10.2 BrowseComp
+ZH: 6.10.2 BrowseComp
+
+@@ u01707 | p | p193 | s22
+EN: <a href="https://arxiv.org/abs/2504.12516">BrowseComp</a> tests an agent’s ability to find hard-to-locate information on the open web. We ran Claude Mythos Preview with web search, web fetch, programmatic tool calling, and code execution. Claude Mythos Preview scored 86.9% with adaptive thinking at max effort and a 3M token limit. We used context compaction (triggered at 200k tokens) to extend beyond the 1M context window.
+ZH: <a href="https://arxiv.org/abs/2504.12516">BrowseComp</a> 测试智能体在开放网络上查找难以定位的信息的能力。我们让 Claude Mythos Preview 使用网络搜索、网页抓取、程序化工具调用和代码执行运行。在自适应思考、max 推理强度和 300 万 token 上限下，Claude Mythos Preview 得分 86.9%。我们使用上下文压缩（在 200k token 时触发）来突破 100 万 token 的上下文窗口。
+
+@@ u01708 | p | p193 | s22
+EN: With our search tools, we assess that this benchmark is close to saturation, so Claude Mythos Preview represents only a modest accuracy improvement over our best Claude Opus 4.6 score (86.9% vs. 83.7%). However, the model achieves this score with a considerably smaller token footprint: the best Claude Mythos Preview result uses 4.9× fewer tokens per task than Opus 4.6 (226k vs. 1.11M tokens per task).
+ZH: 在我们的搜索工具下，我们评估认为该基准测试已接近饱和，因此 Claude Mythos Preview 相比我们最佳的 Claude Opus 4.6 得分仅带来了适度的准确率提升（86.9% 对 83.7%）。不过，该模型以显著更小的 token 用量取得了这一得分：Claude Mythos Preview 的最佳结果每个任务使用的 token 比 Opus 4.6 少 4.9×（每个任务 226k 对 1.11M token）。
+
+@@ u01709 | p | p193 | s22
+EN: One caveat is pretraining contamination. Despite our best efforts to prevent it, some answers have leaked online with no easy way to identify them, and likely ended up in our pretraining corpus. To estimate the extent of contamination, we evaluated the model with no thinking and no tools, obtaining a score of 24.0%. That said, some of these transcripts were long (&gt;5k tokens) and showed the model doing genuine deductive reasoning, systematically exploring options based on internal knowledge, which does not necessarily imply memorization of the answer. Restricting to short transcripts (≤5k tokens), only 15.1% ⟦P⟧ of answers were correct; this is likely a better upper bound on benchmark memorization. This should be kept in mind when interpreting scores on this benchmark.
+ZH: 需要注意的一点是预训练污染。尽管我们尽了最大努力加以防范，仍有部分答案已在网上泄露，且难以轻易识别，很可能已进入我们的预训练语料。为估计污染程度，我们在不开启思考、不使用工具的情况下评估了该模型，得分为 24.0%。尽管如此，其中一些对话记录较长（&gt;5k token），显示模型在进行真正的演绎推理，基于内部知识系统地探索各个选项，这并不一定意味着它记忆了答案。若仅限于较短的对话记录（≤5k token），只有 15.1% ⟦P⟧ 的答案是正确的；这很可能是基准测试记忆程度的一个更好的上界。在解读该基准测试上的得分时应牢记这一点。
+
+@@ u01711 | caption | p194 | s22
+EN: <b>[Figure 6.10.2.A] BrowseComp accuracy</b> scales as we increase the number of total tokens the model is allowed to use, with the help of context compaction.
+ZH: <b>[图 6.10.2.A] BrowseComp 准确率</b>随着我们在上下文压缩的帮助下增加模型可使用的总 token 数而提升。
+
+@@ u01712 | h2 | p194 | s22
+EN: 6.11 Multimodal
+ZH: 6.11 多模态
+
+@@ u01713 | p | p194 | s22
+EN: For Claude Mythos Preview, we made three changes to our multimodal evaluation methodology relative to prior system cards.
+ZH: 对于 Claude Mythos Preview，相比此前的系统卡，我们对多模态评估方法做了三项更改。
+
+@@ u01714 | p | p194 | s22
+EN: First, in prior system cards we gave the model a single image-cropping tool across all our multimodal capabilities evaluations. Here, we provided an expanded set of Python tools: a code-execution sandbox with common image-analysis libraries (e.g., PIL, OpenCV) preinstalled, alongside the existing image cropping tool.
+ZH: 第一，在此前的系统卡中，我们在所有多模态能力评估中只为模型提供了一个图像裁剪工具。此次，我们提供了一套扩展的 Python 工具：一个预装了常用图像分析库（例如 PIL、OpenCV）的代码执行沙箱，以及原有的图像裁剪工具。
+
+@@ u01715 | p | p194 | s22
+EN: Second, we updated the grading model for CharXiv Reasoning and LAB-Bench FigQA. While evaluating our models, we found that Claude Sonnet 4 (the previous grader) occasionally failed to emit well-formatted grading outputs—particularly when the model being evaluated produced long tool-use traces—which artificially depressed scores on LAB-Bench FigQA and CharXiv Reasoning. We therefore switched to Claude Sonnet 4.6 as the grader for all evaluations in this section.
+ZH: 第二，我们更新了 CharXiv Reasoning 和 LAB-Bench FigQA 的评分模型。在评估我们的模型时，我们发现 Claude Sonnet 4（此前的评分者）偶尔无法输出格式正确的评分结果——尤其是在被评估模型产生较长的工具使用轨迹时——这人为地压低了 LAB-Bench FigQA 和 CharXiv Reasoning 上的得分。因此，我们改用 Claude Sonnet 4.6 作为本节所有评估的评分者。
+
+@@ u01717 | p | p195 | s22
+EN: Third, we updated our grading to preserve the thinking trace of the model being evaluated, whereas previously we would remove this before passing the transcript to the model grader. We found this to have a negligible effect on scores.
+ZH: 第三，我们更新了评分方式，保留被评估模型的思考轨迹，而此前我们会在将对话记录传给评分模型之前将其移除。我们发现这对得分的影响可以忽略不计。
+
+@@ u01718 | p | p195 | s22
+EN: To enable a fair comparison, we re-evaluated all prior models with both the expanded toolset and the new grader. All scores reported below are averaged over five runs.
+ZH: 为实现公平比较，我们使用扩展后的工具集和新的评分者重新评估了所有此前的模型。下文报告的所有得分均为五次运行的平均值。
+
+@@ u01719 | h3 | p195 | s22
+EN: 6.11.1 LAB-Bench FigQA
+ZH: 6.11.1 LAB-Bench FigQA
+
+@@ u01720 | p | p195 | s22
+EN: LAB-Bench FigQA is a visual reasoning benchmark that tests whether models can correctly interpret and analyze information from complex scientific figures found in biology research papers. The benchmark is part of <a href="https://arxiv.org/abs/2407.10362">Language Agent Biology Benchmark (LAB-Bench)</a> developed by FutureHouse,<sup>26</sup> which evaluates AI capabilities for practical scientific research tasks.
+ZH: LAB-Bench FigQA 是一个视觉推理基准测试，测试模型能否正确解读和分析生物学研究论文中复杂科学图表的信息。该基准测试是 FutureHouse 开发的 <a href="https://arxiv.org/abs/2407.10362">Language Agent Biology Benchmark（LAB-Bench）</a>的一部分，<sup>26</sup>后者评估 AI 在实际科学研究任务中的能力。
+
+@@ u01721 | p | p195 | s22
+EN: With adaptive thinking, max effort, and without tools, Claude Mythos Preview achieved a score of 79.7% on FigQA. With adaptive thinking, max effort, and Python tools, Claude Mythos Preview achieved a score of 89.0%. In both settings, Claude Mythos Preview improves over Claude Opus 4.6, which scored 58.5% and 75.1%, respectively. Claude Sonnet 4.6 scored 59.3% and 76.7% with the same settings.
+ZH: 在自适应思考、max 推理强度且不使用工具的情况下，Claude Mythos Preview 在 FigQA 上取得 79.7% 的得分。在自适应思考、max 推理强度并使用 Python 工具的情况下，Claude Mythos Preview 取得 89.0% 的得分。在两种设置下，Claude Mythos Preview 均优于 Claude Opus 4.6，后者分别得分 58.5% 和 75.1%。Claude Sonnet 4.6 在相同设置下得分 59.3% 和 76.7%。
+
+@@ u01722 | caption | p195 | s22
+EN: <b>[Figure 6.11.1.A] LAB-Bench FigQA scores.</b> Models are evaluated with adaptive thinking and max effort, with and without Python tools. The expert human baseline is displayed as reported in the original LAB-Bench paper. Scores are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 6.11.1.A] LAB-Bench FigQA 得分。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。人类专家基线按原始 LAB-Bench 论文中的报告值显示。得分为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01723 | footnote | p195 | s22
+EN: <sup>26</sup> Laurent, J. M., et al. (2024). LAB-Bench: Measuring capabilities of language models for biology research. arXiv:2407.10362. <a href="https://arxiv.org/abs/2407.10362">https://arxiv.org/abs/2407.10362</a>
+ZH: <sup>26</sup> Laurent, J. M., et al. (2024). LAB-Bench: Measuring capabilities of language models for biology research. arXiv:2407.10362. <a href="https://arxiv.org/abs/2407.10362">https://arxiv.org/abs/2407.10362</a>
+
+@@ u01725 | h3 | p196 | s22
+EN: 6.11.2 ScreenSpot-Pro
+ZH: 6.11.2 ScreenSpot-Pro
+
+@@ u01726 | p | p196 | s22
+EN: <a href="https://arxiv.org/abs/2504.07981">ScreenSpot-Pro</a> is a GUI grounding benchmark that tests whether models can precisely locate specific user interface elements in high-resolution screenshots of professional desktop applications given natural language instructions.<sup>27</sup> The benchmark was developed by researchers at the National University of Singapore and collaborating institutions, and comprises 1,581 expert-annotated tasks spanning 23 professional applications—including IDEs, CAD software, and creative tools—across three operating systems, with target elements that occupy on average less than 0.1% of the screen area.
+ZH: <a href="https://arxiv.org/abs/2504.07981">ScreenSpot-Pro</a> 是一个 GUI 定位基准测试，测试模型能否根据自然语言指令，在专业桌面应用程序的高分辨率截图中精确定位特定的用户界面元素。<sup>27</sup>该基准测试由新加坡国立大学及合作机构的研究人员开发，包含 1,581 个经专家标注的任务，涵盖三种操作系统上的 23 个专业应用程序——包括 IDE、CAD 软件和创意工具——目标元素平均占屏幕面积不到 0.1%。
+
+@@ u01727 | p | p196 | s22
+EN: With adaptive thinking, maximum effort, and without tools, Claude Mythos Preview achieved a score of 79.5% on ScreenSpot-Pro. With adaptive thinking, maximum effort, and Python tools, Claude Mythos Preview achieved a score of 92.8%. In both settings, Claude Mythos Preview improves over Claude Sonnet 4.6—which scored 65.0% without and 82.4% with tools—and Claude Opus 4.6—which scored 57.7% without and 83.1% with tools.
+ZH: 在自适应思考、最高推理强度且不使用工具的情况下，Claude Mythos Preview 在 ScreenSpot-Pro 上取得 79.5% 的得分。在自适应思考、最高推理强度并使用 Python 工具的情况下，Claude Mythos Preview 取得 92.8% 的得分。在两种设置下，Claude Mythos Preview 均优于 Claude Sonnet 4.6——后者不使用工具时得分 65.0%，使用工具时得分 82.4%——以及 Claude Opus 4.6——后者不使用工具时得分 57.7%，使用工具时得分 83.1%。
+
+@@ u01728 | caption | p196 | s22
+EN: <b>[Figure 6.11.2.A] ScreenSpot-Pro scores.</b> Models are evaluated with adaptive thinking and max effort, with and without Python tools. Scores are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 6.11.2.A] ScreenSpot-Pro 得分。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。得分为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01729 | footnote | p196 | s22
+EN: <sup>27</sup> Li, K., et al. (2025). ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use. arXiv:2504.07981. <a href="https://arxiv.org/abs/2504.07981">https://arxiv.org/abs/2504.07981</a>
+ZH: <sup>27</sup> Li, K., et al. (2025). ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use. arXiv:2504.07981. <a href="https://arxiv.org/abs/2504.07981">https://arxiv.org/abs/2504.07981</a>
+
+@@ u01731 | h3 | p197 | s22
+EN: 6.11.3 CharXiv Reasoning
+ZH: 6.11.3 CharXiv Reasoning
+
+@@ u01732 | p | p197 | s22
+EN: <a href="https://arxiv.org/abs/2406.18521">CharXiv Reasoning</a> is a comprehensive chart understanding evaluation suite built from 2,323 real-world charts sourced from arXiv papers spanning eight major scientific disciplines.<sup>28</sup> The benchmark tests whether models can synthesize visual information across complex scientific charts to answer questions requiring multi-step reasoning.
+ZH: <a href="https://arxiv.org/abs/2406.18521">CharXiv Reasoning</a> 是一个全面的图表理解评估套件，基于 2,323 张取自 arXiv 论文的真实世界图表构建，这些论文涵盖八个主要科学学科。<sup>28</sup>该基准测试考察模型能否综合复杂科学图表中的视觉信息，以回答需要多步推理的问题。
+
+@@ u01733 | p | p197 | s23
+EN: We evaluate the model on 1,000 questions from the validation split and average scores over five runs. Claude Mythos Preview achieved a score of 86.1% on CharXiv Reasoning with adaptive thinking, max effort, and without tools. With adaptive thinking, max effort, and Python tools, Claude Mythos Preview achieved a score of 93.2%. Claude Opus 4.6 scored 69.1% and 84.7%, and Claude Sonnet 4.6 scored 73.1% and 85.1%, respectively.
+ZH: 我们在验证集的 1,000 道题上评估模型，并对五次运行的分数取平均。在使用自适应思考、max 推理强度且不使用工具的条件下，Claude Mythos Preview 在 CharXiv Reasoning 上得分 86.1%。在使用自适应思考、max 推理强度及 Python 工具的条件下，Claude Mythos Preview 得分 93.2%。Claude Opus 4.6 的相应得分分别为 69.1% 和 84.7%，Claude Sonnet 4.6 分别为 73.1% 和 85.1%。
+
+@@ u01734 | caption | p197 | s23
+EN: <b>[Figure 6.11.3.A] CharXiv Reasoning scores.</b> Models are evaluated with adaptive thinking and max effort, with and without Python tools. Scores are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 6.11.3.A] CharXiv Reasoning 得分。</b>模型在自适应思考和 max 推理强度下进行评估，分别使用和不使用 Python 工具。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01735 | h3 | p197 | s23
+EN: 6.11.4 OSWorld
+ZH: 6.11.4 OSWorld
+
+@@ u01736 | p | p197 | s23
+EN: <a href="https://os-world.github.io/">OSWorld</a> is a multimodal benchmark that evaluates an agent’s ability to complete real-world computer tasks, such as editing documents, browsing the web, and managing ⟦P⟧ files, by interacting with a live Ubuntu virtual machine via mouse and keyboard actions. We followed the default settings with 1080p resolution and a maximum of 100 action steps per task.
+ZH: <a href="https://os-world.github.io/">OSWorld</a> 是一个多模态基准测试，评估智能体通过鼠标和键盘操作与实时运行的 Ubuntu 虚拟机交互、完成真实世界计算机任务（例如编辑文档、浏览网页和管理⟦P⟧文件）的能力。我们沿用默认设置，分辨率为 1080p，每个任务的操作步数上限为 100。
+
+@@ u01737 | footnote | p197 | s23
+EN: <sup>28</sup> Wang, Z., et al. (2024). CharXiv: Charting gaps in realistic chart understanding in multimodal LLMs. arXiv:2406.18521. <a href="https://arxiv.org/abs/2406.18521">https://arxiv.org/abs/2406.18521</a>
+ZH: <sup>28</sup> Wang, Z., et al. (2024). CharXiv: Charting gaps in realistic chart understanding in multimodal LLMs. arXiv:2406.18521. <a href="https://arxiv.org/abs/2406.18521">https://arxiv.org/abs/2406.18521</a>
+
+@@ u01740 | p | p198 | s23
+EN: Claude Mythos Preview achieved an OSWorld score of 79.6% (first-attempt success rate, averaged over five runs).
+ZH: Claude Mythos Preview 的 OSWorld 得分为 79.6%（首次尝试成功率，五次运行取平均）。

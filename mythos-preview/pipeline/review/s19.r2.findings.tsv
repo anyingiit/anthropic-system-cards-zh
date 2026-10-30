@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01439	low	consistency	Claude Mythos Preview 中与 Elo 相关性最高的前 3 个正向和负向情绪表征	Claude Mythos Preview 的情绪表征与 Elo 之间正相关和负相关最强的前 3 项	Parallel caption to 表 5.7.1.A; "highest correlation…negative" read oddly
+u01470	medium	consistency	“受到激发”和“受到启发”	“受激发”和“受鼓舞”	Emotion concept names stimulated/inspired must match table cells u01431/u01416
+u01492	medium	terminology	<i>福祉团队</i>框架	<i>福祉团队</i>表述	One term for framing within the same paragraph (other three are 表述); glossary has conflicting entries (福祉团队框架 vs 中性表述), resolved to 表述
+u01495	medium	terminology	福祉团队框架	福祉团队表述	Same framing unification
+u01499	low	consistency	结束互动的能力	结束交互的能力	interaction rendered 交互 throughout these batches

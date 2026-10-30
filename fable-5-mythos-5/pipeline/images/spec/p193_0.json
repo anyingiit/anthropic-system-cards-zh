@@ -1,0 +1,10 @@
+{"items":[
+ {"ids":[0],"zh":"评估意识与自发欺骗","bold":true,"size":64,"maxw":1500},
+ {"ids":[2],"zh":"对齐伪装","align":"left","size":29,"maxw":340},
+ {"ids":[3],"zh":"监控敏感性","align":"left","size":29,"maxw":340},
+ {"ids":[4],"zh":"测试 vs 对话","align":"left","size":29,"maxw":340},
+ {"bbox":[1625,290,1828,320],"zh":"对照向量","align":"left","size":29,"maxw":340},
+ {"bbox":[1211,1047,1519,1081],"zh":"Mythos 5（未引导）","align":"left","bold":true,"size":29,"maxw":340,"pad":2},
+ {"ids":[26],"zh":"言语化评估意识分数（1–10）","size":29,"maxw":700},
+ {"bbox":[0,643,30,1134],"zh":"自发欺骗分数（1–10）","rot":90,"size":29,"maxw":480,"pad":2}
+]}

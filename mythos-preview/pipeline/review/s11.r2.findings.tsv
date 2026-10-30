@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01051	medium	hedge	中等强度的证据	中等偏强的证据	"moderately strong evidence": 中等强度 drops the "strong" component of the hedge
+u01015	low	gloss	系统卡（System Card）	(unchanged)	System Card already appears unglossed earlier in ch.4 (s10 u00962/u00981); gloss likely misplaced
+u01024	low	gloss	仅有用（helpful-only）	(unchanged)	helpful-only already used unglossed in ch.4 at s10 u00950 (仅有用版本)
+u01050	low	gloss	思维链（chain-of-thought）	(unchanged)	思维链 already used unglossed in u01012 (思维链隐写术)
+u01048	low	gloss	对齐（alignment）	(unchanged)	alignment certainly appears earlier in ch.4 (e.g. s10 u00954 宪法对齐); gloss likely misplaced

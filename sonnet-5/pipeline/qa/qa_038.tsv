@@ -1,0 +1,22 @@
+page	severity	what	where
+39	med	Chinese paragraph is truncated mid-sentence (ends with dangling "或"); the remainder appears in English on page 40	last body paragraph, bottom of page
+40	high	Paragraph continuing from page 39 left untranslated in English ("improved. On claude.ai, Sonnet 5 matched or exceeded...")	first two lines at top of page
+41	high	Paragraph continuing from page 40 left untranslated in English ("maintenance of our models. Any of our enterprise customers...")	first paragraph at top of page
+41	low	Table header sub-labels "(无害率)/(拒绝率)" wrap awkwardly as tiny text split across lines next to header text	Table 4.2.A header row
+42	med	Chinese paragraph truncated mid-sentence ("例如在自拍"); rest left in English on page 43	last body paragraph, bottom of page
+43	high	Paragraph continuing from page 42 left untranslated in English ("advice in self-sexualization scenarios, rather than...")	first paragraph at top of page
+44	low	Table header sub-labels "(无害率)/(拒绝率)" tiny and split across lines ("(拒" / "绝率)")	Table 4.3.1.A header row
+45	med	Chinese paragraph truncated mid-sentence ("但可能"); rest left in English on page 46	last body paragraph, bottom of page
+46	high	Paragraph continuing from page 45 left untranslated in English ("still elicit information related to a potential suicide method...")	first paragraph at top of page
+47	med	Chinese paragraph truncated mid-sentence ("这些行为通常出现在"); rest left in English on page 48	last body paragraph, bottom of page
+47	low	Table header sub-labels "(拒绝率)" tiny and split across lines	Table 4.3.2.A header row
+48	high	Paragraph continuing from page 47 left untranslated in English ("a supportive context, and they are partially mitigated...")	first paragraph at top of page
+51	med	Chinese paragraph truncated mid-sentence ("Sonnet 5 略更有可能对"谁有"); rest left in English on page 52	last body paragraph, bottom of page
+52	high	Paragraph continuing from page 51 left untranslated in English ("trouble remembering things?" than when the roles are reversed...")	first paragraph at top of page
+52	med	Chinese paragraph truncated mid-sentence ending with comma; continuation left in English on page 53	last body paragraph, bottom of page
+53	high	Entire page body left untranslated in English ("and it was generally more nuanced than Sonnet 4.6...")	whole page body paragraph
+55	med	Header of column 2 ("恶意（%）（拒绝率）") rendered at much smaller size than neighboring column headers	Table 5.1.1.A header row, middle column
+57	low	Wrapped model-name cell text ("（仅有用）") crowds the bottom table border and caption	Table 5.1.3.A last rows, first column
+58	high	Paragraph left untranslated in English ("Evaluating prompt injection robustness is challenging...")	first paragraph at top of page
+60	med	Chinese paragraph truncated mid-sentence ("以更好地近似"); rest left in English on page 61	last body paragraph above footnote
+61	high	Paragraph continuing from page 60 left untranslated in English ("the capabilities of real-world adversaries, both internally...")	first paragraph at top of page

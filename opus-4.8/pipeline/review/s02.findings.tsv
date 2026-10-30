@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00441	low	meaning-nuance	似乎还远不能替代	似乎还不接近能够替代	"did not seem close to substituting" is weaker than "far from"; keep original strength
+u00450	low	readability	捏造从未观察到的关键细节	编造从未观察到的关键细节	Avoid repeating the bold label term 捏造 in the description

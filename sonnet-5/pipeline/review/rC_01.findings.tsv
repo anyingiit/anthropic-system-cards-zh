@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00448	low	readability	普通话中文	汉语普通话	awkward rendering of Mandarin Chinese
+u00448	low	readability	安全地引导	安全地转移	'redirects' implies steering away, '引导' reads as guiding the request
+u00471	low	readability	普通话中文	汉语普通话	consistency with u00448

@@ -1,0 +1,2 @@
+page	severity	what	where
+176	low	Elision markers "[ ... ]" in code transcripts stay at original x-positions, detached from the ends of the shorter Chinese lines (wide gaps)	Figure 5.8.2.A code boxes, lines 2 and 6 (top) and line 5 (bottom)

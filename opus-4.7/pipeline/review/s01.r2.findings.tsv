@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00075	medium	consistency	关于我们判定背后推理的概要说明	关于我们判定背后理由的概要说明	TOC entry must match body heading u00410 (s02)
+u00087	medium	consistency	来自员工人工报告问题的示例	来自员工手动报告问题的示例	TOC entry aligned with body heading 2.3.6.1 in s03 r1
+u00009	low	gloss	既有积极的（过度拒绝（over-refusal）更少）	(unchanged)	First-use gloss nested inside parentheses reads awkwardly; final gloss pass may move it

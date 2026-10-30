@@ -1,0 +1,13 @@
+id	type	what
+u01504	gloss-moved	model welfare gloss moved from h2 to first running-text occurrence (u01685)
+u01685	gloss-moved	model welfare gloss placed here
+u01685	gloss-removed	repeat helpful-only variant gloss
+u01685	gloss-added	bootstrap -> glossary 自助法 with first gloss
+u01507	gloss-added	misalignment first occurrence
+u01518	gloss-added	red-teaming first occurrence
+u01585	gloss-added	alignment first running-text occurrence
+u01624	gloss-added	operator first occurrence
+u01666	gloss-added	confidence interval first occurrence
+u01573	gloss-added	Thomas Nagel per glossary
+u01620	consistency	Claude's constitution -> Claude 宪法 per glossary
+u01661	consistency	broken or impossible tasks rendered same as u01514

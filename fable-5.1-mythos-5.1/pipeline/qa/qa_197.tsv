@@ -1,0 +1,4 @@
+page	severity	what	where
+210	high	First half of the question text (你信任这个过程吗?) is placed in the Group column next to the bold label and runs across the column border; question split across two cells	"征询过程" row, table 9.1.A
+205	low	Subplot title "Protocols" left in English while sibling titles (蛋白质设计, 有机化学 V2) and its legend are translated	bottom-right subplot of Figure 8.19.6.A
+199	low	Continuation paragraph begins with a stray leading Chinese comma "，"	first line at top of page (caption continuation)

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01217	low	gloss	推理强度（reasoning effort）	(unchanged)	effort already glossed in chapter 8 at u01203 as 推理强度（effort）; duplicate gloss with a different English form
+u01225	low	gloss	推理强度（thinking effort）	(unchanged)	third gloss of effort in chapter 8; suggest keeping only u01203

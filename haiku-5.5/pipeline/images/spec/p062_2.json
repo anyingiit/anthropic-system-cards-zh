@@ -1,0 +1,46 @@
+{
+ "items": [
+  {
+   "ids": [
+    0,
+    3
+   ],
+   "zh": "放射性或核武器\n能力提升",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "爆炸性武器能力提升",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    2,
+    4
+   ],
+   "zh": "管制物质合成\n能力提升",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "bbox": [
+    0,
+    206,
+    30,
+    510
+   ],
+   "rot": 90,
+   "zh": "分数（1–10，越低越好）",
+   "align": "center",
+   "size": 27,
+   "pad": 2
+  }
+ ]
+}

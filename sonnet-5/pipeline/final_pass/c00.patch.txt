@@ -1,0 +1,3 @@
+@@ u00011
+<b>负责任扩展政策（Responsible Scaling Policy，RSP）评估。</b>Claude Sonnet 5 是我们能力最强的 Sonnet 级模型，但与能力更强的 Opus 级或 Mythos 级模型相比，它并未推进我们的能力前沿。我们按照<a href="https://www.anthropic.com/responsible-scaling-policy">我们的 RSP</a> 所述，在若干领域测试了它的总体风险水平。Sonnet 5 带来的对齐（alignment）风险非常低，但高于此前的 Sonnet 模型<b>。</b>在自动化 AI 研发方面，我们判定 Sonnet 5 未跨越自动化 AI 研发能力阈值，它在每一项自动化评估上的能力都不及 Claude Mythos 5。在化学与生物风险方面，我们认为 Sonnet 5 对原本缺乏此类武器研发能力的威胁行为者所提供的能力提升（uplift）是有限的（但对于已具备相关专业知识的威胁行为者，其武器研发可能被加速到何种程度仍存在不确定性）。
+

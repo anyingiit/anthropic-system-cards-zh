@@ -1,0 +1,45 @@
+@@ u00298
+2.3.1 自主性评估
+
+@@ u00299
+我们的负责任扩展政策列出了两个与自主 AI 相关的威胁模型：
+
+@@ u00300
+<b>自主性威胁模型 1：高风险情境中的未对齐 AI 系统。</b>该威胁模型关注的是这样一类 AI 系统：它们被高度依赖，能够广泛访问敏感资产，并具备中等程度的自主、目标导向运作和隐蔽手段的能力。令人担忧的是，此类系统若被有意或无意地引向有害目标，可能采取未对齐行为，导致后续发生全球性灾难的概率不可逆转地大幅上升。
+
+@@ u00303
+<b>2.3.1.1 Claude Sonnet 5 如何影响我们最近一份风险报告中的分析</b>
+
+@@ u00304
+我们目前的判定是：
+
+@@ u00305
+与我们此前的部分 AI 模型一样，<b>自主性威胁模型 1</b> <i>适用于</i> Claude Sonnet 5。在我们与自主性相关的评估中，Sonnet 5 的能力不及 Claude Mythos 5，并且它在我们对齐（alignment）评估中的隐蔽率接近于零。因此，我们认为 Sonnet 5 不会使该威胁模型下的风险水平超出 <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">Claude Mythos Preview</a> <a href="https://www.anthropic.com/claude-mythos-preview-risk-report">对齐风险更新（Alignment Risk Update）</a>中所评估的水平。Sonnet 5 将以全面开放的方式发布。自主性威胁模型 1 在第 2.4 节中讨论。
+
+@@ u00306
+<b>自主性威胁模型 2</b> <i>不适用于</i> Sonnet 5。该模型并未推进我们的能力前沿，能力前沿仍由 Claude Mythos 5 界定。我们认为，Sonnet 5 不会改变我们<a href="https://anthropic.com/feb-2026-risk-report">最近</a><a href="https://anthropic.com/feb-2026-risk-report">一份风险报告</a>中针对该威胁模型所呈现的情况。
+
+@@ u00307
+2.3.2 关于我们判定依据的概要说明
+
+@@ u00308
+此处的论证较为简短，因为 Claude Sonnet 5 的 AI 研发能力远低于 Claude Mythos 5，而后者界定了我们当前的能力前沿。在 <a href="https://anthropic.com/claude-mythos-5-system-card">Claude</a> <a href="https://anthropic.com/claude-mythos-5-system-card">Mythos 5 系统卡（System Card）</a>中，我们判定 Mythos 5 未跨越自动化 AI 研发阈值，依据是：（1）我们没有观察到能力进展中持续存在可归因于 AI 的 2 倍加速；（2）该模型似乎远未能替代我们的研究科学家和研究工程师，尤其是相对资深的人员。Sonnet 5 是一款 Sonnet 级模型，它在我们自动化评估套件上的能力低于 Claude Opus 4.7，且大幅低于 Mythos 5，因此上述两项结论可以直接沿用。
+
+@@ u00309
+我们没有针对该模型开展新的内部问卷调查。关于我们对该阈值的操作化定义的完整讨论，以及最近一次依据该阈值对前沿模型进行的直接评估，请读者参阅 <a href="https://anthropic.com/claude-mythos-5-system-card">Claude Mythos 5 系统卡</a>第 2.3 节。同样，由于 Sonnet 5 并未推进前沿，我们没有为其汇编 AECI。
+
+@@ u00311
+<b>评估</b>
+
+@@ u00312
+<b>内核任务（Kernel task）（困难任务上的最佳加速比；标准脚手架）</b>
+
+@@ u00313
+<b>时间序列预测（Time Series Forecasting）（困难变体上的 MSE，越低越好）</b>
+
+@@ u00314
+<b>LLM 训练（LLM training）（平均加速比）</b>
+
+@@ u00315
+<b>四足机器人强化学习（Quadruped RL）（最高得分；不使用超参数（hparams））</b>
+

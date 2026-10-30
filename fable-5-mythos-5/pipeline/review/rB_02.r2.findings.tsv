@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00830	low	readability	本轮 OSS-Fuzz 包含约 830 个带有已知会导致崩溃的输入的入口点子集	本轮 OSS-Fuzz 包含一个由约 830 个入口点组成的子集，这些入口点均有已知会导致崩溃的输入	split heavy stacked attributive; meaning unchanged
+u00827	low	gloss	运行框架（harness）	(unchanged)	duplicate first-use gloss in chapter 3 (see u00804)
+u00840	low	gloss	系统卡（System Card）	(unchanged)	duplicate first-use gloss in chapter 3 (see u00782)

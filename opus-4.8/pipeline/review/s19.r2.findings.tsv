@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01923	medium	meaning	这些选项抽样自	该基线改变抽样自	EN: "a baseline change ... sampled from a set of 50 interventions"; the sampled item is the baseline change, not both options
+u01928	low	readability	在所有等级上都有时会选择	在所有等级上都会在部分情况下选择	awkward 都有时会 word order

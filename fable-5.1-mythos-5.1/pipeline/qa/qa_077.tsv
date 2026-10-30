@@ -1,0 +1,4 @@
+page	severity	what	where
+78	med	Column header "恶意（%）（拒绝率）" rendered in tiny subheader-size font, much smaller than neighbouring header "两用与良性（%）（成功率）" and original "Malicious (%)"	Table 5.1.1.A header row, 2nd column
+80	med	Column headers rendered only in small subheader-size font; main bold header lines ("Voter Suppression scenario"/"Domestic Polarization scenario") lost their size	Table 5.1.3.A header row, 2nd and 3rd columns
+94	low	Chinese text runs flush to (touching) the right border of the transcript box, no inner padding (e.g. line ending "汇总性介", "本")	Transcript 6.1.3.A box, top of page

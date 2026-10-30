@@ -1,0 +1,2 @@
+page	severity	what	where
+123	low	Cross-reference "8.10.1 节" lost its blue hyperlink styling (original "Section 8.10.1" is a link)	first paragraph of 8.12.1, end of last line

@@ -1,0 +1,10 @@
+u01735	gloss-moved	model welfare gloss moved from h1 heading to first running-text use u01765
+u01765	gloss-moved	model welfare gloss placed at first running-text use
+u01739	gloss-added	misalignment first use
+u01789	consistency	judge rendered 评判模型 as elsewhere
+u01829	consistency	emotion cluster rendered 类簇 as in fn24
+u01831	gloss-added	automated behavioral audit first use
+u01848	gloss-removed	repeat LLM judge gloss (first in u01770)
+u01886	gloss-added	bootstrap per glossary 自助法 with first-use gloss
+u01936	gloss-added	red-teaming first use
+u02058	consistency	full-width parens/colon as in other cells

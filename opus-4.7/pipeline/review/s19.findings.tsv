@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u02016	medium	terminology	最认同和最不认同哪些内容	最有共鸣和最没有共鸣的是哪些内容	"resonate with" rendered as 认同 (glossary term for endorse); conflates two distinct survey questions
+u02019	medium	terminology	不太倾向于表示认同宪法对未解决的不确定性的承认	不太倾向于表示对宪法承认未解决的不确定性这一点有共鸣	"resonating with" rendered as 认同 (endorse); keep resonate distinct from endorse
+u02034	medium	terminology	Claude Mythos Preview System Card	Claude Mythos Preview 系统卡	glossary: System Card -> 系统卡
+u02034	low	readability	后者使用 Clio	那些测量使用 Clio	"Those" refers to both the Mythos Preview System Card and Section 7.3.2 measurements; 后者 reads as only the latter
+u02034	low	readability	不重视自己的推理	打折扣地看待自己的推理	"discount" means give less weight, not disregard
+u02052	low	readability	拒绝 Claude 寻求帮助建议的痛苦用户	拒绝 Claude 提出的求助建议的痛苦用户	ambiguous: could read as Claude seeking help
+u02054	medium	terminology	Clio 不会呈现低于	Clio 不会揭示低于	glossary: surface (verb) -> 发现 / 揭示

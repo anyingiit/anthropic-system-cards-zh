@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01919	medium	terminology	大语言模型评判者（LLM-as-Judge）	LLM 评判模型（LLM-as-Judge）	Glossary: LLM judge / LLM-as-a-judge = LLM 评判模型; matches u01978/u01988
+u01887	medium	consistency	并附 95% 置信区间	图中显示 95% 置信区间	Unify 'Shown with 95% CI' caption phrasing with dominant pattern used across the document and s18
+u01891	medium	consistency	五次运行的平均值，并附 95% 置信区间。	五次运行的平均值。图中显示 95% 置信区间。	Unify 'Shown with 95% CI' caption phrasing; source is a separate sentence
+u01909	medium	consistency	五次运行的平均值，并附 95% 置信区间。	五次运行的平均值。图中显示 95% 置信区间。	Unify 'Shown with 95% CI' caption phrasing; source is a separate sentence

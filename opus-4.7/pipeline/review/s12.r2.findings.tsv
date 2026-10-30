@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01582	medium	terminology/consistency	对用户的欺骗	欺骗用户	Same metric as "User deception" (u01542, glossary 欺骗用户); list says "defined roughly as above"
+u01581	low	punctuation	软件包<a>Petri</a>	软件包 <a>Petri</a>	Half-width space between Chinese and Latin link text
+u01582	low	punctuation	使用<a>Petri 2.0</a>得到	使用 <a>Petri 2.0</a> 得到	Half-width space between Chinese and Latin link text
+u01589	low	gloss	图形用户界面（GUI）	(unchanged)	Gloss-style 图形用户界面（GUI） appears mid-chapter 6, while earlier chapter-6 units (u01491, u01509, u01525-26) use bare GUI; final pass should normalize

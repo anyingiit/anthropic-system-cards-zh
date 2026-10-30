@@ -1,0 +1,45 @@
+@@ u00316
+<b>新型编译器（Novel Compiler）（复杂测试上的通过率）</b>
+
+@@ u00317
+<b>Claude Opus 4.7</b>
+
+@@ u00323
+<b>Claude Mythos 5</b>
+
+@@ u00329
+<b>Claude Sonnet 5</b>
+
+@@ u00335
+<b>阈值（等效人类工时）</b>
+
+@@ u00336
+4× = 1 h eq. 200× = 8 h eq. 300× = 40 h eq.
+
+@@ u00337
+&lt;5.3 = 40h eq.
+
+@@ u00338
+&gt;4× = 4–8h eq.
+
+@@ u00339
+&gt;12 = 4h eq.
+
+@@ u00340
+90% = 40h eq.
+
+@@ u00341
+2.3.3 基于任务的评估
+
+@@ u00342
+我们报告 Claude Sonnet 5 在<a href="https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf">Claude Opus 4.6 系统卡</a>第 8.3 节所述自动化 AI 研发研究任务套件上的表现。对于近期的前沿模型，这些 AI 研发任务中除一项评估（新型编译器）外，其余均已跨越最高的人类工作量当量阈值（最高 40 小时）。因此，这些评估对于我们的 RSP 能力阈值判定已不再关键（参见 <a href="https://anthropic.com/claude-mythos-5-system-card">Claude</a> <a href="https://anthropic.com/claude-mythos-5-system-card">Mythos 5 系统卡</a>第 2.3.7 节）。不过，对于 Sonnet 级模型而言，该套件作为直接比较 Sonnet 5 相对于近期模型所处位置的手段，仍然具有参考价值。
+
+@@ u00343
+我们仅报告无上限计分任务，以及仍能区分近期模型的那一项有上限计分任务（新型编译器）。LLM 训练任务的得分采用 Claude Mythos 5 系统卡第 2.3.7.1 节所述的固定 CPU 重跑方法。
+
+@@ u00344
+<b>[表 2.3.3.A] AI 研发排除性自动化评估汇总表。</b>在我们的内部评估套件中，所有近期模型在除一项评估之外的所有评估上均跨越了排除阈值。Claude Sonnet 5 并未推进我们的能力前沿，因为它在除新型编译器之外的所有评估上的表现均低于 Opus 4.7；在新型编译器上，它的得分高于 Opus 4.7，但远低于 Claude Mythos 5。
+
+@@ u00345
+2.3.4 结论
+

@@ -1,0 +1,45 @@
+@@ u01333
+<sup>19</sup> Zhang, H., et al. (2026). BenchCAD: A comprehensive, industry-standard benchmark for programmatic CAD. arXiv:2605.10865. <a href="https://arxiv.org/abs/2605.10865">https://arxiv.org/abs/2605.10865</a>
+
+@@ u01335
+我们在所有运行中都使用 <code>max</code> 推理强度下的自适应思考，并在使用工具和不使用工具两种条件下评估每个模型。在使用工具时，每个模型获得一个装有图像文件和标准库的容器，以及一个图像裁剪工具。我们从已发布的 17,900 个 Vision2Code 文件中随机抽取 1,000 个文件组成子集来评估每个模型；根据我们以往的经验，该子集上的得分与完整集合上的得分相差在 0.01 体素 IoU 以内，具有代表性。我们报告五次运行平均的体素 IoU 得分。
+
+@@ u01336
+在 BenchCAD Vision2Code 的 1,000 个文件子集上，Claude Haiku 5.5 不使用工具时的体素 IoU 得分为 0.670，使用工具时为 0.870。Claude Haiku 4.5 的得分分别为 0.155 和 0.210，Claude Sonnet 5.5 分别为 0.747 和 0.963。
+
+@@ u01337
+<b>[图 8.9.2.A] BenchCAD Vision2Code 子集得分。</b>Haiku 4.5 没有推理强度设置，在最高 32k 的固定扩展思考预算下运行。所有其他 Claude 模型均使用自适应思考和 <code>max</code> 推理强度，在使用工具和不使用工具两种条件下评估。得分为五次运行的平均值，并附 95% 置信区间。
+
+@@ u01338
+Claude 在该评估上的表现随测试时计算的增加而大幅提升，尤其是当模型拥有能够对中间输出进行视觉验证的工具时。
+
+@@ u01340
+<b>[图 8.9.2.B] BenchCAD Vision2Code 子集得分（使用工具与不使用工具）。</b>Haiku 4.5 没有推理强度设置，在最高 32k 的固定扩展思考预算下运行。所有其他模型均使用自适应思考，在不同推理强度档位下评估，分别在使用工具和不使用工具的条件下进行。我们使用 effort 参数来调节所花费的测试时计算量。得分为每个推理强度档位下五次运行的平均值。图中显示 95% 置信区间。成本按标准定价乘以每次运行的 token 用量计算，包括实际的提示缓存读写。Claude Haiku 5.5 按每个请求的提示长度（高于或低于 100K token）所对应的费率逐请求计费。Claude Sonnet 5.5 使用自 2026 年 10 月 7 日起更新的缓存读取价格。
+
+@@ u01341
+8.9.3 OSWorld 2.1 离线子集
+
+@@ u01342
+OSWorld 2.1<sup>20</sup> 是一个包含 108 项长程计算机使用任务的基准测试，任务中智能体通过截图以及鼠标和键盘操作来操控一台运行中的 Ubuntu 虚拟机。与以往的系统卡一样，我们报告两项指标：部分得分（各任务在所有检查点上所获分数的平均值）和严格通过率（所有检查点均满足的任务所占比例），二者均为每项任务五次独立尝试平均的 Pass@1。我们使用了该
+
+@@ u01343
+<sup>20</sup> Yuan, M., et al. (2026). OSWorld 2.0: Benchmarking computer use agents on long-horizon real-world tasks. arXiv:2606.29537. <a href="https://arxiv.org/abs/2606.29537">https://arxiv.org/abs/2606.29537</a>。OSWorld 2.1 是 OSWorld 2.0 的最新版本，包含了作者后续的修复。
+
+@@ u01345
+基准测试的默认设置（1080p 分辨率，每项任务最多 500 个操作步数），推理强度为 <code>max</code>。对于需要评分模型的任务，我们使用 Claude Opus 4.8。
+
+@@ u01346
+自 <a href="https://www.anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5</a> 和 <a href="https://www.anthropic.com/claude-sonnet-5-5-system-card">Claude Sonnet 5.5 系统卡</a>起，我们改为报告该基准测试的官方离线子集：即其 108 项任务中列入该基准测试离线任务清单的 82 项，且智能体的虚拟机不提供互联网访问。本节中的所有 Anthropic 模型均在相同配置下评估，但 Claude Haiku 4.5 除外，它以固定的思考预算运行，且未使用服务端上下文压缩。GPT-6.1 Sol 和 GPT-6 Luna 由 Anthropic 通过 OpenAI 的 API 在同样的 82 项任务上运行，并使用 OpenAI 自身的上下文压缩。
+
+@@ u01347
+Claude Haiku 5.5 的部分得分为 72.4%，严格通过率为 37.1%。在相同条件下重新评估后，Claude Sonnet 5.5 的部分得分为 83.9%、严格通过率为 48.8%，Claude Opus 5.5 的部分得分为 87.2%、严格通过率为 53.2%。
+
+@@ u01348
+<b>[图 8.9.3.A] 各模型在 OSWorld 2.1（离线子集）上的得分。</b>柱形表示 <code>max</code> 推理强度下（Claude Haiku 4.5：固定思考预算）的部分得分和严格通过率，并附基于每项任务五次尝试的 95% 置信区间；浅色描边柱形为 GPT 模型。
+
+@@ u01350
+<b>[图 8.9.3.B] Claude Haiku 5.5、Claude Sonnet 5.5、Claude Opus 5.5 和 Claude Haiku 4.5（单个点）以及 GPT-6.1 Sol 和 GPT-6 Luna 在 OSWorld 2.1（离线子集）上的价格与性能对比。</b>线上的每个点对应一个推理强度设置（从左到右依次为 <code>low</code> 至 <code>max</code>），横向位置为其平均每任务成本，部分得分为每项任务五次尝试的平均值；灰色细线为 GPT 模型。
+
+@@ u01352
+<b>[图 8.9.3.C] Claude Haiku 5.5、Claude Sonnet 5.5、Claude Opus 5.5 和 Claude Haiku 4.5（单个点）以及 GPT-6.1 Sol 和 GPT-6 Luna 在 OSWorld 2.1（离线子集）上的价格与严格通过率对比。</b>严格通过率仅在一次尝试满足所有检查点时才将其计为通过，并取每项任务五次尝试的平均值；其余均与图 8.9.3.B 相同。
+

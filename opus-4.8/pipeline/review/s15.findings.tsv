@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01700	low	readability	。”vs.“助手	。” vs. “助手	Missing half-width spaces around Latin "vs." per style guide 4
+u01666	low	readability	较难混淆其扩展思考的内容	较难对其扩展思考进行混淆	"obfuscate its extended thinking" — draft wording read as confusing content; clearer verb-object order

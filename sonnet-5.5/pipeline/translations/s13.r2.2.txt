@@ -1,0 +1,24 @@
+@@ u01422
+8.16.1 GMMLU 结果
+
+@@ u01423
+在 GMMLU 上，Claude Sonnet 5.5 在 42 种语言上的平均准确率为 92.1%，低于 Claude Opus 5.5 的 94.3% 和 Claude Fable 5.1 的 94.0%，高于 Claude Sonnet 5 的 89.2%。
+
+@@ u01424
+<b>[图 8.16.1.A] GMMLU 平均准确率。</b>所有 Claude 模型均使用 <code>max</code> 推理强度下的自适应思考。分数为单次试验的结果。未向任何模型提供工具或自定义系统提示词。
+
+@@ u01425
+8.16.2 MILU 结果
+
+@@ u01426
+在 MILU 上，Claude Sonnet 5.5 在 11 种语言上的平均准确率为 91.6%，低于 Claude Opus 5.5 的 93.1% 和 Claude Fable 5.1 的 93.0%，高于 Claude Sonnet 5 的 89.3%。
+
+@@ u01428
+<b>[图 8.16.2.A] MILU 平均准确率。</b>所有 Claude 模型均使用 <code>max</code> 推理强度下的自适应思考。分数为 5 次试验的平均值。未向任何模型提供工具或自定义系统提示词。
+
+@@ u01453
+<b>9 附录</b>
+
+@@ u01454
+9.1 用于 Humanity’s Last Exam 的屏蔽列表
+

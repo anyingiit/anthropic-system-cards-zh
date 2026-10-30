@@ -1,0 +1,5 @@
+page	severity	what	where
+230	low	Spanning header "Claude 系列模型" is pushed to the right edge of its merged cell, butting against "其他模型", instead of centered as in original	GMMLU table header row, bottom of page
+231	low	Caption first line sits almost touching the table bottom border with cramped line spacing	Table 8.15.1.B caption, below table
+236	med	Legend labels "Human solvable" / "Human difficult" remain in English while other chart labels (axis, subplot titles) were translated	Figure 8.16.A, BioMysteryBench subplot legend, top left
+240	med	Stray blue link underline (ghost of original Golden Gate Claude link) drawn under unrelated Chinese text	Right column of table, line starting "被改变且主要用途是安全", upper part of page

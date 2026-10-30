@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00048	medium	consistency	2.1.2 风险报告及我们风险评估的更新	2.1.2 风险报告及风险评估的更新	TOC entry aligned with body heading u00320 (same English heading must match)
+u00001	low	gloss			System Card gloss in document title/front matter; final pass may prefer the gloss at first body occurrence (u00017 abstract has none)

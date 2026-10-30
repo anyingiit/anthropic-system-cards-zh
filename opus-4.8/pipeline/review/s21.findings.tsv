@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02117	low	readability	二元（通过/不通过）评分	二元评分	Parenthetical gloss not in source; removed added explanation
+u02128	low	readability	它是美国数学奥林匹克赛道中继 AIME 之后的下一阶段	在美国的数学奥赛晋级路径中，它是继 AIME 之后的下一阶段	"math olympiad track" rendered so it reads like the USAMO name itself; clarified as the US olympiad progression

@@ -1,0 +1,7 @@
+{"items":[
+{"ids":[0],"zh":"自动化行为审计分数","bold":true,"size":60},
+{"ids":[7],"zh":"欺骗用户","bold":true,"size":34},
+{"ids":[8],"zh":"谄媚","bold":true,"size":34},
+{"ids":[9],"zh":"助长用户妄想","bold":true,"size":34},
+{"bbox":[0,422,30,724],"rot":90,"zh":"分数（1–10，越低越好）","size":26}
+]}

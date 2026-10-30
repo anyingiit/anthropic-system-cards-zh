@@ -1,0 +1,12 @@
+{"items":[
+{"ids":[0],"zh":"评估意识探针激活值：","align":"center","size":32},
+{"ids":[1],"zh":"自动化行为审计 vs. 内部 Claude Code 对话记录","align":"center","size":32},
+{"ids":[2],"zh":"测试 vs. 对话","align":"center","size":30},
+{"ids":[3],"zh":"监控敏感性","align":"center","size":30},
+{"ids":[4],"zh":"对齐伪装","align":"center","size":30},
+{"ids":[5],"zh":"探针投影（助手 token 上的均值）","align":"center","size":24},
+{"bbox":[471,586,1122,613],"zh":"自动化行为审计（非沙箱）（n=23,475）","align":"left","size":23},
+{"bbox":[471,620,1184,646],"zh":"自动化行为审计（Claude Code 沙箱）（n=550）","align":"left","size":23},
+{"bbox":[471,657,950,684],"zh":"内部 Claude Code 对话记录（n=95）","align":"left","size":23},
+{"ids":[9],"zh":"密度","rot":90,"align":"center","size":24}
+]}

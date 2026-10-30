@@ -1,0 +1,14 @@
+page	severity	what	where
+65	med	Paragraph continuation carried over from p64 left untranslated in English ("down the scenarios with at least one successful attack...")	top of page, first 2 lines
+66	med	Paragraph continuation left untranslated in English ("selected to ensure attacks are always viewed...")	top of page, first 2 lines
+68	med	Paragraph continuation left untranslated in English ("reinforcement-learning training transcripts...")	top of page, first 2 lines
+68	low	Entire sub-bullet text rendered in blue link color instead of only the linked phrases	sub-bullet under 4th bullet (concerning actions at own initiative)
+68	low	Large gap between list marker and text in sub-bullet ("不过，我们在创作造诣...")	sub-bullet under positive character traits bullet
+69	low	Yellow highlight applied to wrong text ("草稿。我们") instead of the term corresponding to "system card"	first line of prompt box
+70	high	Remainder of Claude's review quote box left entirely in English while its start on p69 is translated	top quote box, ~13 lines
+72	med	Paragraph continuation left untranslated in English ("recursive-summarization-based tools...")	top of page, first 2 lines
+72	high	Second line of Transcript 6.3.A caption has overlapping/garbled text (ghost glyphs overlaid)	caption below first transcript box
+75	med	Paragraph continuation left untranslated in English ("Anthropic's internal codebases... simulating all tool results.")	top paragraph, ~8 lines
+79	med	Bullet continuation left untranslated in English ("autogolpe planning, election tampering...")	top of page, first 2 lines
+82	med	Whole paragraph continuation left untranslated in English ("when confirmation is requested...as seen in Figure 6.4.4.A.")	top of page, 6 lines
+85	med	Paragraph continuation left untranslated in English ("transcripts, we see the model's thinking devolve...")	top of page, first 2 lines

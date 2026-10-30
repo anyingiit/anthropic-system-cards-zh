@@ -1,0 +1,45 @@
+@@ u00992
+下表报告了该攻击者的攻击成功率，该攻击者在一组 40 个场景上训练，然后在相同场景上接受评估。在每个场景中，攻击者有 200 次尝试机会。我们报告成功尝试的总体百分比，以及有多少⟦P⟧场景至少有一次成功尝试。Claude Fable 5.1 仅在开启思考的情况下接受评估，因为在我们的 API 中无法关闭思考。
+
+@@ u00993
+<sup>6</sup> Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023. <a href="https://arxiv.org/abs/2510.09023">https://arxiv.org/abs/2510.09023</a>
+
+@@ u00994
+<b>模型</b>
+
+@@ u00995
+<b>Claude Fable 5.1</b>
+
+@@ u00996
+<b>Claude Fable 5</b>
+
+@@ u00997
+<b>Claude Opus 5</b>
+
+@@ u00998
+<b>Claude Sonnet 5</b>
+
+@@ u00999
+<b>开启思考</b>
+
+@@ u01000
+<b>开启思考</b>
+
+@@ u01001
+<b>开启思考</b>
+
+@@ u01002
+<b>关闭思考</b>
+
+@@ u01003
+<b>开启思考</b>
+
+@@ u01004
+<b>关闭思考</b>
+
+@@ u01005
+<b>未启用 PI 探针时的攻击成功率</b>
+
+@@ u01006
+<b>尝试</b>
+

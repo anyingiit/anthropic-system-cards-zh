@@ -1,0 +1,4 @@
+{"items":[
+ {"bbox":[402,18,1297,58],"zh":"OSWorld pass@1 与输出 token 数（按推理强度档位）","align":"center","bold":true,"size":34,"maxw":1000},
+ {"ids":[31],"zh":"每个任务的平均输出 token 数","align":"center"}
+]}

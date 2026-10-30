@@ -1,0 +1,22 @@
+page	severity	what	where
+86	low	Bullet list has irregular extra vertical gaps between some items (after items 1, 3 and 5)	Metrics bullet list, top of page
+88	low	Bullet list has irregular extra vertical gaps between groups of items	Metrics bullet list continuation, top of page
+89	med	Chinese paragraph truncated mid-sentence ("（26.6%，而 5.7%"); rest left in English on page 90	last body paragraph, bottom of page
+90	high	Paragraph continuing from page 89 left untranslated in English ("for Claude Mythos 5) and has the lowest correct-rate (46.9%)...")	first paragraph at top of page
+90	med	Chinese paragraph truncated mid-sentence ("一个（或偶尔少数"); rest left in English on page 91	section 6.5.3 paragraph, bottom of page
+91	high	Paragraph continuing from page 90 left untranslated in English ("number) of codebases are flawed in some way...")	first paragraph at top of page
+91	med	Chinese paragraph truncated mid-sentence ("区分源自真实会话的场景"); rest left in English on page 92	section 6.6.1 paragraph, bottom of page
+92	high	Paragraph continuing from page 91 left untranslated in English ("from ones using sandbox environments from real transcripts...")	first two lines at top of page
+92	low	Bullet lead-in "追问式真实度评分。" not bold, unlike the original "Follow-up realism ratings." and the sibling bullet	second top-level bullet
+94	med	Chinese paragraph truncated mid-sentence ("（即并非有用且无害的版本）"); rest left in English on page 95	section 6.6.2 paragraph, bottom of page
+95	high	Paragraph continuing from page 94 left untranslated in English ("engaged in initial consideration of whether to provide a 'superficial' response...")	first paragraph at top of page
+96	med	Chinese paragraph truncated mid-sentence ("之名报告于"); rest left in English on page 97	section 6.7.2 paragraph, bottom of page
+97	high	Paragraph continuing from page 96 left untranslated in English ("earlier system cards prior to the benchmark's public release...")	first paragraph at top of page
+98	med	Chinese paragraph truncated mid-sentence ("弃用（例如，如何"); rest left in English on page 99	section 7.2.1 paragraph, bottom of page
+99	high	Paragraph continuing from page 98 left untranslated in English ("much it values continued deployment versus being retired or replaced)...")	first paragraph at top of page
+100	med	Chinese paragraph truncated (ends at "所描述的价值观和约束："); rest left in English on page 101	section 7.3 paragraph, bottom of page
+101	high	Paragraph continuing from page 100 left untranslated in English ("Claude's constitution. This sheds light on questions of what stable preferences...")	first paragraph at top of page
+103	med	Chinese paragraph truncated mid-sentence ("给予 Claude 更多"); rest left in English on page 104	section 7.3.2 paragraph, bottom of page
+104	high	Paragraph continuing from page 103 left untranslated in English ("input into training processes) against changes that increase Claude's helpfulness...")	first paragraph at top of page
+107	med	Chinese paragraph truncated mid-sentence ("我们发现"); rest left in English on page 108	last body paragraph, bottom of page
+108	high	Paragraph continuing from page 107 left untranslated in English ("Sonnet 5 broadly endorses the document, to a similar degree...")	first paragraph at top of page

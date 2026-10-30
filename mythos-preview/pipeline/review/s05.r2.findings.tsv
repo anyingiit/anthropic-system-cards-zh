@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00665	low	accuracy-nuance	一个仅用于文件编辑的工具	一个本应仅用于文件编辑的工具	"intended only for file editing": design intent, not actual use (the model used it otherwise)
+u00659	low	readability	版本被提供了一台	版本获得了一台	Awkward 被-passive translationese
+u00679	low	gloss	激活言语化器（activation verbalizer）	(unchanged)	Glossary first-use form is 激活言语化器（AV）; here source has no "(AV)", so English gloss seems right; final gloss pass should confirm which form is used chapter-wide

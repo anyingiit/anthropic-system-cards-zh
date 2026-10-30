@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00494	high	meaning	与直接替换一名 L4 职级<sup>4</sup>相比，它在能力上的局限	与一名可直接顶替的 L4 职级<sup>4</sup>员工相比，它在能力上的局限	"compared to a drop-in L4" was rendered as "compared to directly replacing an L4"
+u00466	low	readability	均经过人工审核的手动验证	均经人工审核进行了手动验证	awkward nominal phrasing
+u00491	low	readability	但我们认为这个数字本身高度不确定	但我们将这个数字本身视为高度不确定	repeated 我们认为; "treat as" rendered more faithfully
+u00492	low	readability	需要在大规模下降低风险	需要在大规模上验证以降低风险	"de-risked at scale" ambiguous as rendered
+u00498	low	readability	达到一名已完成入职培训的 L4 的水平	其可靠程度与一名已完成入职的 L4 相当	"at the rate" refers to reliability rate, not general level

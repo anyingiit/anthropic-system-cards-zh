@@ -1,0 +1,45 @@
+@@ u02894
+<sup>58</sup> Tang, L., et al. (2025). ChartMuseum: Testing visual reasoning capabilities of large vision-language models. arXiv:2505.13444. <a href="https://arxiv.org/abs/2505.13444">https://arxiv.org/abs/2505.13444</a> <sup>57</sup> Duan, H., et al. (2024). VLMEvalKit: An open-source toolkit for evaluating large multi-modality models. arXiv:2407.11691. <a href="https://arxiv.org/abs/2407.11691">https://arxiv.org/abs/2407.11691</a>
+
+@@ u02897
+我们内部实现的 ChartMuseum 与官方 ChartMuseum 代码仓库<sup>59</sup>中的学生与教师提示词保持一致。不过，我们使用 Claude Sonnet 4.6 作为评分者，而非 GPT-4.1-mini。在所有运行中（无论是否使用 Python 工具），模型均启用自适应思考和 max 推理强度。在使用 Python 工具进行评估时，模型会获得一个容器（其中装有图像文件和标准 Python 库）以及一个图像裁剪工具。我们在测试集上评估模型，并对五次运行的得分取平均。
+
+@@ u02898
+在 ChartMuseum 上，Claude Mythos 5 不使用工具时得分为 85.9%，使用工具时得分为 93.2%。Claude Mythos Preview 的相应得分分别为 80.7% 和 92.2%。
+
+@@ u02899
+<b>[图 8.16.6.A] ChartMuseum 得分。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。得分为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02900
+8.16.7 LAB-Bench FigQA
+
+@@ u02901
+LAB-Bench FigQA 是一项视觉推理基准测试，用于检验模型能否正确解读和分析生物学研究⟦P⟧论文中复杂科学图表所含的信息。该基准测试是 FutureHouse 开发的 Language Agent Biology Benchmark（LAB-Bench）<sup>60</sup>的一部分，后者评估 AI 在实际科学研究任务上的能力。
+
+@@ u02902
+<sup>59</sup> Tang, L., et al. (2025). ChartMuseum [Code repository]. GitHub. <a href="https://github.com/Liyan06/ChartMuseum">https://github.com/Liyan06/ChartMuseum</a>
+
+@@ u02905
+我们在公开集的 181 道题目上评估模型，并对五次运行的得分取平均。在所有运行中（无论是否使用 Python 工具），模型均启用自适应思考和 max 推理强度。在使用 Python 工具进行评估时，模型会获得一个容器（其中装有图像文件和标准 Python 库）以及一个图像裁剪工具。
+
+@@ u02906
+在 LAB-Bench FigQA 上，Claude Mythos 5 不使用工具时得分为 88.9%，使用工具时得分为 90.7%。Claude Mythos Preview 的相应得分分别为 82.4% 和 89.3%。在测试 Claude Fable 5 时，鉴于 LAB-Bench FigQA 侧重于生物学相关图像，我们测得其在该基准测试上的表现有所下降。这一下降反映的是 Claude Fable 5 的生物安全防护分类器对生物学相关图像进行了标记，而非视觉能力出现退步。
+
+@@ u02907
+<b>[图 8.16.7.A] LAB-Bench FigQA 得分。</b>模型在自适应思考和 max 推理强度下评估，分别使用和不使用 Python 工具。人类专家基线按原始 LAB-Bench 论文中报告的数值显示。得分为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02908
+<sup>60</sup> Laurent, J. M., et al. (2024). LAB-Bench: Measuring capabilities of language models for biology research. arXiv:2407.10362. <a href="https://arxiv.org/abs/2407.10362">https://arxiv.org/abs/2407.10362</a>
+
+@@ u02910
+8.16.8 CharXiv Reasoning
+
+@@ u02911
+CharXiv Reasoning 是一套全面的图表理解评估套件，由来自 arXiv 论文的 2,323 张真实世界图表构建而成，涵盖八个主要科学学科。该基准测试检验模型能否综合复杂科学图表中的视觉信息，回答需要多步推理的问题。
+
+@@ u02912
+在所有运行中（无论是否使用 Python 工具），模型均启用自适应思考和 max 推理强度。在使用 Python 工具进行评估时，模型会获得一个容器（其中装有图像文件和标准 Python 库）以及一个图像裁剪工具。模型的评分使用与参考实现<sup>61</sup>相同的提示词。不过，我们使用 Claude Sonnet 4.6 作为评分模型，而非 GPT-4o。我们在验证集的 1,000 道题目上评估模型，并对五次运行的得分取平均。
+
+@@ u02913
+在 CharXiv Reasoning 上，Claude Mythos 5 不使用工具时得分为 88.9%，使用工具时得分为 93.5%。Claude Mythos Preview 的相应得分分别为 86.2% 和 92.5%。
+

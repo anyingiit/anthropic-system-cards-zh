@@ -1,0 +1,42 @@
+@@ u01345
+<sup>21</sup> Artificial Analysis 在我们原生 Claude Platform 上的 Sonnet 5.5 预发布部署中运行了 GDPval-AA v2.1 和 AA-Briefcase v1.1；我们发现该部署存在一个缺陷，可能会降低对使用结构化输出的请求的响应质量。我们预计，这对 Sonnet 5.5 得分的影响（如有）较小，且会导致其表现被低估。该缺陷现已修复。
+
+@@ u01346
+<b>模型</b>
+
+@@ u01347
+<b>Claude Sonnet 5.5</b>
+
+@@ u01348
+<b>Claude Opus 5.5</b>
+
+@@ u01349
+<b>Claude Fable 5.1</b>
+
+@@ u01350
+<b>Claude Opus 5</b>
+
+@@ u01351
+<b>Claude Mythos 5</b>
+
+@@ u01352
+<b>Claude Opus 4.8</b>
+
+@@ u01353
+<b>Claude Sonnet 5</b>
+
+@@ u01354
+<b>Pass@1</b>
+
+@@ u01362
+<b>Pass@3</b>
+
+@@ u01370
+<b>Pass³</b>
+
+@@ u01378
+<b>平均轮次</b>
+
+@@ u01387
+<b>[表 8.14.5.A] Toolathlon 得分（内部运行框架）。</b>各模型均以自适应思考和 <code>max</code> 推理强度进行评估；Claude Sonnet 5.5、Claude Opus 5.5 和 Claude Fable 5.1 在运行时启用了安全分类器。按照论文的评估方案，Pass@1、Pass@3 和 Pass³ 均基于全部 108 项任务的三次试验计算。
+

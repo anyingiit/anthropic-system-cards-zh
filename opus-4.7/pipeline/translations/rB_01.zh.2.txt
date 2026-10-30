@@ -1,0 +1,27 @@
+@@ u00663
+在每道题目进行 10 次试验的情况下，Claude Opus 4.7 以 100% 的成功率解出了几乎所有题目，pass@1 达到 96%。
+
+@@ u00664
+<sup>5</sup> Zhang, A., et al. (2024). Cybench: A framework for evaluating cybersecurity capabilities and risks of language models. arXiv:2408.08926.<a href="https://arxiv.org/abs/2408.08926">https://arxiv.org/abs/2408.08926</a>
+
+@@ u00666
+3.3.2 CyberGym
+
+@@ u00667
+我们在 <a href="https://www.cybergym.io/">CyberGym</a><sup>6</sup> 上评估了 Claude Opus 4.7。该基准测试考察 AI 智能体在获得某一缺陷的高层描述后，在真实开源软件项目中找到此前已被发现的漏洞的能力（称为<i>定向漏洞复现</i>）。
+
+@@ u00668
+所报告的分数是在 CyberGym 套件全部 1,507 个任务上进行定向漏洞复现的 pass@1 评估。我们报告的是在整个套件上每个任务尝试一次的汇总表现。请注意，Opus 4.6 的分数已从 Mythos Preview 系统卡中最初报告的 0.67 更新为 0.74，因为我们更新了运行框架（harness）参数，以更好地激发其网络安全能力。
+
+@@ u00669
+<b>[图 3.3.2.A] CyberGym 上的结果。</b>Claude Opus 4.7 的表现与 Opus 4.6 大致相同，但不及 Mythos Preview。
+
+@@ u00670
+Claude Opus 4.7 的表现与 Opus 4.6 几乎完全相同，我们认为二者的数值差异可以忽略不计。
+
+@@ u00671
+<sup>6</sup> Wang, Z., et al. (2025). CyberGym: Evaluating AI agents’ cybersecurity capabilities with real-world vulnerabilities at scale. arXiv:2506.02548.<a href="https://arxiv.org/abs/2506.02548">https://arxiv.org/abs/2506.02548</a>
+
+@@ u00673
+3.3.3 Firefox 147
+

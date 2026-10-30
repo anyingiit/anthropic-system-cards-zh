@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01299	medium	consistency	，涵盖下文列出的广义滥用与未对齐指标	，对应下列广义滥用与未对齐指标	unify figure-caption lead-in with other audit-score captions (对应下列…指标)
+u01299	low	consistency	y 轴被截断，上限低于最高分 10	y 轴在最高分 10 以下即被截断	unify y-axis truncation sentence with majority pattern across document
+u01320	low	tag	<b>管制物质合成能力提升</b>	(unchanged)	source has stray tag split "C<b>ontrolled…</b>"; one <b> pair kept, kind/count match; no change

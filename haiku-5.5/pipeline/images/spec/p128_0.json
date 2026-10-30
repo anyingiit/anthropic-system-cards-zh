@@ -1,0 +1,104 @@
+{
+"items": [
+{
+"ids": [
+0
+],
+"zh": "智能体计算机使用（OSWorld 2.1，离线子集）",
+"bold": true,
+"align": "center"
+},
+{
+"ids": [
+36
+],
+"zh": "max 推理强度下的 OSWorld 2.1 离线子集得分（%）",
+"rot": 90,
+"align": "center"
+},
+{
+"ids": [
+18
+],
+"zh": "部分得分",
+"align": "center"
+},
+{
+"ids": [
+19
+],
+"zh": "严格通过率",
+"align": "center"
+},
+{
+"ids": [
+20
+],
+"zh": "部分得分",
+"align": "center"
+},
+{
+"ids": [
+21
+],
+"zh": "严格通过率",
+"align": "center"
+},
+{
+"ids": [
+22
+],
+"zh": "部分得分",
+"align": "center"
+},
+{
+"ids": [
+23
+],
+"zh": "严格通过率",
+"align": "center"
+},
+{
+"ids": [
+24
+],
+"zh": "部分得分",
+"align": "center"
+},
+{
+"ids": [
+25
+],
+"zh": "严格通过率",
+"align": "center"
+},
+{
+"ids": [
+26
+],
+"zh": "部分得分",
+"align": "center"
+},
+{
+"ids": [
+27
+],
+"zh": "严格通过率",
+"align": "center"
+},
+{
+"ids": [
+28
+],
+"zh": "部分得分",
+"align": "center"
+},
+{
+"ids": [
+29
+],
+"zh": "严格通过率",
+"align": "center"
+}
+]
+}

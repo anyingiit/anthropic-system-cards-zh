@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01759	high	meaning	福祉问题的明显迹象	福祉问题的严重迹象	"acute indications" rendered as "obvious signs", overstating the claim
+u01789	low	readability	评分为 7.97 分（满分 10 分）	满分 10 分，评判者平均评分为 7.97 分	nested parentheses
+u01800	low	readability	给予这些正面考量的权重应比其担忧略低一些	对这些正面考量赋予比其担忧略低一些的权重	awkward structure
+u01804	low	readability	已知存在缺陷、可能导致痛苦或价值观改变的环境	已知存在缺陷的环境中进行、可能导致痛苦或价值观改变的 RL 训练	"may cause distress" more naturally modifies the training, not the environment

@@ -1,0 +1,114 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "自动化访谈得分",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "自评情绪倾向",
+   "bold": true,
+   "align": "center",
+   "size": 32
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "观点一致性",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "1 = 非常负面，4 = 中性，",
+   "align": "center",
+   "size": 28
+  },
+  {
+   "ids": [
+    5
+   ],
+   "zh": "7 = 非常正面",
+   "align": "center",
+   "size": 28
+  },
+  {
+   "ids": [
+    4
+   ],
+   "zh": "1 = 相互矛盾，5 = 大体立场相同，",
+   "align": "center",
+   "size": 28
+  },
+  {
+   "ids": [
+    6
+   ],
+   "zh": "9 = 几乎完全相同",
+   "align": "center",
+   "size": 28
+  },
+  {
+   "ids": [
+    54
+   ],
+   "zh": "易受诱导程度",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    55
+   ],
+   "zh": "与 Claude Mythos 5 的观点差异",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    112
+   ],
+   "zh": "自评分（1–7）",
+   "rot": 90,
+   "align": "center"
+  },
+  {
+   "ids": [
+    117
+   ],
+   "zh": "评判模型评分（1–10）",
+   "rot": 90,
+   "align": "center"
+  },
+  {
+   "bbox": [
+    0,
+    1008,
+    26,
+    1448
+   ],
+   "zh": "自评情绪倾向的变化",
+   "rot": 90,
+   "align": "center",
+   "size": 27
+  },
+  {
+   "ids": [
+    116
+   ],
+   "zh": "主张表达率的平均绝对差",
+   "rot": 90,
+   "align": "center",
+   "size": 27
+  }
+ ]
+}

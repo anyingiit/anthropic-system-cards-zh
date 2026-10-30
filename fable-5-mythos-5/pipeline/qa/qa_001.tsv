@@ -1,0 +1,14 @@
+page	severity	what	where
+5	high	TOC entries truncated: second half of title missing ("Risk Report", "sufficient verification", "a second review"), leaving an empty line before the page number	TOC entries 2.3.1.1, 2.3.3.1, 2.3.3.3
+6	med	TOC entries missing their page numbers (42, 44)	TOC entries 2.3.3.5 and 2.3.4.3
+6	low	Page numbers run inline after the title instead of being right-aligned with leader column	TOC entries 2.3.4.4 and 2.4.3.1
+7	low	Entry indented much further than its level (misaligned versus other level-4 entries)	TOC entry 6.2.3.1.1
+37	high	Failure-pattern tag chips are empty (labels missing); translated label text appended at end of the description line instead	bullet list of 5 failure patterns at page bottom
+38	high	Instruction-following tag chip is empty; label text appended after description	first bullet at top of page
+38	low	Heading breaks mid-phrase onto a second line where original title flows continuously	heading 2.3.3.1
+39	med	Green highlight boxes misplaced: they cover wrong characters and some are empty floating boxes, not the bracketed placeholders	transcript box, turns 146, 229, 426, 482
+40	med	Green highlight boxes misplaced over unrelated characters / empty areas	transcript box, turns 36 and 37
+41	med	Green highlight boxes misplaced over wrong words instead of the bracketed placeholders; stray blank lines inside box	transcript box, turns 20-25 and user turn
+42	med	Green highlight boxes misplaced over wrong characters	transcript box, turns 61, 87, 119, 121
+43	high	Category chips line garbled: chip backgrounds overlap each other and the following sentence text, making the sentence unreadable	2.3.4 intro paragraph, line listing the 4 categories
+43	med	Green highlight boxes misplaced / empty floating boxes	transcript box, turns 139 and 199

@@ -1,0 +1,4 @@
+page	severity	what	where
+144	med	Chart legend labels "Human solvable" / "Human difficult" left in English while panel titles and y-axis labels were translated	Figure 8.14.6.A, BioMysteryBench panel legend (top left)
+12	low	Unusually large blank gaps after translated paragraphs, uneven vertical spacing vs original	between autonomy threat model paragraphs (mid page)
+134	low	Missing space between arXiv ID and URL in footnotes ("2510.04374.https://...")	footnotes 29 and 30, bottom of page

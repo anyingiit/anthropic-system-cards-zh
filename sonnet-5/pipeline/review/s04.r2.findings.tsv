@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00929	medium	consistency	（0.1% 对 0.41%）	（0.1% 对比 0.41%）	"vs" rendered 对比 elsewhere in s03 (u00655, u00702); unify
+u00904	low	gloss	红队测试（red-teaming）人员	(unchanged)	Gloss splits the compound 红队测试人员; for final gloss pass: consider moving gloss or glossing red-teaming at its first ch.5 occurrence instead
+u00921	low	gloss	（例如运行框架（harness）层面的防御和提示词注入探针）	(unchanged)	Nested full-width parentheses from gloss inside an example parenthetical; final gloss pass may relocate

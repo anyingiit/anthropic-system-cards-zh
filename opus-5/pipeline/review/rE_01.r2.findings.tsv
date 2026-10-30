@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01256	low	readability	协助创作以下性内容的意愿	协助创作具有以下特征的性内容的意愿	"以下性内容" can be misparsed (以下性 / 以下 + 性内容); make the list-introducing phrase explicit

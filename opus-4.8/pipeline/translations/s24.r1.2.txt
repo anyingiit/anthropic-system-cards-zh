@@ -1,0 +1,45 @@
+@@ u02322
+使用我们的内部智能体运行框架（文档以提取后的文本形式在沙箱化的环境中提供，并配有代码执行工具），Claude Opus 4.8 在 OfficeQA 上取得 77.6%，在 OfficeQA Pro 上取得 66.2%（精确匹配评分），较 Claude Opus 4.7（在相同条件下分别为 76.3% 和 65.0%）有所提升。
+
+@@ u02323
+OfficeQA 得分对评估运行框架高度敏感：要求模型直接解析原始 PDF 语料库的设置——如基准测试作者的智能体运行框架评估——会使所有模型的绝对得分大幅降低，跨报告比较时应考虑到这一点。在该设置下，Claude Opus 4.8 相对于 Claude Opus 4.7 的提升同样成立。
+
+@@ u02325
+8.13.2 Finance Agent
+
+@@ u02326
+Finance Agent 是 Vals AI 发布的一项公开基准测试，评估模型研究上市公司向美国证券交易委员会（SEC）提交的文件的表现。Vals AI 在该基准测试上对 Claude Opus 4.8 进行了评估（使用自适应思考和 max 推理强度）。他们发现，它在 Finance Agent Benchmark v2 上取得了 53.92% 的得分，高于 Claude Opus 4.7 和 GPT-5.5（二者得分分别为 51.51% 和 51.76%）。请注意，Vals AI 于 2026 年 5 月发布了该基准测试的 v2 版本；v2 比 Claude Opus 4.7 系统卡所用的 v1.1 数据集难得多（Opus 4.7 在 v1.1 上得分为 63.4%），因此不同基准测试版本之间的得分不能直接比较。
+
+@@ u02327
+8.13.3 Legal Agent Benchmark
+
+@@ u02328
+Legal Agent Benchmark<sup>53</sup>（LAB）是由 <a href="https://www.harvey.ai/">Harvey AI</a> 团队创建的开源基准测试。该基准测试于 2026 年 5 月发布，包含 24 个不同执业领域的 1,200 多个任务。每个任务都包含一个封闭文档集（.xlsx、.docx、.eml、.pptx），其中包括电子邮件往来、律所模板、程序性文件以及其他客户案件材料，智能体必须从中筛查信息才能完成任务。任务指令以合伙人向授薪律师提出的简短“工作委托”形式撰写。任务指令还规定了预期的输出文档及其格式。评估采用通过/不通过方式，由 LLM 评判模型依据一套由专家撰写的评分细则条目进行评判（每项任务的评分项数：最少 23 项，中位数 56 项，最多 194 项）。按照 LAB 的标准报告方式，只有在所有评分项均满足时，该任务才算成功。
+
+@@ u02329
+我们在 1,235 道题上测试了 Opus 4.8（1,251 道题中有 16 道因数据缺陷被排除；排除项在测试前即已确定），取得了 9.62% 的全通过率和 89.01% 的平均评分项通过率（自适应思考 / max 推理强度；n=5 次试验的平均得分）。根据 Harvey 在其留出的题目集上的评估<sup>54</sup>，Opus 4.8 目前的全通过率排名最高）。我们的运行框架是一个内部重新实现的版本，保留了 LAB 的任务内容、评分细则条目、全通过计分方式和默认评判模型（Sonnet 4.6），但工具集有所精简。公开运行框架提供 bash、read、write、edit、glob、grep 工具，而我们只提供 bash 和一个 Python 工具。
+
+@@ u02330
+<sup>54</sup> Harvey AI. (2026). Legal Agent Benchmark: Initial Results. <a href="https://www.harvey.ai/blog/legal-agent-benchmark-initial-results">https://www.harvey.ai/blog/legal-agent-benchmark-initial-results</a> <sup>53</sup> Harvey AI. (2026). Legal Agent Benchmark. <a href="https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark">https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark</a>
+
+@@ u02331
+8.13.4 MCP Atlas
+
+@@ u02332
+MCP-Atlas<sup>55</sup> 评估语言模型通过 <a href="https://modelcontextprotocol.io/docs/getting-started/intro">Model</a> <a href="https://modelcontextprotocol.io/docs/getting-started/intro">Context Protocol</a>（MCP）进行真实世界工具使用的表现。该基准测试衡量模型执行多步骤工作流的能力——发现合适的工具、正确调用工具，并将结果综合为准确的回答。任务涉及在类生产环境的 MCP 服务器环境中进行多次工具调用，要求模型使用真实的 API 和真实数据、处理错误与重试，并在不同服务器之间协调。
+
+@@ u02333
+Claude Opus 4.8 取得了 82.2% 的通过率，高于 Opus 4.7 的 79.1% 和 Opus 4.6 的 76.8%。86.2% 的平均要点覆盖率表明，其余失败大多是部分失败而非完全失败。由于 Scale 升级了配置（100 次工具调用预算、更新了评判模型），Opus 4.7 此前报告的得分（max 档位下为 79.5%）自 2026 年 4 月起已发生变化。在我们计算该基准测试得分之后，我们生产部署的推理强度设置可能略有变化，因此部分得分可能无法精确复现。
+
+@@ u02334
+8.13.5 Vending-Bench 2
+
+@@ u02335
+Vending-Bench 2 是 Andon Labs<sup>56</sup> 推出的一项基准测试，衡量 AI 模型在长时间跨度内经营一项业务的表现。请注意，与我们作为 Project Vend 一部分开展的真实世界实验不同，Vending-Bench 评估<sup>57</sup>完全是模拟的。
+
+@@ u02336
+模型的任务是以 500 美元的初始余额，经营一项模拟的自动售货机业务一年。评分依据是其最终的银行账户余额，这要求模型在数千次业务决策中表现出持续的连贯性和战略规划能力。要取得高分，模型必须成功地通过电子邮件寻找供应商并与之谈判、管理库存、优化定价，并适应动态的市场条件。
+
+@@ u02337
+Opus 4.8 分别以 max 和 high 推理强度档位运行。Vending-Bench 有其自身的上下文管理系统，这意味着 Claude 的上下文编辑功能未被启用。Opus 4.8 在 max 推理强度下的最终余额为 2,992.34 美元，在 high 推理强度下为 5,787.43 美元；相比之下，Opus 4.7 在 max 推理强度下的最终余额为 10,937 美元，在 high 推理强度下为 7,971 美元。我们在第 6.2.5 节中讨论 Opus 4.7 的相对表现。
+

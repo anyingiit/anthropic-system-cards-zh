@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00380	medium	consistency	与以往模型一致	与先前模型一致	"previous models" rendered 先前模型 in rC_01 (u00374, u00375, u00379) and in most of the card; unified
+u00383	medium	consistency	以往模型的结果可能与以往系统卡	先前模型的结果可能与以往系统卡	Same caption boilerplate as Table 4.1.1.A/4.1.2.A; unified wording and avoids repeated 以往
+u00392	medium	consistency	API，无系统提示词	API，不使用系统提示词	Same English header "API, without a system prompt" is 不使用系统提示词 in u00349/u00364; unified
+u00403	low	consistency	Claude.ai，有系统提示词	Claude.ai，使用系统提示词	Parallel with the API row header after unification

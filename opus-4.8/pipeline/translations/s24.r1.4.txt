@@ -1,0 +1,45 @@
+@@ u02361
+<b>Pass³</b>
+
+@@ u02366
+<b>平均轮次</b>
+
+@@ u02371
+<b>[图 8.13.7.A]：Toolathlon 得分（内部运行框架）。</b>模型以自适应思考、max 推理强度进行评估。按照论文的实验方案，Pass@1、Pass@3 和 Pass³ 基于全部 108 个任务、每个任务 3 次试验计算。
+
+@@ u02372
+<i>关于与</i> <a href="https://toolathlon.xyz/introduction"><i>公开排行榜</i></a><i>的可比性的说明。</i>我们的运行框架复刻了上游的任务定义、提示词和基于执行的检查器，并通过重放已公开的 claude-sonnet-4.5 轨迹进行了验证。为了控制自已公开轨迹以来的实时依赖漂移和上游仓库变化，我们将金融数据源和容器镜像固定到一个离线快照上，并镜像了上游当前状态。按已公开的版本，大约四分之一的任务无法满足；我们未对其作任何改动。版本固定的净效应是：我们的得分比严格与上游等价的运行框架高约 3 分——这一偏移量在此处报告的各 Claude 模型之间是恒定的。另外，公开排行榜上 Opus 4.7 的数据使用的是作者的默认配置，而非 max 推理强度。
+
+@@ u02373
+8.13.8 AutomationBench
+
+@@ u02374
+AutomationBench<sup>60</sup> 是 Zapier 推出的一项基准测试，衡量智能体能否完成一个贴近现实的端到端业务工作流。任务基于真实客户在销售、市场营销、运营、客户支持、财务和人力资源等领域的工作流模式构建。每个任务都将智能体置于一家模拟公司中，该公司拥有覆盖 47 个应用（CRM、Slack、Google Workspace 等）的数十个 REST API 端点。在仅给出一条自然语言指令的情况下，智能体必须通过搜索自主发现正确的端点，进行数十次相互依赖的顺序 API 调用，查阅并遵守分层业务政策文档，同时避开刻意设置的干扰项。评分针对每个任务按通过或不通过进行，依据是模拟应用状态是否满足所有确定性断言（例如，是否应用了正确的 CRM 更新）。
+
+@@ u02375
+<sup>60</sup> Shepard, D., &amp; Salimans, R. (2026). AutomationBench. arXiv:2604.18934. <a href="https://arxiv.org/abs/2604.18934">https://arxiv.org/abs/2604.18934</a>
+
+@@ u02376
+在衡量私有留出评估集表现的 AutomationBench 排行榜上，Claude Opus 4.8（max 推理强度）得分为 15.5%，相较 Claude Opus 4.7（max 推理强度）的 9.9% 有明显提升。
+
+@@ u02377
+<b>[图 8.13.8.A]</b> <a href="http://zapier.com/benchmarks">Zapier 排行榜</a>私有留出任务上的 AutomationBench 得分。
+
+@@ u02378
+8.14 医疗健康
+
+@@ u02379
+8.14.1 HealthBench Professional
+
+@@ u02380
+HealthBench Professional<sup>61</sup> 是一项临床任务基准测试，由 525 段医生撰写的对话组成，涵盖临床会诊、文书记录和研究任务，每段对话均由一个 LLM 评判模型依据评分细则条目进行评分。
+
+@@ u02381
+Claude Opus 4.8 得分为 55.8%，相较 Claude Opus 4.7 的 51.9% 和 Claude Sonnet 4.6 的 41.7% 有明显提升。
+
+@@ u02382
+<sup>61</sup> Soskin Hicks, R., et al. (2026). HealthBench Professional: Evaluating large language models on real clinician chats. arXiv:2604.27470. <a href="https://arxiv.org/abs/2604.27470">https://arxiv.org/abs/2604.27470</a>
+
+@@ u02384
+<b>[图 8.14.A]</b> HealthBench Professional 长度校正后得分。所有运行均使用自适应思考、max 推理强度，并以 Claude Sonnet 4.6 作为评分者，取 5 次试验的平均值。长度校正后得分采用原论文中公布的方法计算。并附 95% 置信区间。
+

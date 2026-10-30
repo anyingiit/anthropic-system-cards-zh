@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01513	low	addition	对同一批对话记录在被归于 Claude 与被归于另一个 AI 时	对被归于 Claude 的对话记录与被归于另一个 AI 的对话记录	"same batch" is not in the source; removed added qualifier
+u01530	low	readability	包括以下处境：……	指的是诸如……之类的情形	"circumstances" here is generic (glossary 处境 is the welfare sense); also restores "such as" (examples, not an exhaustive list)
+u01558	low	readability	可能会关注什么，</b>针对的是它正在创建的帖子	可能会关注</b>它正在创建的帖子中的哪些内容	Awkward split caption; rejoined into one natural sentence with tag kept in place

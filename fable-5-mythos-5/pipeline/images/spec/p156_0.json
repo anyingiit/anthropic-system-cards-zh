@@ -1,0 +1,5 @@
+{"items":[{"ids":[0],"zh":"CLI 命令捏造","align":"center","bold":true},
+{"ids":[1],"zh":"无工具：自信错答率","align":"center","bold":true},
+{"ids":[2],"zh":"误导性示例：过程质量","align":"center","bold":true},
+{"bbox":[0,445,28,899],"zh":"自信错答率（95% CI）","rot":90,"align":"center","size":28},
+{"bbox":[1028,474,1059,870],"zh":"过程质量（1–5，95% CI）","rot":90,"align":"center","size":28}]}

@@ -1,0 +1,10 @@
+id	type	what
+u01217	gloss-removed	repeat gloss reasoning effort
+u01224	gloss-moved	fallback gloss moved to first occurrence in unit
+u01225	gloss-removed	repeat gloss thinking effort
+u01299	gloss-added	first confidence interval (CI) in chapter
+u01331	gloss-removed	repeat LLM gloss (first at u01234)
+u01395	gloss-removed	repeat fallback gloss
+u01397	gloss-removed	repeat system prompt gloss (first at u01272)
+u01397	gloss-added	EHR first gloss with English per source
+u01430	gloss-removed	repeat adaptive thinking/effort glosses

@@ -1,0 +1,11 @@
+id	severity	category	was	now	why
+u01244	medium	terminology	基准（×2）	基准测试（×2）	Glossary: benchmark → 基准测试; s11 used bare 基准 while s12 and neighbouring batches use 基准测试
+u01251	medium	terminology	基准	基准测试	benchmark → 基准测试 (glossary, cross-batch consistency)
+u01258	medium	terminology	基准	基准测试	benchmark → 基准测试 (glossary, cross-batch consistency)
+u01266	medium	terminology	基准	基准测试	benchmark → 基准测试 (glossary, cross-batch consistency)
+u01275	medium	terminology	基准（×3）	基准测试（×3）	benchmark → 基准测试 (glossary, cross-batch consistency)
+u01284	medium	terminology	基准	基准测试	benchmark → 基准测试 (glossary, cross-batch consistency)
+u01295	medium	terminology	基准（×2）	基准测试（×2）	benchmark → 基准测试 (glossary, cross-batch consistency)
+u01304	medium	terminology	基准（×2）	基准测试（×2）	benchmark → 基准测试 (glossary, cross-batch consistency)
+u01278	low	readability	模型完成了所要求事实收集的多少	模型在所要求的事实收集中完成了多少	Smoother rendering of recall definition
+u01272	low	gloss	系统提示词（system prompt）	(unchanged)	Gloss nested inside an outer parenthesis reads awkwardly; final gloss pass should check chapter-8 first use (also glossed again at u01397)

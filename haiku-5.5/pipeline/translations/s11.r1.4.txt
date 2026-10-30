@@ -1,0 +1,33 @@
+@@ u01319
+8.9.1 Chartography
+
+@@ u01320
+Chartography<sup>17</sup> 是 Surge AI 推出的图表理解基准，包含 100 个任务，针对现有基准中很少评估的专业图表类型。这些图表包括 Kaplan–Meier 生存曲线图、K 线图（蜡烛图）、等高线图、风玫瑰图、桑基图、伯德图和三维曲面图。由于不同类型的图表可被读取的精度不同，每个答案都依据专家为该特定图表设定的可接受范围进行评分，而非依据单一的固定容差。
+
+@@ u01321
+我们在所有运行中都使用 <code>max</code> 推理强度下的自适应思考（adaptive thinking），并在使用工具和不使用工具两种条件下评估每个模型。在使用工具时，每个模型获得一个装有该图像文件和标准库的容器，以及一个图像裁剪工具。我们内部对 Chartography 的评分 ⟦P⟧ 实现与官方代码仓库中的任务及专家确定的可接受答案范围一致。<sup>18</sup> 为确保各模型之间的评分可比，我们沿用 Surge AI Leaderboard 的做法，使用 Gemini 3.5 Flash 作为评分者。
+
+@@ u01322
+<sup>17</sup> Surge AI (2026). Chartography: A benchmark for professional chart understanding. Surge AI. <a href="https://surgehq.ai/blog/chartography">https://surgehq.ai/blog/chartography</a>
+
+@@ u01325
+Claude Haiku 5.5 不使用工具时得分 46.4%，使用工具时得分 86.2%。Claude Haiku 4.5 不使用工具时得分 6.4%，使用工具时得分 8.8%；Claude Sonnet 5.5 不使用工具时得分 61.6%，使用工具时得分 90.2%。
+
+@@ u01326
+<b>[图 8.9.1.A] Chartography 分数。</b>Haiku 4.5 没有推理强度设置，在最高 32k 的固定扩展思考预算下运行。所有其他 Claude 模型均使用自适应思考和 <code>max</code> 推理强度，在使用工具和不使用工具两种条件下评估。分数为五次运行的平均值。图中显示 95% 置信区间。Gemini 3.1 Pro、Gemini 3.8 Flash、Gemini 4 Argon、GPT-6 Luna 和 Kimi K3 的分数为 Surge AI 公开报告的数值，均在不使用工具的条件下评估。
+
+@@ u01327
+Claude Haiku 5.5 在原始视觉推理能力上实现了跨越式提升，大幅超越 Claude Haiku 4.5。
+
+@@ u01328
+<sup>18</sup> Surge AI (2026). Chartography [Code repository]. GitHub. <a href="https://github.com/surge-ai/chartography">https://github.com/surge-ai/chartography</a>
+
+@@ u01330
+<b>[图 8.9.1.B] Chartography 分数，使用工具与不使用工具。</b>Haiku 4.5 没有推理强度设置，在最高 32k 的固定扩展思考预算下运行。所有其他模型均使用自适应思考，在不同推理强度档位下评估，分别在使用工具和不使用工具的条件下进行。我们使用 effort 参数来调节所花费的测试时计算量。分数为每个推理强度档位下五次运行的平均值。图中显示 95% 置信区间。成本按标准定价乘以每次运行的 token 用量计算，包括实际的提示缓存读写。Claude Haiku 5.5 按每个请求的提示长度（高于或低于 100K token）所对应的费率逐请求计费。Claude Sonnet 5.5 使用自 2026 年 10 月 7 日起更新的缓存读取价格。
+
+@@ u01331
+8.9.2 BenchCAD
+
+@@ u01332
+BenchCAD<sup>19</sup> 是一个程序化 CAD 推理基准，由 17,900 个经执行验证的 CadQuery 程序构建而成，涵盖 106 个工业零件族，其中大约一半以真实的 ISO、DIN、EN、ASME 和 IEC 规格表为依据。该基准将 CAD 能力分解为四个相互匹配的任务。我们报告 Vision2Code 任务上的结果，该任务要求模型根据多视图渲染图生成 CadQuery 代码。
+

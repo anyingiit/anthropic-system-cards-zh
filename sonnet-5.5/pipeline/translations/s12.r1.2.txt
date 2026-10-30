@@ -1,0 +1,45 @@
+@@ u01331
+Legal Agent Benchmark（LAB）是 <a href="https://www.harvey.ai/">Harvey AI</a> 推出的开源基准测试，包含 27 个不同执业领域的超过 2,010 项任务。每项任务包含一个封闭文档集，其中包括电子邮件往来、律所模板、程序性文件以及其他客户事务材料，智能体必须对其进行筛查才能完成任务。任务指令以合伙人向授薪律师提出的简短“工作委托”的形式撰写。指令还规定了预期的输出文档及其格式。评估采用通过/不通过的方式，使用大语言模型（LLM）作为评判者，依据一套由专家撰写的评分细则标准进行。按照 LAB 的标准报告方式，只有当所有标准均满足时，任务才被视为成功。
+
+@@ u01332
+除公开任务外，Harvey 还维护着一个包含 120 道题目、未公开发布的留出集。<a href="https://artificialanalysis.ai/evaluations/harvey-lab-aa">Artificial Analysis</a> 在该留出集上独立报告 Harvey LAB 的结果，所用运行框架由 Artificial Analysis 团队维护（<a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking#harvey-lab-aa">有关其</a><a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking#harvey-lab-aa">方法论的更多信息见此处</a>）。
+
+@@ u01333
+Claude Sonnet 5.5 在留出集上于 <code>high</code> 推理强度下取得 11.7% 的全通过率和 92.1% 的平均评分项通过率（在 <code>max</code> 推理强度下为 10% 的全通过率和 93.1% 的平均评分项通过率）。与我们上一份系统卡一样，早期模型的得分采用 Artificial Analysis 测得的结果，而非 Harvey 报告的结果，以便所有模型都在同一运行框架上进行比较。因此，这些得分可能与该变更之前发布的系统卡中的得分略有不同。
+
+@@ u01334
+8.14.3 GDPval-AA
+
+@@ u01335
+GDPval-AA v2.1 由 <a href="https://artificialanalysis.ai/">Artificial Analysis</a> 开发，是一个独立的评估框架，用于在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用 OpenAI 的 <a href="https://huggingface.co/datasets/openai/gdpval">GDPval 黄金数据库</a><sup>20</sup>中的 220 项任务，涵盖九大主要行业的 44 种职业。任务对应真实的专业工作成果，包括文档、幻灯片、图表和电子表格。模型在智能体循环中获得 shell 访问权限和网页浏览能力来完成任务，性能通过基于模型输出盲评两两比较得出的 Elo 评分来衡量，并以 DeepSeek V4.1 Flash（<code>max</code>）为锚点，定为 1,600 分。
+
+@@ u01336
+Claude Sonnet 5.5 在 <code>max</code> 推理强度下的 Elo 为 1844，仅比 <code>max</code> 推理强度下的 Claude Opus 5.5（1846）低 2 分。它领先于 <code>max</code> 下的 Claude Fable 5.1（1735）、<code>max</code> 下的 Claude Sonnet 5（1449）以及所有非 Claude 模型。在 <code>xhigh</code> 推理强度下，Sonnet 5.5 得分为 1725，同时使用的输出 token 比 <code>max</code> 下少约 ⟦P⟧ 67%。评估由 Artificial Analysis 独立运行。<sup>21</sup>
+
+@@ u01337
+<sup>20</sup> Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374. <a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+
+@@ u01339
+8.14.4 AA-Briefcase
+
+@@ u01340
+<a href="https://artificialanalysis.ai/articles/aa-briefcase">AA-Briefcase</a> v1.1 由 Artificial Analysis 开发，是一个由行业专家构建的新基准测试，用于衡量复杂项目中的长程知识工作。模型需要完成为期数周、包含大量相互关联任务和数千个输入源文件的项目。评分结合了评分细则打分以及由前沿模型评审团进行的成对评判，以衡量可验证的任务成功、分析质量和呈现质量。
+
+@@ u01341
+Claude Sonnet 5.5 在 <code>max</code> 推理强度下的 Elo 为 1811，仅比 <code>max</code> 下的 Claude Opus 5.5（1822）低 11 分；在 <code>xhigh</code> 推理强度下为 1746。这两种设置均领先于 <code>max</code> 下的 Claude Fable 5.1（1678）、<code>max</code> 下的 Claude Sonnet 5（1359）以及所有非 Claude 模型。在 <code>xhigh</code> 推理强度下，Sonnet 5.5 使用的输出 token 比 <code>max</code> 下少约 61%。评估由 Artificial Analysis 独立运行。
+
+@@ u01342
+8.14.5 Toolathlon-Verified
+
+@@ u01343
+Toolathlon 是一个智能体基准测试，包含 108 项真实世界工具使用任务，涵盖办公效率、电子商务与运营、数据分析和网页调研。任务从预先填充了真实感数据的应用中开始，并由基于执行的检查器进行评分，这些检查器既验证生成的产出物，也验证相关应用或网站中的变更。该基准测试在 32 个应用中提供了 600 多种工具。任务要求在长程中正确选择工具、进行多步骤顺序编排，并给出与检查器要求完全一致的输出；在我们的运行中，轨迹平均约为 20–32 个助手轮次。我们针对 Toolathlon-Verified 进行了评估，这是作者的最终版本（2026 年 6 月），其中任务提示、标准答案和评估器均经过人工审核并最终确定，并公布了八个模型的参考轨迹以供外部验证。
+
+@@ u01344
+Claude Sonnet 5.5 取得了 77.8% 的 Pass@1，与 Claude Opus 5.5 和 Claude Fable 5.1（均为 77.8%）持平，并领先于 Claude Sonnet 5（74.7%）。其 Pass@3 为 85.2%，Pass³ 为 68.5%，且每条轨迹的平均助手轮次（31.6）多于表中其他模型。在 324 次试验中，有两次（0.6%）被生产环境安全分类器中止，计为失败。对比模型的数据转引自 Claude Opus 5.5 系统卡。遵循论文的评估方案，我们报告在全部 108 项任务上对 ⟦P⟧ 三次试验取平均的 Pass@1，同时报告 Pass@3（三次试验中至少一次正确）、Pass³（三次试验全部正确）以及每条轨迹的平均助手轮次。
+
+@@ u01345
+<sup>21</sup> Artificial Analysis 在我们原生 Claude Platform 上的 Sonnet 5.5 预发布部署中运行了 GDPval-AA v2.1 和 AA-Briefcase v1.1；我们发现该部署存在一个缺陷，可能会降低对使用结构化输出的请求的响应质量。我们预计，这对 Sonnet 5.5 得分的影响（如有）较小，且会导致其表现被低估。该缺陷现已修复。
+
+@@ u01346
+<b>模型</b>
+

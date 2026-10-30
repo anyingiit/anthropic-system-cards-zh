@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01387	low	readability	针对内部部署对话记录的引出的评估意识	围绕内部部署对话记录引出的评估意识	heading had stacked 的…的; reads unnaturally
+u01390	low	gloss			预填充（prefill） repeats a gloss already given in chapter 6 (s10); final pass should keep only the first

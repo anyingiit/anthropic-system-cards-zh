@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01574	low	readability	收集完毕，因此我们确信不存在污染	收集完毕，我们确信不存在污染	Source joins clauses with "and"; draft added a causal "therefore" not in the English

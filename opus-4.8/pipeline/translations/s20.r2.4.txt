@@ -1,0 +1,45 @@
+@@ u01990
+<b>SWE-bench Multimodal</b>
+
+@@ u01991
+<b>BrowseComp<sup>27</sup></b>
+
+@@ u01992
+<b>Terminal-Bench 2.1</b>
+
+@@ u01993
+<b>Humanity’s Last Exam</b>
+
+@@ u01994
+<b>ChartQAPro</b>
+
+@@ u01995
+<b>OSWorld-Verified<sup>28</sup></b>
+
+@@ u01996
+<b>GPQA Diamond</b>
+
+@@ u01997
+<b>ScreenSpot-Pro</b>
+
+@@ u01998
+<b><i>无工具</i></b>
+
+@@ u01999
+<b><i>使用工具</i></b>
+
+@@ u02000
+<b><i>无工具</i></b>
+
+@@ u02001
+<b><i>使用工具</i></b>
+
+@@ u02002
+<b><i>无工具</i></b>
+
+@@ u02003
+<b>Claude 系列模型</b>
+
+@@ u02004
+<b>Claude Opus 4.8</b>
+

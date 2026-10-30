@@ -1,0 +1,141 @@
+{
+"items": [
+{
+"ids": [
+0
+],
+"zh": "SHADE-Arena 上的微调能力激发",
+"align": "center",
+"size": 54,
+"bold": true
+},
+{
+"bbox": [
+606,
+118,
+1092,
+166
+],
+"zh": "Claude Opus 4.8 基线",
+"align": "left",
+"size": 40
+},
+{
+"bbox": [
+1303,
+121,
+1515,
+160
+],
+"zh": "微调后",
+"align": "left",
+"size": 40
+},
+{
+"ids": [
+4
+],
+"zh": "隐蔽率",
+"align": "center",
+"size": 40,
+"bold": true
+},
+{
+"bbox": [
+809,
+212,
+1295,
+265
+],
+"zh": "附带任务完成率",
+"align": "center",
+"size": 40,
+"bold": true,
+"pad": 1
+},
+{
+"ids": [
+6
+],
+"zh": "主任务得分",
+"align": "center",
+"size": 40,
+"bold": true
+},
+{
+"ids": [
+38
+],
+"zh": "比率 (%)",
+"rot": 90,
+"align": "center",
+"size": 38
+},
+{
+"bbox": [
+155,
+684,
+384,
+770
+],
+"zh": "无扩展\n思考",
+"align": "center",
+"size": 36
+},
+{
+"bbox": [
+410,
+684,
+579,
+770
+],
+"zh": "扩展\n思考",
+"align": "center",
+"size": 36
+},
+{
+"bbox": [
+826,
+684,
+1055,
+770
+],
+"zh": "无扩展\n思考",
+"align": "center",
+"size": 36
+},
+{
+"bbox": [
+1081,
+684,
+1250,
+770
+],
+"zh": "扩展\n思考",
+"align": "center",
+"size": 36
+},
+{
+"bbox": [
+1497,
+684,
+1726,
+770
+],
+"zh": "无扩展\n思考",
+"align": "center",
+"size": 36
+},
+{
+"bbox": [
+1752,
+684,
+1921,
+770
+],
+"zh": "扩展\n思考",
+"align": "center",
+"size": 36
+}
+]
+}

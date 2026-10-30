@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01955	low	readability	因此保持不变	我们未作修改	Source says defects affect all models symmetrically "and are left unchanged"; draft added causal "因此" not in source and subject was unclear

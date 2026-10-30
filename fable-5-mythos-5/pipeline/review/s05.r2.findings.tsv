@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00744	medium	meaning-ambiguity	仍处于既定的能力随时间变化的趋势之上	仍符合既定的能力随时间变化趋势	"remaining on the trend": 趋势之上 can be read as "above the trend", inverting the point
+u00735	low	consistency	前沿风险报告（Frontier Risk Report）	《前沿风险报告》（Frontier Risk Report）	published report titles take 《》 elsewhere in this stretch (《Claude Mythos Preview 对齐风险更新》)
+u00649	low	gloss	内核任务（Kernel task）（困难任务上的最佳加速比；标准脚手架（scaffold））	(unchanged)	stacked first-use glosses in table header cells (u00649-u00652) read awkwardly; final gloss pass may prefer first prose mention

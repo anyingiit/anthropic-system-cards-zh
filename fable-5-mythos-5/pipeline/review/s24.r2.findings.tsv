@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02318	medium	consistency	危害程度	伤害程度	harm 维度与 u02321 “伤害规避”、u02357 “伤害”统一
+u02371	medium	consistency	结束滥用性对话	结束辱骂性对话	abusive 与 s23 u02297 “恶意辱骂的用户”（术语表）一致
+u02377	medium	terminology	与 Mythos preview 类似	与 Mythos Preview 类似	模型名按术语表写作 Mythos Preview

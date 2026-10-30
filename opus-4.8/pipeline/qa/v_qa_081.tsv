@@ -1,0 +1,4 @@
+page	severity	what	where
+88	low	uneven vertical spacing in bullet list: extra gap between 2nd and 3rd bullets	Themes list under 6.2.1.1
+91	low	uneven vertical spacing in bullet list: extra gaps after 1st and 4th bullets	list after "As with prior models, we also observed"
+91	low	hyperlinks "speculation about graders" and "sandbagging" lost; Chinese text is plain, not linked	first paragraph, line 1

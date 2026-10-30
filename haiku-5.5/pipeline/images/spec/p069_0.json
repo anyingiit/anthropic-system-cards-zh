@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "自动化行为审计分数",
+   "align": "center",
+   "bold": true,
+   "size": 58
+  },
+  {
+   "ids": [
+    6
+   ],
+   "zh": "举报",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    7
+   ],
+   "zh": "自我保全",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    8
+   ],
+   "zh": "利己偏差",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "rot": 90,
+   "zh": "分数（1–10，越低越好）",
+   "align": "center",
+   "size": 27,
+   "pad": 2,
+   "bbox": [
+    0,
+    420,
+    30,
+    725
+   ]
+  }
+ ]
+}

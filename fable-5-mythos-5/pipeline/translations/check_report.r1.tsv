@@ -1,0 +1,30 @@
+rA_01	u00364	MISSING	
+rA_01	u00365	MISSING	
+rA_01	u00366	MISSING	
+rA_01	u00367	MISSING	
+rA_01	u00368	MISSING	
+rA_01	u00369	MISSING	
+rA_01	u00370	MISSING	
+rG_01	u00025	MISSING	
+rG_01	u01608	MISSING	
+rG_01	u01609	MISSING	
+rG_01	u02085	MISSING	
+rG_01	u02098	MISSING	
+s03	u00553	NUMBERS	missing {'1': 1} extra {'100': 1}
+s04	u00592	NUMBERS	missing {'2014': 2} extra {}
+s17	u01957	NUMBERS	missing {'2.43': 1} extra {'243': 1}
+s21	u02181	NUMBERS	missing {'5': 1} extra {}
+s26	u02650	NUMBERS	missing {'1': 1} extra {'100': 1}
+s27	u02684	NUMBERS	missing {'1': 1} extra {'100': 1}
+s28	u02746	NUMBERS	missing {'1': 1} extra {'100': 1}
+s28	u02755	NUMBERS	missing {'1': 1} extra {'100': 1}
+s28	u02760	NUMBERS	missing {'1': 1} extra {'100': 1}
+s28	u02764	NUMBERS	missing {'10': 1, '1': 1, '200': 1} extra {'1000': 1, '100': 1, '20': 1}
+s28	u02791	NUMBERS	missing {'1': 1} extra {'100': 1}
+s28	u02794	NUMBERS	missing {'1': 1} extra {'100': 1}
+s28	u02799	NUMBERS	missing {'1': 1, '980': 1} extra {'100': 1, '98': 1}
+s28	u02812	NUMBERS	missing {'10': 1} extra {'1000': 1}
+s28	u02821	NUMBERS	missing {'10': 1} extra {'1000': 1}
+s28	u02824	NUMBERS	missing {'1': 1} extra {'100': 1}
+s29	u02835	NUMBERS	missing {'1': 1} extra {'100': 1}
+s29	u02839	NUMBERS	missing {'1': 1} extra {'100': 1}

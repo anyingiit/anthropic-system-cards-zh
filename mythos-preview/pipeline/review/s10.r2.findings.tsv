@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01005	medium	referent	该模型的一个先前版本	本模型的一个先前版本	"the model" = Mythos Preview (card subject); "该模型" directly after the Sonnet 4.6 sentence reads as Sonnet 4.6
+u00962	low	terminology	Claude 评分模型	(unchanged)	"Claude graders" acceptable as 评分模型 per glossary grader/model grader; noted only

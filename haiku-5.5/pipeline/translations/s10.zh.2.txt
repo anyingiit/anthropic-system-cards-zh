@@ -1,0 +1,45 @@
+@@ u01185
+<b>评估</b>
+
+@@ u01186
+<b>SWE-Bench Pro</b>
+
+@@ u01187
+<b>SWE-bench Multilingual</b>
+
+@@ u01188
+<b>SWE-bench Multimodal</b>
+
+@@ u01189
+<b>FrontierCode 1.1（Main）</b>
+
+@@ u01190
+<b>Humanity’s Last Exam</b>
+
+@@ u01191
+<b>OSWorld 2.1（离线子集）</b>
+
+@@ u01192
+<b>HealthBench Professional（长度校正）</b>
+
+@@ u01193
+<b>GDPval-AA v2.1</b>
+
+@@ u01194
+<b>AA-Briefcase v1.1</b>
+
+@@ u01195
+<b><i>无工具</i></b>
+
+@@ u01196
+<b><i>使用工具</i></b>
+
+@@ u01197
+<b>Claude 系列模型</b>
+
+@@ u01198
+<b>Haiku 5.5</b>
+
+@@ u01202
+<b>46.4</b> (<code>max</code>) 45.8 (<code>xhigh</code>)
+

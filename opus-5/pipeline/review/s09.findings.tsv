@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01347	high	meaning	但不及 Mythos 5	但与 Mythos 5 不相当	Source says only "not [on par with] Mythos 5"; draft asserted Opus 5 is worse, a direction not stated
+u01334	low	readability	评判者能在多大程度上很好地推理模型的操作和思考文本	评判者能否很好地推理模型的操作和思考文本	Redundant "to what extent ... well" phrasing
+u01335	low	readability	在 6.6.1 中讨论	在第 6.6.1 节中讨论	Section reference format per style guide

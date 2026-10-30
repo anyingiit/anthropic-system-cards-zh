@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01316	low	format	</a>。	</a>.	Reference entries keep English punctuation per style guide
+u01359	low	readability	显著的改进	大幅改进	"substantial" rendered as 显著 risks confusion with statistical significance discussed in footnote 11
+u01405	low	readability	显著的改进	大幅改进	Same: "substantial improvement", avoid statistical-significance reading
+u01405	low	readability	降至 0.46% 的尝试和 14 个场景中的 3 个	降至 0.46%（按尝试计），攻击在 14 个场景中的 3 个中成功	Awkward literal structure "0.46% of attempts and 3 of 14 scenarios"

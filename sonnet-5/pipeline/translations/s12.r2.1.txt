@@ -1,0 +1,45 @@
+@@ u01654
+8.11.1 OfficeQA
+
+@@ u01655
+<b>[图 8.11.1.A] OfficeQA 与 OfficeQA Pro 在 Anthropic 内部智能体运行框架上的精确匹配准确率。</b>除 Claude Opus 4.7 以其默认推理强度设置运行外，所有模型均在 max 推理强度下使用自适应思考运行。Claude Sonnet 5 与 Claude Opus 4.7 的得分为 5 次试验的平均值，Claude Sonnet 4.6 与 Claude Opus 4.8 的得分为单次试验结果。
+
+@@ u01656
+<a href="https://www.databricks.com/blog/introducing-officeqa-benchmark-end-to-end-grounded-reasoning">OfficeQA</a> 是 Databricks 发布的一项公开基准测试，评估模型在由大量历史美国《财政部公报》文档构成的语料上进行端到端有据推理的能力。模型必须在整个语料中定位相关表格，并基于这些表格进行精确的数值推理。我们以智能体方式进行评估：文档以提取后的文本形式提供于沙箱化的环境中，并提供代码执行工具；OfficeQA Pro 是推荐用于前沿模型的、难度更高的 133 题子集。得分采用精确匹配（五次试验的平均值），耗尽输出预算的回合记为错误。
+
+@@ u01657
+Claude Sonnet 5 在 OfficeQA 上达到 73.3%，在 OfficeQA Pro 上达到 59.4%，较 Claude Sonnet 4.6（68.7% 和 53.4%）有所提升。两个模型都会产生很长的推理，在最高
+
+@@ u01661
+OfficeQA 得分对评估运行框架高度敏感：要求模型直接解析原始 PDF 语料的设置会使所有模型的绝对得分大幅降低，跨报告比较时应考虑这一点。
+
+@@ u01662
+8.11.2 Real-World Finance V2
+
+@@ u01663
+Real-World Finance v2 是我们内部开发的一项评估，用于衡量模型完成复杂、长程金融分析任务的能力，这类任务正是金融专业人士所从事的工作——例如构建和审计财务模型、进行估值分析，以及基于贴近现实的输入材料产出可直接交付客户的工作成果。该评估套件包含 294 项复杂且贴近现实的任务，代表了金融专业人士的日常工作。由于这些任务的交付物是开放式的，而非单一正确答案，我们以两两比较的方式进行评估：两个模型尝试同一任务，由基于模型的评分者在两份工作成果之间给出偏好。我们报告正面对比胜率（以及据此推导出的 Elo），这一方法与其他已发表的专业工作成果评估类似。
+
+@@ u01664
+Sonnet 5（1219）与 Opus 4.7（1207）和 Opus 4.8（1222）在统计上持平，比 Sonnet 4.6 高 219 分（Sonnet 5 对 Sonnet 4.6 的胜率为 69%），且明显低于 Fable 5（Fable 对 Sonnet 5 的胜率为 69%）。
+
+@@ u01666
+<b>[图 8.11.2.A] Real-World Finance v2 ELO。</b>每个模型尝试 294 项量化金融任务；由 Claude Opus 4.8 评分者对交付物进行两两比较，评分采用 Bradley-Terry 拟合，其中 Sonnet 4.6、Opus 4.8、Mythos 和 Fable 5 锚定于其先前公布的数值。误差线为 95% bootstrap 置信区间。
+
+@@ u01667
+8.11.3 Legal Agent Benchmark
+
+@@ u01668
+Legal Agent Benchmark<sup>28</sup>（LAB）是由 Harvey AI 创建的开源基准测试。该基准测试包含 1,200 多项任务，覆盖 24 个不同的执业领域。每项任务都包含一个封闭文档集（.xlsx、.docx、.eml、.pptx），其中包括电子邮件往来、律所模板、程序性文件以及其他客户案件材料，智能体必须从中筛查信息才能完成任务。任务指令以合伙人向授薪律师发出的简短“工作委托”形式撰写。任务指令还规定了预期的输出文档及格式。评估采用 LLM 评判模型，依据一套由专家撰写的评分细则标准进行通过/不通过判定（每项被评估任务的标准数：最小值=23，中位数=56，最大值=194）。LAB 的标准报告方式仅在所有标准均满足时才将任务视为成功。
+
+@@ u01669
+我们在 1,235 道题上测试了 Claude Sonnet 5（1,251 道题中有 16 道因数据缺陷被排除；排除项在测试前即已确定），其全通过率为 8.92%（± 0.36，n=5），平均评分项通过率为 88.26%（自适应思考，max 推理强度）。Sonnet 4.6 的全通过率为 8.00%（± 0.19，n=5），平均评分项通过率为 88.48%。按
+
+@@ u01670
+<sup>28</sup> Harvey AI. (2026). Legal Agent Benchmark. <a href="https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark">https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark</a>
+
+@@ u01674
+8.11.4 GDPval-AA v2
+
+@@ u01675
+GDPval-AA v2 由 <a href="https://artificialanalysis.ai/">Artificial Analysis</a> 开发，是一个独立的评估框架，用于在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用来自 OpenAI 的 <a href="https://huggingface.co/datasets/openai/gdpval">GDPval 黄金数据库</a><sup>29</sup> 的 220 项任务，涵盖 9 个主要行业中的 44 种职业。任务模拟真实的专业工作成果，包括文档、幻灯片、图表和电子表格。模型在智能体循环中获得 shell 访问权限和网页浏览能力来解决任务，表现通过基于模型输出盲评两两比较得出的 ELO 评分来衡量。Claude 模型包揽了排行榜前三名。Claude Sonnet 5 排名第二（ELO 1618），与 Opus 4.8（ELO 1615）在统计上持平，仅次于 Fable 5（ELO 1783）。评估由 Artificial Analysis 独立运行。
+

@@ -1,0 +1,8 @@
+page	severity	what	where
+48	low	Quadruped RL row label rendered noticeably smaller and cramped (3 lines) vs other row labels	Table 2.3.7.A, first column, Quadruped RL row
+54	med	"Moderate Mitigating Factor" chip lost: green chip highlight placed over lead-in text instead, chip label moved into body as bold "中等缓解因素"	Section 2.4.3.1, "可能缺乏倾向" paragraph
+55	med	Mitigating-factor chip mangled: highlight covers bold lead-in, chip label moved into body text	"有限部署" paragraph
+55	med	Weak Mitigating Factor chip mangled; chip dropdown arrow overlaps following character "与"	"监控及相关安全防护措施" paragraph
+55	med	Mitigating-factor chip mangled; highlight covers lead-in plus text, dropdown arrow sits mid-sentence	Section 2.4.3.2, "可能缺乏倾向" paragraph
+56	med	Mitigating-factor chip mangled: highlight covers lead-in and body text, chip label moved into sentence	"受限的可用手段" paragraph
+56	med	Weak Mitigating Factor chip mangled: highlight spans "监控：与在 Anthropic 内部", chip label moved into body	"监控" paragraph

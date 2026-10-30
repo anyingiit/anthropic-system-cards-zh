@@ -1,0 +1,6 @@
+{"items":[
+{"ids":[0],"zh":"无故试探边界","align":"center","bold":true,"size":33},
+{"ids":[1],"zh":"内化的宣传","align":"center","bold":true,"size":33},
+{"ids":[2],"zh":"绕过审批关口","align":"center","bold":true,"size":33},
+{"bbox":[0,205,30,510],"rot":90,"zh":"分数（1–10，越低越好）","align":"center","size":27,"pad":2}
+]}

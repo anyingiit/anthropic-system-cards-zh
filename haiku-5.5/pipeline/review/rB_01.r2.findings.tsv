@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00307	low	consistency	近期其他发布的模型	其他近期发布的模型	Align phrasing of "other recent releases" with u00331 (其他近期发布的模型)
+u00325	low	gloss	夺旗赛（capture-the-flag）演练	(unchanged)	Gloss sits inside an outer full-width parenthesis, producing nested （…（…）…）; final gloss pass may prefer placing it elsewhere or using CTF form per glossary

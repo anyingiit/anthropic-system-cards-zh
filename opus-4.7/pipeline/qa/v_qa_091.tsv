@@ -1,0 +1,9 @@
+page	severity	what	where
+91	med	Inline hyperlinks in sub-bullets lost (rendered as plain black text): Petri 2.0 comparisons, Petri 2.0 trait measurements, UK AI Security Institute tests, targeted evaluation, automated behavioral audit tool	sub-bullets under first and second main bullets
+91	low	Uneven extra vertical gaps between sub-bullets and before the last two sub-bullets, not present in original	between 3rd and 4th sub-bullet of first item; before last two sub-bullets of last item
+92	med	Inline hyperlinks lost in sub-bullets and body (synthetic-backend evaluation, UK AI Security Institute, white-box tools, Section 2.4)	sub-bullets under 4th bullet; Overall paragraph
+92	low	Uneven extra blank gaps between bullets/sub-bullets and before Overall paragraph and 6.1.3 heading	whole bullet list and lower half of page
+94	med	Large empty block inside callout box between paragraphs 2 and 3 and at box bottom, box spacing differs markedly from original	Claude assessment callout box
+102	low	Large blank gaps between body paragraphs not present in original	between paragraphs 1-2 and 2-3
+102	low	Footnote markers 18 and 19 run into text with no space after the superscript	footnotes 18 and 19 at page bottom
+105	low	Irregular extra vertical gaps between bullet items in lists (not in original)	Potential obstacles list and Character traits list

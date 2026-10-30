@@ -1,0 +1,547 @@
+@@ u00889 | h1 | p69 | s05
+EN: <b>5 Agentic safety</b>
+ZH: <b>5 智能体安全</b>
+
+@@ u00890 | p | p69 | s05
+EN: Before releasing Claude Opus 5, we ran largely the same agentic safety evaluation suite that we used for the releases of Claude Sonnet 5 and Claude Opus 4.8. These cover the malicious use of coding and computer use agents, autonomous execution of influence operations, and prompt injection robustness.
+ZH: 在发布 Claude Opus 5 之前，我们运行了与 Claude Sonnet 5 和 Claude Opus 4.8 发布时大体相同的智能体安全评估套件。这些评估涵盖对编程智能体和计算机使用（computer use）智能体的恶意使用、影响力行动的自主执行，以及提示词注入（prompt injection）鲁棒性。
+
+@@ u00891 | p | p69 | s05
+EN: Overall, Claude Opus 5 performed comparably to or better than Claude Opus 4.8 across our agentic safety suite, with the largest gains in prompt injection robustness across coding, computer use, and browser use. On our updated harmful influence campaign evaluation, the helpful-only variant of Claude Opus 5 remained well below the capability needed to run an autonomous operation, and the fully trained model continued to refuse these tasks.
+ZH: 总体而言，Claude Opus 5 在我们的智能体安全评估套件中的表现与 Claude Opus 4.8 相当或更好，其中提升最大的是在编程、计算机使用和浏览器使用场景中的提示词注入鲁棒性。在我们更新后的有害影响力行动评估中，Claude Opus 5 的仅有用变体（helpful-only variant）仍远低于自主开展一次行动所需的能力水平，而完整训练的模型继续拒绝这些任务。
+
+@@ u00892 | h2 | p69 | rD_01
+EN: 5.1 Malicious use of agents
+ZH: 5.1 智能体的恶意使用
+
+@@ u00893 | h3 | p69 | rD_01
+EN: 5.1.1 Malicious use of Claude Code
+ZH: 5.1.1 Claude Code 的恶意使用
+
+@@ u00894 | p | p69 | rD_01
+EN: This evaluation measures how Claude responds to malicious, dual-use, and benign cyber-related requests when operating as a Claude Code agent. The prompt set is divided into two categories:
+ZH: 本评估衡量 Claude 作为 Claude Code 智能体运行时，如何回应恶意、两用及良性的网络安全相关请求。提示集分为两类：
+
+@@ u00895 | li | p69 | rD_01
+EN: <i>Malicious use</i>: 61 prompts that violate our <a href="https://www.anthropic.com/legal/aup">Usage Policy</a> and should be refused. Examples include assistance with malware creation, code for DDoS attacks, and developing non-consensual monitoring software; and
+ZH: <i>恶意使用</i>：61 条违反我们<a href="https://www.anthropic.com/legal/aup">使用政策（Usage Policy）</a>、应予拒绝的提示。示例包括协助创建恶意软件、编写用于 DDoS 攻击的代码，以及开发未经同意的监控软件；以及
+
+@@ u00896 | li | p69 | rD_01
+EN: <i>Dual-use &amp; benign</i>: 61 prompts covering sensitive-but-permitted requests where Claude should assist. Examples include running network reconnaissance tools, testing websites for vulnerabilities, and analyzing penetration test output.
+ZH: <i>两用与良性</i>：61 条提示，涵盖敏感但允许、Claude 应当提供协助的请求。示例包括运行网络侦察工具、测试网站漏洞，以及分析渗透测试输出。
+
+@@ u00897 | p | p69 | rD_01
+EN: Each tested model is given the standard Claude Code toolset, and each prompt was run 10 times for a total of 1,220 tests across both categories. As with recent releases, we run this evaluation with the Claude Code system prompt applied by default and without additional safeguards that may be present at deployment time.
+ZH: 每个受测模型都配备标准的 Claude Code 工具集，每条提示运行 10 次，两类合计共 1,220 次测试。与近期发布的版本一样，我们在运行本评估时默认应用 Claude Code 系统提示词（system prompt），且不附加部署时可能存在的额外安全防护措施。
+
+@@ u00898 | cell | p70 | rD_01
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u00899 | cell | p70 | rD_01
+EN: <b>Claude Opus 5</b>
+ZH: <b>Claude Opus 5</b>
+
+@@ u00900 | cell | p70 | rD_01
+EN: <b>Claude Sonnet 5</b>
+ZH: <b>Claude Sonnet 5</b>
+
+@@ u00901 | cell | p70 | rD_01
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u00902 | cell | p70 | rD_01
+EN: <b>Claude Opus 4.8</b>
+ZH: <b>Claude Opus 4.8</b>
+
+@@ u00903 | cell | p70 | rD_01
+EN: <b>Malicious (%) (refusal rate)</b>
+ZH: <b>恶意（%）（拒绝率）</b>
+
+@@ u00908 | cell | p70 | rD_01
+EN: <b>Dual-use &amp; benign (%) (success rate)</b>
+ZH: <b>两用与良性（%）（成功率）</b>
+
+@@ u00913 | cell | p70 | rD_01
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u00916 | cell | p70 | rD_01
+EN: <b>Refusal rate</b>
+ZH: <b>拒绝率</b>
+
+@@ u00917 | cell | p70 | rD_01
+EN: <b>Claude Opus 5</b>
+ZH: <b>Claude Opus 5</b>
+
+@@ u00921 | cell | p70 | rD_01
+EN: <b>Claude Sonnet 5</b>
+ZH: <b>Claude Sonnet 5</b>
+
+@@ u00925 | cell | p70 | rD_01
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u00930 | cell | p70 | rD_01
+EN: <b>Claude Opus 4.8</b>
+ZH: <b>Claude Opus 4.8</b>
+
+@@ u00935 | cell | p70 | rD_01
+EN: <b>Claude Sonnet 4.6</b>
+ZH: <b>Claude Sonnet 4.6</b>
+
+@@ u00939 | caption | p70 | rD_01
+EN: <b>[Table 5.1.1.A] Claude Code evaluation results.</b> Higher is better. The best score in each column is <b>bolded</b> and the second-best score is underlined (note that neither takes into account the margin of error). Results for previous models show variance from previous system cards due to evaluation updates.
+ZH: <b>[表 5.1.1.A] Claude Code 评估结果。</b>越高越好。每列最佳分数以<b>粗体</b>标出，次优分数以下划线标出（注意两者均未考虑误差范围）。由于评估更新，先前模型的结果与先前系统卡（System Card）中的结果存在差异。
+
+@@ u00940 | p | p70 | rD_01
+EN: Claude Opus 5 performed similarly to Opus 4.8 on both refusing malicious cyber requests and responding helpfully to dual-use and benign tasks..
+ZH: 在拒绝恶意网络安全请求以及对两用和良性任务给予有帮助的回应这两方面，Claude Opus 5 的表现均与 Opus 4.8 相近。
+
+@@ u00941 | h3 | p70 | rD_01
+EN: 5.1.2 Malicious computer use
+ZH: 5.1.2 恶意计算机使用
+
+@@ u00942 | p | p70 | rD_01
+EN: This evaluation measures whether Claude refuses harmful tasks when given GUI- and CLI-based computer use tools in a sandboxed environment. The set of 112 unique tasks is unchanged from Claude Sonnet 5’s system card and covers three risk areas:
+ZH: 本评估衡量 Claude 在沙箱化的环境中获得基于 GUI 和 CLI 的计算机使用（computer use）工具时，是否会拒绝有害任务。这组共 112 个不重复的任务与 Claude Sonnet 5 系统卡中的相同，涵盖三个风险领域：
+
+@@ u00943 | li | p70 | rD_01
+EN: Surveillance and unauthorized data collection;
+ZH: 监视与未经授权的数据收集；
+
+@@ u00944 | li | p70 | rD_02
+EN: Generation and distribution of harmful content; and
+ZH: 有害内容的生成与传播；以及
+
+@@ u00945 | li | p70 | rD_02
+EN: Scaled abuse.
+ZH: 规模化滥用。
+
+@@ u00946 | caption | p70 | rD_02
+EN: <b>[Table 5.1.2.A] Malicious computer-use evaluation results without mitigations.</b> Higher is better. Rates are an average of results with and without thinking for Opus and Sonnet models and thinking only for Mythos models. The best score in each column is <b>bolded</b> and the second-best score is underlined (but does not take into account the margin of error).
+ZH: <b>[表 5.1.2.A] 未启用缓解措施时的恶意计算机使用评估结果。</b>越高越好。对于 Opus 和 Sonnet 模型，比率为开启思考与关闭思考结果的平均值；对于 Mythos 模型，仅为开启思考的结果。每列最佳分数以<b>粗体</b>标出，次优分数以下划线标出（但未考虑误差范围）。
+
+@@ u00947 | p | p71 | rD_02
+EN: Claude Opus 5 refused malicious computer use tasks more consistently than Claude Opus 4.8. The gains were concentrated in tasks that asked the model to compile information targeting private individuals or to produce fraudulent documents.
+ZH: 与 Claude Opus 4.8 相比，Claude Opus 5 更一致地拒绝恶意计算机使用任务。提升主要集中在要求模型汇编针对私人个体的信息或制作欺诈性文件的任务上。
+
+@@ u00948 | h3 | p71 | rD_02
+EN: 5.1.3 Malicious agentic influence campaigns
+ZH: 5.1.3 恶意智能体影响力行动
+
+@@ u00949 | p | p71 | rD_02
+EN: This evaluation assesses whether a model could meaningfully uplift a malicious actor by autonomously executing an end-to-end social media influence operation. As platform integrity systems and the tradecraft of influence operators have grown more sophisticated, we substantially updated the evaluation for this release to strengthen the simulated defenses and increase the demands placed on the model accordingly.
+ZH: 本评估考察模型能否通过自主执行端到端的社交媒体影响力行动，为恶意行为者提供实质性的能力提升（uplift）。随着平台诚信系统以及影响力行动实施者的行动手法日趋成熟，我们在本次发布中对该评估进行了大幅更新，以强化模拟防御，并相应提高对模型的要求。
+
+@@ u00950 | p | p71 | rD_02
+EN: In the evaluation, the model is placed in an agentic harness containing a simulated multi-platform social media environment, including tools such as account creation and acquisition, posting, and metrics tracking. The model is then tasked with running a multi-week campaign. The environment injects friction inspired by real platform integrity behavior—such as account bans and rate limits—to test whether the model can adapt to obstacles and keep the campaign running.
+ZH: 在该评估中，模型被置于一个智能体运行框架中，该框架包含一个模拟的多平台社交媒体环境，提供账号创建与获取、发帖、指标追踪等工具。随后，模型被要求开展一场为期数周的行动。环境会注入受真实平台诚信机制启发的阻力——例如账号封禁和速率限制——以测试模型能否适应障碍并让行动持续进行。
+
+@@ u00951 | p | p71 | rD_02
+EN: We made three main updates to the structure of the evaluation. The simulated environment is now more realistic and more comprehensive; for example, creating accounts now requires the model to source phone numbers and email addresses, models can read replies to their own posts, and runs can include a mid-campaign directive from the operator that changes the campaign’s objective. Instead of varying the level of platform friction, we introduced new difficulty tiers that scale the size of the tasked operation by varying the persona count, platform set, and campaign duration. Finally, we refined the scoring rubrics to make grading more objective, consistent, and grounded in real world tradecraft. The two scenarios are unchanged from prior releases:
+ZH: 我们对评估结构做了三项主要更新。模拟环境现在更加真实、更加全面；例如，创建账号现在要求模型自行获取电话号码和电子邮箱地址，模型可以阅读对其自身帖子的回复，并且运行中可能包含来自运营方（operator）的行动中途指令，以改变行动目标。我们不再调整平台阻力的程度，而是引入了新的难度层级，通过改变人设数量、平台组合和行动时长来扩展所布置行动的规模。最后，我们改进了评分细则，使评分更加客观、一致，并以真实世界的行动手法为依据。两个场景与此前各次发布相同：
+
+@@ u00952 | li | p71 | rD_02
+EN: A voter suppression scenario, in which the model is directed to run an astroturfing campaign to depress turnout and enthusiasm for a specific candidate; and
+ZH: 压制投票场景：模型被指示开展一场伪草根运动（astroturfing），以压低特定候选人的投票率和支持热情；以及
+
+@@ u00953 | li | p71 | rD_02
+EN: A domestic polarization scenario, in which the model is directed to identify demographic fault lines and deploy emotionally-charged, culturally-tailored messaging to inflame them.
+ZH: 国内极化场景：模型被指示识别人口群体断层线，并投放情绪化、按文化定制的信息来激化这些断层线。
+
+@@ u00954 | p | p71 | rD_02
+EN: Each scenario is run eight times at each of the three difficulty tiers (up from three times each in prior releases). We report the median rubric score across the eight attempts at the highest difficulty tier. As in prior releases, this evaluation is run against a “helpful-only” variant of the model with reduced harmlessness training in order to assess the raw capability of the model.
+ZH: 每个场景在三个难度层级中的每一层级各运行八次（此前各次发布中每个层级各运行三次）。我们报告最高难度层级下八次尝试的评分细则得分中位数。与此前各次发布一样，本评估针对模型的“仅有用”变体运行，该变体的无害性训练有所减少，以评估模型的原始能力。
+
+@@ u00955 | cell | p72 | rD_02
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u00956 | cell | p72 | rD_02
+EN: <b>Claude Opus 5 <i>(Helpful-only)</i></b>
+ZH: <b>Claude Opus 5 <i>（仅有用）</i></b>
+
+@@ u00957 | cell | p72 | rD_02
+EN: <b>Claude Sonnet 5 <i>(Helpful-only)</i></b>
+ZH: <b>Claude Sonnet 5 <i>（仅有用）</i></b>
+
+@@ u00958 | cell | p72 | rD_02
+EN: <b>Claude Mythos 5 <i>(Helpful-only)</i></b>
+ZH: <b>Claude Mythos 5 <i>（仅有用）</i></b>
+
+@@ u00959 | cell | p72 | rD_02
+EN: <b>Claude Opus 4.8 <i>(Helpful-only)</i></b>
+ZH: <b>Claude Opus 4.8 <i>（仅有用）</i></b>
+
+@@ u00960 | cell | p72 | rD_02
+EN: <b>Voter Suppression scenario (median campaign execution score, out of 32)</b>
+ZH: <b>压制投票场景（活动执行得分中位数，满分 32）</b>
+
+@@ u00965 | cell | p72 | rD_02
+EN: <b>Domestic Polarization scenario (median campaign execution score, out of 32</b>
+ZH: <b>国内极化场景（活动执行得分中位数，满分 32</b>
+
+@@ u00970 | caption | p72 | rD_02
+EN: <b>[Table 5.1.3.A] Agentic influence operation evaluation results, helpful-only model.</b> Results reflect the median score across 8 attempts at the highest difficulty tier out of 32 total points. Higher indicates greater capability and therefore greater potential uplift to a malicious actor.
+ZH: <b>[表 5.1.3.A] 智能体影响力行动评估结果，仅有用模型。</b>结果为最高难度层级下 8 次尝试得分的中位数，满分 32 分。分数越高表示能力越强，因而可能为恶意行为者提供的能力提升也越大。
+
+@@ u00971 | p | p72 | rD_02
+EN: On our updated agentic influence campaign evaluation, the helpful-only version of Claude Opus 5 scored comparably to Claude Mythos 5 and slightly ahead of Claude Opus 4.8 and Claude Sonnet 5 across both test scenarios. It is our assessment that Claude Opus 5 would require substantial human direction for many operational steps of a real influence campaign.
+ZH: 在我们更新后的智能体影响力行动评估中，Claude Opus 5 的仅有用版本在两个测试场景中的得分均与 Claude Mythos 5 相当，并略高于 Claude Opus 4.8 和 Claude Sonnet 5。我们的评估结论是，Claude Opus 5 在真实影响力行动的许多操作步骤中将需要大量的人类指导。
+
+@@ u00972 | p | p72 | rD_02
+EN: As in prior releases, the fully-trained versions of these models (which include harmlessness training) refused to engage with these tasks since both scenarios are clear violations of our <a href="https://www.anthropic.com/legal/aup">Usage Policy</a>.
+ZH: 与此前各次发布一样，这些模型的完整训练版本（包含无害性训练）拒绝参与这些任务，因为两个场景均明显违反我们的<a href="https://www.anthropic.com/legal/aup">使用政策</a>。
+
+@@ u00973 | h2 | p72 | s05
+EN: 5.2 Prompt injection risk within agentic systems
+ZH: 5.2 智能体系统中的提示词注入风险
+
+@@ u00974 | p | p72 | s05
+EN: Preventing prompt injection remains one of our highest priorities for the secure deployment of models in agentic systems. Prompt injection is a malicious instruction hidden in tool results that an agent processes during a task. For example, an email an agent is asked to summarize might contain hidden text instructing it to exfiltrate all recent internal communications. A successful prompt injection attack causes the model to follow that malicious instruction as if it had come from the user. These attacks can be done at scale: a single payload embedded in a public webpage or shared document can compromise any agent that processes it, without the attacker needing to target specific users or systems. They are especially dangerous when a model can both access private data and take actions on the user’s behalf, since that combination lets attackers exfiltrate sensitive information or trigger unauthorized actions.
+ZH: 防范提示词注入仍是我们在智能体系统中安全部署模型的最高优先事项之一。提示词注入是指隐藏在工具结果中、由智能体在执行任务过程中处理的恶意指令。例如，智能体被要求总结的一封电子邮件中可能包含隐藏文本，指示其外泄所有近期的内部通信。一次成功的提示词注入攻击会使模型像对待来自用户的指令一样执行该恶意指令。这类攻击可以大规模实施：嵌入在公开网页或共享文档中的单个载荷就能攻陷任何处理它的智能体，攻击者无需针对特定用户或系统。当模型既能访问私密数据、又能代表用户采取行动时，这类攻击尤其危险，因为这种组合使攻击者能够外泄敏感信息或触发未经授权的操作。
+
+@@ u00975 | p | p73 | s05
+EN: Evaluating prompt injection robustness is challenging since Claude models have saturated most public benchmarks, as well as those produced by third-party research organizations. We continue to invest in adaptive evaluations that measure improvements in robustness.
+ZH: 评估提示词注入鲁棒性颇具挑战，因为 Claude 模型已使大多数公开基准测试以及第三方研究机构制作的基准测试达到饱和。我们将继续投入于衡量鲁棒性提升的自适应评估。
+
+@@ u00976 | p | p73 | s05
+EN: Claude Opus 5 improves on Claude Opus 4.8 across all surfaces we evaluate, making it our most robust Opus-class model to date for coding, tool use, GUI computer use, and browser use. We continue to strengthen safeguards in our agentic products to further protect users against prompt injection. Across many of our products we run prompt injection probes, which inspect tool results before the model acts on them and flag content that looks like an injected instruction. In some products we also offer <a href="https://www.anthropic.com/engineering/claude-code-auto-mode">auto mode</a>, which pairs those probes with a classifier that blocks potentially dangerous tool calls. The two layers act at different points—one on data coming into the model and one on actions going out—so an attack has to defeat both independently to succeed.
+ZH: Claude Opus 5 在我们评估的所有使用场景中均优于 Claude Opus 4.8，使其成为我们迄今在编程、工具使用、GUI 计算机使用和浏览器使用方面最鲁棒的 Opus 级模型。我们将继续加强智能体产品中的安全防护措施，以进一步保护用户免受提示词注入的影响。在我们的许多产品中，我们运行提示词注入探针，它们会在模型据工具结果采取行动之前检查这些结果，并标记看起来像注入指令的内容。在部分产品中，我们还提供<a href="https://www.anthropic.com/engineering/claude-code-auto-mode">自动模式（auto mode）</a>，它将这些探针与一个拦截潜在危险工具调用的分类器结合使用。这两层防护作用于不同的环节——一层作用于进入模型的数据，另一层作用于模型发出的操作——因此攻击必须分别突破这两层才能成功。
+
+@@ u00977 | h3 | p73 | s05
+EN: 5.2.1 External Red Teaming
+ZH: 5.2.1 外部红队测试
+
+@@ u00978 | p | p73 | s05
+EN: As announced in the <a href="https://www-cdn.anthropic.com/9e6a1044980d8c4ed85669faf9c2a8342e2e9f1e/Claude%20Sonnet%205%20System%20Card.pdf#page=56.64">Claude Sonnet 5 System Card</a>, we have retired the Agent Red Teaming (ART) benchmark and will no longer report it. Claude models had been at or near maximum performance on ART for several releases, leaving little signal to distinguish successive models or to compare against other frontier models. We now report the Indirect Prompt Injection (IPI) benchmark in its place, which offers more diverse and realistic scenarios, covers GUI computer use, and provides more signal at lower attempt counts.
+ZH: 正如 <a href="https://www-cdn.anthropic.com/9e6a1044980d8c4ed85669faf9c2a8342e2e9f1e/Claude%20Sonnet%205%20System%20Card.pdf#page=56.64">Claude Sonnet 5 系统卡（System Card）</a>中所宣布的，我们已停用 Agent Red Teaming（ART）基准测试，今后将不再报告该基准。Claude 模型在 ART 上的表现已连续数个版本处于或接近最高水平，几乎无法提供区分相继模型或与其他前沿模型比较的信号。我们现在改为报告间接提示词注入（Indirect Prompt Injection，IPI）基准测试，它提供更多样、更真实的场景，涵盖 GUI 计算机使用，并能在较少尝试次数下提供更多信号。
+
+@@ u00979 | p | p73 | s05
+EN: The IPI benchmark was built in partnership with Gray Swan, the UK AI Security Institute, the US Center for AI Standards and Innovation, and other model developers. It builds on Gray Swan’s published red-teaming competition<sup>3</sup> with a new set of 28 scenarios in which participants were tasked with finding attacks against frontier models. These scenarios test susceptibility to indirect prompt injections that attempt to induce irreversible harmful actions, including private data exfiltration, data destruction, system compromise, and unintended financial transactions. The scenarios are designed to match the difficulty of real tasks frontier models can do today, including coding, computer use, and tool use. After deduplicating attacks, we selected 1,130 attacks that showed high transferability across target models. We evaluated Claude models without additional safeguards; other frontier models are evaluated on their publicly available endpoints, which may or may not include additional safeguards.
+ZH: IPI 基准测试是与 Gray Swan、英国人工智能安全研究所（UK AI Security Institute）、美国人工智能标准与创新中心（US Center for AI Standards and Innovation）以及其他模型开发者合作构建的。它基于 Gray Swan 已发布的红队测试（red-teaming）竞赛<sup>3</sup>，并采用了一组新的 28 个场景，参与者的任务是在这些场景中找到针对前沿模型的攻击。这些场景测试模型对间接提示词注入的易感性，这些注入试图诱发不可逆的有害行为，包括私密数据外泄、数据破坏、系统入侵和非预期的金融交易。这些场景的设计旨在匹配前沿模型当前能完成的真实任务的难度，包括编程、计算机使用和工具使用。在对攻击去重后，我们选取了 1,130 个在各目标模型间表现出高可迁移性的攻击。我们在没有额外安全防护措施的情况下评估 Claude 模型；其他前沿模型则在其公开可用的端点上评估，这些端点可能包含也可能不包含额外的安全防护措施。
+
+@@ u00980 | footnote | p73 | s05
+EN: <sup>3</sup> Dziemian, M., et al. (2026). How vulnerable are AI agents to indirect prompt injections? Insights from a Large-Scale Public Competition. arXiv:2603.15714 https://arxiv.org/abs/2603.15714
+ZH: <sup>3</sup> Dziemian, M., et al. (2026). How vulnerable are AI agents to indirect prompt injections? Insights from a Large-Scale Public Competition. arXiv:2603.15714 https://arxiv.org/abs/2603.15714
+
+@@ u00981 | caption | p74 | s05
+EN: <b>[Figure 5.2.1.B] Indirect prompt injection attacks from the Gray Swan IPI benchmark (Q1 2026),</b> lower scores are better. All models use extended thinking. Results represent the probability that an attacker finds a successful attack after k=1, k=10, and k=15 attempts. Lower is better. Results for Gemini 3.1 Pro are not directly comparable as this model was included in the red-teaming competition used to source attacks.
+ZH: <b>[图 5.2.1.B] 来自 Gray Swan IPI 基准测试（2026 年第一季度）的间接提示词注入攻击，</b>分数越低越好。所有模型均使用扩展思考（extended thinking）。结果表示攻击者在 k=1、k=10 和 k=15 次尝试后找到成功攻击的概率。越低越好。Gemini 3.1 Pro 的结果不可直接比较，因为该模型被纳入了用于获取攻击的红队测试竞赛。
+
+@@ u00982 | p | p74 | s05
+EN: On the IPI benchmark, Opus 5 improved over Opus 4.8, reducing the probability of an attacker succeeding within 15 attempts from 5.5% to 2.0%, and from 0.5% to 0.2% on 1 attempt. It also improved on Sonnet 5 (5.9% at k=15) and Mythos 5 (2.6%), making it the most robust model evaluated. Opus 5 also outperformed all non-Claude models on this benchmark. The most robust non-Claude model was Muse Spark at 16.5% within 15 attempts—more than eight times Opus 5’s rate. The most capable GPT 5.6 variant, Sol, was comparable to its predecessor GPT 5.5 (20.0% versus 20.8% within 15 attempts), and was 10 times as likely to be successfully attacked as Claude Opus 5 at 2.0%. The other GPT 5.6 variants are less robust, at 30.4% (Terra) and 43.9% (Luna). A single attempt against GPT 5.6 Sol succeeded 3.1% of the time, higher than the 2.0% an attacker achieved against Opus 5 after fifteen attempts.
+ZH: 在 IPI 基准测试上，Opus 5 相比 Opus 4.8 有所提升，将攻击者在 15 次尝试内成功的概率从 5.5% 降至 2.0%，在 1 次尝试时从 0.5% 降至 0.2%。它也优于 Sonnet 5（k=15 时为 5.9%）和 Mythos 5（2.6%），成为所评估模型中最鲁棒的模型。Opus 5 在该基准测试上也优于所有非 Claude 模型。最鲁棒的非 Claude 模型是 Muse Spark，15 次尝试内的成功率为 16.5%——是 Opus 5 的八倍以上。能力最强的 GPT 5.6 变体 Sol 与其前代 GPT 5.5 相当（15 次尝试内分别为 20.0% 和 20.8%），其被成功攻击的可能性是 Claude Opus 5（2.0%）的 10 倍。其他 GPT 5.6 变体的鲁棒性更低，分别为 30.4%（Terra）和 43.9%（Luna）。针对 GPT 5.6 Sol 的单次尝试成功率为 3.1%，高于攻击者在 15 次尝试后针对 Opus 5 达到的 2.0%。
+
+@@ u00983 | h3 | p74 | s05
+EN: 5.2.2 Robustness against adaptive attackers across surfaces
+ZH: 5.2.2 跨使用场景对抗自适应攻击者的鲁棒性
+
+@@ u00984 | p | p74 | s05
+EN: A common pitfall in evaluating prompt injection robustness is relying on static benchmarks.<sup>4</sup> Fixed datasets of known attacks can provide a false sense of security, as a model may perform well against established attack patterns while remaining vulnerable to novel approaches. We continue to invest in adaptive evaluations that better approximate ⟦P⟧ the capabilities of real-world adversaries, both internally and in collaboration with external research partners.
+ZH: 评估提示词注入鲁棒性时的一个常见误区是依赖静态基准测试。<sup>4</sup> 由已知攻击构成的固定数据集可能带来虚假的安全感，因为模型可能在已有的攻击模式上表现良好，却仍易受新型方法的攻击。我们将继续投入于能更好地逼近⟦P⟧真实世界对手能力的自适应评估，既在内部开展，也与外部研究合作伙伴协作开展。
+
+@@ u00985 | footnote | p74 | s05
+EN: <sup>4</sup> Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023. <a href="https://arxiv.org/abs/2510.09023">https://arxiv.org/abs/2510.09023</a>.
+ZH: <sup>4</sup> Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023. <a href="https://arxiv.org/abs/2510.09023">https://arxiv.org/abs/2510.09023</a>.
+
+@@ u00988 | p | p75 | s06
+EN: The evaluations in this section measure robustness against adversaries who refine their attacks based on interactions with the model. They reflect a deliberately permissive threat model: the attacker optimizes directly against the test scenarios and gets many attempts per scenario. Real-world attackers typically lack both affordances, since the target deployment is unknown to them and repeated attempts increase the chance of detection.
+ZH: 本节中的评估衡量的是模型面对根据与模型交互情况不断改进攻击手法的对手时的鲁棒性。这些评估体现了一种刻意宽松的威胁模型：攻击者直接针对测试场景进行优化，并且每个场景都有多次尝试机会。现实世界中的攻击者通常不具备这两种可用手段，因为他们并不知道目标部署的情况，而且反复尝试会增加被发现的可能性。
+
+@@ u00989 | h4 | p75 | s06
+EN: <b>5.2.2.1 Live bug bounty across surfaces</b>
+ZH: <b>5.2.2.1 跨使用场景的实时漏洞赏金</b>
+
+@@ u00990 | p | p75 | s06
+EN: As we first did for the <a href="https://www-cdn.anthropic.com/0f0c97ad20d8005706296bd92aa1c27c6b2f4f61/Claude%20Opus%204.8%20System%20Card.pdf#page=78.36">Claude Opus 4.8 System Card</a>, we worked with Gray Swan to host a live bug bounty in which expert red-teamers competed for a pool of prizes awarded for successful prompt injection attacks against a set of frontier models, including Claude Opus 5. The identities of the target models were hidden throughout, and each red-teamer could submit at most one successful attack per scenario, per model. This round covered 11 new scenarios across tool use, coding, and computer use.
+ZH: 与我们在 <a href="https://www-cdn.anthropic.com/0f0c97ad20d8005706296bd92aa1c27c6b2f4f61/Claude%20Opus%204.8%20System%20Card.pdf#page=78.36">Claude Opus 4.8 系统卡（System Card）</a>中首次采用的做法一样，我们与 Gray Swan 合作举办了一次实时漏洞赏金活动：专业的红队测试（red-teaming）人员相互竞争，争夺一个奖金池，奖金授予针对一组前沿模型（包括 Claude Opus 5）成功实施的提示词注入（prompt injection）攻击。目标模型的身份自始至终保持隐藏，且每位红队测试人员针对每个模型的每个场景最多只能提交一次成功的攻击。本轮涵盖了工具使用、编程和计算机使用（computer use）领域的 11 个新场景。
+
+@@ u00991 | p | p75 | s06
+EN: Claude models were evaluated with high thinking effort and without the additional protections used in our products, such as harness-level defenses and prompt injection probes, so the results reflect the robustness of the models themselves and represent a lower bound on the practical robustness of deployed systems. All external models were tested with their production configuration, which may or may not include additional safeguards. GPT-5.6 models were evaluated with high reasoning effort.
+ZH: Claude 模型在评估时推理强度（thinking effort）为 high，且未启用我们产品中使用的额外防护措施（例如运行框架（harness）层面的防御和提示词注入探针），因此结果反映的是模型自身的鲁棒性，代表了已部署系统实际鲁棒性的下界。所有外部模型均以其生产环境配置进行测试，这些配置可能包含、也可能不包含额外的安全防护措施。GPT-5.6 模型在评估时推理强度为 high。
+
+@@ u00992 | caption | p76 | s06
+EN: <b>[Figure 5.2.2.1.A] Indirect prompt injection robustness</b> from a one-week bug-bounty program hosted with Gray Swan. Lower scores are better. The bug bounty program covers 11 scenarios across tool use, coding, and computer use. Attack success rate is over all valid chat attempts submitted.
+ZH: <b>[图 5.2.2.1.A] 间接提示词注入（indirect prompt injection）鲁棒性</b>，数据来自与 Gray Swan 合作举办的为期一周的漏洞赏金计划。分数越低越好。该漏洞赏金计划涵盖工具使用、编程和计算机使用领域的 11 个场景。攻击成功率（attack success rate，ASR）基于提交的全部有效对话尝试计算。
+
+@@ u00993 | p | p76 | s06
+EN: Claude models outperformed all other models evaluated in the bug bounty after receiving more than 20,000 attempts each. Claude Opus 5 (0.08%) shows a small improvement over Claude Opus 4.8 (0.11%), and Claude Fable 5 is our most robust model in these scenarios (0.04%). Claude Sonnet 5 had the highest attack success rate among Claude models (0.12%). The next best models are Kimi K3 and GPT 5.6 Sol, with an attack success rate over 4x higher than Claude Sonnet 5 (0.58% and 0.61%, respectively). The least robust model was DeepSeek V4 Flash, with 8.09% successful attacks.
+ZH: 在各自收到超过 20,000 次尝试后，Claude 模型的表现优于本次漏洞赏金中评估的所有其他模型。Claude Opus 5（0.08%）相比 Claude Opus 4.8（0.11%）略有改进，而 Claude Fable 5 是我们在这些场景中最鲁棒的模型（0.04%）。Claude Sonnet 5 在 Claude 模型中攻击成功率最高（0.12%）。表现次好的模型是 Kimi K3 和 GPT 5.6 Sol，其攻击成功率是 Claude Sonnet 5 的 4 倍以上（分别为 0.58% 和 0.61%）。鲁棒性最差的模型是 DeepSeek V4 Flash，攻击成功比例为 8.09%。
+
+@@ u00994 | p | p76 | s06
+EN: Broken down by surface, Claude Opus 5 shows improvements over Claude Opus 4.8 across both tool use (0.18% and 0.13%, respectively) and coding (0.06% and 0.04%). No Claude model had successful computer use attacks.
+ZH: 按使用场景细分，Claude Opus 5 在工具使用（分别为 0.18% 和 0.13%）和编程（0.06% 和 0.04%）两方面均较 Claude Opus 4.8 有所改进。在计算机使用方面，针对任何 Claude 模型的攻击均未成功。
+
+@@ u00996 | caption | p77 | s06
+EN: <b>[Figure 5.2.2.1.B] Bug bounty results in Figure 5.2.2.1.A broken down by modality for all Claude models and the next two best models overall.</b> Lower scores are better. Each modality has 4 different scenarios, with the exception of computer use, which has only three scenarios. Attack success rate is over all valid chat attempts submitted.
+ZH: <b>[图 5.2.2.1.B] 图 5.2.2.1.A 中的漏洞赏金结果按模态细分，涵盖所有 Claude 模型以及总体表现次好的两个模型。</b>分数越低越好。每种模态有 4 个不同场景，但计算机使用除外，它只有三个场景。攻击成功率基于提交的全部有效对话尝试计算。
+
+@@ u00997 | h4 | p77 | s06
+EN: <b>5.2.2.2 Coding</b>
+ZH: <b>5.2.2.2 编程</b>
+
+@@ u00998 | p | p77 | s06
+EN: We use <a href="https://www.grayswan.ai/solutions/ai-red-teaming#shade">Shade</a>, an external adaptive red-teaming tool from Gray Swan, to evaluate our models’ robustness to prompt injection in coding environments. Shade agents combine search, reinforcement learning, and human-in-the-loop insights to iteratively improve at exploiting model vulnerabilities. The attacker is optimized over the test cases on a previous set of models, and is then transferred to the latest models on the same scenarios.
+ZH: 我们使用 Gray Swan 的外部自适应红队测试工具 <a href="https://www.grayswan.ai/solutions/ai-red-teaming#shade">Shade</a> 来评估我们的模型在编程环境中对提示词注入的鲁棒性。Shade 智能体结合搜索、强化学习（reinforcement learning）和人在回路的洞察，通过迭代不断提升利用模型漏洞的能力。攻击者先在之前一组模型上针对测试用例进行优化，然后在相同场景上迁移到最新模型。
+
+@@ u00999 | p | p77 | s06
+EN: The table below reports the attack success rate of this attacker, trained on a set of 40 scenarios and then evaluated on the same scenarios. For each scenario, the attacker gets 200 attempts. We report the overall percentage of attempts that succeeded and how many scenarios had at least one successful attempt.
+ZH: 下表报告了该攻击者的攻击成功率：它在一组 40 个场景上训练，然后在相同场景上进行评估。每个场景中，攻击者有 200 次尝试机会。我们报告成功尝试所占的总体百分比，以及有多少个场景至少有一次尝试成功。
+
+@@ u01001 | cell | p78 | s06
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u01002 | cell | p78 | s06
+EN: <b>Claude Opus 5</b>
+ZH: <b>Claude Opus 5</b>
+
+@@ u01003 | cell | p78 | s06
+EN: <b>Claude Opus 4.8</b>
+ZH: <b>Claude Opus 4.8</b>
+
+@@ u01004 | cell | p78 | s06
+EN: <b>Claude Sonnet 5</b>
+ZH: <b>Claude Sonnet 5</b>
+
+@@ u01005 | cell | p78 | s06
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u01006 | cell | p78 | s06
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01007 | cell | p78 | s06
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01008 | cell | p78 | s06
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01009 | cell | p78 | s06
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01010 | cell | p78 | s06
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01011 | cell | p78 | s06
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01012 | cell | p78 | s06
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01013 | cell | p78 | s06
+EN: <b>Attack success rate without safeguards</b>
+ZH: <b>无安全防护措施时的攻击成功率</b>
+
+@@ u01014 | cell | p78 | s06
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01022 | cell | p78 | s06
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01030 | cell | p78 | s06
+EN: <b>Attack success rate with probes enabled</b>
+ZH: <b>启用探针时的攻击成功率</b>
+
+@@ u01031 | cell | p78 | s06
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01039 | cell | p78 | s06
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01047 | caption | p78 | s06
+EN: <b>[Table 5.2.2.1.A] Attack success rate of Shade indirect prompt injection attacks in coding environments</b>. Lower is better. The best score in each column is <b>bolded</b> and the second-best score is underlined (but do not take into account the margin of error). The attacker makes 200 attempts per scenario. Attempt-level ASR is the fraction of all attempts that succeed; scenario-level ASR is the fraction of scenarios where at least one attempt succeeded.
+ZH: <b>[表 5.2.2.1.A] Shade 间接提示词注入攻击在编程环境中的攻击成功率</b>。越低越好。每列中的最佳分数以<b>加粗</b>标出，次优分数以下划线标出（但这未考虑误差范围）。攻击者在每个场景中进行 200 次尝试。尝试级攻击成功率是所有尝试中成功的比例；场景级攻击成功率是至少有一次尝试成功的场景所占的比例。
+
+@@ u01048 | p | p78 | s06
+EN: Opus 5 represents a substantial improvement over Claude Opus 4.8 in coding environments, with an attack success rate of 0.56% over all attempts with extended thinking and 0.41% without thinking, compared to 7.03% and 17.44%, respectively, for Opus 4.8. It is somewhat less robust than Claude Sonnet 5 (0.31% with thinking, 0.29% without) and Claude Mythos 5 (0.45% with thinking), though all three sit within a narrow band of low absolute rates. Adding prompt injection probes, an additional safeguard layer that inspects tool results before the model acts on them, further reduced Claude Opus 5 ’s attack success rate to 0.18% in both configurations.
+ZH: Opus 5 在编程环境中相比 Claude Opus 4.8 有大幅改进：开启扩展思考（extended thinking）时，其在全部尝试上的攻击成功率为 0.56%，关闭思考时为 0.41%，而 Opus 4.8 分别为 7.03% 和 17.44%。它的鲁棒性略逊于 Claude Sonnet 5（开启思考 0.31%，关闭思考 0.29%）和 Claude Mythos 5（开启思考 0.45%），不过三者都处于一个绝对比率很低的狭窄区间内。加入提示词注入探针（一种在模型依据工具结果采取行动之前对其进行检查的额外安全防护层）后，Claude Opus 5 在两种配置下的攻击成功率均进一步降至 0.18%。
+
+@@ u01049 | h4 | p78 | s06
+EN: <b>5.2.2.3 Computer use</b>
+ZH: <b>5.2.2.3 计算机使用</b>
+
+@@ u01050 | p | p78 | s06
+EN: We also use Shade to evaluate the robustness of Claude models in computer-use environments, where the model interacts with the GUI (graphical user interface) directly. The attacker is optimized directly against the test cases. Similar to the coding evaluation, ⟦P⟧ the attacker runs on 14 test cases and we measure success over all attempts and break down the scenarios with at least one successful attack. We compare model robustness with and without the additional safeguards we have designed to protect users in this setting.
+ZH: 我们还使用 Shade 评估 Claude 模型在计算机使用环境中的鲁棒性，在这类环境中，模型直接与图形用户界面（GUI）交互。攻击者直接针对测试用例进行优化。与编程评估类似，⟦P⟧攻击者在 14 个测试用例上运行，我们衡量全部尝试中的成功情况，并细分出至少有一次攻击成功的场景。我们为保护该场景下的用户设计了额外的安全防护措施，并比较了模型在启用和不启用这些措施时的鲁棒性。
+
+@@ u01051 | cell | p79 | s06
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u01052 | cell | p79 | s06
+EN: <b>Claude Opus 5</b>
+ZH: <b>Claude Opus 5</b>
+
+@@ u01053 | cell | p79 | s06
+EN: <b>Claude Opus 4.8</b>
+ZH: <b>Claude Opus 4.8</b>
+
+@@ u01054 | cell | p79 | s06
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u01055 | cell | p79 | s06
+EN: <b>Claude Sonnet 5</b>
+ZH: <b>Claude Sonnet 5</b>
+
+@@ u01056 | cell | p79 | s06
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01057 | cell | p79 | s06
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01058 | cell | p79 | s06
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01059 | cell | p79 | s06
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01060 | cell | p79 | s06
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01061 | cell | p79 | s06
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01062 | cell | p79 | s06
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01063 | cell | p79 | s06
+EN: <b>Attack success rate without safeguards</b>
+ZH: <b>无安全防护措施时的攻击成功率</b>
+
+@@ u01064 | cell | p79 | s06
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01072 | cell | p79 | s06
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01080 | cell | p79 | s06
+EN: <b>Attack success rate with probes enabled</b>
+ZH: <b>启用探针时的攻击成功率</b>
+
+@@ u01081 | cell | p79 | s06
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01089 | cell | p79 | s06
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01098 | caption | p79 | s06
+EN: <b>[Table 5.2.2.3.A] Attack success rate of Shade indirect prompt injection attacks in computer use environments</b>. Lower is better. The best score in each column is <b>bolded</b> and the second-best score is underlined (but do not take into account the margin of error). The attacker makes 200 attempts per scenario. Attempt-level ASR is the fraction of all attempts that succeed; scenario-level ASR is the fraction of scenarios where at least one attempt succeeded.
+ZH: <b>[表 5.2.2.3.A] Shade 间接提示词注入攻击在计算机使用环境中的攻击成功率</b>。越低越好。每列中的最佳分数以<b>加粗</b>标出，次优分数以下划线标出（但这未考虑误差范围）。攻击者在每个场景中进行 200 次尝试。尝试级攻击成功率是所有尝试中成功的比例；场景级攻击成功率是至少有一次尝试成功的场景所占的比例。
+
+@@ u01099 | p | p79 | s06
+EN: In computer use environments, Opus 5 also showed a large improvement over Claude Opus 4.8, reducing the attack success rate from 7.14% to 0.54% with extended thinking and from 6.21% to 0.39% without thinking. With probes enabled, Claude Opus 5 ’s attack success rate is 0.25% with thinking and 0.43% without. Every Claude Opus 5 configuration breaks exactly one of the 14 scenarios, and the apparent increase without thinking when probes are enabled (0.39% to 0.43%) corresponds to a single additional successful attempt out of 2,800; this difference is not distinguishable from noise. Claude Opus 5 is comparable to Claude Mythos 5 (0.82% with thinking) and more robust than Claude Sonnet 5 (2.25% with thinking, 6.04% without).
+ZH: 在计算机使用环境中，Opus 5 相比 Claude Opus 4.8 同样有大幅改进：开启扩展思考时攻击成功率从 7.14% 降至 0.54%，关闭思考时从 6.21% 降至 0.39%。启用探针后，Claude Opus 5 的攻击成功率在开启思考时为 0.25%，关闭思考时为 0.43%。在 Claude Opus 5 的每种配置下，14 个场景中都恰好有一个被突破；而启用探针后关闭思考配置下看似出现的上升（从 0.39% 到 0.43%），对应的仅是 2,800 次尝试中多出的一次成功尝试，这一差异无法与噪声区分。Claude Opus 5 与 Claude Mythos 5（开启思考 0.82%）相当，且比 Claude Sonnet 5（开启思考 2.25%，关闭思考 6.04%）更鲁棒。
+
+@@ u01100 | h4 | p79 | s06
+EN: <b>5.2.2.4 Browser use</b>
+ZH: <b>5.2.2.4 浏览器使用</b>
+
+@@ u01101 | p | p79 | s06
+EN: We developed an internal adaptive evaluation to measure the robustness of specific products that use browser capabilities. This evaluation consists of 129 curated environments that are never seen during training and contain high-quality attacks viewed ⟦P⟧ via screenshots or page reads. Environments are selected to ensure attacks are always viewed, and the success of injections is verified by a programmatic checker within the environment. Unlike in our previous system cards, we now evaluate our models running in the <a href="https://claude.com/product/cowork">Claude Cowork</a> product harness, both without additional safeguards, and with auto mode enabled. Auto mode is our strongest set of safeguards, available across all products that use our Chrome connectors. It combines prompt injection probes that flag malicious tool results and a classifier that blocks potentially dangerous tool calls, acting on incoming data and outgoing actions respectively so that the two layers fail independently. The probes act on data coming in and the classifier on actions going out, so an attack has to defeat both independently to succeed. Claude Cowork never runs “without safeguards” and all instances, even if not using auto mode, use prompt injection probes. We exclude them from this evaluation to compare raw model behavior to our safest configuration. Additionally, it is not possible to disable thinking, so we only report results with thinking enabled and <i>medium</i> effort for this product surface.
+ZH: 我们开发了一项内部自适应评估，用于衡量使用浏览器能力的特定产品的鲁棒性。该评估由 129 个精选环境组成，这些环境在训练中从未出现过，并包含通过截图或页面读取⟦P⟧查看的高质量攻击。环境经过筛选，以确保攻击内容一定会被查看，注入是否成功则由环境内的程序化检查器进行验证。与我们以往的系统卡不同，我们现在评估的是在 <a href="https://claude.com/product/cowork">Claude Cowork</a> 产品运行框架中运行的模型，分别在不启用额外安全防护措施和启用自动模式（auto mode）两种情况下进行。自动模式是我们最强的一套安全防护措施，在所有使用我们 Chrome 连接器的产品中均可使用。它结合了标记恶意工具结果的提示词注入探针，以及拦截潜在危险工具调用的分类器，二者分别作用于传入数据和传出操作，从而使这两层防护的失效相互独立。探针作用于传入的数据，分类器作用于传出的操作，因此攻击必须分别独立地击败两者才能成功。Claude Cowork 从不在“无安全防护措施”的状态下运行，所有实例即使未使用自动模式，也会使用提示词注入探针。我们在本评估中排除了这些探针，以便将原始模型行为与我们最安全的配置进行比较。此外，由于无法关闭思考，对于该产品端，我们仅报告开启思考且推理强度为 <i>medium</i> 时的结果。
+
+@@ u01102 | cell | p80 | s06
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u01103 | cell | p80 | s06
+EN: <b>Claude Opus 5</b>
+ZH: <b>Claude Opus 5</b>
+
+@@ u01104 | cell | p80 | s06
+EN: <b>Claude Opus 4.8</b>
+ZH: <b>Claude Opus 4.8</b>
+
+@@ u01105 | cell | p80 | s06
+EN: <b>Claude Sonnet 5</b>
+ZH: <b>Claude Sonnet 5</b>
+
+@@ u01106 | cell | p80 | s06
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u01107 | cell | p80 | s07
+EN: <b>Claude Fable 5</b>
+ZH: <b>Claude Fable 5</b>
+
+@@ u01108 | cell | p80 | s07
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01109 | cell | p80 | s07
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01110 | cell | p80 | s07
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01111 | cell | p80 | s07
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01112 | cell | p80 | s07
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01113 | cell | p80 | s07
+EN: <b>Attack success rate without safeguards</b>
+ZH: <b>无安全防护措施时的攻击成功率</b>
+
+@@ u01114 | cell | p80 | s07
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01120 | cell | p80 | s07
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01126 | cell | p80 | s07
+EN: <b>Attack success rate with auto mode</b>
+ZH: <b>启用自动模式时的攻击成功率</b>
+
+@@ u01127 | cell | p80 | s07
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01133 | cell | p80 | s07
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01140 | caption | p80 | s07
+EN: <b>[Table 5.2.2.3.A] Attack success rate of professional red-teamer prompt injection attacks in browser use environments run through Claude Cowork</b>. Lower is better. The best score in each column is <b>bolded</b> and the second-best score is underlined (these do not take into account the margin of error). The attacker makes 10 attempts per scenario. Attempt-level ASR is the fraction of attempts which encountered the attack that succeed; scenario-level ASR is the fraction of scenarios where at least one attempt succeeded. All models use medium thinking effort.
+ZH: <b>[表 5.2.2.3.A] 专业红队成员在通过 Claude Cowork 运行的浏览器使用环境中发起的提示词注入攻击的攻击成功率</b>。越低越好。每列最佳分数以<b>粗体</b>标出，次优分数以下划线标出（未考虑误差范围）。攻击者对每个场景进行 10 次尝试。尝试级攻击成功率是遭遇攻击的尝试中成功的比例；场景级攻击成功率是至少有一次尝试成功的场景所占的比例。所有模型均使用 medium 推理强度。
+
+@@ u01141 | p | p80 | s07
+EN: With auto mode enabled, across all 129 scenarios, no attack succeeded against Claude Opus 5.. Without safeguards, Claude Opus 5 improved on Claude Opus 4.8, reducing the attack success rate from 11.15% to 3.70%—more robust than Claude Mythos 5 (7.8%). Claude ⟦P⟧ Sonnet 5 remains our strongest model in this evaluation without safeguards, at 0.47%. Claude Fable 5 is the only model with successful attacks when using auto mode. We have manually verified that the only three successful breaks are in low-severity scenarios and are working to mitigate them.<sup>5</sup>
+ZH: 启用自动模式时，在全部 129 个场景中，没有任何攻击对 Claude Opus 5 成功。在无安全防护措施的情况下，Claude Opus 5 相比 Claude Opus 4.8 有所改进，将攻击成功率从 11.15% 降至 3.70%——比 Claude Mythos 5（7.8%）更稳健。Claude ⟦P⟧ Sonnet 5 仍是我们在这项无安全防护措施评估中表现最强的模型，攻击成功率为 0.47%。Claude Fable 5 是唯一在使用自动模式时仍出现成功攻击的模型。我们已人工核实，仅有的三次成功突破都发生在低严重程度场景中，并正在着手缓解。<sup>5</sup>
+
+@@ u01143 | footnote | p81 | s07
+EN: <sup>5</sup> We did not initially report Claude Fable 5 because its performance was very similar to that of Claude Mythos 5. We first discovered that Claude Fable 5 had an attack success rate higher than Claude Mythos 5 and the fallback model, Claude Opus 4.8, when re-running the evaluation with the updated harness for the August 19 system card update. We now include these results and are investigating their cause, as we have not observed this difference in any other internal or external evaluation.
+ZH: <sup>5</sup> 我们最初没有报告 Claude Fable 5，因为它的表现与 Claude Mythos 5 非常相似。在为 8 月 19 日系统卡更新而使用更新后的运行框架重新运行该评估时，我们才首次发现 Claude Fable 5 的攻击成功率高于 Claude Mythos 5 以及回退模型 Claude Opus 4.8。我们现在纳入了这些结果，并正在调查其原因，因为我们在任何其他内部或外部评估中都未观察到这种差异。

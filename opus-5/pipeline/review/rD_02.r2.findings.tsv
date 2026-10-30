@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00949	low	consistency	该评估考察	本评估考察	"This evaluation" rendered 本评估 elsewhere in 5.1 (u00894, u00897, u00942)
+u00954	low	consistency	该评估针对模型	本评估针对模型	Same: unify "this evaluation" as 本评估
+u00951	low	gloss	运营方（operator）	运营方（operator）	Here "operator" is the human running the influence campaign, not the API operator; the 运营方（operator） gloss may suggest the API-operator sense; final pass may reconsider (unchanged)
+u00960	low	consistency	活动执行得分	活动执行得分	Glossary fixes "campaign execution score" as 活动执行得分 while influence "campaign" is 行动 in body text; kept per glossary, flagged for final pass

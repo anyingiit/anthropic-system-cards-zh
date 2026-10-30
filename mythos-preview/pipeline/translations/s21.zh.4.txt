@@ -1,0 +1,45 @@
+@@ u01621
+<b>MMMLU</b>
+
+@@ u01622
+<b>USAMO 2026</b>
+
+@@ u01623
+<b>GraphWalks BFS 256K-1M</b>
+
+@@ u01624
+<b>HLE</b>
+
+@@ u01625
+<b>CharXiv Reasoning</b>
+
+@@ u01626
+<b>OSWorld</b>
+
+@@ u01627
+<b>无工具</b>
+
+@@ u01628
+<b>使用工具</b>
+
+@@ u01629
+<b>无工具</b>
+
+@@ u01630
+<b>使用工具</b>
+
+@@ u01631
+<b>Claude 系列</b>
+
+@@ u01632
+<b>Claude Mythos Preview</b>
+
+@@ u01641
+<b>Claude Opus 4.6</b>
+
+@@ u01650
+<b>其他模型</b>
+
+@@ u01651
+<b>GPT-5.4</b>
+

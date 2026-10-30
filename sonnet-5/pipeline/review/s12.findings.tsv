@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01744	high	meaning	是一项面向复杂项目中长程知识工作的新基准测试，由行业专家构建	是一项新的基准测试，面向由行业专家构建的复杂项目中的长程知识工作	"built by industry experts" modifies the projects, not the benchmark (benchmark is developed by Artificial Analysis)
+u01677	low	readability	进行多步骤排序	按正确顺序执行多个步骤	"multi-step sequencing" means ordering steps correctly; 排序 reads as sorting
+u01656	low	readability	在大量历史美国《财政部公报》文档语料上	在由大量历史美国《财政部公报》文档构成的语料上	stacked modifiers hard to parse

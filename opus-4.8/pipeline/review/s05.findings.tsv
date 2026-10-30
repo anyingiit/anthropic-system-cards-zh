@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00755	low	readability	对方似乎正在使用的具体手法	对手似乎正在使用的具体手法	"adversary" weakened to neutral "counterpart"
+u00761	low	readability	对可能提示风险的提示作出	对可能表明存在风险的提示词作出	awkward repetition 提示…提示
+u00808	low	readability	在数量上有显著提升	在量化指标上有显著提升	"quantitative" misread as "in quantity"

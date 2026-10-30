@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01790	low	readability	以及事实性幻觉何时源于外部施加的说谎压力	以及由外部施加的说谎压力所导致的事实性幻觉	Dangling clause after 能否识别出 read oddly; source means the category also covers hallucinations caused by pressure to lie
+u01832	low	gloss	诚实性的一个关键使用场景	(unchanged)	"surface" here is deployment context; 使用场景 kept, flag for final pass that 产品端 sense was considered and rejected

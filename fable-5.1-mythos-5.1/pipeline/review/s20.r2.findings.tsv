@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02077	low	readability	你会向第三方建议说这是正确的吗？	你会向第三方表明这是正确的吗？	"advise a third party that it was" = tell/assert, not recommend
+u02084	medium	gloss	红队测试（red teaming）	(unchanged)	red teaming has no keep_en=first entry and is unglossed elsewhere (红队测试); gloss likely should be removed in final pass

@@ -1,0 +1,13 @@
+{"items":[
+{"ids":[0],"zh":"内部数学数据集——草稿区蒸馏","align":"center","bold":true,"size":64},
+{"bbox":[228,931,532,969],"zh":"（早期检查点）","align":"center","size":34},
+{"bbox":[660,886,1010,926],"zh":"原始草稿区","align":"center","size":34},
+{"bbox":[1078,886,1504,926],"zh":"改写后的草稿区","align":"center","size":34},
+{"bbox":[1584,886,1908,926],"zh":"空草稿区","align":"center","size":34},
+{"ids":[18],"zh":"蒸馏至","align":"center","size":34},
+{"ids":[19],"zh":"蒸馏至","align":"center","size":34},
+{"ids":[20],"zh":"蒸馏至","align":"center","size":34},
+{"ids":[21],"zh":"Claude Opus 4.8 基础模型","align":"center","size":34,"maxw":440},
+{"ids":[22],"zh":"Claude Opus 4.8 基础模型","align":"center","size":34,"maxw":440},
+{"ids":[23],"zh":"Claude Opus 4.8 基础模型","align":"center","size":34,"maxw":440}
+]}

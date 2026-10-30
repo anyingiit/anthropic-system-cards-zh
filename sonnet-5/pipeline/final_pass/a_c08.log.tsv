@@ -1,0 +1,6 @@
+id	type	what
+u01773	gloss-removed	removed repeated effort/adaptive thinking glosses; 分数->得分 to match sibling captions
+u01618	gloss-added	confidence interval first use
+u01666	gloss-added	bootstrap CI per glossary (was untranslated bootstrap)
+u01668	gloss-added	LLM-as-a-judge first use
+u01656	gloss-added	Treasury Bulletin glossary form

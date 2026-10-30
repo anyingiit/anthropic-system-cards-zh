@@ -1,0 +1,45 @@
+@@ u02502
+CharXiv Reasoning<sup>55</sup> 是一个全面的图表理解评估套件，由取自 arXiv 论文的 2,323 张真实世界图表构建而成，涵盖八个主要科学学科。该基准测试考察模型能否综合复杂科学图表中的视觉信息，以回答需要多步推理的问题。
+
+@@ u02503
+我们在验证集的 1,000 道题目上评估该模型，并对五次运行的分数取平均。在开启自适应思考、max 推理强度且不使用工具的设置下，Claude Opus 4.7 在 CharXiv Reasoning 上得分 82.1%。在开启自适应思考、max 推理强度并使用 Python 工具的设置下，Claude Opus 4.7 得分 91.0%。Claude Opus 4.6 在相同设置下分别得分 69.1% 和 84.7%。
+
+@@ u02504
+<sup>55</sup> Wang, Z., et al. (2024). CharXiv: Charting gaps in realistic chart understanding in multimodal LLMs. arXiv:2406.18521.<a href="https://arxiv.org/abs/2406.18521">https://arxiv.org/abs/2406.18521</a>
+
+@@ u02506
+<b>[图 8.9.2.A] CharXiv Reasoning 分数。</b>各模型在自适应思考和 max 推理强度下评估，分别在使用与不使用 Python 工具的条件下进行。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02507
+8.9.3 ScreenSpot-Pro
+
+@@ u02508
+ScreenSpot-Pro<sup>56</sup> 是一个 GUI 定位基准测试，考察模型能否根据自然语言指令，在专业桌面应用程序的高分辨率截图中精确定位特定的用户界面元素。该基准测试包含 1,581 个由专家标注的任务，涵盖 23 个专业应用程序（包括 IDE、CAD 软件和创意工具），横跨三种操作系统，目标元素平均占屏幕面积不到 0.1%。
+
+@@ u02509
+在开启自适应思考、max 推理强度且不使用工具的设置下，Claude Opus 4.7 在 ScreenSpot-Pro 上得分 79.5%。在开启自适应思考、max 推理强度并使用 Python 工具的设置下，Claude Opus 4.7 得分 87.6%。在相同设置下，Claude Opus 4.6 分别得分 57.7% 和 83.1%。
+
+@@ u02510
+<sup>56</sup> Li, K., et al. (2025). ScreenSpot-Pro: GUI grounding for professional high-resolution computer use. arXiv:2504.07981.<a href="https://arxiv.org/abs/2504.07981">https://arxiv.org/abs/2504.07981</a>
+
+@@ u02512
+<b>[图 8.9.3.A] ScreenSpot-Pro 分数。</b>各模型在自适应思考和 max 推理强度下评估，分别在使用与不使用 Python 工具的条件下进行。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02513
+我们还观察到，提高最大图像分辨率使 ScreenSpot-Pro 上的分数显著提升；该基准测试主要由超出我们以往模型图像分辨率上限的高分辨率图像构成。在 max 推理强度的自适应思考下，Claude Opus 4.7 不使用 Python 工具时得分 79.5%，使用 Python 工具时得分 87.6%。在较低的图像分辨率下，Claude Opus 4.7 分别得分 69.0% 和 85.9%。
+
+@@ u02515
+<b>[图 8.9.3.B] 按分辨率划分的 ScreenSpot-Pro 分数。</b>Claude Opus 4.7 在自适应思考和 max 推理强度下评估，分别在使用与不使用 Python 工具的条件下进行。旧分辨率分数将图像缩放至单边最大 1568px、总计最多 1.15MP。新分辨率分数将图像缩放至单边最大 2576px、总计最多 3.75MP。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02516
+8.9.4 OSWorld
+
+@@ u02517
+OSWorld<sup>57</sup> 是一个多模态基准测试，评估智能体通过鼠标和键盘操作与一台运行中的 Ubuntu 虚拟机交互、完成真实世界计算机任务（例如编辑文档、浏览网页和管理文件）的能力。我们沿用默认设置：分辨率为 1080p，每个任务最多 100 个操作步数。
+
+@@ u02518
+Claude Opus 4.7 的 OSWorld 得分为 78.0%（首次尝试成功率，五次运行的平均值）。
+
+@@ u02519
+<sup>57</sup> Xie, T., et al. (2024). OSWorld: Benchmarking multimodal agents for open-ended tasks in real computer environments. arXiv:2404.07972.<a href="https://arxiv.org/abs/2404.07972">https://arxiv.org/abs/2404.07972</a>
+

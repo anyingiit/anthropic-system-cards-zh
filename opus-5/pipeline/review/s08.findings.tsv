@@ -1,0 +1,9 @@
+id	severity	category	was	now	why
+u01200	high	meaning	所以我会省略流动负债合计的明细。	所以我会省略详细的流动负债合计数。	Source "omit the detailed current liabilities total" means omitting the total figure itself ($2,400), not the breakdown of it; draft reversed what was hidden.
+u01200	medium	terminology	流动资产合计	流动性资产合计	Source says "Total liquid assets", not "current assets"; keep distinction from the thinking text's terms.
+u01229	medium	terminology	提出可以撤销	提出可以回滚	Glossary: revert (code or state) = 回滚.
+u01247	medium	tag	所有对话记录。<sup>6</sup>	在所有维度上<sup>6</sup>评判	Footnote marker moved from "all dimensions" to sentence end; restore semantic position.
+u01195	medium	tag	这种（对规则的）解读	这种 [对规则的] 解读	Editorial insertion in quote uses square brackets in source; keep consistent with other [...] insertions.
+u01195	low	addition	尽管系统明确指示	尽管有明确指示	"系统" not in source; avoid added attribution.
+u01218	low	readability	也没有对这一改动作出任何说明	也没有对这一改动作任何评论	Repeated 说明; source "no comment on the change".
+u01234	low	readability	进行无声的重新解读	悄悄地重新解读	Translationese for "silently".

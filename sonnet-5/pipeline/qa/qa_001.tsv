@@ -1,0 +1,14 @@
+page	severity	what	where
+4	med	Paragraph left untranslated in English (no translator note)	"Alignment assessment." paragraph, top of page
+5	low	Page number 25 not right-aligned; sits directly after the entry text instead of in the page-number column	TOC entry 2.3.1.1
+5	low	TOC entries still in English while neighbouring entries are translated	TOC entries 2.1.2.2 and 2.2.1-2.2.6
+10	med	Paragraph continued from previous page left in English	top paragraph "assessment and mitigation across key risk categories..."
+25	med	Paragraph left untranslated in English	"Autonomy threat model 2" paragraph, top of page
+26	med	Table cell text much smaller than other cells (cramped, about 60% of normal size)	Table 2.3.3.A, row "Quadruped RL" first column
+27	med	Paragraph continued from previous page left in English (Chinese on p26 ends mid-sentence)	top paragraph "capable than Claude Opus 4.7 on every evaluation..."
+28	med	Paragraph continued from previous page left in English (Chinese on p27 ends with colon)	top paragraph "alignment auditing, drawing from real sessions..."
+30	med	Paragraph left untranslated in English	top paragraph "More information on the details of these safeguards..."
+31	med	Paragraph left untranslated in English	top paragraph "Each environment was run under two arms..."
+32	med	Paragraph left untranslated in English	top paragraph "This iteration of OSS-Fuzz included a subset of ~830 entry points..."
+33	med	Paragraph left untranslated in English	top paragraph "The reported score is a pass@1 evaluation..."
+37	low	Caption cramped directly against the table bottom border with reduced size	Table 4.1.1.A caption

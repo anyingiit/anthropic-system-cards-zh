@@ -1,0 +1,46 @@
+{
+ "items": [
+  {
+   "ids": [
+    1
+   ],
+   "zh": "AutoNudge 平均值",
+   "bold": true,
+   "size": 33,
+   "maxw": 420
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "AutoNudge 捕获率",
+   "bold": true,
+   "size": 33,
+   "maxw": 420
+  },
+  {
+   "ids": [
+    34
+   ],
+   "zh": "平均能力得分（0–16）",
+   "size": 27,
+   "maxw": 560
+  },
+  {
+   "ids": [
+    35
+   ],
+   "zh": "Cap% —— 捕获的能力标志占比（%）",
+   "size": 27,
+   "maxw": 620
+  },
+  {
+   "ids": [
+    36
+   ],
+   "zh": "Full ACEs（回合数）",
+   "size": 27,
+   "maxw": 560
+  }
+ ]
+}

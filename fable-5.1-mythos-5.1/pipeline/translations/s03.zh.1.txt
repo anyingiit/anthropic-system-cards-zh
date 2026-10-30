@@ -1,0 +1,45 @@
+@@ u00402
+Mythos 5.1 略高于我们此前的前沿模型 Claude Opus 5，其 AECI 为 161.98（95% 置信区间 [158.20, 169.00]，n=46），相比之下 Claude Mythos 5 为 159.46（95% 置信区间 [156.30, 165.46]，n=97），Opus 5 为 160.73（95% 置信区间 [157.35, 167.11]，n=64）。
+
+@@ u00403
+Mythos 5.1 相对于此前模型的提升，与 Mythos Preview 之前的长期能力进展趋势一致。近期模型的证据表明，Mythos Preview 的能力跃升是一次性事件，使整条趋势线整体上移，而并非永久性地加快未来进展的速度。
+
+@@ u00404
+请注意，随着新模型的加入，我们会定期更新评估的底层数据集，且 AECI 的每个快照都会在全局范围内重新运行 ECI 拟合。这意味着新的 AECI 数值与以往 AECI 报告中的数值并不完全一致。这些变动完全处于我们所报告的误差线范围之内。
+
+@@ u00406
+2.3.6 外部测试
+
+@@ u00407
+我们与 <a href="https://metr.org/">METR</a> 合作，对 Claude Mythos 5.1 的能力进行了部署前测试，重点关注与 AI 研发自动化相关的能力。他们与我们分享了以下发现：
+
+@@ u00408
+我们对 [Mythos 5.1] 的 AI 研发能力进行了初步评估。<sup>1</sup>该评估主要<sup>2</sup>基于：
+
+@@ u00409
+来自 Anthropic 的关于 [ Mythos 5.1] 及其他 Anthropic 模型能力的信息，包括 212 项基准测试的得分、对一份询问模型能力与控制因素的问卷的回答，以及对 Anthropic AI R&amp;D Intel 团队一名成员的访谈
+
+@@ u00410
+关于趋势及以往模型能力的背景信息，尤其是我们近期发布的<a href="https://metr.org/blog/2026-05-19-frontier-risk-report/#executive-summary-and-guide-to-the-report">前沿风险报告（Frontier Risk Report）</a>中所报告的内容
+
+@@ u00411
+我们还在少量评估上测试了 [Mythos 5.1]，以补充我们的主要证据来源。为此，Anthropic 在 10 个工作日内向我们提供了推理过程可见的 API 访问权限。我们使用了以下任务和基准测试：
+
+@@ u00412
+<i>Sunlight</i>：一项衡量智能体开展开放式研究并撰写相应报告之能力的任务
+
+@@ u00413
+<i>Budget NanoGPT Speedrun</i>：热门 AI 研发竞赛 <a href="https://github.com/kellerjordan/modded-nanogpt">NanoGPT Speedrun</a> 的一个受限版本
+
+@@ u00414
+<i>Language Model Conceptual Argumentation（LMCA）</i>：一个概念推理数据集，描述见 <i>A dataset of rated conceptual arguments</i>（Cooper et al., 2026）
+
+@@ u00415
+[Mythos 5.1] 在这些任务上总体优于公开模型。它在 <i>Budget NanoGPT Speedrun</i> 上的表现尤为突出，明显优于 Claude Fable 5 和 Claude Opus 5（不过我们认为，这些模型的训练有可能专门针对类似 Budget NanoGPT Speedrun 的任务进行了优化）。然而，我们仍观察到 [Mythos 5.1] 在 <i>Sunlight</i> 和 <i>LMCA</i> 上的表现低于专家水平。这些
+
+@@ u00416
+<sup>2</sup> 我们还使用了一个目前无法披露的额外信息来源。我们借助该来源，使我们对该模型能力上限的判断更有信心。<sup>1</sup> 请注意，我们的工作旨在收集与 AI 研发能力相关的证据，而并非用于核实有关是否符合 Anthropic 政策中任何特定阈值的主张。
+
+@@ u00417
+是我们所采用的全部评估中最需要判断力和开放式推理的评估。[Mythos 5.1] 表现出的这一看似存在的相对弱点，与我们为本次评估所访谈的 Anthropic 研究人员所报告的定性印象相一致。
+

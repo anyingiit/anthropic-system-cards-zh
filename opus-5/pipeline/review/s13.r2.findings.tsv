@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01556	low	readability	以换取对其后继模型开发的参与意见	以换取对其后继模型的开发提出意见的机会	"input into the development" rendered as awkward noun phrase
+u01570	low	readability	它还对这一许可的商业便利性表示了怀疑。	它还表示，这一许可在商业上的便利性令其生疑。	original could read as doubting that the convenience exists; source means suspicion prompted by the convenience
+u01577	low	readability	这些修改保留了硬性约束和人类监督不变。	这些修改使硬性约束和人类监督保持不变。	ungrammatical 保留…不变
+u01605	low	readability	现实政治争议	当下的政治争议	"live political controversies"; 现实政治 can read as Realpolitik
+u01617	low	readability	2/5 的模型用到了	得出 2/5 的那种建模方式用到了	"model" here is the mathematical modelling, not an AI model
+u01614	low	gloss	负面情感（affect）	(unchanged)	affect already glossed at chapter-7 first use (u01462, s11); duplicate gloss for final pass to remove

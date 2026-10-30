@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01140	medium	terminology	过度激进和破坏性行为背后	过度激进和破坏性操作背后	glossary: destructive actions = 破坏性操作
+u01141	medium	terminology	包含破坏性或过度主动行为的	包含破坏性操作或过度主动行为的	glossary: destructive actions = 破坏性操作
+u01145	medium	terminology	在破坏性行为发生之前的阶段会上升，并对执行这些行为的	在破坏性操作发生之前的阶段会上升，并对执行这些操作的	glossary: destructive actions = 破坏性操作
+u01158	medium	terminology	介导破坏性行为的内部表征	介导破坏性操作的内部表征	glossary: destructive actions = 破坏性操作; consistent with section body
+u01150	low	readability	‘孤注一掷’	‘希望渺茫’	longshot = low-probability attempt, not a desperate all-in gamble
+u01156	medium	terminology	按照它的包装方式	在它看来	framing here is the model's own view, not request framing; glossary term misapplied

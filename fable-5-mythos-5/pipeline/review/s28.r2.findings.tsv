@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u02822	medium	consistency	8.15.2 Multi-Agent ProgramBench	8.15.2 多智能体 ProgramBench	Sibling heading 8.15.1 is 多智能体 BrowseComp and body text uses 多智能体 ProgramBench; glossary has conflicting entries (sonnet55 keep-EN vs opus5 translated), chose translated for parallel headings
+u02764	medium	terminology	Mythos 5 在 max 推理强度下使用自适应思考	Mythos 5 在最高推理强度下使用自适应思考	Source says maximum effort; glossary maximum reasoning effort=最高推理强度, matches u02689/u02698/u02699 in s27; max 推理强度 kept only for literal "max effort"
+u02823	medium	consistency	没有互联网访问、也不使用反编译工具	无法访问互联网、也无法使用反编译工具	Sentence is verbatim repeat of u02683 source; aligned wording (no access, not a choice) with r1-corrected u02683
+u02759	low	consistency	HLE 准确率得分	HLE 准确率分数	Accuracy scores captions use 准确率分数 in u02699/u02711/u02741
+u02766	low	consistency	BrowseComp 得分与平均每任务成本的关系	BrowseComp 分数与平均每任务成本的关系	Align score-versus-cost caption pattern with u02660
+u02796	low	consistency	得分与平均每任务成本在不同推理强度档位下的关系	分数与各推理强度档位下平均每任务成本的关系	Same source pattern as u02660; one caption pattern
+u02805	low	consistency	得分与平均每任务成本在不同推理强度档位下的关系	分数与各推理强度档位下平均每任务成本的关系	Same source pattern as u02660; one caption pattern

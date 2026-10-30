@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01209	low	punctuation	应用于 “Assistant” 之后	应用于“Assistant”之后	no half-width spaces around full-width quotes; aligns with s15 caption pattern
+u01209	low	punctuation	格式中，“Assistant:” 标志着	格式中，“Assistant:”标志着	no space after full-width closing quote
+u01217	low	consistency	对模型在 “Assistant” 之后冒号 token 上激活值的 AV 解释表明	对模型在“Assistant”之后冒号 token 上激活值的 AV 解释表明	unified caption pattern across Figures 4.5.5.1.B-E

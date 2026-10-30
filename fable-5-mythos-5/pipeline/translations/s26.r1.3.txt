@@ -1,0 +1,45 @@
+@@ u02555
+<b>8 能力</b>
+
+@@ u02556
+8.1 评估总览
+
+@@ u02557
+<sup>27</sup> Mythos 的 OSWorld 分数有所变化，原因是我们修复了缩放工具与批量动作搭配使用时的一个 bug，并将每轮最大 token 数从 16K 提高到 128K。
+
+@@ u02558
+<b>RiemannBench</b>
+
+@@ u02559
+<b>GraphWalks BFS <i>256K</i></b>
+
+@@ u02560
+<b>GraphWalks Parents <i>256K</i></b>
+
+@@ u02561
+<b>FrontierCode (Diamond)</b>
+
+@@ u02562
+<b>GDPval-AA<sup>28</sup></b>
+
+@@ u02563
+<b>GDP.pdf</b>
+
+@@ u02564
+<b>OfficeQA Pro</b>
+
+@@ u02565
+<b>AutomationBench</b>
+
+@@ u02566
+<b>Blueprint-Bench 2</b>
+
+@@ u02567
+<b>Legal Agent Benchmark</b>
+
+@@ u02568
+<b>HealthBench</b>
+
+@@ u02569
+<b>HealthBench Professional</b>
+

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00030	low	readability	比率相当显著	比例相当可观	"significant" here means substantial; 显著 reads as statistical significance
+u00030	low	readability	Mythos 5 的推理文本比以往模型的在一定程度上更密集	与以往模型相比，Mythos 5 的推理文本略为更密集	dangling 以往模型的 made comparison awkward; keeps "somewhat" hedge
+u00031	low	readability	稍更愿意	略微更愿意	awkward adverb stacking; keeps "somewhat" hedge

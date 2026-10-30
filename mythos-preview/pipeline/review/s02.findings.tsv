@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u00293	low	readability	正是这些使该模型在防御用途上具有价值的能力，鉴于其固有的两用性质，若被广泛获取，也可能加速攻击性利用。	鉴于其固有的两用性质，正是这些使该模型在防御用途上具有价值的能力，若被广泛获取，也可能加速攻击性利用。	inserted causal clause split subject from predicate; moved it to the front
+u00302	low	readability	明确归因于	具体归因于	"specifically attributable" means specifically, not explicitly
+u00304	low	readability	发展到强烈超越人类的 AI 系统的程度	发展到远超人类的 AI 系统的程度	"strongly superhuman" rendered unnaturally
+u00304	low	readability	我们观察到了少数我们的模型采取明显不被允许的行动的情况	我们观察到了我们的模型采取明显不被允许的行动的罕见情况	"rare instances" should read rare, parallel with "even rarer" that follows
+u00315	low	terminology	现行风险缓解措施的类簇	若干组现行风险缓解措施	"clusters" here means groupings, not ML clustering; 类簇 is misleading
+u00316	low	readability	由最先进（即 state-of-the-art）模型	由最先进（即处于技术前沿的）模型	English left untranslated in a parenthetical gloss

@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00536	medium	consistency	[redacted]	[已隐去]	Redaction placeholder rendered inconsistently across s03/s04 (u00539 uses [已隐去]); unified, matching translated editorial insert [哪种方案]
+u00537	medium	consistency	[redacted]	[已隐去]	Same as u00536
+u00477	low	gloss	内核任务（Kernel task）（…；标准脚手架（scaffold））	(unchanged)	Stacked/nested first-use glosses in a table header read awkwardly; consider moving glosses out of table cells in the final gloss pass
+u00342	low	gloss	2.2 CB 评估（CB evaluations）	(unchanged)	Gloss in a heading largely repeats the kept-English abbreviation; consider placing first-use gloss in body text

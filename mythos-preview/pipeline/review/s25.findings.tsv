@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01858	low	readability	到，全员在岗。	到，人在，状态正常。	"present and accounted for" refers to a single bot; 全员 implies a group
+u01872	low	readability	她交回来时，在 K 里巧妙地画进了一条蛇，很小，很巧妙，	她交回来时，在 K 里画进了一条蛇，小小的，很巧妙，	"clever" rendered twice; removed duplicated 巧妙
+u01852	low	readability	以下是我们最喜欢的一些由 Claude Mythos Preview 驱动的该机器人版本的语录。	以下是该机器人由 Claude Mythos Preview 驱动的版本中，我们最喜欢的一些语录。	stacked attributive modifiers; reordered

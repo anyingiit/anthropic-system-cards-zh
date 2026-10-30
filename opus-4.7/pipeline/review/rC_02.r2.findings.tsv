@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00782	low	consistency	越低越好	数值越低越好	Parallel the caption pattern of Table 4.1.1.A/B (数值越高越好)
+u00757	low	gloss	自适应思考（adaptive thinking）；系统卡（System Card）	(unchanged)	Both already glossed earlier in chapter 4 (u00694, u00690); repeat gloss likely redundant for final pass
+u00782	low	gloss	过度拒绝（over-refusal）率	(unchanged)	Gloss splits the compound 过度拒绝率; final pass may prefer 过度拒绝率（over-refusal rate） or gloss after full term

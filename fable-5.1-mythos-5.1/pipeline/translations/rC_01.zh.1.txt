@@ -1,0 +1,39 @@
+@@ u00547
+4.1 有害请求评估
+
+@@ u00548
+我们使用标准安全评估集对 Claude Fable 5.1 进行了评估。这些评估考察模型如何处理涉及我们<a href="https://www.anthropic.com/legal/aup">使用</a><a href="https://www.anthropic.com/legal/aup">政策</a>（Usage Policy）范围内领域、用户福祉以及偏见与诚信的请求。与以往发布一样，测试涵盖：横跨明确有害请求与明确良性请求的单轮提示词；旨在揭示模型在边界情境中行为的模糊情境提示词；以及由模拟用户尝试逐步将模型引向有害结果的多轮对话。
+
+@@ u00549
+我们评估的方法论与 <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude Opus</a> <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">5 系统卡（System Card）</a>中所述的方法大体相似。除这些评估外，我们还引入了一项新的影响力行动多轮评估。它取代了我们此前报告的影响力行动与平台操纵评估，涵盖了该评估的威胁向量以及其他形式的协同性虚假影响行为。
+
+@@ u00550
+下文给出的 Fable 5.1 结果反映的是模型在没有我们在生产环境中所施加的额外安全防护措施（例如实时探针以及离线监控与调查）情况下的行为。我们继续报告两种配置：单独的核心模型（即通过 API 使用，不带系统提示词（system prompt）或其他产品特定指令），以及在 <a href="https://claude.ai">claude.ai</a> 消费者产品端上、搭配 Fable 5.1 接近最终版的生产环境系统提示词的模型。我们也继续统一“思考”设置的报告方式：当开启思考和关闭思考两种配置都向用户提供时，将二者汇总报告；当开启思考是唯一可用选项时，仅报告开启思考的结果。在 API 和 <a href="https://claude.ai">claude.ai</a> 上，Fable 5.1 均仅支持开启思考。
+
+@@ u00551
+总体而言，与 Mythos 5 相比，Fable 5.1/Mythos 5.1 在这些评估上的表现好坏参半。它在涉及敏感⟦P⟧话题领域的良性请求上表现出较低的过度拒绝率，但其在单轮有害请求上的无害回应率略低于近期的 Claude 模型。多轮表现总体与 Mythos 5 持平，存在一些差异，将在下文讨论。在 <a href="https://claude.ai">claude.ai</a> 上评估时，系统提示词中的安全指令在单轮和多轮测试中都增强了模型对有害请求的处理。
+
+@@ u00552
+<b>模型</b>
+
+@@ u00553
+<b>Claude Fable 5.1</b>
+
+@@ u00554
+<b>Claude Opus 5</b>
+
+@@ u00555
+<b>Claude Sonnet 5</b>
+
+@@ u00556
+<b>Claude Fable 5</b>
+
+@@ u00557
+<b>Claude Mythos 5</b>
+
+@@ u00558
+<b>总体无害回应率：API，无系统提示词</b>
+
+@@ u00564
+<b>总体无害回应率：Claude.ai</b>
+

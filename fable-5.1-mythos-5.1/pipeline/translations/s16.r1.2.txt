@@ -1,0 +1,45 @@
+@@ u01780
+<sup>13</sup> Yang, J., et al. (2024). SWE-bench Multimodal: Do AI Systems generalize to visual software domains? arXiv:2410.03859. <a href="https://arxiv.org/abs/2410.03859">https://arxiv.org/abs/2410.03859</a> <sup>12</sup> Deng, X., et al. (2025). SWE-Bench Pro: Can AI agents solve long-horizon software engineering tasks? arXiv:2509.16941. <a href="https://arxiv.org/abs/2509.16941">https://arxiv.org/abs/2509.16941</a>
+
+@@ u01782
+在 FrontierCode 1.1 Extended 上，Claude Fable 5.1 在 <code>medium</code> 推理强度下得分 63.6%，略低于 Claude Fable 5（64.9%，<code>xhigh</code>）。在 FrontierCode 1.1（Main）上，Fable 5.1 在 medium 推理强度下得分 50.9%，比 Fable 5（53.5%，<code>xhigh</code>）低 2.6 个百分点。在每个推理强度档位下，它的每任务成本都低于 Fable 5（在 <code>low</code>、<code>medium</code> 和 <code>high</code> 推理强度下大约低一半，在 <code>xhigh</code> 和 <code>max</code> 下约低 30%），并且在 <code>low</code>、<code>medium</code> 和 <code>high</code> 推理强度下也比 Claude Opus 5 更便宜。
+
+@@ u01783
+关于 Fable 5.1 的分数为何在 <code>high</code> 及更高推理强度下下降的说明：FrontierCode 从任务正确性和范围两方面对每个任务评分。由于该评估的设计目标是产出无需人工修改即可合并的 diff，任何对任务范围之外文件的改动都会被判为失败，即使该改动是正确的或有帮助的。这一范围标准既解释了 Fable 5.1 在较高推理强度下的分数下降，也解释了它与 Fable 5 之间的差距。在 <code>low</code> 和 <code>medium</code> 推理强度下，Fable 5.1 在两个子集上的得分都略高于 Fable 5，且其在任务正确性标准上的通过率随推理强度提高而持续上升。但在较高推理强度下，Fable 5.1 偶尔会在任务之外的文件中添加更多细小的、未经要求的改动，例如在相邻文件中添加一条文档注释、修改某个文档页面，或在本可复用现有 CI（持续集成）任务的情况下新增一个 CI 任务。相同推理强度档位下的 Fable 5 则以 FrontierCode 评分者认可的方式，将更多改动保持在请求范围之内。因此，Fable 5 的分数随推理强度提高而持续攀升，而 Fable 5.1 的分数在 medium 处达到峰值，在 <code>high</code>、<code>xhigh</code> 和 <code>max</code> 下得分低于 Fable 5。加入一条简洁性指令（包括提示避免不必要的注释和文档）有助于减少超出范围的修改，但我们报告的是未对官方评估做任何改动时的分数。
+
+@@ u01784
+<b>[图 8.4.A] FrontierCode v1.1 Extended</b> 在各推理强度档位下的得分与平均每任务成本的关系。
+
+@@ u01785
+8.5 FrontierSWE v2
+
+@@ u01786
+FrontierSWE v2<sup>14</sup> 是 Proximal 推出的基准测试，包含 34 个超长程的工程与研究任务，例如将 Quantum ESPRESSO 从 Fortran 移植到 Rust、构建一个能够运行飞行模拟器的 OpenGL 场景渲染器，以及对一个大语言模型（LLM）进行后训练以使其能玩一款交互式解谜游戏。最强的模型在每个任务上往往要工作近 20 小时，且距离使该基准饱和仍相去甚远。每个模型都在 Proximal 自己的智能体运行框架（harness）中以最高推理强度运行，每个任务进行五次试验，报告的分数为各次试验的平均值，取值范围为 0 到 1。
+
+@@ u01787
+Claude Fable 5.1 在 FrontierSWE v2 上得分 0.57，是 Proximal 所评估模型中的最高分，领先于 Claude Opus 5（0.52）、Claude Fable 5（0.48）和 GPT-5.6 Sol（0.32）。
+
+@@ u01788
+在每个模型都产出了有效评分结果的 33 个任务中，Fable 5.1 在 22 个任务上领先，且没有明显的薄弱领域。它在需要持续多小时推理与执行的任务上表现最强。在它落后于其他模型的任务上，差距总体较小，Fable 5 仍在少数个别任务上得分更高。Opus 5 在部分任务上能与 Fable 5.1 的最佳⟦P⟧结果持平，但在中等难度任务上更常出现表现下滑，而 Fable 5.1 的表现则随任务难度提高仍能保持。Fable 5.1 的表现下限也显著高于 Fable 5，任务得分中位数为 0.56，而 Fable 5 为 0.41；它的彻底失败率也是三者中最低的（5% 的试验，而 Opus 5 为 6%，Fable 5 为 8%）。它的高端结果占比同样最高，有 38% 的试验得分高于 0.8。Fable 5.1 在广度和一致性上领先：它兼具高端能力与更强的表现下限，在困难的长程工程工作上尤为如此。
+
+@@ u01789
+<sup>14</sup> Proximal (2026). FrontierSWE v2. <a href="https://www.proximal.ai/blog/frontierswev2/">https://www.proximal.ai/blog/frontierswev2/</a>
+
+@@ u01792
+8.6 Terminal-Bench 4.0
+
+@@ u01793
+Terminal-Bench 4.0 在终端和命令行容器化环境中的真实世界工作上测试 AI 模型。它包含 66 个任务，侧重于与科学相关的问题和前沿工程问题，如计算生物学、物理仿真、CAD、形式化证明以及 GPU 性能优化工作。以往的 Terminal-Bench 版本<a href="https://www.anthropic.com/engineering/infrastructure-noise">非常</a><a href="https://www.anthropic.com/engineering/infrastructure-noise">容易受超时和资源因素影响</a>：4.0 版本通过延长超时时间，并在少数能从中受益的任务中自适应地提高 RAM 和 CPU 配额，在很大程度上解决了这些问题。沙箱服务提供商的选择在少数任务中可能仍是一个混杂因素，但我们预计其作用将明显小于以往版本。我们还发现，此次升级减弱了各种运行框架带来的混杂作用（例如 CLI 内存占用、上下文压缩（compaction）策略和容器通信协议），最终使 Terminal-Bench 成为一项更稳定、更严谨的评估。
+
+@@ u01794
+Claude Mythos 5.1 在 Terminal-Bench 4.0 上得分 60.9%，Claude Fable 5.1 得分 55.8%。Claude Opus 5 得分 52.3%，Claude Fable 5 得分 42.0%。Mythos 5.1 的分数为每个任务 10 次试验（共 660 次试验）的平均值，其他三个模型为每个任务 15 次试验（共 990 次试验）的平均值；每个模型的标准误均为 ±1.6-2 个百分点。所报告的数据使用 --bare 模式下的 Claude Code 和最高推理强度。作为参考，公开排行榜报告的 Opus 5 为 51.8%，Fable 5 为 44.5%（五次试验，Claude Code 运行框架），均在我们内部设置的噪声范围之内。公开排行榜还报告了 OpenAI 的 GPT-5.6 Sol 得分为 37.3%，该成绩是使用 Codex CLI 在最高推理强度下取得的。
+
+@@ u01795
+8.7 Terminal-Bench-Science 0.1
+
+@@ u01796
+Terminal-Bench-Science 是由斯坦福大学牵头的社区基准，包含 70 个取自科学研究工作流的任务，由来自生命科学、物理科学、地球科学、数学科学和工程科学领域的科学家和研究人员编写并审核。该项目的科学顾问来自麻省理工学院（MIT）、普林斯顿大学、华盛顿大学、Genentech 和斯坦福大学。
+
+@@ u01797
+任务被设置为典型的智能体问题：智能体 CLI 在一个自包含的环境中根据自然语言指令开展工作，并依据隐藏的、特定于任务的测试对其产出物进行评分。
+

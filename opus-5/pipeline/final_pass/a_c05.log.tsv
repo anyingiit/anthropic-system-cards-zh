@@ -1,0 +1,18 @@
+id	type	what
+u00942	gloss-removed	computer use repeated
+u00990	gloss-removed	computer use repeated
+u00990	gloss-removed	prompt injection repeated
+u00990	gloss-removed	red-teaming repeated
+u00990	gloss-removed	System Card repeated
+u00978	gloss-removed	System Card repeated
+u00950	gloss-moved	harness gloss moved from u00991 to first occurrence
+u00991	gloss-moved	harness gloss moved to u00950
+u00992	gloss-removed	indirect prompt injection repeated
+u01048	gloss-removed	extended thinking repeated (first in u00981)
+u00976	gloss-moved	auto mode gloss kept at first running-text occurrence u01101 instead of link text
+u01143	gloss-added	fallback first occurrence
+u01047	consistency	bolded -> 粗体 as in other captions
+u01098	consistency	bolded -> 粗体 as in other captions
+u00960	consistency	campaign -> 行动 as elsewhere
+u00965	consistency	campaign -> 行动 as elsewhere
+u01141	consistency	robust -> 鲁棒 as elsewhere

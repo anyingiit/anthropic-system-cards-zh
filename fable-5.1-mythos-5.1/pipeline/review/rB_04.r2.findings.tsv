@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00534	medium	terminology	稳健性	鲁棒性	"robust/robustness" rendered 鲁棒性 throughout 3.5 (glossary robustness=鲁棒性); caption was inconsistent

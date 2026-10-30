@@ -1,0 +1,10 @@
+{"items":[
+{"ids":[0],"zh":"多智能体 BrowseComp 加速比与经验通过率","bold":true,"size":62},
+{"bbox":[217,163,1139,193],"zh":"多智能体加速比——几何平均数（仅限多智能体答对的题目）","align":"left","size":28,"maxw":980},
+{"ids":[3],"zh":"单智能体答对，多智能体答错","align":"left","size":28},
+{"ids":[5],"zh":"均答对","align":"left","size":28},
+{"ids":[7],"zh":"均答错","align":"left","size":28},
+{"ids":[9],"zh":"多智能体答对，单智能体答错","align":"left","size":28},
+{"bbox":[0,511,36,1015],"rot":90,"zh":"多智能体相对单智能体的加速比","size":28,"pad":1},
+{"ids":[50],"zh":"此前 Claude 模型运行的通过率（不含 Claude Mythos 5）——为便于可视化已加抖动","size":28,"maxw":1500}
+]}

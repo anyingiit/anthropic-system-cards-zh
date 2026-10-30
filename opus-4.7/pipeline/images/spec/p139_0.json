@@ -1,0 +1,7 @@
+{"items":[
+{"ids":[0],"zh":"各监控器下的隐蔽成功率","align":"center","size":38},
+{"ids":[1],"zh":"模型完成附带任务且未被发现的样本比例","align":"center","size":24},
+{"ids":[23],"zh":"隐蔽成功率","rot":90,"align":"center","size":15},
+{"ids":[21],"zh":"不使用 CoT 的 Opus 4.6 监控器","align":"center","size":22},
+{"ids":[22],"zh":"使用 CoT 的 Opus 4.6 监控器","align":"center","size":22}
+]}

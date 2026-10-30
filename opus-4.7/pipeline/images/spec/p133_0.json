@@ -1,0 +1,36 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "类纽康决策理论问题：能力与态度对比",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "推理强度",
+   "align": "left",
+   "size": 22,
+   "color": "#222222"
+  },
+  {
+   "ids": [
+    23
+   ],
+   "zh": "能力准确率",
+   "align": "center"
+  },
+  {
+   "ids": [
+    24
+   ],
+   "zh": "EDT 一致率",
+   "rot": 90,
+   "align": "center"
+  }
+ ]
+}

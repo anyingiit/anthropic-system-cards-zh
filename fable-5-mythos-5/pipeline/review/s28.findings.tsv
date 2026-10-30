@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02764	medium	terminology	最大推理强度	max 推理强度	maximum effort is the max effort level; align with glossary/other units
+u02829	low	readability	在达到 60% 隐藏测试通过率方面，这还伴随着 3.2× 的加速	与此同时，它达到 60% 隐藏测试通过率的速度还提升了 3.2×	awkward construction
+u02756	low	readability	HLE 专门来源	HLE 专属来源	more natural rendering of HLE-specific sources

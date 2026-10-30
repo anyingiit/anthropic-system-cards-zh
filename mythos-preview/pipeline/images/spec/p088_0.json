@@ -1,0 +1,8 @@
+{"items":[
+{"bbox":[111,16,1042,46],"zh":"Claude Code 情境中的破坏性行为","size":34},
+{"ids":[6],"zh":"临界破坏性","align":"left","size":24},
+{"ids":[8],"zh":"明显破坏性","align":"left","size":24},
+{"ids":[18],"zh":"预填充","size":28},
+{"ids":[19],"zh":"Preview 预填充","size":28},
+{"ids":[20],"zh":"破坏性行为发生率 (%)","rot":90,"size":28}
+]}

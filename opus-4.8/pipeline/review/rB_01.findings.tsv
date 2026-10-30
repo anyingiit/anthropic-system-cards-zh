@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00616	low	readability	全部各类中间技能	所有不同中间技能	Redundant "全部各类" reads awkwardly; "all of the different" rendered more naturally

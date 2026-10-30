@@ -1,0 +1,7 @@
+id	type	what
+u01557	gloss-moved	System Card gloss removed from link text; moved to first running-text occurrence u01615
+u01615	gloss-moved	added 系统卡（System Card） at first running-text occurrence
+u01669	gloss-removed	removed repeated glosses for adaptive thinking, effort, System Card
+u01689	gloss-added	USAMO gloss now includes English full name (USA Mathematical Olympiad, USAMO)
+u01689	gloss-added	AIME rendered per glossary as 美国数学邀请赛 with English gloss at first occurrence
+u01676	consistency	memorization rendered 记忆 (not 记忆化) as elsewhere in chapter

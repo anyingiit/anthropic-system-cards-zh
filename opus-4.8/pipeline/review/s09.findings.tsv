@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01244	low	readability	发出提示，使其能够访问…来审查	发出提示，让它审查…；该实例能够访问	Draft implied the prompt granted access; source says the instance had access and was prompted to review
+u01261	low	readability	只能勉强算作必要（是否必要尚有争议）	是否必要尚有争议	Redundant added parenthetical for "only debatably necessary"
+u01292	low	readability	实例，即那些并非至少大致以解决手头任务为导向的行为	明确的、并非至少大致以解决手头任务为导向的…行为实例	Appositive structure obscured restrictive relative clause

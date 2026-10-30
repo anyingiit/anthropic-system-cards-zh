@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01902	low	readability	该政策简化了我们对这些问题的端到端覆盖，并扩大了其覆盖范围。	该政策精简并扩大了我们对这些问题的端到端覆盖范围。	"streamlines and increases ... coverage" was split into two redundant clauses (覆盖 ... 覆盖范围); merged into one natural clause

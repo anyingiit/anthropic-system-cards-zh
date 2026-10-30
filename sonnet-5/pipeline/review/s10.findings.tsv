@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01556	low	readability	Terminus-2 遇到的超时比 mini-SWE-agent 多 2.7×	Terminus-2 遇到的超时次数是 mini-SWE-agent 的 2.7×	"2.7x more timeouts" means 2.7 times as many; "多 2.7×" is ambiguous (could read as 3.7x)

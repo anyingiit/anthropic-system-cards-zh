@@ -1,0 +1,45 @@
+@@ u01549
+SWE-bench（Software Engineering Bench）在真实世界软件工程任务上测试 AI 模型。我们报告四个变体，其得分为五次试验的平均值：
+
+@@ u01550
+SWE-bench <b>Verified</b><sup>16</sup> 是一个包含 500 道题目的子集，每道题均经人类工程师验证为可解。Claude Sonnet 5 取得了 85.2%。
+
+@@ u01551
+SWE-bench <b>Pro</b><sup>17</sup> 是更难的变体：题目取自持续维护的代码仓库，涉及更大的多文件 diff，且公开真值泄露更少。Sonnet 5 取得了 63.2%。
+
+@@ u01552
+SWE-bench <b>Multilingual</b> 将该形式扩展到涵盖 9 种编程语言的 300 道题目。Sonnet 5 取得了 78.3%。
+
+@@ u01553
+SWE-bench <b>Multimodal</b><sup>18</sup> 在 issue 描述中加入了视觉上下文（截图、设计稿）；关于内部运行框架（harness）的详情，参见 <a href="https://cdn.sanity.io/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf">Claude Opus 4.7 系统卡</a>第 9.3 节。Sonnet 5 取得了 28.1%。
+
+@@ u01554
+所有 SWE-bench 变体均使用标准配置，采样结果中包含思考块。关于我们的记忆化筛查，参见 <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Mythos</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Preview 系统卡</a>第 6.2.1 节。
+
+@@ u01555
+8.3 Terminal-Bench 2.1
+
+@@ u01556
+Terminal-Bench 2.1<sup>19</sup> 在终端和命令行环境中的真实世界编程任务上测试 AI 模型。我们使用 <a href="https://swe-agent.com/latest/">mini-SWE-agent</a> 作为运行框架，因为与 Terminus-2 相比，它对超时更为稳健。在 <code>xhigh</code> 推理强度下，Terminus-2 遇到的超时次数是 mini-SWE-agent 的 2.7×，这是由于它通过 tmux 会话等待命令执行的方式所致；这使得最终得分噪声更大、可读性更低。
+
+@@ u01557
+<sup>19</sup> Merrill, M. A., et al. (2026). Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces. arXiv:2601.11868.<a href="https://arxiv.org/abs/2601.11868">https://arxiv.org/abs/2601.11868</a> <sup>18</sup>Yang, J., et al. (2024). SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains? arXiv:2410.03859.<a href="https://arxiv.org/abs/2410.03859">https://arxiv.org/abs/2410.03859</a> <sup>17</sup>Deng, X., et al. (2025). SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks? arXiv:2509.16941.<a href="https://arxiv.org/abs/2509.16941">https://arxiv.org/abs/2509.16941</a> <sup>16</sup>Jimenez, C. E., et al. (2024). SWE-bench: Can Language Models Resolve Real-World GitHub Issues? arXiv:2310.06770.<a href="https://arxiv.org/abs/2310.06770">https://arxiv.org/abs/2310.06770</a>
+
+@@ u01560
+Sonnet 4.6 在同一评估和同一基础设施上、以 <code>high</code> 推理强度取得了 67% 的得分。
+
+@@ u01561
+8.4 FrontierCode
+
+@@ u01562
+FrontierCode<sup>20</sup> 是由 Cognition 创建的智能体编程基准测试，包含 150 个软件工程任务。任务源自开源代码仓库中的真实拉取请求（pull request），例如：修复 Python 框架 <code>aiohttp</code> 中的 websocket bug、加固 Prisma 的浏览器 bundle，或扩展 JSON schema 的 lint 规则。
+
+@@ u01563
+每个任务向智能体提供一个已检出的代码仓库和一条 issue 描述；随后智能体在容器化环境中自主工作，生成最终补丁，期间没有人工干预，也没有超时信息。补丁依据阻断性功能标准（主要是留出的单元测试）以及加权评分细则标准进行评分，其中包括针对所需测试覆盖率和禁止的实现模式的、由模型评分的检查项。任务由底层代码仓库的维护者编写，并由 Cognition 研究人员逐一审核，其中随机抽取的一部分经人工求解，以验证公平性。
+
+@@ u01564
+<sup>20</sup> Lu, E., et al. (2026). Introducing FrontierCode. Cognition.<a href="https://cognition.ai/blog/frontier-code">https://cognition.ai/blog/frontier-code</a>
+
+@@ u01566
+<b>[图 8.4.A] FrontierCode v1 得分与平均每任务成本（美元，对数刻度）的关系</b>，涵盖五个模型的各推理强度设置。成本根据 Cognition 公布的每任务 token 分布，按 API 标价重新计算（Sonnet $3/$15、Opus 4.8 $5/$25、Fable 5 $10/$50、GPT-5.5 $5/$0.50/$30 每百万 token；Claude 缓存 0.1× 读取 / 1.25× 写入，5 分钟 TTL）。GPT-5.5 未在 max 推理强度下评估，Claude Sonnet 4.6 未在 low 或 x-high 下评估。
+

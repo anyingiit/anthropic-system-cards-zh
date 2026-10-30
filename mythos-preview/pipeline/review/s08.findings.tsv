@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00877	high	meaning	该模型早期版本在这方面<i>逐步</i>变差的行为	该模型早期版本在这方面<i>略微</i>更差的行为	"incrementally worse" means marginally worse in earlier versions, not a worsening trend
+u00815	low	readability	一般不向外部用户开放	一直未向外部用户普遍开放	"has not been generally available": present-perfect and "generally" scope
+u00830	low	readability	难以理解的、不像人类的思考文本	不像人类、难以读懂的思考文本	avoid repeating the term label; "difficult to follow"
+u00837	low	readability	使目标模型的交互体验更有趣的行为选择	使与目标模型的交互更有趣的行为选择	"more fun to interact with" — the interaction with the target, not the target's experience
+u00875	low	readability	作为故意藏拙更广泛评估的一部分	作为一项更广泛的故意藏拙评估的一部分	awkward modifier order for "broader assessment for sandbagging"

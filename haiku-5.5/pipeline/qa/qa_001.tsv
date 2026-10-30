@@ -1,0 +1,2 @@
+page	severity	what	where
+31	med	Table caption first line collides with the table bottom border; tops of the bold caption glyphs are cut by the rule line	Table 4.1.1.A caption directly under the table

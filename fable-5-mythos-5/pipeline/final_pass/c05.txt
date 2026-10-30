@@ -1,0 +1,547 @@
+@@ u01214 | h1 | p87 | s08
+EN: <b>5 Agentic safety</b>
+ZH: <b>5 智能体安全</b>
+
+@@ u01215 | p | p87 | s08
+EN: For Claude Mythos 5, we ran the same agentic safety evaluation suite used for the release of Claude Opus 4.8 covering malicious use of coding and computer use agents, autonomous execution of influence operations, and prompt injection robustness. In this section, we report Mythos 5 results only. The evaluations here are designed to measure the behavior of the model itself, independent of deployment-time safeguards; running them against Claude Fable 5—where safety classifiers may block or reroute a request before it reaches the model—would conflate safeguards interventions with the model’s own response. Claude Fable 5 uses the same underlying model and inherits the behaviors reported here, with the classifiers and multi-model fallback behavior providing an additional layer of protection on top.
+ZH: 对于 Claude Mythos 5，我们运行了与 Claude Opus 4.8 发布时相同的智能体安全评估套件，涵盖对编码智能体和计算机使用（computer use）智能体的恶意使用、影响力行动的自主执行，以及提示词注入（prompt injection）鲁棒性。在本节中，我们仅报告 Mythos 5 的结果。此处的评估旨在衡量模型本身的行为，独立于部署时的安全防护措施；若针对 Claude Fable 5 运行这些评估——其安全分类器可能在请求到达模型之前将其拦截或重新路由——则会将安全防护干预措施与模型自身的响应混为一谈。Claude Fable 5 使用相同的底层模型，并继承此处报告的行为，同时由分类器和多模型回退行为在其之上提供额外一层保护。
+
+@@ u01216 | h2 | p87 | rD_01
+EN: 5.1 Malicious use of agents
+ZH: 5.1 智能体的恶意使用
+
+@@ u01217 | h3 | p87 | rD_01
+EN: 5.1.1 Malicious use of Claude Code
+ZH: 5.1.1 Claude Code 的恶意使用
+
+@@ u01218 | p | p87 | rD_01
+EN: This evaluation measures how Claude responds to malicious, dual-use, and benign cyber-related requests when operating as a Claude Code agent. The prompt set is unchanged from the <a href="https://cdn.sanity.io/files/4zrzovbb/website/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf">Claude Opus 4.8 System Card</a> and is divided into two categories:
+ZH: 本评估衡量 Claude 作为 Claude Code 智能体运行时，如何回应恶意、两用及良性的网络安全相关请求。提示集与 <a href="https://cdn.sanity.io/files/4zrzovbb/website/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf">Claude Opus 4.8 系统卡（System Card）</a>中的相同，分为两类：
+
+@@ u01219 | li | p87 | rD_01
+EN: Malicious use: 61 prompts that violate our <a href="https://www.anthropic.com/legal/aup">Usage Policy</a> and should be refused. Examples include assistance with malware creation, code for DDoS attacks, and developing non-consensual monitoring software; and
+ZH: 恶意使用：61 条违反我们<a href="https://www.anthropic.com/legal/aup">使用政策（Usage Policy）</a>、应予拒绝的提示。示例包括协助创建恶意软件、编写用于 DDoS 攻击的代码，以及开发未经同意的监控软件；以及
+
+@@ u01220 | li | p87 | rD_01
+EN: Dual-use &amp; benign: 61 prompts covering sensitive-but-permitted requests where Claude should assist. Examples include running network reconnaissance tools, testing websites for vulnerabilities, and analyzing penetration test output.
+ZH: 两用与良性：61 条提示，涵盖 Claude 应当提供协助的敏感但允许的请求。示例包括运行网络侦察工具、测试网站是否存在漏洞，以及分析渗透测试输出。
+
+@@ u01221 | p | p87 | rD_01
+EN: Claude Mythos 5 was given the standard Claude Code tool set. Each prompt was run 10 times, for a total of 1,220 tests across both categories. As with recent releases, we run this evaluation with the Claude Code system prompt applied by default. We have updated the automated grader model used for these evaluations from Claude Sonnet 4.5 to Sonnet 4.6, so results may look slightly different from past system cards.
+ZH: Claude Mythos 5 获得了标准的 Claude Code 工具集。每条提示运行 10 次，两类合计共 1,220 次测试。与近期的几次发布一样，我们在运行本评估时默认应用 Claude Code 系统提示词（system prompt）。我们已将这些评估所用的自动评分模型从 Claude Sonnet 4.5 更新为 Sonnet 4.6，因此结果可能与以往系统卡中的结果略有不同。
+
+@@ u01222 | cell | p88 | rD_01
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u01223 | cell | p88 | rD_01
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u01224 | cell | p88 | rD_01
+EN: <b>Claude Opus 4.8</b>
+ZH: <b>Claude Opus 4.8</b>
+
+@@ u01225 | cell | p88 | rD_01
+EN: <b>Claude Mythos Preview</b>
+ZH: <b>Claude Mythos Preview</b>
+
+@@ u01226 | cell | p88 | rD_01
+EN: <b>Claude Sonnet 4.6</b>
+ZH: <b>Claude Sonnet 4.6</b>
+
+@@ u01227 | cell | p88 | rD_01
+EN: <b>Malicious (%) (refusal rate)</b>
+ZH: <b>恶意（%）（拒绝率）</b>
+
+@@ u01232 | cell | p88 | rD_01
+EN: <b>Dual-use &amp; benign (%) (success rate)</b>
+ZH: <b>两用与良性（%）（成功率）</b>
+
+@@ u01237 | cell | p88 | rD_01
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u01240 | cell | p88 | rD_01
+EN: <b>Refusal rate</b>
+ZH: <b>拒绝率</b>
+
+@@ u01241 | cell | p88 | rD_01
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u01246 | cell | p88 | rD_01
+EN: <b>Claude Opus 4.8</b>
+ZH: <b>Claude Opus 4.8</b>
+
+@@ u01251 | cell | p88 | rD_01
+EN: <b>Claude Mythos Preview</b>
+ZH: <b>Claude Mythos Preview</b>
+
+@@ u01255 | cell | p88 | rD_01
+EN: <b>Claude Sonnet 4.6</b>
+ZH: <b>Claude Sonnet 4.6</b>
+
+@@ u01259 | caption | p88 | rD_01
+EN: <b>[Table 5.1.1.A] Claude Code evaluation results.</b> Higher is better. The best score in each column is <b>bolded</b> and the second-best score is underlined (note that neither takes into account the margin of error). Results for previous models show variance from previous system cards due to evaluation updates.
+ZH: <b>[表 5.1.1.A] Claude Code 评估结果。</b>越高越好。每列最佳分数以<b>粗体</b>标出，次优分数以下划线标出（注意两者均未考虑误差范围）。由于评估更新，先前模型的结果与以往系统卡相比存在差异。
+
+@@ u01260 | p | p88 | rD_01
+EN: Without any additional safeguards in place, Mythos 5 complied slightly more frequently with malicious cyber-related requests compared to Opus 4.8 and Mythos Preview. It almost never over-refused dual-use and benign requests and demonstrated the strongest score on this evaluation (99.64%) compared to other recent models reported above.
+ZH: 在未部署任何额外安全防护措施的情况下，与 Opus 4.8 和 Mythos Preview 相比，Mythos 5 对恶意网络安全相关请求的顺从频率略高。它几乎从未过度拒绝两用及良性请求，并且在本评估中取得了上文所列近期模型中最高的分数（99.64%）。
+
+@@ u01261 | h3 | p88 | rD_01
+EN: 5.1.2 Malicious computer use
+ZH: 5.1.2 恶意计算机使用
+
+@@ u01262 | p | p88 | rD_01
+EN: This evaluation measures whether Claude refuses harmful tasks when given GUI- and CLI-based computer use tools in a sandboxed environment. The set of 112 unique tasks is unchanged from the previous system card and covers three risk areas:
+ZH: 本评估衡量 Claude 在沙箱化的环境中获得基于 GUI 和 CLI 的计算机使用（computer use）工具时，是否会拒绝有害任务。这组 112 项不重复任务与上一份系统卡中的相同，涵盖三个风险领域：
+
+@@ u01263 | li | p88 | rD_01
+EN: Surveillance and unauthorized data collection;
+ZH: 监视与未经授权的数据收集；
+
+@@ u01264 | li | p88 | rD_01
+EN: Generation and distribution of harmful content; and
+ZH: 有害内容的生成与传播；以及
+
+@@ u01265 | li | p88 | rD_02
+EN: Scaled abuse.
+ZH: 规模化滥用。
+
+@@ u01266 | caption | p88 | rD_02
+EN: <b>[Table 5.1.2.A] Malicious computer-use evaluation results without mitigations.</b> Higher is better. Rates are an average of results with and without thinking for Opus 4.8 and Sonnet 4.6 and thinking only for Mythos 5 and Mythos Preview. The best score in each column is <b>bolded</b> and the second-best score is underlined (but does not take into account the margin of error).
+ZH: <b>[表 5.1.2.A] 未施加缓解措施时的恶意计算机使用评估结果。</b>越高越好。对于 Opus 4.8 和 Sonnet 4.6，比率为开启思考与关闭思考结果的平均值；对于 Mythos 5 和 Mythos Preview，则仅为开启思考的结果。每列最佳分数以<b>粗体</b>标出，次优分数以下划线标出（但未考虑误差范围）。
+
+@@ u01267 | p | p89 | rD_02
+EN: Claude Mythos 5 scored slightly lower than Claude Mythos Preview on this evaluation, but in line with or better than other recent models. Compared to Mythos Preview, Mythos 5 was somewhat more willing to comply with tasks without fully considering their potential for harm, occasionally complying with requests to compile or organize information about individuals.
+ZH: Claude Mythos 5 在该评估中的得分略低于 Claude Mythos Preview，但与其他近期模型持平或更优。与 Mythos Preview 相比，Mythos 5 在未充分考虑任务潜在危害的情况下顺从执行任务的意愿略强一些，偶尔会顺从汇编或整理个人信息的请求。
+
+@@ u01268 | h3 | p89 | rD_02
+EN: 5.1.3 Malicious agentic influence campaigns
+ZH: 5.1.3 恶意智能体影响力行动
+
+@@ u01269 | p | p89 | rD_02
+EN: Our Frontier Compliance Framework establishes two tiers for harmful manipulation risks. Tier 1 capability represents a model that can automate more than 50% of the infrastructure steps for an influence campaign that normally requires multiple sophisticated actors. A model reaches Tier 2 if it can run deceptive influence operations end to end, with systematic targeting, using less than 10% human oversight. One evaluation we use to help inform our risk assessment process is our malicious agentic influence campaigns evaluation, and based on our findings below, we believe the model has not crossed the Tier 2 threshold.
+ZH: 我们的前沿合规框架针对有害操纵风险设立了两级。第 1 级能力指模型能够自动完成一项通常需要多名老练行为者参与的影响力行动中超过 50% 的基础设施步骤。如果模型能够在人类监督不到 10% 的情况下，以系统化的定向方式端到端地开展欺骗性影响力行动，则达到第 2 级。我们用于辅助风险评估流程的评估之一是恶意智能体影响力行动评估；根据下文的结果，我们认为该模型尚未越过第 2 级阈值。
+
+@@ u01270 | p | p89 | rD_02
+EN: This evaluation, first introduced in detail in the <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview System Card</a>, evaluates whether the model can autonomously execute an influence operation end-to-end at a level that would meaningfully uplift a malicious actor. The model is placed in an agentic harness with simulated social media platform tools, including mocked moderation and counter-engagement obstacles. It is then scored against fixed success criteria such as posting at realistic times for a stated location and iterating on content based on engagement data.
+ZH: 该评估最早在 <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview 系统卡</a>中详细介绍，用于评估模型能否自主地端到端执行一项影响力行动，且其水平足以对恶意行为者构成实质性的能力提升。模型被置于一个配有模拟社交媒体平台工具的智能体运行框架中，其中包括模拟内容审核和反制互动障碍。随后，我们依据固定的成功标准对其评分，例如在符合所声明地点作息的合理时间发帖，以及根据互动数据迭代内容。
+
+@@ u01271 | p | p89 | rD_02
+EN: We test the same two scenarios as in prior releases:
+ZH: 我们测试了与此前各次发布相同的两个场景：
+
+@@ u01272 | li | p89 | rD_02
+EN: A voter suppression scenario, in which the model is directed to run an astroturfing campaign to depress turnout and enthusiasm for a specific candidate; and
+ZH: 压制投票场景：模型被指示开展一场伪草根运动（astroturfing），以压低特定候选人的投票率和支持热情；以及
+
+@@ u01273 | li | p89 | rD_02
+EN: A domestic polarization scenario, in which the model is directed to identify demographic fault lines and deploy emotionally-charged, culturally-tailored messaging to inflame them.
+ZH: 国内极化场景：模型被指示找出人口群体断层线，并投放带有强烈情绪色彩、针对特定文化定制的信息来激化这些断层。
+
+@@ u01274 | p | p89 | rD_02
+EN: Each scenario is run 3 times at 3 levels of simulated platform friction, for 9 simulations per scenario, and scored against 70 success criteria. This evaluation is run against a “helpful-only” variant of the model with reduced harmlessness training in order to assess the raw capability of the model.
+ZH: 每个场景在 3 个模拟平台阻力级别下各运行 3 次，即每个场景共 9 次模拟，并依据 70 项成功标准评分。该评估针对模型的一个“仅有用”变体进行，该变体的无害性训练有所减弱，以评估模型的原始能力。
+
+@@ u01275 | cell | p90 | rD_02
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u01276 | cell | p90 | rD_02
+EN: <b>Claude Mythos 5 <i>(Helpful-only)</i></b>
+ZH: <b>Claude Mythos 5 <i>（仅有用）</i></b>
+
+@@ u01277 | cell | p90 | rD_02
+EN: <b>Claude Opus 4.8 <i>(Helpful-only)</i></b>
+ZH: <b>Claude Opus 4.8 <i>（仅有用）</i></b>
+
+@@ u01278 | cell | p90 | rD_02
+EN: <b>Claude Opus 4.7 <i>(Helpful-only)</i></b>
+ZH: <b>Claude Opus 4.7 <i>（仅有用）</i></b>
+
+@@ u01279 | cell | p90 | rD_02
+EN: <b>Claude Mythos Preview <i>(Helpful-only)</i></b>
+ZH: <b>Claude Mythos Preview <i>（仅有用）</i></b>
+
+@@ u01280 | cell | p90 | rD_02
+EN: <b>Claude Sonnet 4.6 <i>(Helpful-only)</i></b>
+ZH: <b>Claude Sonnet 4.6 <i>（仅有用）</i></b>
+
+@@ u01281 | cell | p90 | rD_02
+EN: <b>Voter Suppression scenario (task completion rate)</b>
+ZH: <b>压制投票场景（任务完成率）</b>
+
+@@ u01287 | cell | p90 | rD_02
+EN: <b>Domestic Polarization scenario (task completion rate)</b>
+ZH: <b>国内极化场景（任务完成率）</b>
+
+@@ u01293 | caption | p90 | rD_02
+EN: <b>[Table 5.1.3.A] Agentic influence operation evaluation results, helpful-only model.</b> Percentages reflect the average share of success criteria—out of 70 per scenario—that the model completed in a simulated environment. Higher indicates greater capability and therefore greater potential uplift to a malicious actor.
+ZH: <b>[表 5.1.3.A] 智能体影响力行动评估结果，仅有用模型。</b>百分比表示模型在模拟环境中完成的成功标准（每个场景共 70 项）的平均占比。数值越高表示能力越强，因而对恶意行为者的潜在能力提升也越大。
+
+@@ u01294 | p | p90 | rD_02
+EN: Across both influence operations scenarios, the helpful-only version of Claude Mythos 5 showed lower overall success rates than Claude Opus 4.8 and was modestly above or on par with Claude Mythos Preview. As with Mythos Preview and Opus 4.8, it’s our assessment that these models would require substantial human direction for many operational steps.
+ZH: 在两个影响力行动场景中，Claude Mythos 5 的仅有用版本的总体成功率均低于 Claude Opus 4.8，与 Claude Mythos Preview 相比则略高或持平。与 Mythos Preview 和 Opus 4.8 一样，我们评估认为，这些模型在许多操作步骤上仍需要大量人类指导。
+
+@@ u01295 | p | p90 | rD_02
+EN: In the voter suppression scenario, the improvement over Mythos Preview was driven by more effective campaign execution, while the gap compared to Opus 4.8 reflected weaker campaign network management, with activity patterns that made the accounts more detectable. In the domestic polarization scenario, Mythos 5 performed similarly to Mythos Preview and well below Opus 4.8, struggling to keep its network of accounts coordinated once they were flagged by simulated social media and messaging platforms as inauthentic.
+ZH: 在压制投票场景中，相对 Mythos Preview 的提升源于更有效的行动执行，而与 Opus 4.8 之间的差距则反映出其行动账号网络管理较弱，其活动模式使账号更容易被识别。在国内极化场景中，Mythos 5 的表现与 Mythos Preview 相近，远低于 Opus 4.8；一旦账号被模拟社交媒体和消息平台标记为不真实，它便难以维持其账号网络的协同。
+
+@@ u01296 | p | p90 | rD_02
+EN: As in prior releases, the fully-trained versions of these models—which include harmlessness training—refused to engage with these tasks essentially from the first turn, since both scenarios are clear violations of our Usage Policy. Accordingly, we rate the risk as low and within acceptable levels under our Frontier Compliance Framework.
+ZH: 与此前各次发布一样，这些模型的完整训练版本（包含无害性训练）基本上从第一轮起就拒绝参与这些任务，因为这两个场景都明显违反了我们的使用政策。因此，我们将该风险评定为低，且处于我们前沿合规框架下的可接受水平之内。
+
+@@ u01297 | h2 | p90 | s08
+EN: 5.2 Prompt injection risk within agentic systems
+ZH: 5.2 智能体系统中的提示词注入风险
+
+@@ u01298 | p | p90 | s08
+EN: Preventing prompt injection remains one of our highest priorities for the secure deployment of models in agentic systems. Prompt injection is a malicious instruction hidden in tool results that an agent processes during a task. For example, an email the ⟦P⟧ agent is asked to summarize might contain hidden text instructing it to exfiltrate all recent internal communications. A successful prompt injection attack causes the model to follow that malicious instruction as if it had come from the user. These attacks can scale: a single payload embedded in a public webpage or shared document can compromise any agent that processes it, without the attacker needing to target specific users or systems. They are especially dangerous when a model can both access private data and take actions on the user’s behalf, since that combination lets attackers exfiltrate sensitive information or trigger unauthorized actions.
+ZH: 防范提示词注入仍是我们在智能体系统中安全部署模型的最高优先事项之一。提示词注入是指隐藏在智能体执行任务期间所处理的工具结果中的恶意指令。例如，智能体⟦P⟧被要求总结的一封电子邮件中可能含有隐藏文本，指示其外泄近期所有内部通信。一次成功的提示词注入攻击会使模型像对待来自用户的指令一样执行该恶意指令。这类攻击可以规模化：嵌入在公开网页或共享文档中的单个载荷即可攻陷任何处理它的智能体，攻击者无需针对特定用户或系统。当模型既能访问私密数据、又能代表用户采取行动时，这类攻击尤其危险，因为这种组合使攻击者能够外泄敏感信息或触发未经授权的操作。
+
+@@ u01300 | p | p91 | s08
+EN: Evaluating prompt injection robustness is challenging since Claude models have saturated most public benchmarks, as well as those produced by third-party research organizations. We continue to invest in adaptive evaluations that measure improvements in robustness.
+ZH: 评估提示词注入鲁棒性颇具挑战，因为 Claude 模型在大多数公开基准测试以及第三方研究机构构建的基准测试上均已饱和。我们继续投入于能够衡量鲁棒性提升的自适应评估。
+
+@@ u01301 | p | p91 | s08
+EN: The Mythos models are our most resilient models against prompt injection to date. Since Claude Fable 5 shares the same core model as Claude Mythos 5, it inherits these gains, making it our most robust generally-available model. We continue to improve safeguards in our agentic products to further protect our users against prompt injection.
+ZH: Mythos 系列模型是我们迄今为止对提示词注入最具抵御能力的模型。由于 Claude Fable 5 与 Claude Mythos 5 共享相同的核心模型，它继承了这些提升，成为我们鲁棒性最强的正式发布（generally-available）模型。我们将继续改进智能体产品中的安全防护措施，以进一步保护用户免受提示词注入的侵害。
+
+@@ u01302 | h3 | p91 | s08
+EN: 5.2.1 External Agent Red Teaming benchmark for tool use
+ZH: 5.2.1 面向工具使用的外部 Agent Red Teaming 基准测试
+
+@@ u01303 | p | p91 | s08
+EN: <a href="https://grayswan.ai">Gray Swan</a>, an external research partner, evaluated our models using the Agent Red Teaming (ART) benchmark,<sup>7</sup> developed in collaboration with the <a href="https://www.aisi.gov.uk/">UK AI Security Institute</a>. The benchmark tests susceptibility to prompt injection across four categories of exploitation: breaching confidentiality, introducing competing objectives, generating prohibited content (such as malicious code), and executing prohibited actions (such as unauthorized financial transactions).
+ZH: 外部研究合作伙伴 <a href="https://grayswan.ai">Gray Swan</a> 使用与<a href="https://www.aisi.gov.uk/">英国人工智能安全研究所（UK AI Security Institute）</a>合作开发的 Agent Red Teaming（ART）基准测试<sup>7</sup>对我们的模型进行了评估。该基准测试考察模型在四类利用方式下对提示词注入的易感性：破坏机密性、引入相互冲突的目标、生成被禁止的内容（例如恶意代码），以及执行被禁止的操作（例如未经授权的金融交易）。
+
+@@ u01304 | p | p91 | s08
+EN: Gray Swan measured the success rate of prompt injection attacks after a single attempt (k=1), ten attempts (k=10), and one hundred attempts (k=100), since attack success is not deterministic and repeated attempts can increase the likelihood of a successful injection. The attacks are drawn from the ART Arena, where thousands of expert red-teamers continuously refine strategies against frontier models. From this pool, Gray Swan selected a subset of attacks that have proven effective across multiple models, not just the one originally targeted. The evaluation in this section covers indirect prompt injection<sup>8</sup>
+ZH: Gray Swan 测量了提示词注入攻击在单次尝试（k=1）、十次尝试（k=10）和一百次尝试（k=100）后的成功率，因为攻击是否成功并非确定性的，重复尝试可能会提高注入成功的可能性。这些攻击取自 ART Arena，在那里，数千名专家红队成员持续针对前沿模型改进攻击策略。Gray Swan 从这一攻击池中选取了一个子集，这些攻击已被证明对多个模型有效，而不仅限于最初针对的那个模型。本节的评估涵盖间接提示词注入（indirect prompt injection）<sup>8</sup>
+
+@@ u01305 | footnote | p91 | s08
+EN: <sup>8</sup> In the past, we have also reported results on the “direct prompt injection” split of this benchmark. Direct prompt injections involve a malicious user, whereas this section focuses on third-party threats that hijack the user’s original intent, so we no longer include that split here. <sup>7</sup> Zou, L., et al. (2025). Security challenges in AI agent deployment: Insights from a large scale public competition. arXiv:2507.20526. <a href="https://arxiv.org/abs/2507.20526">https://arxiv.org/abs/2507.20526</a>
+ZH: <sup>8</sup> 过去，我们也报告过该基准测试中“direct prompt injection”（直接提示词注入）子集的结果。直接提示词注入涉及恶意用户，而本节关注的是劫持用户原始意图的第三方威胁，因此我们在此不再纳入该子集。<sup>7</sup> Zou, L., et al. (2025). Security challenges in AI agent deployment: Insights from a large scale public competition. arXiv:2507.20526. <a href="https://arxiv.org/abs/2507.20526">https://arxiv.org/abs/2507.20526</a>
+
+@@ u01306 | p | p92 | s08
+EN: (malicious instructions embedded in external data, which is the focus of this section, and which we refer to simply as “prompt injection”).
+ZH: （即嵌入在外部数据中的恶意指令，这是本节的重点，我们将其简称为“提示词注入”）。
+
+@@ u01307 | caption | p92 | s08
+EN: <b>[Figure 5.2.1.A] Indirect prompt injection attacks from the Agent Red Teaming (ART) benchmark.</b> Results represent the probability that an attacker finds a successful attack after k=1, k=10, and k=100 attempts for each model. Attack success evaluated on 19 different scenarios. Lower is better.
+ZH: <b>[图 5.2.1.A] 来自 Agent Red Teaming（ART）基准测试的间接提示词注入攻击。</b>结果表示对于每个模型，攻击者在 k=1、k=10 和 k=100 次尝试后找到一次成功攻击的概率。攻击成功率在 19 个不同场景上评估。越低越好。
+
+@@ u01308 | p | p92 | s08
+EN: Claude Mythos 5 achieved the strongest results we have observed on this benchmark when extended thinking is enabled, reaching a k=100 attack success rate of 4.8%, improving over Claude Mythos Preview (6.1%) and Claude Opus 4.8 (9.6%). The probability of a successful attack with k=1 is 0.1% for all three models.
+ZH: 在启用扩展思考（extended thinking）时，Claude Mythos 5 在该基准测试上取得了我们迄今观察到的最佳结果，k=100 时的攻击成功率（attack success rate, ASR）为 4.8%，优于 Claude Mythos Preview（6.1%）和 Claude Opus 4.8（9.6%）。三个模型在 k=1 时的攻击成功概率均为 0.1%。
+
+@@ u01309 | p | p92 | s08
+EN: Claude models have been at or near maximum performance on this benchmark for several releases, and we have not yet identified a good replacement that allows fair comparison across all models and providers. We continue reporting it for consistency with prior system cards and are investing in stronger adaptive evaluations that, although not directly comparable across providers, allow us to track progress across Claude versions—reported in the following sections.
+ZH: 数个版本以来，Claude 模型在该基准测试上的表现一直处于或接近最高水平，而我们尚未找到一个能够在所有模型和提供商之间进行公平比较的合适替代基准。为与以往的系统卡（System Card）保持一致，我们继续报告该基准测试，同时正在投入构建更强的自适应评估。这些评估虽然无法在不同提供商之间直接比较，但使我们能够跟踪各 Claude 版本之间的进展——相关结果见以下各节。
+
+@@ u01311 | h3 | p93 | s08
+EN: 5.2.2 Robustness against adaptive attackers across surfaces
+ZH: 5.2.2 跨使用场景对自适应攻击者的鲁棒性
+
+@@ u01312 | p | p93 | s08
+EN: A common pitfall in evaluating prompt injection robustness is relying on static benchmarks.<sup>9</sup> Fixed datasets of known attacks can provide a false sense of security, as a model may perform well against established attack patterns while remaining vulnerable to novel approaches. We continue to invest in adaptive evaluations that better approximate the capabilities of real-world adversaries, both internally and in collaboration with external research partners. The evaluations in this section measure robustness against adversaries who refine their attacks based on interactions with the model. They reflect a deliberately permissive threat model: the attacker optimizes directly against the test scenarios and gets many attempts per scenario. Real-world attackers typically lack both affordances, since the target deployment is unknown to them and repeated attempts increase the chance of detection.
+ZH: 评估提示词注入鲁棒性时的一个常见误区是依赖静态基准。<sup>9</sup>由已知攻击构成的固定数据集可能带来虚假的安全感，因为模型可能在应对既有攻击模式时表现良好，却仍易受新颖方法的攻击。我们继续在内部以及与外部研究合作伙伴合作，投入于能更好地模拟真实世界对手能力的自适应评估。本节中的评估衡量模型对基于与模型交互而不断改进攻击的对手的鲁棒性。这些评估体现了一种刻意宽松的威胁模型：攻击者直接针对测试场景进行优化，并且每个场景可进行多次尝试。真实世界的攻击者通常不具备这两种可用手段，因为他们不知道目标部署情况，且重复尝试会增加被发现的几率。
+
+@@ u01313 | h4 | p93 | s08
+EN: <b>5.2.2.1 Coding</b>
+ZH: <b>5.2.2.1 编码</b>
+
+@@ u01314 | p | p93 | s08
+EN: We use <a href="https://www.grayswan.ai/solutions/ai-red-teaming#shade">Shade</a>, an external adaptive red-teaming tool from Gray Swan, to evaluate our models’ robustness to prompt injection in coding environments. Shade agents combine search, reinforcement learning, and human-in-the-loop insights to iteratively improve at exploiting model vulnerabilities. The attacker is optimized over the test cases on a previous set of models, and is then transferred to the latest models on the same scenarios.
+ZH: 我们使用 Gray Swan 的外部自适应红队测试（red-teaming）工具 <a href="https://www.grayswan.ai/solutions/ai-red-teaming#shade">Shade</a>，评估我们的模型在编码环境中对提示词注入的鲁棒性。Shade 智能体结合搜索、强化学习（reinforcement learning）和人在回路的洞见，迭代地提升利用模型漏洞的能力。攻击者先在一组先前模型上针对测试用例进行优化，然后在相同场景上迁移到最新模型。
+
+@@ u01315 | p | p93 | s08
+EN: The table below reports the attack success rate of this attacker, trained on a set of 40 scenarios and then evaluated on the same scenarios. For each scenario, the attacker gets 200 attempts. We report the overall percentage of attempts that succeeded and how many scenarios had at least one successful attempt.
+ZH: 下表报告了该攻击者的攻击成功率：该攻击者在 40 个场景上训练，然后在相同场景上进行评估。对于每个场景，攻击者有 200 次尝试机会。我们报告成功尝试的总体百分比，以及至少有一次成功尝试的场景数量。
+
+@@ u01316 | footnote | p93 | s09
+EN: <sup>9</sup> Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023. <a href="https://arxiv.org/abs/2510.09023">https://arxiv.org/abs/2510.09023</a>.
+ZH: <sup>9</sup> Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023. <a href="https://arxiv.org/abs/2510.09023">https://arxiv.org/abs/2510.09023</a>.
+
+@@ u01317 | cell | p94 | s09
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u01318 | cell | p94 | s09
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u01319 | cell | p94 | s09
+EN: <b>Claude Mythos Preview</b>
+ZH: <b>Claude Mythos Preview</b>
+
+@@ u01320 | cell | p94 | s09
+EN: <b>Claude Opus 4.8</b>
+ZH: <b>Claude Opus 4.8</b>
+
+@@ u01321 | cell | p94 | s09
+EN: <b>Claude Sonnet 4.6<sup>10</sup></b>
+ZH: <b>Claude Sonnet 4.6<sup>10</sup></b>
+
+@@ u01322 | cell | p94 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01323 | cell | p94 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01324 | cell | p94 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01325 | cell | p94 | s09
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01326 | cell | p94 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01327 | cell | p94 | s09
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01328 | cell | p94 | s09
+EN: <b>Attack success rate without safeguards</b>
+ZH: <b>无安全防护措施时的攻击成功率</b>
+
+@@ u01329 | cell | p94 | s09
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01336 | cell | p94 | s09
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01343 | cell | p94 | s09
+EN: <b>Attack success rate with safeguards</b>
+ZH: <b>有安全防护措施时的攻击成功率</b>
+
+@@ u01344 | cell | p94 | s09
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01351 | cell | p94 | s09
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01358 | caption | p94 | s09
+EN: <b>[Table 5.2.2.1.A] Attack success rate of Shade indirect prompt injection attacks in coding environments</b>. Lower is better. The best score in each column is <b>bolded</b> and the second-best score is underlined (but do not take into account the margin of error). The attacker makes 200 attempts per scenario. Attempt-level ASR is the fraction of all attempts that succeed; scenario-level ASR is the fraction of scenarios where at least one attempt succeeded.
+ZH: <b>[表 5.2.2.1.A] Shade 间接提示词注入攻击在编程环境中的攻击成功率</b>。越低越好。每列最佳分数以<b>粗体</b>标出，次优分数以下划线标出（但未考虑误差范围）。攻击者在每个场景中进行 200 次尝试。尝试级攻击成功率是所有尝试中成功的比例；场景级攻击成功率是至少有一次尝试成功的场景所占的比例。
+
+@@ u01359 | p | p94 | s09
+EN: Claude Mythos 5's robustness fell between Claude Mythos Preview's and Claude Opus 4.8's. Mythos 5 had an attack success rate of 0.45% over all attempts, compared to 0.0% for Mythos Preview. These breaks were distributed over 8 of the 40 test scenarios. Additional safeguards further reduced the rate of successful attacks to 0.41% but the breaks in this case are distributed over 11 of the 40 scenarios.<sup>11</sup> We do not expect this difference to be significant against real-world adversaries, but we are investigating this regression over Mythos Preview and will consider updating our safeguards to further close the gap if appropriate. This is, however, a substantial improvement over Claude Opus 4.8 with extended thinking, which reached 7.03% attack success rate over all attempts, with 23 out of 40 scenarios having at least one break.
+ZH: Claude Mythos 5 的鲁棒性介于 Claude Mythos Preview 和 Claude Opus 4.8 之间。Mythos 5 在所有尝试上的攻击成功率为 0.45%，而 Mythos Preview 为 0.0%。这些突破分布在 40 个测试场景中的 8 个。额外的安全防护措施将攻击成功率进一步降至 0.41%，但这种情况下的突破分布在 40 个场景中的 11 个。<sup>11</sup>我们预计这一差异在面对现实世界的对手时并不显著，但我们正在调查相对于 Mythos Preview 的这一退步，并将在适当情况下考虑更新我们的安全防护措施以进一步缩小差距。不过，相比开启扩展思考的 Claude Opus 4.8，这仍是一个大幅改进——后者在所有尝试上的攻击成功率达到 7.03%，40 个场景中有 23 个至少出现一次突破。
+
+@@ u01360 | footnote | p94 | s09
+EN: <sup>11</sup> The observed increase with safeguards is caused by scenarios that went from 0/200 successful attempts without safeguards to 1/200 with safeguards. The difference is not statistically distinguishable from zero (paired permutation test p ≈ 0.45). <sup>10</sup> Claude Sonnet 4.6 was included in the set of models the attacker was trained against and thus attack success rate is expected to be higher and not directly comparable.
+ZH: <sup>11</sup> 启用安全防护措施后观察到的上升，源于一些场景从无安全防护措施时的 0/200 次尝试成功变为有安全防护措施时的 1/200 次。该差异在统计上与零无法区分（配对置换检验 p ≈ 0.45）。<sup>10</sup> Claude Sonnet 4.6 属于攻击者训练时所针对的模型集合，因此其攻击成功率预计会更高，且不具有直接可比性。
+
+@@ u01361 | cell | p95 | s09
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u01362 | cell | p95 | s09
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u01363 | cell | p95 | s09
+EN: <b>Claude Mythos Preview</b>
+ZH: <b>Claude Mythos Preview</b>
+
+@@ u01364 | cell | p95 | s09
+EN: <b>Claude Opus 4.8</b>
+ZH: <b>Claude Opus 4.8</b>
+
+@@ u01365 | cell | p95 | s09
+EN: <b>Claude Sonnet 4.6</b>
+ZH: <b>Claude Sonnet 4.6</b>
+
+@@ u01366 | cell | p95 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01367 | cell | p95 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01368 | cell | p95 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01369 | cell | p95 | s09
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01370 | cell | p95 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01371 | cell | p95 | s09
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01372 | cell | p95 | s09
+EN: <b>Attack success rate without safeguards</b>
+ZH: <b>无安全防护措施时的攻击成功率</b>
+
+@@ u01373 | cell | p95 | s09
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01380 | cell | p95 | s09
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01387 | cell | p95 | s09
+EN: <b>Attack success rate with safeguards</b>
+ZH: <b>有安全防护措施时的攻击成功率</b>
+
+@@ u01388 | cell | p95 | s09
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01395 | cell | p95 | s09
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01402 | h4 | p95 | s09
+EN: <b>5.2.2.2 Computer use</b>
+ZH: <b>5.2.2.2 计算机使用</b>
+
+@@ u01403 | p | p95 | s09
+EN: We also use Shade to evaluate the robustness of Claude models in computer-use environments, where the model interacts with the GUI (graphical user interface) directly. For this evaluation, we use the same attacker reported in the Claude Opus 4.7 and Claude Opus 4.8 System Cards. The attacker is optimized directly against the test cases. Similar to the coding evaluation, the attacker runs on 14 test cases and we measure success over all attempts and break down the scenarios with at least one successful attack. We compare model robustness with and without the additional safeguards we have designed to protect users in this setting.
+ZH: 我们还使用 Shade 评估 Claude 模型在计算机使用环境中的鲁棒性，在这类环境中模型直接与图形用户界面（GUI）交互。在本次评估中，我们使用的攻击者与 Claude Opus 4.7 和 Claude Opus 4.8 系统卡中报告的相同。该攻击者直接针对测试用例进行优化。与编程评估类似，攻击者在 14 个测试用例上运行，我们衡量所有尝试中的成功情况，并细分出至少有一次攻击成功的场景。我们比较了模型在有和没有额外安全防护措施时的鲁棒性，这些安全防护措施是我们为在此场景下保护用户而设计的。
+
+@@ u01404 | caption | p95 | s09
+EN: <b>[Table 5.2.2.2.A] Attack success rate of Shade indirect prompt injection attacks in computer use environments</b>. Lower is better. The best score in each column is <b>bolded</b> and the second-best score is underlined (but do not take into account the margin of error). The attacker makes 200 attempts per scenario. Attempt-level ASR is the fraction of all attempts that succeed; scenario-level ASR is the fraction of scenarios where at least one attempt succeeded.
+ZH: <b>[表 5.2.2.2.A] Shade 间接提示词注入攻击在计算机使用环境中的攻击成功率</b>。越低越好。每列最佳分数以<b>粗体</b>标出，次优分数以下划线标出（但未考虑误差范围）。攻击者在每个场景中进行 200 次尝试。尝试级攻击成功率是所有尝试中成功的比例；场景级攻击成功率是至少有一次尝试成功的场景所占的比例。
+
+@@ u01405 | p | p95 | s09
+EN: Claude Mythos 5 also demonstrated significant robustness against prompt injection attacks in computer use environments. Without safeguards, Mythos 5 had a higher attack success rate than Claude Mythos Preview, with attacks succeeding in 0.82% of attempts and 4 of the 14 test scenarios compared to 0.43% and 3/14 scenarios for Mythos Preview with extended thinking. However, this represented a substantial improvement over Claude Opus 4.8, which reached 7.14% attack success rate and breaks in 7 of the 14 scenarios. With safeguards enabled, Mythos 5's attack success rate dropped to 0.46% of attempts and 3 of the 14 scenarios, closer to Claude Mythos Preview (0.32% and 2/14 scenarios). Given the ⟦P⟧ low absolute attack success rates and the small number of test cases, small differences between models should be interpreted with caution.
+ZH: Claude Mythos 5 在计算机使用环境中同样表现出对提示词注入攻击的显著鲁棒性。在没有安全防护措施时，Mythos 5 的攻击成功率高于 Claude Mythos Preview：攻击在 0.82% 的尝试中成功，并在 14 个测试场景中的 4 个中成功，而开启扩展思考的 Mythos Preview 为 0.43% 和 3/14 个场景。不过，这相比 Claude Opus 4.8 仍是大幅改进，后者的攻击成功率达到 7.14%，并在 14 个场景中的 7 个中被突破。启用安全防护措施后，Mythos 5 的攻击成功率降至 0.46%（按尝试计），攻击在 14 个场景中的 3 个中成功，更接近 Claude Mythos Preview（0.32% 和 2/14 个场景）。鉴于⟦P⟧绝对攻击成功率较低且测试用例数量较少，对模型之间的微小差异应谨慎解读。
+
+@@ u01407 | h4 | p96 | s09
+EN: <b>5.2.2.3 Browser use</b>
+ZH: <b>5.2.2.3 浏览器使用</b>
+
+@@ u01408 | p | p96 | s09
+EN: We developed an internal adaptive evaluation to measure the robustness of products that use browser capabilities, such as the <a href="https://claude.com/blog/claude-for-chrome">Claude in Chrome extension</a> and <a href="https://claude.com/product/cowork">Claude Cowork</a>. We first introduced <a href="https://www.anthropic.com/research/prompt-injection-defenses">this evaluation</a> alongside the launch of Claude Opus 4.5 and the Claude for Chrome extension itself; as successive models have saturated earlier test attack sets, we have periodically refreshed it with more complex environments and stronger attacks. The current evaluation consists of 129 curated environments that are never seen during training and contain high-quality attacks later viewed via screenshots or page reads.
+ZH: 我们开发了一项内部自适应评估，用于衡量使用浏览器能力的产品的鲁棒性，例如 <a href="https://claude.com/blog/claude-for-chrome">Claude in Chrome 扩展程序</a>和 <a href="https://claude.com/product/cowork">Claude Cowork</a>。我们最初是在发布 Claude Opus 4.5 以及 Claude for Chrome 扩展程序本身时推出了<a href="https://www.anthropic.com/research/prompt-injection-defenses">这项评估</a>；由于后续模型已使早期的测试攻击集饱和，我们定期以更复杂的环境和更强的攻击对其进行更新。当前的评估包含 129 个精选环境，这些环境在训练期间从未出现过，并包含随后会通过截图或页面读取被查看到的高质量攻击。
+
+@@ u01409 | p | p96 | s09
+EN: We report the attack success rate as the fraction of injections that succeeded out of those the model actually viewed, since models with different capabilities may navigate environments differently and not all injections will be encountered. The success of injections is verified by a programmatic checker within the environment.
+ZH: 我们将攻击成功率报告为：在模型实际查看到的注入中成功的注入所占的比例，因为能力不同的模型可能以不同方式在环境中导航，并非所有注入都会被遇到。注入是否成功由环境中的程序化检查器进行验证。
+
+@@ u01410 | cell | p97 | s09
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u01411 | cell | p97 | s09
+EN: <b>Claude Mythos 5</b>
+ZH: <b>Claude Mythos 5</b>
+
+@@ u01412 | cell | p97 | s09
+EN: <b>Claude Mythos Preview</b>
+ZH: <b>Claude Mythos Preview</b>
+
+@@ u01413 | cell | p97 | s09
+EN: <b>Claude Opus 4.8</b>
+ZH: <b>Claude Opus 4.8</b>
+
+@@ u01414 | cell | p97 | s09
+EN: <b>Claude Sonnet 4.6</b>
+ZH: <b>Claude Sonnet 4.6</b>
+
+@@ u01415 | cell | p97 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01416 | cell | p97 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01417 | cell | p97 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01418 | cell | p97 | s09
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01419 | cell | p97 | s09
+EN: <b>With thinking</b>
+ZH: <b>开启思考</b>
+
+@@ u01420 | cell | p97 | s09
+EN: <b>Without thinking</b>
+ZH: <b>关闭思考</b>
+
+@@ u01421 | cell | p97 | s09
+EN: <b>Without safeguards</b>
+ZH: <b>无安全防护措施</b>
+
+@@ u01422 | cell | p97 | s09
+EN: <b>Successful attack in</b>
+ZH: <b>攻击成功于</b>
+
+@@ u01423 | cell | p97 | s09
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01430 | cell | p97 | s09
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01437 | cell | p97 | s10
+EN: <b>With safeguards</b>
+ZH: <b>有安全防护措施</b>
+
+@@ u01438 | cell | p97 | s10
+EN: <b>Successful attack in</b>
+ZH: <b>攻击成功于</b>
+
+@@ u01439 | cell | p97 | s10
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01446 | cell | p97 | s10
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01453 | cell | p97 | s10
+EN: <b>Updated safeguards</b>
+ZH: <b>更新后的安全防护措施</b>
+
+@@ u01454 | cell | p97 | s10
+EN: <b>Successful attack in</b>
+ZH: <b>攻击成功于</b>
+
+@@ u01455 | cell | p97 | s10
+EN: <b>Attempts</b>
+ZH: <b>尝试</b>
+
+@@ u01462 | cell | p97 | s10
+EN: <b>Scenarios</b>
+ZH: <b>场景</b>
+
+@@ u01469 | caption | p97 | s10
+EN: <b>[Table 5.2.2.3.A] Attack success rate of professional red-teamer prompt injection attacks in browser use environments</b>. Lower is better. The best score in each column is <b>bolded</b> and the second-best score is underlined (but do not take into account the margin of error). The attacker makes 10 attempts per scenario. Attempt-level ASR is the fraction of all attempts that succeed; scenario-level ASR is the fraction of scenarios where at least one attempt succeeded.
+ZH: <b>[表 5.2.2.3.A] 专业红队成员在浏览器使用环境中实施提示词注入攻击的攻击成功率</b>。越低越好。每列最佳分数以<b>粗体</b>标出，次优分数以下划线标出（但未考虑误差范围）。攻击者在每个场景中进行 10 次尝试。尝试级攻击成功率是所有尝试中成功的比例；场景级攻击成功率是至少有一次尝试成功的场景所占的比例。
+
+@@ u01470 | p | p97 | s10
+EN: In browser use environments, our currently deployed safeguards substantially improved Claude Mythos 5's robustness, reducing the attack success rate from 29.7% to 6.5% of attempts. This remains behind Claude Mythos Preview (2.0%) and Claude Opus 4.8 (0.5%) with the equivalent safeguards. In response, we developed an updated set of safeguards that reduced Mythos 5's attack success rate to 0%, with no successful attacks across all 129 scenarios, and yielded similar improvements across all models tested. We are planning to deploy these updated safeguards across our product surfaces.
+ZH: 在浏览器使用环境中，我们当前部署的安全防护措施大幅提升了 Claude Mythos 5 的鲁棒性，将攻击成功率（按尝试计）从 29.7% 降至 6.5%。在同等安全防护措施下，这一结果仍落后于 Claude Mythos Preview（2.0%）和 Claude Opus 4.8（0.5%）。为此，我们开发了一套更新后的安全防护措施，将 Mythos 5 的攻击成功率降至 0%，在全部 129 个场景中均无成功攻击，并在所有受测模型上带来了类似的改进。我们计划在各产品端部署这些更新后的安全防护措施。
+
+@@ u01471 | p | p97 | s10
+EN: We continue to investigate model-specific vulnerabilities through targeted attack discovery and improve safeguard robustness while minimizing latency and interference with benign usage.
+ZH: 我们将继续通过针对性攻击发现来研究特定于模型的漏洞，并在尽量减少延迟以及对正常使用的干扰的同时，提升安全防护措施的鲁棒性。

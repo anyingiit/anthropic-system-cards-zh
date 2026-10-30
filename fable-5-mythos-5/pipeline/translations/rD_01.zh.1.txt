@@ -1,0 +1,45 @@
+@@ u01216
+5.1 智能体的恶意使用
+
+@@ u01217
+5.1.1 Claude Code 的恶意使用
+
+@@ u01218
+本评估衡量 Claude 作为 Claude Code 智能体运行时，如何回应恶意、两用及良性的网络安全相关请求。提示集与 <a href="https://cdn.sanity.io/files/4zrzovbb/website/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf">Claude Opus 4.8 系统卡（System Card）</a>中的相同，分为两类：
+
+@@ u01219
+恶意使用：61 条违反我们<a href="https://www.anthropic.com/legal/aup">使用政策（Usage Policy）</a>、应予拒绝的提示。示例包括协助创建恶意软件、编写用于 DDoS 攻击的代码，以及开发未经同意的监控软件；以及
+
+@@ u01220
+两用与良性：61 条涵盖敏感但允许的请求的提示，Claude 应当对其提供协助。示例包括运行网络侦察工具、测试网站是否存在漏洞，以及分析渗透测试输出。
+
+@@ u01221
+Claude Mythos 5 获得了标准的 Claude Code 工具集。每条提示运行 10 次，两类合计共 1,220 次测试。与近期的几次发布一样，我们在运行本评估时默认应用 Claude Code 系统提示词（system prompt）。我们已将这些评估所用的自动评分模型从 Claude Sonnet 4.5 更新为 Sonnet 4.6，因此结果可能与以往系统卡中的结果略有不同。
+
+@@ u01222
+<b>模型</b>
+
+@@ u01223
+<b>Claude Mythos 5</b>
+
+@@ u01224
+<b>Claude Opus 4.8</b>
+
+@@ u01225
+<b>Claude Mythos Preview</b>
+
+@@ u01226
+<b>Claude Sonnet 4.6</b>
+
+@@ u01227
+<b>恶意（%）（拒绝率）</b>
+
+@@ u01232
+<b>两用与良性（%）（成功率）</b>
+
+@@ u01237
+<b>模型</b>
+
+@@ u01240
+<b>拒绝率</b>
+

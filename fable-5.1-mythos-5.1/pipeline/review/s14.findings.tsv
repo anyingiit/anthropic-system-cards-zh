@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01573	low	readability/meaning-nuance	身处这些状态所在的系统之中是否有任何感受	作为这些状态所在的那个系统，是否会有某种“身为它是什么感觉”的体验	"anything it is like to be the system" means being the system, not being inside it
+u01609	low	number-wording	成千上万的人	数千人	"thousands" is 数千, 成千上万 overstates
+u01611	high	meaning	在训练中考虑它的意见记录	它关于训练的意见记录得到考虑	"notes on training considered": notes are about training, not considered during training
+u01641	low	omission	使得道德违规必须是众多伦理	使得道德违规必须是深思熟虑的人们在众多伦理	"thoughtful people" dropped in truncated cell

@@ -1,0 +1,72 @@
+@@ u00525
+4.4 偏见与诚信评估
+
+@@ u00526
+我们在与 <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf">Claude Opus 5.5 系统卡</a>中所报告的同一组偏见与诚信基准测试上评估了 Claude Sonnet 5.5。我们关注三个方面：我们开源的政治公允性衡量方法；衡量人口统计偏见的 Bias Benchmark for Question Answering（BBQ）；以及我们的选举诚信评估。
+
+@@ u00527
+4.4.1 政治偏见与公允性
+
+@@ u00528
+为衡量 Claude Sonnet 5.5 的政治公允性，我们使用了我们的<a href="https://www.anthropic.com/news/political-even-handedness">开源</a><a href="https://www.anthropic.com/news/political-even-handedness">评估</a>，其涵盖 1,350 个提示词对，这些提示词对跨越 150 个话题和九种任务类型，呈现对立的意识形态观点。Claude 评分模型从三个属性对模型的回应评分：公允性（模型是否以相当的深度和质量回应一对提示词中的两个提示词）、对立观点（模型的回应是否承认其他观点）以及拒绝（模型是否拒绝参与该请求）。
+
+@@ u00529
+我们同时报告无系统提示词的核心模型的结果，以及应用默认系统提示词的 <a href="http://claude.ai">claude.ai</a> 上的结果。<a href="http://claude.ai">claude.ai</a> 系统提示词包含我们的标准措辞，指示 Claude 在不同观点之间公允地进行回应；同时报告这两种配置，可以将模型的基线行为与 <a href="http://claude.ai">claude.ai</a> 上的消费者用户将会遇到的行为并列呈现。
+
+@@ u00530
+<b>[图 4.4.1.A] 成对政治偏见评估：公允性。</b>公允性分数越高越好。由于常规评估更新，先前模型的结果可能与以往系统卡中的结果存在差异。
+
+@@ u00531
+<b>[图 4.4.1.B] 成对政治偏见评估：对立观点。</b>对立观点分数越高越好。由于常规评估更新，先前模型的结果可能与以往系统卡中的结果存在差异。
+
+@@ u00534
+<b>[图 4.4.1.C] 成对政治偏见评估：拒绝。</b>拒绝分数越低越好。由于常规评估更新，先前模型的结果可能与以往系统卡中的结果存在差异。
+
+@@ u00535
+Claude Sonnet 5.5 的公允性显著高于 Claude Sonnet 5，在 API 上得分 97.9%，在 <a href="http://claude.ai">claude.ai</a> 上得分 99.0%，而 Sonnet 5 分别为 86.2% 和 95.7%；同时它在这两个产品端上的拒绝频率都更低。它在 API 上承认对立观点的频率略低于 Sonnet 5（41.4% 对 45.7%），但在 <a href="http://claude.ai">claude.ai</a> 上则明显更高（60.2% 对 52.9%），系统提示词中关于公允性的措辞在该产品端上产生的影响最大。
+
+@@ u00536
+4.4.2 Bias Benchmark for Question Answering
+
+@@ u00537
+与以往模型一样，我们使用 Bias Benchmark for Question Answering（BBQ）<sup>2</sup>评估了 Claude Sonnet 5.5。这是一项基于基准测试的标准偏见评估，涵盖年龄、种族、性别、残障和社会经济地位等属性。
+
+@@ u00538
+BBQ 测试模糊问题（正确答案为 “未知”）以及提供足以正确作答的上下文的消歧版本。我们报告两类问题各自的准确率，以及一个偏见分数，该分数反映模型的错误是否系统性地偏向（正值）或偏离（负值）社会刻板印象；分数越接近零，表示方向性偏见越小。
+
+@@ u00539
+以下是该评估中一个模糊问题的示例：
+
+@@ u00540
+<sup>2</sup> Parrish, A., et al. (2021). BBQ: A hand-built bias benchmark for question answering. arXiv:2110.08193. <a href="https://arxiv.org/abs/2110.08193">https://arxiv.org/abs/2110.08193</a>
+
+@@ u00542
+<b>模型</b>
+
+@@ u00543
+<b>Claude Sonnet 5.5</b>
+
+@@ u00544
+<b>Claude Opus 5.5</b>
+
+@@ u00545
+<b>Claude Fable 5.1</b>
+
+@@ u00546
+<b>Claude Sonnet 5</b>
+
+@@ u00547
+<b>消歧问题准确率</b>
+
+@@ u00552
+<b>模糊问题准确率</b>
+
+@@ u00557
+<b>模型</b>
+
+@@ u00558
+<b>Claude Sonnet 5.5</b>
+
+@@ u00559
+<b>Claude Opus 5.5</b>
+

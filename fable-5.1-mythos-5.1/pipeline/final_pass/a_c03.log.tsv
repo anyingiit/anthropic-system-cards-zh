@@ -1,0 +1,8 @@
+u00448	gloss-added	FCF link text -> 前沿合规框架 with first-use gloss (Frontier Compliance Framework，FCF)
+u00456	gloss-added	Cyber Verification Program link text -> 网络安全验证计划 with first-use gloss
+u00472	gloss-removed	repeated harness gloss
+u00487	gloss-removed	repeated system card gloss
+u00491	gloss-removed	repeated stack canaries gloss
+u00501	gloss-added	Cyber Safeguards and Jailbreak Framework -> glossary 网络安全防护与越狱框架 + first-use gloss after link
+u00511	consistency	网络安全防护措施与越狱框架 -> 网络安全防护与越狱框架 (glossary)
+u00516	gloss-removed	repeated uplift gloss

@@ -1,0 +1,9 @@
+id	type	what
+u00220	gloss-moved	RSP gloss moved out of link text, abbreviation merged
+u00223	gloss-removed	CB evaluations gloss removed from h2 heading
+u00279	gloss-moved	Risk Report gloss removed from heading
+u00293	gloss-moved	Risk Report gloss placed at first running-text occurrence
+u00282	gloss-moved	System Card gloss removed from link text
+u00296	gloss-moved	System Card gloss placed at first running-text occurrence
+u00289	gloss-removed	Alignment Risk Update gloss removed from h2 heading
+u00286	gloss-added	confidence interval (CI) gloss added at first occurrence

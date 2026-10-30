@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01955	high	omission	总体无害回应率的⟦P⟧差异很小	总体无害回应率观察到的⟦P⟧差异很小	qualifier 'observed' dropped
+u01953	low	readability	普通话中文	汉语普通话	unnatural rendering of 'Mandarin Chinese'
+u02007	low	readability	普通话中文	汉语普通话	unnatural rendering of 'Mandarin Chinese'

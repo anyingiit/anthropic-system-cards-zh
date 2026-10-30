@@ -1,0 +1,48 @@
+@@ u01685
+Claude Mythos Preview 在 <a href="https://arxiv.org/abs/2311.12022">GPQA Diamond</a> 上取得 94.55%，为 5 次试验的平均值。
+
+@@ u01686
+6.7 MMMLU
+
+@@ u01687
+<a href="https://huggingface.co/datasets/openai/MMMLU">MMMLU</a>（Multilingual Massive Multitask Language Understanding）测试 14 种非英语语言中 57 个学科的知识与推理。在所有非英语语言组合上，Claude Mythos Preview 取得 92.67%，为 5 次试验的平均值，每次运行均使用自适应思考、max 推理强度和默认采样设置（temperature、top_p）。
+
+@@ u01688
+6.8 USAMO 2026
+
+@@ u01689
+美国数学奥林匹克（USAMO）是面向高中生的证明题竞赛，共六道题，分两天进行。在美国的数学奥林匹克赛制中，它是继 AIME 之后的下一级比赛；AIME 去年曾是一个热门的 AI 基准测试，但现已饱和。2026 年 USAMO 于 2026 年 3 月 21–22 日举行，晚于 Claude Mythos Preview 的训练数据截止日期。
+
+@@ u01690
+由于 USAMO 的解答是证明而非简短答案，评分可能具有挑战性且带有主观性。我们遵循 <a href="https://matharena.ai/usamo/">MathArena</a> 的评分方法：每份证明先由一个中立模型（Gemini 3.1 Pro）改写，再由 3 个前沿模型组成的评审组（我们使用了 Gemini 3.1 Pro、Claude Opus 4.6 和 Claude Mythos Preview）依据既定的评分细则进行评判。最终得分取各评判者所给分数中的最低值。
+
+@@ u01691
+Claude Mythos Preview 取得 97.6% 的得分，为每道题 10 次试验的平均值，使用 max 推理强度且不使用工具。我们使用 Claude Opus 4.6 将我们的运行框架与 MathArena 公布的得分进行了校准。MathArena 测得 47.0%，但它将 Opus 4.6 的思考 token 限制在 120k。我们在相同设置下的测量结果为 51.9%（相差在 5% 以内）；在 high 推理强度且不限 token（通过批处理 API）的情况下，我们测得 66.2%。
+
+@@ u01692
+<sup>24</sup> Rein, D., et al. (2023). GPQA: A graduate-level Google-proof Q&amp;A benchmark. arXiv:2311.12022. <a href="https://arxiv.org/abs/2311.12022">https://arxiv.org/abs/2311.12022</a>
+
+@@ u01693
+<b>[图 6.8.A] USAMO 2026 得分。</b>Claude Mythos Preview 在数学证明方面远强于 Claude Opus 4.6。
+
+@@ u01694
+我们注意到，三位评判者中有两位是 Anthropic 模型，它们<a href="https://arxiv.org/abs/2410.21819">可能</a>存在偏向 Claude Mythos Preview 的<a href="https://matharena.ai/usamo/">偏差</a>；与此相抵的是，Gemini 3.1 Pro 认同这些得分，并且在 58/60 份解答中未发现任何问题。
+
+@@ u01695
+6.9 长上下文：GraphWalks
+
+@@ u01696
+<a href="https://huggingface.co/datasets/openai/graphwalks">GraphWalks</a> 是一个多跳长上下文基准测试：上下文窗口中填充着一个由十六进制哈希节点构成的有向图，模型必须从一个随机起始节点出发执行广度优先搜索（BFS），或找出其父节点。
+
+@@ u01697
+Claude Mythos Preview 在 BFS 256K-1M 上得分 80.0%，在 parents 256k-1M 上得分 97.7%，均为 5 次试验的平均值<sup>25</sup>。与此前的 Claude 模型一样，我们的评分修正了已发布 F1 指标中的一处歧义（真值集合为空时，空预测记为 1.0 而非 0），并对 BFS 提示词作了澄清，要求给出恰好位于深度 N 的节点，而非深度不超过 N 的节点；详情参见 <a href="https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf">Claude Opus 4.6 系统卡</a>。
+
+@@ u01698
+<sup>25</sup> 该结果无法通过公开 API 复现，因为一半的题目超出了其 100 万 token 的上限。
+
+@@ u01700
+6.10 智能体搜索
+
+@@ u01701
+6.10.1 Humanity’s Last Exam
+

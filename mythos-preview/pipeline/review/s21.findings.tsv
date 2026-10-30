@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01567	low	readability	根据任一模型，审计模型给出的记忆概率 ≤ x 轴取值的问题	按任一模型计，审计模型给出的记忆概率均 ≤ x 轴取值	Clunky relative clause; clarify the any-model criterion

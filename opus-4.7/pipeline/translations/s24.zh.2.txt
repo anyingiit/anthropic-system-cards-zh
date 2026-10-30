@@ -1,0 +1,45 @@
+@@ u02431
+为防止使用工具的变体中出现结果污染，我们在搜索器与抓取器中均屏蔽了已知讨论 HLE 的来源（见附录 8.2）。我们还使用 Claude Opus 4.6 审查所有对话记录，并标记任何看似从 HLE 专门来源中检索到答案的对话记录；经确认的情况将被重新判为错误。
+
+@@ u02432
+在 max 推理强度下，Opus 4.7 不使用工具时得分 46.9%，使用工具时得分 54.7%。
+
+@@ u02433
+<sup>50</sup> Phan, L., et al. (2025). Humanity’s Last Exam. arXiv:2501.14249.<a href="https://arxiv.org/abs/2501.14249">https://arxiv.org/abs/2501.14249</a>
+
+@@ u02435
+<b>[图 8.8.1.A] HLE 准确率得分</b>。Gemini 和 GPT 模型的分数取自已发布的结果。
+
+@@ u02436
+我们还测量了 Opus 4.7 在使用工具时于不同推理强度档位下的结果。
+
+@@ u02437
+<b>[图 8.8.1.B] 不同推理强度档位下的 HLE 得分</b>。每个数据点代表每个模型在不同推理强度档位下的单次运行，所用 token 总数最多为 100 万。
+
+@@ u02440
+8.8.2 BrowseComp
+
+@@ u02441
+BrowseComp<sup>51</sup>测试智能体在开放网络上查找难以定位的信息的能力。我们在使用网络搜索、网页抓取、程序化工具调用和代码执行的条件下运行了 Opus 4.7。在关闭思考、max 推理强度且 token 上限为 1000 万的条件下，Opus 4.7 得分 79.3%。我们使用上下文压缩（在 200k token 时触发）以突破 100 万 token 的上下文窗口。我们发现，对该模型而言，自适应思考在这一基准测试上的表现略差。
+
+@@ u02442
+我们注意到，在该基准测试上，Opus 4.6 的测试时计算扩展曲线优于 Opus 4.7，并在 BrowseComp 上取得了更高的分数（在 1000 万 token 上限下为 83.7% 对 79.3%）。不过，如其他章节所示，Opus 4.7 在搜索类基准测试上通常比 Opus 4.6 更节省 token，因此我们建议用户针对各自的具体用例对两个模型都进行试验。
+
+@@ u02443
+<b>[图 8.8.2.A] BrowseComp 准确率</b>随着我们在上下文压缩的辅助下提高模型可使用的 token 总数而提升。
+
+@@ u02444
+<sup>51</sup> Wei, J., et al. (2025). BrowseComp: A simple yet challenging benchmark for browsing agents. arXiv:2504.12516.<a href="https://arxiv.org/abs/2504.12516">https://arxiv.org/abs/2504.12516</a>
+
+@@ u02446
+8.8.3 DeepSearchQA
+
+@@ u02447
+DeepSearchQA<sup>52</sup>是“一个包含 900 个提示词的基准测试，用于评估智能体在横跨 17 个不同领域的高难度多步信息检索任务上的表现”。其任务要求模型进行大量搜索，以汇总出一份详尽的答案列表。
+
+@@ u02448
+Claude 模型在启用网络搜索、网页抓取、程序化工具调用、上下文压缩、max 推理强度和自适应思考的条件下运行。我们使用了上下文压缩：对 Claude Mythos Preview 和 Claude Opus 4.7 在 200k token 时触发，而 Claude Opus 4.6 的上下文压缩在 50k token 时触发。
+
+@@ u02449
+<b>[图 8.8.3.A] DeepSearchQA F1 分数</b>。图中所示为 F1 分数。Gemini 和 GPT 模型由独立第三方<a href="https://www.kaggle.com/benchmarks/google/dsqa">Kaggle</a>运行。Claude 模型在上下文压缩下运行，token 总数最多为 1000 万。对 Sonnet 4.6、Opus 4.7 和 Mythos Preview，上下文压缩在 200k token 时触发，而对 Opus 4.6 则在 50k 时触发。
+

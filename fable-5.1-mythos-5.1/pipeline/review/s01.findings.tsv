@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00014	low	readability	它更容易一些配合	它略更容易配合	Awkward order for "somewhat more readily"
+u00017	low	readability	与其他近期模型一致，并且在重复访谈中高度一致	与其他近期模型相当，并且在多次重复访谈中高度稳定	Repeated 一致 in two different senses
+u00018	low	readability	长程智能体工作与专业知识工作	长程的智能体工作与专业知识工作	Keep long-horizon scoping over both work types
+u00219	low	readability	而产出的产出物——例如…——	而形成的产出物（例如…）	Redundant 产出…产出物; clearer parenthetical

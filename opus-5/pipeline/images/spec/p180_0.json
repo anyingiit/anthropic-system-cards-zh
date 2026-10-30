@@ -1,0 +1,6 @@
+{"items":[
+{"bbox":[1322,136,1398,162],"zh":"使用工具","align":"left","size":25},
+{"ids":[6],"zh":"无工具","align":"left","size":25},
+{"ids":[26],"zh":"每次尝试平均 API 成本（美元，按标价计，对数刻度）","align":"center"},
+{"ids":[27],"zh":"平均评分项通过率（%）","rot":90,"align":"center"}
+]}

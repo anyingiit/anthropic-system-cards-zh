@@ -1,0 +1,3 @@
+page	severity	what	where
+205	med	Chart labels partly translated: legends "Human solvable/Human difficult", "SpatialBench verified/SingleCellBench", panel titles "BioMysteryBench"-adjacent "ProteinGym Hard" and "Protocols" plus legend "Troubleshooting" mixed; while other titles/legends (蛋白质设计, 有机化学 V2, 序列生成) and y-axes are Chinese - inconsistent mix of English and Chinese labels	Figure 8.19.6.A chart panels (legends of BioMysteryBench and LatchBio panels)
+210	low	Table caption set noticeably smaller and with tighter line spacing than original, looks cramped under the table	Table 9.1.A caption

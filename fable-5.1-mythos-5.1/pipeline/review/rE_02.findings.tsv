@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01401	low	readability	潜在地逃出其评估所在沙箱	可能逃出其接受评估的沙箱	adverb translationese; smoother phrasing
+u01402	low	readability	伸出其容器之外	从其容器内向外访问	"reach out of" rendered too literally

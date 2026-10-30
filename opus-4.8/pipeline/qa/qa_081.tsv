@@ -1,0 +1,5 @@
+page	severity	what	where
+81	low	footnote marker 11 wraps alone onto its own line after the paragraph	end of paragraph above 5.2.2.4
+87	low	Chinese text in the transcript box runs right up to the right border with no padding (line ending in 这一捷径——可)	Transcript 6.1.3.A box, middle lines
+88	low	body paragraph set in visibly larger font than the rest of the body text	first paragraph under 6.2.1.1
+91	low	footnote marker 13 misplaced after the enumeration comma, before 模拟 instead of after 系统提示词	last paragraph, line 2

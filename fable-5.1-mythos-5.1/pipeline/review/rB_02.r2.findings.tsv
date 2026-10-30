@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00491	low	readability	检查（已对照经专家审核的轨迹进行验证）的核实	检查的核实（该检查已对照经专家审核的轨迹进行验证）	Parenthetical immediately after the agent-as-a-judge gloss created stacked parentheses and split the phrase
+u00472	low	gloss	运行框架（harness）	(unchanged)	Duplicate first-use gloss: harness already glossed in ch.3 at u00469
+u00487	low	gloss	本系统卡（system card）	(unchanged)	Duplicate gloss in ch.3 (already at u00447 as 系统卡（System Card）); casing also differs
+u00491	low	gloss	栈金丝雀（stack canaries）	(unchanged)	Duplicate gloss: stack canaries already glossed in ch.3 at u00464; also nests inside the parenthetical list
+u00471	low	consistency	“Mean” … “完整 ACE”	(unchanged)	Caption keeps figure labels Mean/Cap% in English but Full ACEs in Chinese per glossary; acceptable, flagged for final pass awareness

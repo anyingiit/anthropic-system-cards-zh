@@ -1,0 +1,45 @@
+@@ u02763
+8.14.2 BrowseComp
+
+@@ u02764
+BrowseComp<sup>46</sup> 测试智能体在开放网络上查找难以定位的信息的能力。我们在使用网络搜索、网页抓取、程序化工具调用和代码执行的条件下运行了 Claude Mythos 5 和 Claude Fable 5。Mythos 5 在最大推理强度下使用自适应思考、token 上限为 1000 万时得分 88.0%。为突破 100 万 token 的上下文窗口，我们使用了上下文压缩，在 20 万 token 时触发。
+
+@@ u02765
+在给定每任务成本下，Claude Mythos 5 的准确率显著高于 Claude Opus 4.8；在准确率相当时，它比 Claude Mythos Preview 更便宜。
+
+@@ u02766
+<b>[图 8.14.2.A] BrowseComp 得分与平均每任务成本的关系</b>，涵盖多种 token 预算。
+
+@@ u02767
+8.14.3 DeepSearchQA
+
+@@ u02768
+DeepSearchQA<sup>47</sup> 是一个包含 900 个提示词的基准测试，用于评估智能体在横跨 17 个不同领域的高难度多步骤信息检索任务上的表现。其任务要求模型进行大量搜索，以汇编出一份详尽的答案列表。
+
+@@ u02769
+<sup>47</sup> Gupta, N., et al. (2026). DeepSearchQA: Bridging the comprehensiveness gap for deep research agents. arXiv:2601.20975. <a href="https://arxiv.org/abs/2601.20975">https://arxiv.org/abs/2601.20975</a> <sup>46</sup> Wei, J., et al. (2025). BrowseComp: A simple yet challenging benchmark for browsing agents. arXiv:2504.12516. <a href="https://arxiv.org/abs/2504.12516">https://arxiv.org/abs/2504.12516</a>
+
+@@ u02771
+<b>模型</b>
+
+@@ u02772
+<b>Claude Mythos 5</b>
+
+@@ u02773
+<b>Claude Mythos Preview</b>
+
+@@ u02774
+<b>Claude Opus 4.8</b>
+
+@@ u02779
+<b>完全正确</b>
+
+@@ u02783
+<b>完全错误 正确但</b>
+
+@@ u02787
+<b>答案过多</b>
+
+@@ u02791
+Claude 模型在启用网络搜索、网页抓取、程序化工具调用、max 推理强度和自适应思考的条件下运行。我们使用了 100 万 token 预算，且未使用上下文压缩。
+

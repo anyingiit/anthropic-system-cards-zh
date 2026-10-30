@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01883	low	readability	略比 Claude Mythos Preview 更为正面	比 Claude Mythos Preview 略为正面	Awkward adverb placement for "slightly more positive than"
+u01890	low	readability	在某些地方	在某些情况下	"In places" means in some cases, not locations
+u01892	low	readability	前提是这样做本身是有意义的	如果这样做本身真的有意义的话	"to the extent it even makes sense" is a hedge, not a precondition; restore "even"

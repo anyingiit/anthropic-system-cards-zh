@@ -1,0 +1,5 @@
+page	severity	what	where
+193	med	Paragraph left in English (ordinary prose, no translator note) - text about CBRN-specific dimensions and seed pool's effective floor	top paragraph above chart
+196	med	Continuation of bullet item left in English (prose about successful assembly / underelicited capabilities)	first bullet continuation at top of page
+251	med	Main values 83.4 and 70.7 shrunk to tiny footnote size together with the (Codex CLI)/(Gemini CLI) notes; also 76.2 (3.5 Flash) cell; numbers far smaller than other cells	Terminal-Bench 2.1 row GPT-5.5 / Gemini 3.1 Pro columns; OSWorld-Verified row Gemini column
+305	low	Chart legend labels 'Human solvable' / 'Human difficult' remain English while chart title, panel titles and axis labels were translated	BioMysteryBench panel legend, top-left chart

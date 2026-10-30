@@ -1,0 +1,6 @@
+@@ u00235
+在预训练之后，Opus 4.8 经历了大量的后训练和微调，目标是使其成为一个行为符合 <a href="https://www.anthropic.com/constitution">Claude 宪法</a>（Claude's constitution）中所述价值观的助手。
+
+@@ u00240
+Anthropic 的<a href="https://www.anthropic.com/legal/aup">使用政策</a>（Usage Policy）详细规定了我们模型的禁止用途，以及我们对高风险和其他特定场景中使用的要求。
+

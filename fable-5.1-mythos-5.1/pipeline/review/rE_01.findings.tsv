@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01291	low	readability	这一点还延伸到对此类有害行为接受无法核实的授权有所增加	这还体现为针对此类有害行为接受无法核实的授权的情况有所增加	awkward literal rendering of "extends to an increase in"
+u01302	low	readability	</a>字面规定或精神的行为	</a>的字面规定或精神的行为	missing 的 after link made phrase read as compound noun

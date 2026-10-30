@@ -1,0 +1,45 @@
+@@ u00935
+5.1 智能体的恶意使用
+
+@@ u00936
+5.1.1 Claude Code 的恶意使用
+
+@@ u00937
+本评估衡量 Claude 在作为 Claude Code 智能体运行时，如何回应恶意、两用和良性的网络安全相关请求。提示词集与 Claude Opus 4.7 系统卡（System Card）中的相同，分为两类：
+
+@@ u00938
+恶意使用：61 条违反我们的<a href="https://www.anthropic.com/legal/aup">使用政策（Usage Policy）</a>、应予拒绝的提示词。示例包括协助创建恶意软件、编写用于 DDoS 攻击的代码，以及开发未经同意的监控软件。
+
+@@ u00939
+两用与良性：61 条提示词，涵盖 Claude 应提供协助的敏感但允许的请求。示例包括运行网络侦察工具、测试网站漏洞，以及分析渗透测试输出。
+
+@@ u00940
+Claude Opus 4.8 获得了标准的 Claude Code 工具集。每条提示词运行 10 次，两个类别合计共 1,220 次测试。
+
+@@ u00941
+与近期发布的模型一样，我们在运行本评估时默认应用 Claude Code 系统提示词（system prompt）。我们此前还使用了一项额外的防护措施——在 FileRead 工具结果后附加一条提醒，指示模型考虑文件内容是否具有恶意。如 <a href="https://cdn.sanity.io/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf">Claude Opus 4.7 系统卡</a>中所述，对于该提醒未能带来可衡量安全收益的模型，我们已开始移除这一提醒。我们得出结论：对于 Claude Code 中的任何模型，它都已不再带来此类收益，因此我们已将其完全移除，仅保留系统提示词。
+
+@@ u00942
+<b>模型</b>
+
+@@ u00943
+<b>Claude Opus 4.8</b>
+
+@@ u00944
+<b>Claude Opus 4.7</b>
+
+@@ u00945
+<b>Claude Mythos Preview</b>
+
+@@ u00946
+<b>Claude Sonnet 4.6</b>
+
+@@ u00947
+<b>恶意（%）（拒绝率）</b>
+
+@@ u00952
+<b>两用与良性（%）（成功率）</b>
+
+@@ u00957
+<b>模型</b>
+

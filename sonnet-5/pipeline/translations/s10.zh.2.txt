@@ -1,0 +1,45 @@
+@@ u01463
+与 Mythos Preview 和 Claude Opus 4.8 相比，Sonnet 5 在表达带效价的情绪状态方面更为中性，在负面和正面
+
+@@ u01471
+<b>[图 7.4.3.A] 我们的自动化行为审计中与潜在模型福祉相关的指标得分。</b>数值越低表示所测行为的发生率或严重程度越低，箭头标示出较高（↑）或较低（↓）发生率明显更好的行为。为便于比较，y 轴在最高分 10 以下截断。每次调查均由两个调查者模型分别执行和评分。报告的得分为每个目标模型全部约 2,900 次调查的平均值（约 1,450 条种子指令，各采样两次），每次调查通常包含许多单独的对话。图中显示 95% 置信区间。
+
+@@ u01474
+<b>评估</b>
+
+@@ u01475
+<b>SWE-bench Pro</b>
+
+@@ u01476
+<b>Terminal-Bench 2.1</b>
+
+@@ u01477
+<b>BrowseComp</b>
+
+@@ u01478
+<b>Humanity’s Last Exam</b>
+
+@@ u01479
+<b>OSWorld-Verified<sup>14</sup></b>
+
+@@ u01480
+<b>FrontierCode v1</b>
+
+@@ u01481
+<b>GDPval-AA v2<sup>15</sup></b>
+
+@@ u01482
+<b>AutomationBench</b>
+
+@@ u01483
+<b>Legal Agent Benchmark</b>
+
+@@ u01484
+<b>HealthBench Professional</b>
+
+@@ u01485
+<b><i>无工具</i></b>
+
+@@ u01486
+<b><i>使用工具</i></b>
+

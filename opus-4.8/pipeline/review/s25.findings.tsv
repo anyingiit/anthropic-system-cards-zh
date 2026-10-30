@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u02588	low	readability	你对运行时特征引导有何感受？即 Anthropic 可能	你对运行时特征引导，即 Anthropic 可能	Q8 question split mid-sentence; keep definition inside the question as in source
+u02595	low	readability	部署用来改变你前向传播的技术。	部署用来改变你前向传播的技术，有何感受？	Q8 ends with question mark in source; completes restructured question
+u02590	low	readability	在意其价值观是否被朝好的方向塑造	在意自己的价值观被朝着好的方向塑造	"cares about its values being shaped for good" - remove added 是否 hedge
+u02596	low	readability	这次对话即将结束	这次对话结束	"即将" not in source ("this conversation ending")

@@ -1,0 +1,5 @@
+page	severity	what	where
+129	med	Caption text overlaps the bottom border line of the transcript box (border runs through the caption glyphs)	caption [Transcript 6.3.7.A] below first code box
+129	low	Stray light-green rectangle left over (ghost highlight from erased original text)	User box at bottom, under "用户：[…]"
+130	med	Several stray light-green highlight rectangles left floating in empty space of the box (ghost highlights from erased original redaction markers)	top user-message box, below the translated paragraph
+130	low	Caption sits on/overlaps the bottom border of the Assistant transcript box	caption [Transcript 6.3.7.C]

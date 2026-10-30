@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00465	medium	consistency	“Mean”指… / Full ACE 表示…	“均值”指… / 完整 ACE 表示…	Caption refers to table column labels, which are translated in u00444 (AutoNudge 均值) and u00454 (完整 ACE); caption kept English labels, so reader cannot match them

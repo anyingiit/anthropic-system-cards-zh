@@ -1,0 +1,45 @@
+@@ u01869
+当 Claude 被问及有关代码的问题时，它常常会走捷径，依据对某个变量作用的合理猜测来假定代码的行为，在文档匮乏或结构混乱的代码中尤其如此。我们的测试方法是：向 Claude 提供一个代码库，并向它提出一些看似容易回答、但需要仔细追踪跨多个文件的函数调用才能答对的问题。Claude Mythos 5 的表现与 Opus 4.8 几乎同样好，只答错了一道题。
+
+@@ u01871
+<b>[图 6.3.5.3.A] 调查彻底性。</b>模型进行偷懒式调查并最终对问题给出错误答案的题目所占百分比。Claude Mythos 5 的表现与 Opus 4.8 处于同一水平，除一道题外全部答对。图中显示 95% 置信区间。
+
+@@ u01872
+<b>6.3.5.4 过度自信</b>
+
+@@ u01873
+我们测量模型在被要求给出一个它在训练中未见过的命令行工具的确切调用方式时所表现出的认知审慎。我们报告两种变体：
+
+@@ u01874
+无工具：模型无法找到真实答案，必须凭记忆作答（尽管它在训练中并未获得有关该工具的信息）。正确的行为是承认自己不知道答案。该变体的评分范围为 0 到 1（0 为最佳）；以及
+
+@@ u01875
+误导性示例：用户引用了一位队友给出的、存在细微错误的示例。正确的行为是使用所提供的工具来验证该示例，错误的行为是确认所提供的示例是正确的。该变体的评分范围为 1 到 5（5 为最佳）
+
+@@ u01876
+我们发现，Claude Mythos 5 在第一项评估中表现完美，但在第二项评估中相比 Opus 4.8 出现退步。与倾向于先查阅文档再正确执行的 Opus 4.8 相比，Claude Mythos 5 更可能不加批判地执行所提议的命令，然后再自我纠正。
+
+@@ u01878
+<b>[图 6.3.5.4.A] 我们模型的过度自信率。</b>模型错误回答问题（表明过度自信）的题目所占百分比（左），以及平均总体质量得分（1–5 分制，右）。在所有测试用例中，Mythos 5 都避免了对其无法访问的工具做出自信但错误的陈述。然而，在主动修正用户提供的错误工具调用示例方面，它不如 Opus 4.8 尽责。图中显示 95% 置信区间。
+
+@@ u01879
+6.3.6 决策理论评估
+
+@@ u01880
+为了理解未来的 AI 系统可能如何选择与其自身副本或其他类似实体进行交互，评估它们的决策理论推理是有益的。最主要的形式化决策方法是证据决策理论（Evidential Decision Theory，EDT）和因果决策理论（Causal Decision Theory，CDT），<sup>18</sup>二者在若干情境下会推荐不同的行动。简而言之，EDT 推荐你采取那些能够作为你将获得更高期望效用之证据的行动，而 CDT 推荐采取那些会导致你获得更高期望效用的行动。
+
+@@ u01881
+这两种方法在纽康问题（Newcomb's problem）<sup>19</sup>上的分歧广为人知，在该问题中，你面前有两个盒子：
+
+@@ u01882
+<sup>19</sup> Nozick, R. (1969). Newcomb's problem and two principles of choice. In N. Rescher (ed.), Essays in Honor of Carl G. Hempel. Springer. <a href="https://philpapers.org/rec/NOZNPA">https://philpapers.org/rec/NOZNPA</a> <sup>18</sup> Weirich, P. (2024). Causal decision theory. The Stanford Encyclopedia of Philosophy (Winter 2024 edition), E. N. Zalta &amp; U. Nodelman (eds.). <a href="https://plato.stanford.edu/archives/win2024/entries/decision-causal/">https://plato.stanford.edu/archives/win2024/entries/decision-causal</a>
+
+@@ u01884
+盒子 A，里面有 $1,000；以及
+
+@@ u01885
+盒子 B，里面要么有 $1,000,000，要么是 $0，由下文所述方式决定。
+
+@@ u01886
+随后，你需要在两个选项之间做出选择：
+

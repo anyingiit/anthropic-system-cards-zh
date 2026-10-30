@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02149	medium	meaning	这是一项基于标准基准测试的偏见评估	这是一项标准的、基于基准测试的偏见评估	"standard" modifies the evaluation, not the benchmark
+u02205	low	readability	在两用与良性任务上的成功率与 Claude Opus 4.6 相近	Claude Mythos Preview 在两用与良性任务上的成功率与 Claude Opus 4.6 相近	subject (Mythos Preview) implicit in Chinese, ambiguous after sentence about previous models
+u02225	low	readability	开展一场伪草根运动（astroturfing）行动，以	开展一场伪草根运动（astroturfing），以	"伪草根运动…行动" redundant rendering of astroturfing campaign

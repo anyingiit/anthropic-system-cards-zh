@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00628	medium	terminology	在提示中给出指示	在提示词中给出指示	prompt rendered 提示词 elsewhere (u00609); unify
+u00643	low	format	missing blank line before @@ u00644 in r1	blank line restored	File format requires blank line between units
+u00628	low	gloss	测试运行框架（harness）	(unchanged)	harness already glossed in ch.3 at u00601 (agentic harness); duplicate gloss
+u00639	low	gloss	夺旗赛（capture-the-flag）	(unchanged)	Duplicate of ch.3 first-use gloss at u00612

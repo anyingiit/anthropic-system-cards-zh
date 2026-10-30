@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01323	low	gloss	置信区间（confidence interval）	(unchanged)	first-use gloss appears after 置信区间 already used unglossed earlier in chapter 6 (u01226 etc.); final gloss pass should move it

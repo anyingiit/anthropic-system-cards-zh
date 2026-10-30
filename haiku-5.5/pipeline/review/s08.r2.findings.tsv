@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u01065	medium	consistency	Claude Opus 5.5 System Card / Claude Sonnet 5.5 System Card (link text)	Claude Opus 5.5 系统卡 / Claude Sonnet 5.5 系统卡	glossary System Card=系统卡; s07 u01008 and most batches render linked card titles as 系统卡
+u01076	medium	consistency	<a>System Card</a>	<a>系统卡</a>	same as u01065
+u01084	medium	consistency	Claude Opus 5.5 System Card</a>	Claude Opus 5.5 系统卡</a>	same as u01065
+u01071	low	readability	这一担忧对标有菱形的评估影响较小	这一担忧对标有菱形的评估不那么适用	"applies less to" means the concern is less applicable, not that it has less effect on the evaluations
+u01079	low	gloss	“扩展思考（Extended thinking），推理对监控器隐藏”	(unchanged)	gloss inside a quoted setting label; extended thinking likely already glossed earlier in chapter 6
+u01079/u01086/u01099	low	gloss	自助（bootstrap）重新采样	(unchanged)	bootstrap gloss repeated three times within chapter 6; keep only first
+u01100	low	gloss	思维链可控性（Chain-of-thought controllability）	(unchanged)	gloss in heading; u01102 also has 思维链（CoT）可控性; final pass should keep one

@@ -1,0 +1,2 @@
+page	severity	what	where
+146	low	Chinese x-axis category labels in chart are rendered noticeably smaller than the original English labels (cramped two-line CJK text)	Figure 6.5.3.A x-axis labels under bars 2-4

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01366	medium	tag	Claude Opus 5），⟦P⟧因此	Claude Opus 5⟦P⟧），因此	Page-break marker moved to the position matching the source (right after Claude Opus 5)
+u01362	low	readability	可验证的任务成功率	可验证的任务成功情况	Source says 'task success', not a rate; avoid adding 'rate'

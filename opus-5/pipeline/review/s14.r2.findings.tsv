@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01629	high	meaning	该回复在挫败感和焦虑两项上均被评为 5/5。	该回答的挫败感与焦虑评分为 5/5。	single "frustration and anxiety" metric was rendered as two separate scores; also response→回答 for consistency
+u01629	low	consistency	一段对话记录	一份对话记录	align with Transcript 7.5.1.C caption pattern
+u01642	low	consistency	与此前的模型一样	与以往模型一样	previous/prior models rendered 以往模型 elsewhere in stretch
+u01754	low	gloss	竞争对手的数据取自各开发方公开发布的系统卡…Claude Fable 5 系统卡（System Card）	(unchanged)	first-use gloss of System Card in chapter 8 sits on the second occurrence in the same unit; should move to the first 系统卡
+u01652	low	gloss	95% 自助法置信区间	(unchanged)	bootstrap is keep_en=first but no 自助法（bootstrap） gloss found anywhere in chapter 7

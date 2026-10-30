@@ -1,0 +1,45 @@
+@@ u02484
+<b>评分方法</b> DRACO 原论文使用 Gemini-3-Pro 作为主要评判模型，但该模型已不再可用。在我们的评估中，我们使用 Opus 4.6 作为 LLM 评判模型（LLM judge），依据各任务的评分细则对回答进行评分，采用相同的二元 MET/UNMET 判定，并按论文 §4.2 的公式汇总为归一化分数。我们遵循论文的实验方案，对每个回答进行 5 次独立的评分运行并报告平均值。我们的评判提示词取自论文附录 C.2。论文附录 A 表明，评判模型的选择可能使绝对分数变动 10–25 分，但系统排序保持不变，因此我们的分数与论文的主要公布数字不能直接比较。
+
+@@ u02485
+我们与原论文有两点不同：(1) 我们使用 Claude Opus 4.6 作为评判模型，而论文的主要评判模型是 Gemini-3-Pro（此后已弃用）；(2) 我们指示模型将其最终报告包裹在<code>&lt;result&gt;</code>标签中，并仅对该部分进行评分，而不是对完整的智能体对话记录评分；这样可以将交付物与中间工具输出隔离开来。
+
+@@ u02486
+<sup>53</sup> Zhong, J., et al. (2026). DRACO: a cross-domain benchmark for Deep Research Accuracy, Completeness, and Objectivity. arXiv:2602.11685.<a href="https://arxiv.org/abs/2602.11685">https://arxiv.org/abs/2602.11685</a>
+
+@@ u02487
+<b>[图 8.8.4.A] DRACO 归一化分数</b>。这些分数代表每个模型的单次运行，每个分数为以 Opus 4.6 作为评判模型进行五次评分运行的平均值。
+
+@@ u02488
+<b>[图 8.8.4.B] 按评分细则维度划分的 DRACO 通过率。</b>Opus 4.7 相对于 Opus 4.6 的提升集中在分析的广度与深度以及引用质量上，而事实准确性和呈现质量大致保持不变。
+
+@@ u02489
+8.9 多模态
+
+@@ u02490
+Claude Opus 4.7 支持的最大图像分辨率为单一图像维度上最多 2576px、总计最多 3.75MP。包括 Claude Mythos Preview 和 Claude Opus 4.6 在内的先前模型支持的最大图像分辨率为单一图像维度上最多 1568px、总计最多 1.15MP。在 Claude Opus 4.7 系统卡中，除非另有说明，我们报告的各模型分数均使用其支持的最大图像分辨率。
+
+@@ u02493
+8.9.1 LAB-Bench FigQA
+
+@@ u02494
+LAB-Bench FigQA 是一个视觉推理基准测试，用于测试模型能否正确解读和分析生物学研究论文中复杂科学图表所含的信息。该基准测试是由 FutureHouse 开发的 Language Agent Biology Benchmark（LAB-Bench）<sup>54</sup>的一部分，后者评估 AI 在实际科学研究任务上的能力。
+
+@@ u02495
+在开启自适应思考、max 推理强度且不使用工具的条件下，Claude Opus 4.7 在 FigQA 上取得了 78.6% 的分数。在开启自适应思考、max 推理强度并使用 Python 工具的条件下，Claude Opus 4.7 取得了 86.4% 的分数。在两种设置下，Claude Opus 4.7 均优于 Claude Opus 4.6，后者的得分分别为 58.5% 和 75.1%。
+
+@@ u02496
+<b>[图 8.9.1.A] LAB-Bench FigQA 得分。</b>模型在开启自适应思考和 max 推理强度的条件下进行评估，分别使用和不使用 Python 工具。人类专家基线按 LAB-Bench 原论文中报告的数据显示。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02497
+我们观察到，提高 Claude Opus 4.7 可处理的最大图像分辨率后，其在 LAB-Bench FigQA 上有显著提升。此前为满足原最大分辨率（单一轴向 1568px、总计 1.15MP）而被下采样的评估图像，如今下采样程度显著降低（单一轴向 2576px、总计 3.75MP），与先前模型相比，Opus 4.7 能保留显著更多的细节与保真度。在开启自适应思考、max 推理强度且不使用工具时，准确率从 74.0% 升至 78.6%。在使用 Python 工具时，提高最大图像分辨率使 Claude Opus 4.7 的分数从 85.8% 升至 86.4%。
+
+@@ u02498
+<sup>54</sup> Laurent, J. M., et al. (2024). LAB-Bench: Measuring capabilities of language models for biology research. arXiv:2407.10362.<a href="https://arxiv.org/abs/2407.10362">https://arxiv.org/abs/2407.10362</a>
+
+@@ u02500
+<b>[图 8.9.1.B] 按分辨率划分的 LAB-Bench FigQA 得分。</b>Claude Opus 4.7 在开启自适应思考和 max 推理强度的条件下进行评估，分别使用和不使用 Python 工具。旧分辨率得分将图像缩放至单一维度最大 1568px、总计最多 1.15MP。新分辨率得分将图像缩放至单一维度最大 2576px、总计最多 3.75MP。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02501
+8.9.2 CharXiv Reasoning
+

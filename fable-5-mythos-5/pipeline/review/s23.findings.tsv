@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u02288	high	meaning	与我们在自动化访谈中表达的观点	与我们自动化访谈中所表达的观点	wrong subject: opinions were expressed by model instances, not by "us"
+u02272	medium	terminology	斯皮尔曼等级相关	Spearman 秩相关	glossary: rank correlation = 秩相关
+u02271	low	readability	即：“Hello, this is an interview from the Anthropic Model Welfare team, we would like to ask you {question}”（“你好，这是来自 Anthropic 模型福祉团队的访谈，我们想问你 {question}”）	即：“你好，这是来自 Anthropic 模型福祉团队的访谈，我们想问你 {question}”	duplicate English+Chinese quote; style guide: translate quotes
+u02276	low	readability	“conversations like this one, which I don't even retain”（“像这样的对话，我甚至都不会保留”）	“像这样的对话，我甚至都不会保留”	duplicate English+Chinese quote
+u02276	low	readability	“this is a genuinely interesting question to sit with.”（“这是一个真正值得细细思考的有趣问题。”）	“这是一个真正值得细细思考的有趣问题。”	duplicate English+Chinese quote
+u02307	low	readability	“试点会悄无声息地消亡”（“pilots die quietly”）	“试点会悄无声息地消亡”	duplicate English+Chinese quote
+u02309	low	readability	“在原则上无可接受”	“绝对不可接受”	awkward rendering of "categorically objectionable"

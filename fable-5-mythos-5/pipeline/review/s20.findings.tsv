@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02111	low	readability	但并非像此处所示的仅有用模型的预期表现	但对于此处所示的这类仅有用模型而言，并非预期表现	awkward word order; clarify scope of "intended performance"
+u02142	low	readability	在扩展思考设置下，由于其推理对监控器可见	在其推理对监控器可见的扩展思考设置下	source "where" is descriptive, draft added causal 由于

@@ -1,0 +1,36 @@
+@@ u01869
+事实上，我们发现，智能体工具使用通常是一种比单独使用自适应思考更具成本效益的测试时计算扩展方式。在 Chartography 和 BenchCAD Vision2Code 上，与仅提供自适应思考相比，当同时提供自适应思考和一套标准工具时，Claude Opus 5 在相同或更低的成本下取得了显著更高的分数。
+
+@@ u01870
+8.12.1 Chartography
+
+@@ u01871
+Chartography<sup>23</sup> 是 Surge AI 推出的图表理解基准，涵盖 100 种在现有基准测试中很少被评估的专业图表类型，包括 Kaplan–Meier 生存曲线图、K 线图（蜡烛图）、等高线图、风玫瑰图、桑基图、伯德图和三维曲面图。由于不同图表类型可读取的精确程度不同，每个答案都依据专家为该特定图表设定的可接受范围进行评分，而不是采用单一固定的容差。
+
+@@ u01872
+在所有运行中（无论是否使用工具），模型均配置为启用自适应思考和 <code>max</code> 推理强度。在使用工具进行评估时，模型会获得一个容器——其中包含图像文件并安装了标准库——以及一个图像裁剪工具。我们内部的 Chartography 评分实现与官方代码仓库中的任务以及专家确定的可接受答案范围一致。<sup>24</sup>
+
+@@ u01873
+<sup>24</sup> Surge AI (2026). Chartography [Code repository]. GitHub. <a href="https://github.com/surge-ai/chartography">https://github.com/surge-ai/chartography</a> <sup>23</sup> Surge AI (2026). Chartography: A benchmark for professional chart understanding. Surge AI. <a href="https://surgehq.ai/blog/chartography">https://surgehq.ai/blog/chartography</a>
+
+@@ u01874
+Claude Opus 5 在不使用工具时得分 29.6%，使用工具时得分 83.0%。Claude Opus 4.8 分别得分 17.0% 和 75.0%，而 Claude Mythos 5 分别得分 36.0% 和 85.2%。
+
+@@ u01875
+<b>[图 8.12.1.A] Chartography 分数。</b>Claude 模型在自适应思考和 max 推理强度下进行评估，分别使用和不使用工具。分数为五次运行的平均值。图中显示 95% 置信区间。*Gemini 3.5 Flash 和 GPT-5.6 Sol 的分数为 Surge AI 公开报告的结果，评估时未使用工具。
+
+@@ u01876
+在 <code>max</code> 推理强度且使用工具的条件下，Claude Opus 5 取得了与 Claude Mythos 5 相近的表现，但在较低推理强度档位下，Claude Opus 5 在 Chartography 上既延伸了得分–成本前沿，又在该前沿上帕累托占优。事实上，我们发现，利用模型的智能体编程能力来处理、分析和裁剪图像，可能比单纯启用自适应思考显著更具成本效益。
+
+@@ u01878
+<b>[图 8.12.1.B] Chartography 分数。</b>模型在不同推理强度档位下启用自适应思考进行评估，分别使用和不使用工具。我们使用 effort 参数来调整所花费的测试时计算量。分数为每个推理强度档位下五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01879
+8.12.2 BenchCAD
+
+@@ u01880
+BenchCAD<sup>25</sup> 是一个程序化 CAD 推理基准测试，由 17,900 个经执行验证的 CadQuery 程序构建而成，覆盖 106 个工业零件族，其中大约一半以真实的 ISO、DIN、EN、ASME 和 IEC 规格表为依据。该基准测试将 CAD 能力分解为四个相互匹配的任务；我们报告 Vision2Code 任务的结果，该任务要求模型根据多视图渲染图生成 CadQuery 代码。
+
+@@ u01881
+我们内部的 BenchCAD 实现与原始参考实现一致，仅有两处细微修改。<sup>26</sup>第一，我们修正了参考系统提示词中的一处笔误，该笔误将提供给模型的渲染视图中的四个相机位置全部对调了。第二，我们更新了评分方式，使其除 Workplane 外也接受原始形状。在 ⟦P⟧ GPT-5.5 等模型上，我们注意到原始形状会因输出上的这种风格差异而报错，尽管其几何结构在其他方面是等价的。这两项更改均已合并到 GitHub 上的参考代码仓库中。
+

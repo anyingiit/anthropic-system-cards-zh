@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01046	low	readability	与模型引出的信念	与模型被引出的信念	"elicited belief" is the belief elicited from the model; active reading suggests the model elicits it
+u01047	low	readability	其自身引出的信念	其自身被引出的信念	same as u01046; keep consistent
+u01016	low	gloss	上下文压缩（context compaction）	(unchanged)	check chapter-6 first use of compaction gloss in final pass

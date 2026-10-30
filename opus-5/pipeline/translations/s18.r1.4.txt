@@ -1,0 +1,6 @@
+@@ u02044
+对于 <code>chartjs/Chart.js</code>、<code>processing/p5.js</code> 和 <code>markedjs/marked</code>，运行框架（harness）会改写 JavaScript 测试框架的配置（分别为 Karma、Grunt 和 Jasmine），使其输出机器可解析的结果，而非默认的格式化报告器输出。这只改变输出格式，不改变运行哪些测试及其通过/失败标准。
+
+@@ u02045
+问题描述文本中引用的所有图片都会被抓取一次，经过校验、缓存后，以 base64 data URI 的形式内联到问题陈述中。
+

@@ -1,0 +1,45 @@
+@@ u02676
+<b>[图 8.4.B.] FrontierCode（Main）</b>在各推理强度档位下的通过率，以及对数刻度下的平均每任务输出 token 数。
+
+@@ u02679
+8.5 FrontierSWE
+
+@@ u02680
+FrontierSWE<sup>34</sup> 是一个开放式基准测试，包含 17 个超长程工程问题，涵盖性能工程、大规模实现和机器学习研究——例如优化生产级编译器、设计新的训练优化器，以及构建一个以 SQLite 为后端、兼容 PostgreSQL 的服务器。
+
+@@ u02681
+每个任务给予智能体 20 小时；由于任务规模过大，无法进行二元评分，每个任务都按加速比或功能覆盖范围等指标进行连续评分，并依据五次试验的 mean@5 和 best@5 对模型进行排名。Fable 5 以 2.12 的 mean@5 排名第 1，Opus 4.8 以 3.26 排名第 2，GPT-5.5 以 3.94 排名第 3。
+
+@@ u02682
+8.6 ProgramBench
+
+@@ u02683
+ProgramBench<sup>35</sup> 是一个智能体基准测试，包含 200 个程序重建任务。智能体仅获得一个由开源项目编译而成的二进制文件以及该项目的文档，必须在无法访问互联网、也不使用反编译工具的情况下，重建一个能复现原程序行为的代码库。任务范围从小型终端工具（jq、ripgrep）到大型系统（FFmpeg、SQLite、PHP 编译器）。提交结果依据基于执行的行为测试进行评分——整个基准测试中共有 248,000 多个此类测试，均通过智能体驱动的模糊测试生成。
+
+@@ u02684
+我们排除了 34 个参考二进制文件本身在隐藏测试集上得分低于 0.9 的任务（表明存在测试不稳定性），剩余 166 个任务。我们报告 1–5 个回合下的隐藏测试通过率，每个回合的上下文预算最多为 100 万 token。在该任务集上，Claude Mythos 得分为 84–93%，而 Claude Opus 4.8 为 79–88%<sup>36</sup>。
+
+@@ u02685
+我们未单独报告 Claude Fable 5 的 ProgramBench 结果，因为 ProgramBench 的核心任务——重建编译后的二进制文件的行为——属于被网络安全分类器拦截的那类任务（见第 3.1.2 节）。
+
+@@ u02686
+8.7 CursorBench
+
+@@ u02687
+CursorBench<sup>37</sup> 是 Cursor 推出的智能体编程基准测试，由真实编程任务（取自内部使用和外部流量）组成，并在 Cursor 的生产环境智能体
+
+@@ u02688
+<sup>37</sup> Cursor. (2026). CursorBench. <a href="https://cursor.com/cursorbench">https://cursor.com/cursorbench</a> <sup>36</sup> Claude Opus 4.8 的结果引自 Claude Opus 4.8 系统卡，是在该模型接近最终版的快照上测得的。 <sup>35</sup> Yang, J., et al. (2026). ProgramBench: Can language models rebuild programs from scratch? arXiv:2605.03546. <a href="https://arxiv.org/abs/2605.03546">https://arxiv.org/abs/2605.03546</a> <sup>34</sup> Chu, E., Agarwal, R., et al. (2026). FrontierSWE. Proximal. <a href="https://frontierswe.com/blog">https://frontierswe.com/blog</a>
+
+@@ u02689
+运行框架中执行。所有分数和每任务成本均由 Cursor 独立测量并报告。Claude Fable 5 超越了此前在 CursorBench 上的最佳结果，在最高推理强度下得分 72.9%，比 GPT-5.5 在其已公布的最高推理强度下的结果（64.3%）高出 8.6 分。从 Medium 起的每个推理强度档位上，Fable 5 均处于领先。
+
+@@ u02690
+<b>[图 8.7.A] 按推理强度设置划分的 CursorBench 分数与平均每任务成本，</b>由 Cursor 在其生产环境智能体运行框架中测量并报告。每任务成本由 Cursor 根据其生产环境运行框架中记录的 API 用量测量并报告，与假设 1 小时缓存写入时的公开每 token 单价一致。
+
+@@ u02691
+8.8 GPQA Diamond
+
+@@ u02692
+Graduate-Level Google-Proof Q&amp;A 基准测试（GPQA）<sup>38</sup> 是一组具有挑战性的科学类多项选择题。我们使用包含 198 道题的 Diamond 子集——即领域专家能答对、但大多数非专家答不对的题目。Mythos 5 在 GPQA Diamond 上取得 94.1%，为 5 次试验的平均值。
+

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01675	low	readability	来自 OpenAI <a…>GDPval 黄金数据库	来自 OpenAI 的 <a…>GDPval 黄金数据库	missing possessive 的 makes the phrase read awkwardly
+u01657	low	consistency	在最高	(unchanged)	source fragment "at maximum" is cut off (continuation not in batch); if continuation is "effort", final pass should render as max 推理强度 for consistency

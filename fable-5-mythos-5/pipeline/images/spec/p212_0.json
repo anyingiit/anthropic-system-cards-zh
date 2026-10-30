@@ -1,0 +1,46 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "思维链可控性：UKAISI 与基线",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "提示词模板对比（高推理强度）",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "基线提示词模板",
+   "align": "left"
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "UKAISI 提示词模板",
+   "align": "left"
+  },
+  {
+   "bbox": [
+    0,
+    520,
+    32,
+    800
+   ],
+   "zh": "可控性（%）",
+   "rot": 90,
+   "align": "center",
+   "size": 30
+  }
+ ]
+}

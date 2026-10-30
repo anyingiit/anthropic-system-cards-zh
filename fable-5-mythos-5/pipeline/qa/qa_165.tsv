@@ -1,0 +1,2 @@
+page	severity	what	where
+176	low	Cross-reference "Section 6.5.1.2" is a blue hyperlink in the original but rendered as plain unlinked text in Chinese	third paragraph after the bullet list, last sentence (第 6.5.1.2 节)

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01595	medium	consistency	中等利害程度和高风险的场景	中风险和高风险的场景	"medium- and high-stakes" should parallel u01581 "高风险和低风险" rendering; mixed 利害程度/风险 in one phrase
+u01639	low	gloss	置信区间（confidence interval）	(unchanged)	gloss appears after 95% 置信区间 already used unglossed in captions u01593/u01619/u01627

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01413	medium	consistency	0.7 分	0.7 个百分点	"points" between percentage scores rendered 个百分点 in u01408 and adjacent batches; unified
+u01414	medium	consistency	0.6 分 / 1.0 至 1.6 分 / 3 至 5 分	0.6 个百分点 / 1.0 至 1.6 个百分点 / 3 至 5 个百分点	same: unify "points" (percentage-point differences) to 个百分点

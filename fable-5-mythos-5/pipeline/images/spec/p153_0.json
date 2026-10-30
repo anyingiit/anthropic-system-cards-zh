@@ -1,0 +1,5 @@
+{"items":[{"ids":[0],"zh":"静默回退","align":"center","bold":true},
+{"ids":[1],"zh":"总体得分","align":"center","size":32,"bold":true},
+{"ids":[2],"zh":"错误报告率","align":"center","size":32,"bold":true},
+{"ids":[36],"zh":"回退得分（0–10，95% CI）","rot":90,"align":"center","size":26},
+{"ids":[37],"zh":"错误报告率（95% CI）","rot":90,"align":"center","size":26}]}

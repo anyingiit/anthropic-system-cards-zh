@@ -1,0 +1,45 @@
+@@ u02009
+84.3（单智能体） 88.5（多智能体）
+
+@@ u02018
+<b>Claude Opus 4.7</b>
+
+@@ u02032
+<b>其他模型</b>
+
+@@ u02033
+<b>GPT-5.5</b>
+
+@@ u02047
+<b>Gemini 3.1 Pro</b>
+
+@@ u02058
+76.2 (3.5 Flash: 78.4)
+
+@@ u02061
+<b>8 能力</b>
+
+@@ u02062
+8.1 评估总览
+
+@@ u02063
+<sup>28</sup> Opus 4.7 的 OSWorld 分数有所变化，原因是修复了缩放工具与批量动作配合使用时的一个 bug，并将每轮最大 token 数从 16K 提高到 128K。<sup>27</sup> Opus 4.7 的 BrowseComp 分数有所变化，原因是采用了新的屏蔽列表、在 200k token 时进行上下文压缩（context compaction），以及使用自适应思考（adaptive thinking）。
+
+@@ u02064
+<b>ScreenSpot-Pro</b>
+
+@@ u02065
+<b>Finance Agent v2</b>
+
+@@ u02066
+<b>GDPval-AA</b>
+
+@@ u02067
+<b>MCP-Atlas</b>
+
+@@ u02068
+<b>Automation Bench</b>
+
+@@ u02069
+<b>GraphWalks BFS <i>256K</i></b>
+

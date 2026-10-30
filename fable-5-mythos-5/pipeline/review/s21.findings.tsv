@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02206	medium	terminology	实际的监控实验方案	实际的监控方案	"protocols" here are monitoring protocols, not lab protocols
+u02206	low	readability	对模型和监控器能力的能力激发有限	对模型和监控器的能力激发有限	redundant 能力...能力激发
+u02175	low	readability	中的原始提示词	中完全相同的提示词	"exact prompt" means verbatim same prompt

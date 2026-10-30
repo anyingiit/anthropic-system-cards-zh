@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01280	high	omission	在任务失败时表现出的负面情感	在任务失败时看似出现的负面情感	hedge "apparent" dropped
+u01274	high	meaning	压倒一切的	总体性的	"overarching" means overall, not overriding
+u01285	low	readability	按字面接受其回答	直接采信其回答	"take at face value" rendered too literally

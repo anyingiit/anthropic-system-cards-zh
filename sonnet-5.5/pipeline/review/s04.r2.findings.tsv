@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00572	medium	consistency	［正确答案是“无法确定”。］	［正确答案是“未知”。］	BBQ answer UNKNOWN rendered as “未知” in u00538 (which defines it); unify across s03/s04
+u00626	medium	consistency	<b>粗体</b>表示每个类别中表现最好的模型	<b>加粗</b>表示各类别中表现最佳的模型	Align caption boilerplate with Tables 4.3.1.A/B and 4.3.2.A
+u00679	low	gloss	有 11% 的采样轨迹（rollout）在分类器被触发后由回退模型响应 … 回退（fallback）不会降低	(unchanged)	fallback gloss attached to second mention; first mention is 回退模型 earlier in the same unit (also chapter 5 first use may be earlier in u00629–u00670); left for final gloss pass
+u00673	low	gloss	Claude Opus 5.5 系统卡（System Card）	(unchanged)	Gloss inside link text for a document title; other references to Opus 5.5 System Card render as plain 系统卡; left for final gloss pass

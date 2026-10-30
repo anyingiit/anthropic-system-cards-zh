@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u02097	medium	consistency	<b>粗体</b>表示	<b>加粗</b>表示	"Bold indicates" unified to 加粗 as in rH_04 r2 captions
+u02097	low	consistency	由于评估更新，…与以往系统卡中的结果	由于评估有所更新，…与先前系统卡中的结果	Caption boilerplate aligned with rH_03/rH_04 r2 wording
+u02113	medium	consistency	<b>粗体</b>表示	<b>加粗</b>表示	Same unification as u02097
+u02113	low	consistency	由于评估更新，…与以往系统卡中的结果	由于评估有所更新，…与先前系统卡中的结果	Same as u02097
+u02103	medium	consistency	存在潜在风险的单轮请求	具有潜在风险的单轮请求	"requests posing potential risk" rendered 具有潜在风险 in identical row header u02084 (rH_04)
+u02114	medium	consistency	存在潜在风险的单轮请求	具有潜在风险的单轮请求	Match table row header u02103/u02084

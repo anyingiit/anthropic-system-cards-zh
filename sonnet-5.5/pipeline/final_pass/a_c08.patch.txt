@@ -1,0 +1,24 @@
+@@ u01217
+<b>[图 8.4.A] 不同推理强度档位下 FrontierCode v1.1 Main 得分与每任务平均输出 token 数的关系</b>（<code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code> 和 <code>max</code>；GPT-6 Astra 另含 <code>none</code>）。图中所有模型的评估均由 Cognition 运行并报告结果；Claude 模型在 Claude Code 中运行，GPT 模型在 Codex CLI 中运行。Cognition 的结果文件报告了每个模型的 token 数，但未报告 Claude Sonnet 5.5 的成本，因此 x 轴以对数刻度显示每任务平均输出 token 数。Claude Sonnet 5.5 的每个数据点都标注了其推理强度档位；对于其他每个模型，标注的点为其最低和最高推理强度档位，以及其得分最高的档位（GPT-6 Astra 另标注了 <code>low</code>）。未标注的点按推理强度顺序沿折线排列。结果文件未提供不确定性区间，因此图中未显示；Cognition 发布的图表报告了误差线。请注意，y 轴从 27% 而非零开始，因此各点之间的差异在视觉上被放大。
+
+@@ u01224
+Claude Sonnet 5.5 在启用安全防护措施的情况下，在 Terminal-Bench 4.0 上得分 70.6%；被安全防护措施标记的请求按照默认的服务端回退（fallback）策略，由回退模型作答（占请求的 1.2%，影响了 1.5% 的试验，其中有一次尝试中止而未作答）。我们在不允许互联网出站访问的条件下运行评估，基于历史运行日志预先缓存模型运行所需的资源，并据此重新构建镜像。原则上，这可能对分数产生负面影响（如果模型想使用在线资源却被阻止），但我们在 Sonnet 5.5 上尚未观察到这种情况。
+
+@@ u01225
+作为对比，Claude Opus 5.5 得分 66.4%（2.5% 的请求被安全防护措施标记，影响了 10% 的试验），Claude Mythos 5.1 得分 60.9%，Claude Fable 5.1 得分 55.8%，Claude Opus 5 得分 52.3%。分数取平均值的方式为：Sonnet 5.5 和 Opus 5.5 每个任务五次试验（共 330 次试验），Mythos 5.1 每个任务 10 次试验（共 660 次试验），Opus 5 每个任务 15 次试验（共 990 次试验）。若将试验视为相互独立，Sonnet 5.5 的标准误为 ±2.5 分，Opus 5.5 为 ±2.6 分，其他模型为 ±1.6–2 分。报告的数字使用 <code>--bare</code> 模式下的 Claude Code、<code>max</code> 推理强度测得，但 Opus 5.5 除外，它与其自身系统卡一致，报告的是 <code>xhigh</code> 推理强度下的结果（在 <code>max</code> 推理强度下它得分 64.8%，与 <code>xhigh</code> 的差异在噪声范围内）。
+
+@@ u01299
+<b>[图 8.13.1.A] Chartography 得分。</b>Claude 模型在启用自适应思考和 <code>max</code> 推理强度的条件下，分别在使用和不使用工具的情况下接受评估。得分为五次运行的平均值，并显示 95% 置信区间（confidence interval，CI）。GPT-6 Sol 和 GPT-6 Astra 的得分为 Surge AI 公开报告的结果，在不使用工具的条件下评估。
+
+@@ u01331
+Legal Agent Benchmark（LAB）是 <a href="https://www.harvey.ai/">Harvey AI</a> 推出的开源基准测试，包含 27 个不同执业领域的超过 2,010 项任务。每项任务包含一个封闭文档集，其中包括电子邮件往来、律所模板、程序性文件以及其他客户事务材料，智能体必须对其进行筛查才能完成任务。任务指令以合伙人向授薪律师提出的简短“工作委托”的形式撰写。指令还规定了预期的输出文档及其格式。评估采用通过/不通过的方式，使用大语言模型作为评判者，依据一套由专家撰写的评分细则标准进行。按照 LAB 的标准报告方式，只有当所有标准均满足时，任务才被视为成功。
+
+@@ u01395
+Zapier 在其 AutomationBench 评估集上评估了 Claude Sonnet 5.5。在 <code>max</code> 推理强度下，Sonnet 5.5 在启用 API 默认回退机制的情况下得分为 44.7%。Claude Opus 5.5 在以默认回退机制重新运行以拒绝告终的任务后得分为 42.5%（未重新运行时为 40.0%，如 Claude Opus 5.5 系统卡中所报告）。
+
+@@ u01397
+我们在 HealthBench、HealthBench Professional 和 PhysicianBench 上评估了 Claude Sonnet 5.5，主要涵盖面向患者的聊天机器人用例、面向医疗服务提供者的聊天机器人用例，以及涉及电子健康记录（electronic health record，EHR）工具使用的智能体医疗健康任务。图中所示的所有 Claude 模型均在启用安全分类器的情况下运行。为实现同等条件下的比较，我们在每项评估中对所有评分细则评分使用同一个评分模型。对于 HealthBench 和 HealthBench Professional，我们通过 OpenAI 的公开 API、在不使用系统提示词的情况下对其模型重新采样；对于 PhysicianBench，我们对所有模型使用相同的运行框架。随后，我们依据基准测试的标准，使用 Opus 对回答进行评分。我们对 HealthBench 和 HealthBench Professional 使用 Claude Opus 4.8，对 PhysicianBench 使用 Claude Opus 5。图 8.15.A 显示了各模型在 <code>max</code> 推理强度下随时间的进展。
+
+@@ u01430
+本节报告支持有益生命科学研究的能力评估，涵盖生物信息学、基于细胞的检测与生物医学图像分析、药物化学、蛋白质设计、从头蛋白质结合剂设计以及实验方案。除非另有说明，每个 Claude 得分均为每道题五次尝试的平均值，采样时使用自适应思考，推理强度为 <code>max</code>。Claude Sonnet 5.5 通过 API 进行评估，且关闭了其生物安全防护措施，因此这些结果反映的是底层模型的能力，而非已部署系统的能力。在可获得的情况下，我们还报告了 GPT‑6 Astra 的得分，其通过 OpenAI API 以 <code>max</code> 推理强度运行。同样，我们报告了 Gemini 3.1 Pro 在最高思考级别下的得分。任一模型上被安全过滤器拦截的尝试均不计入我们的评估结果。
+

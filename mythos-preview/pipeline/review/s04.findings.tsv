@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00587	high	meaning	我们通过评估……对 Claude Mythos Preview 的一个早期快照进行了自主性能力评估	Claude Mythos Preview 的一个早期快照接受了自主性能力评估，所用的是……评估	source is agentless passive in External testing section; draft invented "we" as assessor
+u00581	low	readability	进展相对于研究人员产出的弹性（进展弹性）	进展相对于研究人员产出的弹性	removed parenthetical not in source
+u00581	low	readability	需要在大规模下降低风险	需要在大规模条件下进行去风险验证	"de-risked at scale" was ambiguous
+u00592	low	readability	特别适合	很适合	source "well-suited" has no intensifier; avoided doubled 特别

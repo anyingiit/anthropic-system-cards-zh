@@ -1,0 +1,22 @@
+page	severity	what	where
+5	med	TOC entry 2.3.3 is wrongly indented (shifted far right, roughly centered) instead of aligned with sibling 2.3.x entries	TOC, entry 2.3.3
+5	low	TOC entry 2.3.1.1 page number dropped to a separate line leaving an empty gap after the title	TOC, entry 2.3.1.1
+5	low	TOC entries 2.1.3.2 and 2.2.1-2.2.6 (incl. 2.2.5.1/2.2.5.2) remain in English prose while neighbouring entries are translated	TOC, middle block
+5	low	Failure-pattern tags (Fabrication / Ignored correction / Cheap verification skipped ...) dropped from TOC entries 2.3.3.1-2.3.3.5	TOC, entries 2.3.3.1-2.3.3.5
+6	med	Page number 46 missing for TOC entry 2.4.3.1	TOC, entry 2.4.3.1
+7	med	TOC entries 6.2.3.1.1 and 6.2.3.1.4 wrongly indented (shifted far right) compared with sibling 6.2.3.1.x entries	TOC, entries 6.2.3.1.1 and 6.2.3.1.4
+7	med	Page number 104 missing for TOC entry 6.2.3.2	TOC, entry 6.2.3.2
+9	low	Duplicated text 'USAMO 2026 2026' in TOC entry	TOC, entry 8.7
+10	low	Duplicated text 'Vending-Bench 2 2' in TOC entry	TOC, entry 8.13.5
+31	low	Cross-reference links (Section 2.4, §2.3.4) lost their blue link styling	bullet 1, paragraph after bullets, section 2.3.2 paragraph
+32	high	Failure-pattern tag pills are empty (no label text) and the tag names were moved to the end of each bullet instead of inside the pills	failure-pattern bullet list (4 items)
+33	low	Tag pills are oversized with labels left-aligned and a large empty area, unlike compact originals	heading 2.3.3.1 Example 1 tags
+33	med	Robot emoji missing in transcript, leaving blank gaps; green highlight boxes misplaced relative to text	transcript box, Assistant turn 1384
+34	med	Transcript text overflows the right edge of the colored boxes	Assistant turns 1426, 1525, 1526, 1682
+34	med	Robot emoji missing leaving blank gaps; green [internal term] highlight drawn over unrelated text	Assistant turns 1426, 1430, 1525, 1526
+35	med	Transcript text overflows right edge of colored boxes; empty ghost green highlight box in middle of text	Assistant turn 2740, User turn 1057
+36	med	Transcript text overflows right edge of boxes; ghost green highlight boxes not aligned with any text	User turn 1097, Assistant ## reframe block, User/Assistant blocks below
+37	med	Transcript text overflows right edge of boxes	User [...] function 2 block, caption line, User turn 37
+38	med	Transcript text and caption overflow right edge of boxes; ghost green highlight rectangles misplaced	Assistant turns 46 and 48, closing caption
+39	med	Transcript text overflows right edge of boxes (including white quote box); ghost green highlight squares misplaced/empty	Assistant turns 56 and 58, spot-verifies quote box, User turn 81
+39	low	Tag pills oversized with labels left-aligned	heading 2.3.3.4 Example 4 tags

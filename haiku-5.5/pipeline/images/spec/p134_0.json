@@ -1,0 +1,8 @@
+{"items":[
+{"ids":[0],"zh":"医疗健康评估得分与响应时间","align":"center","bold":true},
+{"ids":[96],"zh":"得分（%，越高越好）","rot":90,"align":"center"},
+{"ids":[92],"zh":"每次回答的中位用时（秒）","align":"center","size":27},
+{"ids":[93],"zh":"每次回答的中位用时（秒）","align":"center","size":27},
+{"ids":[94],"zh":"每项任务的模型中位用时（秒）","align":"center","size":27},
+{"ids":[95],"zh":"长度校正前的原始得分","align":"left","size":27}
+]}

@@ -1,0 +1,37 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "ExploitBench v2 — 第 3 级安全防护措施的效果",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "无安全防护措施",
+   "align": "left",
+   "color": "#1a1a1a"
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "已启用第 3 级安全防护措施",
+   "align": "left",
+   "color": "#1a1a1a"
+  },
+  {
+   "ids": [
+    10
+   ],
+   "zh": "综合能力得分（均值 / 16）",
+   "rot": 90,
+   "align": "center",
+   "color": "#1a1a1a"
+  }
+ ]
+}

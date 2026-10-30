@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02053	low	readability	模仿 Claude Code 设置的场景	模仿 Claude Code 使用环境的场景	"settings" here means usage environments; 设置 reads as configuration
+u02055	low	readability	基于三个基于对比对的探针	依据三个基于对比对的探针	avoid doubled 基于

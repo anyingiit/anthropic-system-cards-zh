@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00018	low	terminology	自我报告的可靠性	自我报告的真实可信性	"integrity" of self-reports is not "reliability"; avoids conflation with the following "introspect reliably"
+u00240	low	consistency	<a>《…对齐风险更新》</a>	《<a>…对齐风险更新</a>》	Book-title marks placed outside link, as in u00340/u00411/u00413
+u00241	medium	consistency	关键领域自动化研发；大幅加速	关键领域的自动化研发；剧烈加速	Glossary "Automated R&D in key domains"=关键领域的自动化研发; dramatic(ally) accelerat- = 剧烈加速; identical source to u00337 now identical translation
+u00242	medium	consistency	由 Mythos 5 确立的我们的能力前沿；尤其是相对资深的研究科学家和研究工程师	我们由 Mythos 5 确立的能力前沿；尤其是相对资深的人员	Readability and harmonized with identical source u00341 and u00347/u00409
