@@ -1,0 +1,31 @@
+ids	en_ocr	zh	rot
+0	AAV packaging rate classification: unsupervised	AAV 包装率分类：无监督	0
+1	Mi		0
+2	[MJ ClaudeSonnet5.5		0
+3	[Mj Claude Haiku 5.5		0
+4	i Claude Opus 5		0
+5	Claude Opus 5.5		0
+6	0.90 5		0
+7	0.85 5		0
+8	i		0
+9	‘sh		0
+10	=		0
+11	=		0
+12	0.80		0
+13	0.75 +		0
+14	ESM-2 alone	仅使用 ESM-2	0
+15	00.700		0
+16	0.65		0
+17	No corpus	无语料	0
+18	SwissProt		0
+19	Public AAV	公开 AAV	0
+20	SwissProt+AAV		0
+21	No ess		0
+22	No PLM	无 PLM	0
+23	No PLM	无 PLM	0
+24	No PLM	无 PLM	0
+25	AUROC (task 1)	AUROC（任务 1）	90
+26	acme)		90
+27	Oo =		90
+28	~~ U		90
+29	[~ ct		90

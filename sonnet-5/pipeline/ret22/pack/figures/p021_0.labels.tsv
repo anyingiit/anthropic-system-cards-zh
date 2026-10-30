@@ -1,0 +1,113 @@
+ids	en_ocr	zh	rot
+0	Black-box RNA sequence design: in-context iteration	黑盒 RNA 序列设计：上下文内迭代	0
+1	eo		0
+2	12 5		0
+3	12 5		0
+4	ee		0
+5	ee		0
+6	aT		0
+7	10 5		0
+8	10 5		0
+9	00		0
+10	e		0
+11	ee		0
+12	8-4		0
+13	8-4		0
+14	ee		0
+15	ee		0
+16	6-4		0
+17	6-4		0
+18	e		0
+19	44		0
+20	44		0
+21	e		0
+22	Opus + priors Mythos + priors Sonnet + priors	Opus + 先验信息 Mythos + 先验信息 Sonnet + 先验信息	0
+23	Opus + priors Mythos + priors Sonnet + priors	Opus + 先验信息 Mythos + 先验信息 Sonnet + 先验信息	0
+24	4.8		0
+25	5		0
+26	4.8		0
+27	@e		0
+28	0.825 +		0
+29	0.8		0
+30	5		0
+31	0.6 +		0
+32	0.800 +		0
+33	ee		0
+34	0.4		0
+35	e		0
+36	ee		0
+37	5		0
+38	0.775		0
+39	ee		0
+40	%		0
+41	te tr		0
+42	e		0
+43	0.2 +		0
+44	ee		0
+45	0.750 +		0
+46	ee		0
+47	0.0 +		0
+48	0.725 +		0
+49	3.		0
+50	-0.2 5		0
+51	T		0
+52	Opus + priors Mythos + priors Sonnet + priors	Opus + 先验信息 Mythos + 先验信息 Sonnet + 先验信息	0
+53	+ priors Mythos + priors Sonnet + priors	priors Mythos + 先验信息 Sonnet + 先验信息	0
+54	4.8		0
+55	5		0
+56	opus		0
+57	0.8 5		0
+58	0.82 5		0
+59	0.6 +		0
+60	0.80 +		0
+61	ioe]		0
+62	5		0
+63	ee		0
+64	0.78		0
+65	0.4		0
+66	0.76		0
+67	+		0
+68	0.2		0
+69	0.74 5		0
+70	0.0 +		0
+71	0.72 5		0
+72	-0.2 -		0
+73	T		0
+74	T		0
+75	T		0
+76	4		0
+77	6		0
+78	8		0
+79	10		0
+80	2		0
+81	4		0
+82	6		0
+83	8		0
+84	10		0
+85	2		0
+86	Design score (top)	设计分数（最佳）	0
+87	Design score (median)	设计分数（中位数）	0
+88	=== Claude Opus 4.8		0
+89	=== Claude Mythos 5		0
+90	=== Claude Sonnet 5		0
+91	=== Claude Opus 4.8 (with priors)	Claude Opus 4.8 （有先验信息）	0
+92	=== Claude Mythos 5 (with priors)	Claude Mythos 5 （有先验信息）	0
+93	=== Claude Sonnet 5 (with priors)	Claude Sonnet 5 （有先验信息）	0
+94	score (all)	分数（全部）	90
+95	Prediction score (all)	预测分数（全部）	90
+96,97	(top)	设计分数（最佳）	90
+97	Design score		90
+98	foo}		90
+99	As |		90
+100	AS |		90
+101	as 4		90
+102	“| ee		90
+103	| e@ce		90
+104	Prediction score (top)	预测分数（最佳）	90
+105	Prediction score (top)	预测分数（最佳）	90
+106	Design score (median)	设计分数（中位数）	90
+107	foe}		90
+108	As |		90
+109	e| i		90
+110	od 4		90
+111	as 4		90

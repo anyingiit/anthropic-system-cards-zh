@@ -25,11 +25,12 @@ def meta(K):
     span = f'原文第 {pages[0]}–{pages[-1]} 页' if pages else ''
     if user22:
         note22 = (f'Claude 的安全机制不允许它翻译本节（2.2 节，{span}），因此本节译文由项目发起人另行翻译提供，'
-                  '经脚本做格式与术语检查后排入，未经 Claude 阅读或审校。')
+                  '经脚本做格式与数字检查后排入，未经 Claude 阅读或审校。')
     else:
         note22 = (f'本节（2.2 节，{span}）涉及化学与生物风险评估，其内容会触发 Claude 的安全机制，Claude 无法翻译，'
                   '因此保留英文原文。')
-    extra = f'；另有 {len(blocked)} 处与化学和生物风险相关的零散段落出于同样原因保留英文' if blocked else ''
+    extra = (f'；另有 {len(blocked)} 处与化学和生物风险相关的零散段落出于同样原因'
+             + ('一并由项目发起人翻译' if user22 else '保留英文')) if blocked else ''
     about = (f'本文译自 Anthropic 公开发布的 <i>{html.escape(en)}</i>，由 Claude Opus 5.5 翻译并经多轮交叉校对。'
              f'其中 2.2 节（化学与生物风险评估）的内容会触发 Claude 的安全机制，无法由 Claude 翻译，'
              + ('改由项目发起人另行翻译，未经 Claude 审校' if user22 else '暂保留英文原文') + extra + '。'

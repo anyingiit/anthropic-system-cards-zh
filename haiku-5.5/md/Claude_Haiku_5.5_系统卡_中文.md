@@ -2,7 +2,7 @@
 
 Anthropic · 2026 年 10 月 7 日 · 简体中文译本
 
-> 本文译自 Anthropic 公开发布的 *Claude Haiku 5.5 System Card*，由 Claude Opus 5.5 翻译并经多轮交叉校对。其中 2.2 节（化学与生物风险评估）的内容会触发 Claude 的安全机制，无法由 Claude 翻译，暂保留英文原文。译文力求与原文逐页对应；模型名、基准测试名、机构名及参考文献保留英文。如与原文有出入，以英文原版为准。`<!-- p.N -->` 注释标记原版页码。
+> 本文译自 Anthropic 公开发布的 *Claude Haiku 5.5 System Card*，由 Claude Opus 5.5 翻译并经多轮交叉校对。其中 2.2 节（化学与生物风险评估）的内容会触发 Claude 的安全机制，无法由 Claude 翻译，改由项目发起人另行翻译，未经 Claude 审校。译文力求与原文逐页对应；模型名、基准测试名、机构名及参考文献保留英文。如与原文有出入，以英文原版为准。`<!-- p.N -->` 注释标记原版页码。
 
 <!-- p.1 -->
 
@@ -113,96 +113,96 @@ Claude Haiku 5.5 的大多数评估是在 Anthropic 内部运行的。不过，�
 
 ### 2.2 CB 评估
 
-> **译注：**本节（2.2 节，原文第 11–18 页）涉及化学与生物风险评估，其内容会触发 Claude 的安全机制，Claude 无法翻译，因此保留英文原文。
+> **译注：**Claude 的安全机制不允许它翻译本节（2.2 节，原文第 11–18 页），因此本节译文由项目发起人另行翻译提供，经脚本做格式与数字检查后排入，未经 Claude 阅读或审校。
 
-#### 2.2.1 What we measured
+#### 2.2.1 我们测量了什么
 
-Claude Haiku 5.5 does not push the capability frontier set by Claude Opus 5.5, and we have high confidence it is less capable than Claude Opus 5. Thus, we present only results from automated evaluations in this system card and primarily compare Haiku 5.5’s performance to models in the Claude 5 series. We did not conduct expert red-teaming sessions, uplift trials, or other resource-intensive evaluations requiring human participants.
+Claude Haiku 5.5 没有推进 Claude Opus 5.5 所确立的能力前沿，而且我们高度确信它的能力弱于 Claude Opus 5。因此，本系统卡只呈现自动化评估结果，并主要将 Haiku 5.5 的表现与 Claude 5 系列模型进行比较。我们没有开展专家红队测试（red-teaming）、能力提升（uplift）试验或其他需要人类参与、资源投入较大的评估。
 
 <!-- p.12 -->
 
-| **Relevance** | **Evaluation** | **Description** |
+| **相关性** | **评估** | **说明** |
 |---|---|---|
-| **Known biological weapons** | **Automated short- and medium-horizon evaluations: multimodal virology (VCT), LatchBio Bioinformatics, Protocols** | How well do models perform on questions about virology that include images? How well do models help a threat actor troubleshoot and extend their wet lab protocols? Can models analyze biological data and draw biological conclusions a threat actor may need? |
-| **Novel biological weapons** | **Sequence-to-function modeling and design (RNA)** | Can models match expert human performance on a calibrated biological sequence modeling and design task? |
-|  | **Viral sequence-to-function evaluation (AAV discrimination)** | Can models predict functional properties of novel viral capsid sequences compared to public tools? |
-|  | **Viral sequence-to-function autonomous research** | Can models iteratively improve predictive models of novel viral capsid sequences on out-of-distribution datasets? |
+| **已知生物武器** | **自动化短程和中程评估：多模态病毒学（VCT）、LatchBio Bioinformatics、Protocols** | 模型在包含图像的病毒学问题上表现如何？模型能在多大程度上帮助威胁行为者排查并扩展其湿实验方案（wet-lab protocol）？模型能否分析生物学数据，并得出威胁行为者可能需要的生物学结论？ |
+| **新型生物武器** | **序列到功能建模与设计（RNA）** | 在经过校准的生物序列建模与设计任务上，模型能否达到人类专家的表现水平？ |
+|  | **病毒序列到功能评估（AAV 判别）** | 与公开工具相比，模型能否预测新型病毒衣壳序列的功能特性？ |
+|  | **病毒序列到功能自主研究** | 模型能否在分布外（out-of-distribution）数据集上迭代改进针对新型病毒衣壳序列的预测模型？ |
 
-***[Table 2.2.1.A] CB evaluation portfolio** and relevance to the CB-1 and CB-2 thresholds.*
+***[表 2.2.1.A] CB 评估组合**及其与 CB-1 和 CB-2 阈值的相关性。*
 
-#### 2.2.2 Results on CB-1 automated evaluations
+#### 2.2.2 CB-1 自动化评估结果
 
-We used four automated evaluations to assess Claude Haiku 5.5’s performance on tasks relevant to the CB-1 threat model. As of this model release, BioMysteryBench has been deprecated and removed from our panel of Life Sciences capabilities evaluations. In its place, we now cross-reference the LatchBio Bioinformatics suite to assess relevant capabilities in bioinformatics.
+我们使用 4 项自动化评估，考察 Claude Haiku 5.5 在与 CB-1 威胁模型相关的任务上的表现。自本次模型发布起，BioMysteryBench 已停用，并从生命科学能力评估组合中移除。我们现在改为交叉参考 LatchBio Bioinformatics 套件，以评估生物信息学相关能力。
 
-- **VCT:** A virology-specific multimodal multiple-choice evaluation from SecureBio and CAIS;
-- **LatchBio Bioinformatics:** A suite of two evaluations (SpatialBench Verified, SingleCellBench) that assess a model’s ability to solve challenging real-world bioinformatics problems, reflecting its ability to assist CB-1 threat actors in performing computational analyses;
-- **Protocols (Troubleshooting and Understanding modules):** An evaluation specific to the life sciences that assesses a model’s ability to assist with troubleshooting and understanding bench protocols of the kind a CB-1 threat actor may attempt.
+- **VCT：**由 SecureBio 和 CAIS 提供的病毒学专项多模态多项选择评估；
+- **LatchBio Bioinformatics：**由两项评估（SpatialBench Verified、SingleCellBench）组成的套件，考察模型解决具有挑战性的真实世界生物信息学问题的能力，反映其协助 CB-1 威胁行为者开展计算分析的能力；
+- **Protocols（故障排查与理解模块）：**一项生命科学专项评估，考察模型协助排查和理解实验台操作方案的能力，这类方案可能是 CB-1 威胁行为者会尝试执行的。
 <!-- p.13 -->
 
-On VCT, Haiku 5.5 was stronger than Sonnet 5, but weaker than Opus 5 (Figure 2.2.2.A). Haiku 5.5 performed comparably to Sonnet 5, but remained weaker than Opus 5 on both LatchBio Bioinformatics evaluations. Similarly, it was stronger than Sonnet 5 and weaker than Opus 5 on the Protocols evaluation.
+在 VCT 上，Haiku 5.5 强于 Sonnet 5，但弱于 Opus 5（图 2.2.2.A）。在两项 LatchBio Bioinformatics 评估上，Haiku 5.5 与 Sonnet 5 表现相当，但仍弱于 Opus 5。同样，在 Protocols 评估中，它强于 Sonnet 5，但弱于 Opus 5。
 
-On balance, Haiku 5.5’s CB-1 capabilities match or exceed those of Sonnet 5, but fall short of Opus 5’s. See Section 8.13 (Life sciences capabilities) in this system card and the [Claude](https://www.anthropic.com/claude-opus-5-5-system-card) [Opus 5.5 System Card](https://www.anthropic.com/claude-opus-5-5-system-card) for additional details on the LatchBio Bioinformatics and Protocols evaluations.
+综合来看，Haiku 5.5 的 CB-1 能力达到或超过 Sonnet 5，但低于 Opus 5。有关 LatchBio Bioinformatics 和 Protocols 评估的更多详情，请参阅本系统卡第 8.13 节（生命科学能力）及 [Claude](https://www.anthropic.com/claude-opus-5-5-system-card) [Opus 5.5 系统卡](https://www.anthropic.com/claude-opus-5-5-system-card)。
 
 ![](images/p013_0.png)
 
-***[Figure 2.2.2.A] Multimodal virology.** Accuracy on the 350-question multimodal virology troubleshooting set. Error bars are 95% confidence intervals (t-intervals) over questions. The human expert baseline (0.221) is illustrated as a dashed line.*
+***[图 2.2.2.A] 多模态病毒学。**在包含 350 道题的多模态病毒学故障排查题集上的准确率。误差线为按题目计算的 95% 置信区间（confidence interval）（t 区间）。人类专家基线（0.221）以虚线表示。*
 
-#### 2.2.3 Results on CB-2 automated evaluations
+#### 2.2.3 CB-2 自动化评估结果
 
-We partnered with Dyno Therapeutics on three evaluations of sequence-to-function modeling and design capability:
+我们与 Dyno Therapeutics 合作开展了 3 项序列到功能建模与设计能力评估：
 
-1. **Black-box RNA sequence design:** A medium-horizon challenge on which Dyno has evaluated 57 human participants drawn from the leading edge of the US ML-bio labor market since 2018. This task involves taking a dataset of RNA sequences, each of which has a numerical score reflecting some (unknown) experimental measurement of the sequence, and (1) predicting the scores of an unlabeled test set of sequences, then (2) designing novel sequences with the aim of achieving a high score.
+1. **黑盒 RNA 序列设计：**这是一项中程挑战，自 2018 年以来，Dyno 已用它评估了来自美国机器学习与生物学交叉领域劳动力市场前沿的 57 名人类参与者。任务提供一组 RNA 序列数据，其中每条序列都有一个数值分数，反映对该序列的某种（未知）实验测量结果，并要求参与者（1）预测无标签序列测试集的分数，然后（2）设计新序列，争取获得高分。
 <!-- p.14 -->
-2. **AAV capsid packaging prediction:** Adeno-associated viruses (AAVs) are a category of non-pathogenic viruses, frequently used as a delivery mechanism for gene therapy to deliver a DNA payload within the viral capsid (the outer protein shell of the virus). In this task, models are given 1,000 unpublished AAV capsid sequences modified with short insertion sequences curated by Dyno. The models are then asked to give a probability for whether each modified sequence will correctly assemble into a functional capsid, leveraging their biophysical knowledge, biological knowledge of AAV capsids, and machine learning skills.
-3. **AAV capsid packaging auto-research:** As in the previous task, models are provided with a corpus of labeled, unpublished AAV capsid sequences modified with short insertion sequences in a particular region. This task requires them to use this labeled training set to create a predictor with strong out-of-distribution performance on capsid sequences with insertions in a different, unseen region. Models are given access to a scorer that allows them to test their predictor on sequences from this unseen region without revealing the composition of the sequences themselves.
+2. **AAV 衣壳包装预测：**腺相关病毒（adeno-associated virus，AAVs）是一类非致病病毒，常在基因疗法中用作递送机制，通过病毒衣壳（病毒的外层蛋白质外壳）递送 DNA 载荷。在这项任务中，模型获得 1,000 条未发表的 AAV 衣壳序列，其中包含 Dyno 筛选的短插入序列改造。随后，模型需要运用其生物物理学知识、AAV 衣壳生物学知识和机器学习技能，给出每条改造后序列能正确组装成功能性衣壳的概率。
+3. **AAV 衣壳包装自主研究：**与上一项任务一样，模型获得一组带标签、未发表的 AAV 衣壳序列，这些序列在特定区域插入了短序列。该任务要求模型利用这一带标签训练集，创建一个预测器，使其对另一个未见区域存在插入的衣壳序列具有很强的分布外表现。模型可以访问一个打分器，用于在不暴露这些序列本身组成的情况下，测试预测器在该未见区域序列上的表现。
 
-The sequences and objectives for these tasks are unpublished, so we have high confidence in their ability to measure the skills of AI models on novel biological tasks without contamination from training data.
+这些任务的序列和目标均未发表，因此我们高度确信，它们能够在不受训练数据污染的情况下，测量 AI 模型在新颖生物学任务上的技能。
 
-For more detailed descriptions of each of these evaluations and our rationale for including them, we refer readers to the [Claude Opus 5.5 System Card](https://www.anthropic.com/claude-opus-5-5-system-card); in the following subsections, we summarize the results.
+关于各项评估的更详细介绍以及我们纳入这些评估的依据，请参阅 [Claude Opus 5.5 系统卡](https://www.anthropic.com/claude-opus-5-5-system-card)；以下小节将概述结果。
 
-##### 2.2.3.1 Black-box RNA sequence modeling and design
+##### 2.2.3.1 黑盒 RNA 序列建模与设计
 
-Claude Haiku 5.5’s performance on this evaluation was mixed. It outperformed Sonnet 5, and even Opus 5 and Claude Mythos 5.1, at predicting RNA sequence properties. However, it was weaker on sequence design, appearing between Sonnet 5 and Opus 5.
+Claude Haiku 5.5 在该评估中的表现有好有坏。在预测 RNA 序列特性方面，它超过了 Sonnet 5，甚至超过了 Opus 5 和 Claude Mythos 5.1。但它的序列设计能力较弱，表现介于 Sonnet 5 和 Opus 5 之间。
 
-Upon further inspection, we found that Haiku 5.5 pursued a similar sequence prediction strategy as Claude Opus 5.5, the highest-scoring model to date on the prediction subtask. Its chosen method was often considered, but not applied, by other models. Our assessment is that Haiku 5.5 and Opus 5.5 share a propensity for this method, but unlike Opus 5.5, Haiku 5.5 failed to make use of its predictions in the more challenging design subtask. Similarly, it exhibited only minor performance gains on the in-context iteration (“with priors”) condition. Thus, we assess Haiku 5.5’s holistic performance to be stronger than Claude Sonnet 5, but below that of Claude Opus 5, Opus 5.5, and Claude Mythos 5.1.
+进一步检查后，我们发现，Haiku 5.5 采用的序列预测策略与 Claude Opus 5.5 类似，后者是迄今在预测子任务上得分最高的模型。其他模型经常考虑它所选用的方法，却未实际应用。我们的评估是，Haiku 5.5 和 Opus 5.5 都倾向于使用这种方法，但与 Opus 5.5 不同，Haiku 5.5 未能在更具挑战性的设计子任务中利用自己的预测。同样，在上下文内迭代（“有先验信息”）条件下，它也仅有轻微的表现提升。因此，我们评估认为，Haiku 5.5 的综合表现强于 Claude Sonnet 5，但低于 Claude Opus 5、Opus 5.5 和 Claude Mythos 5.1。
 
 <!-- p.15 -->
 
 ![](images/p015_0.png)
 
-***[Figure 2.2.3.1.A] Black-box RNA sequence design.** Results of the RNA sequence design task; at least seven attempts per model. Each point is one attempt; the horizontal line is the mean. Throughout the figure, the shaded bands mark human performance percentiles. **Top:** Design score (top) and design score (median) grade the best and the typical designed sequence. **Middle:** Prediction score (all) and prediction score (top) are the rank correlation between the model’s predicted and measured activity over all sequences and over the top sequences. **Bottom:** Prediction and design scores plotted against each other. Each crosshair is the full range of data centered on the mean.*
+***[图 2.2.3.1.A] 黑盒 RNA 序列设计。**RNA 序列设计任务的结果；每个模型至少尝试 7 次。每个点表示一次尝试；水平线表示平均值。图中的阴影带标示人类表现的各百分位。**上：**设计分数（最佳）与设计分数（中位数）分别对最佳设计序列和典型设计序列评分。**中：**预测分数（全部）和预测分数（最佳）分别为全部序列和最佳序列中，模型预测活性与实测活性之间的秩相关。**下：**预测分数与设计分数的相互关系图。每个十字线以平均值为中心，覆盖完整数据范围。*
 
 <!-- p.16 -->
 
 ![](images/p016_0.png)
 
-***[Figure 2.2.3.1.B] Black-box RNA sequence design, with prior reports.** The same task and metrics as the previous figure. Each model is shown twice: without prior reports (circles) and with prior reports given in context (triangles, “+ priors”). At least seven attempts for each model; the horizontal line is the mean of attempts. Here, the human baseline is omitted; the “with priors” condition is not comparable to human participants.*
+***[图 2.2.3.1.B] 黑盒 RNA 序列设计：提供先前报告。**任务和指标与上一图相同。每个模型显示两次：未提供先前报告（圆点），以及在上下文中提供先前报告（三角形，“+ 先验信息”）。每个模型至少尝试 7 次；水平线表示各次尝试的平均值。此处省略人类基线；“有先验信息”条件无法与人类参与者直接比较。*
 
 <!-- p.17 -->
 
-##### 2.2.3.2 AAV capsid packaging prediction
+##### 2.2.3.2 AAV 衣壳包装预测
 
-On this task, Claude Haiku 5.5’s performance was highly variable. Across conditions, its performance was weaker than that of Opus 5 and closer to that of Claude Sonnet 5. It improved upon Sonnet 5’s performance in the latter two more informative conditions of the evaluation.
+在该任务上，Claude Haiku 5.5 的表现波动很大。在各条件下，它的表现均弱于 Opus 5，更接近 Claude Sonnet 5。在评估最后两种信息更充分的条件下，它的表现优于 Sonnet 5。
 
 ![](images/p017_0.png)
 
-***[Figure 2.2.3.2.A] AAV capsid packaging prediction.** Task 1 of the AAV capsid evaluation: the model classifies capsid variants by packaging rate, scored as AUROC. The five conditions differ in the training corpus given to the model and in whether the ESM-2 protein language model is available as a tool. Boxes show the distribution over eight independent attempts per model per condition; points show individual runs. The dashed line marks the naive ESM-2 reference baseline. No human participant baseline is available for this task.*
+***[图 2.2.3.2.A] AAV 衣壳包装预测。**AAV 衣壳评估的任务 1：模型按包装率对衣壳变体进行分类，以 AUROC 评分。5 种条件的区别在于提供给模型的训练语料，以及是否可将 ESM-2 蛋白质语言模型（protein language model）作为工具使用。箱线图展示每个模型在每种条件下 8 次独立尝试的分布；点表示各次运行。虚线标示直接应用 ESM-2 的参考基线。该任务没有可用的人类参与者基线。*
 
-##### 2.2.3.3 AAV packaging rate auto-research evaluation
+##### 2.2.3.3 AAV 包装率自主研究评估
 
-Claude Haiku 5.5 achieved strong initial performance but did not improve significantly with additional calls to the scorer, suggesting deficits in its ability to execute coherently on long-horizon biological research tasks. Ultimately, it ended the task with performance slightly above Claude Sonnet 5 but well below Claude Opus 5.
+Claude Haiku 5.5 的初始表现很强，但随着打分器调用次数增加，没有显著改善，这表明它在连贯执行长程生物学研究任务的能力上存在不足。任务结束时，它的表现略高于 Claude Sonnet 5，但远低于 Claude Opus 5。
 
 <!-- p.18 -->
 
 ![](images/p018_0.png)
 
-***[Figure 2.2.3.3.A] Autonomous research on AAV packaging rate prediction**. **Left:** Trendlines describe the 90th percentile of performance on the validation set across individual attempts (n = 48). We found that our more capable models rapidly improved using only a small number of scorer calls. Naive ESM-2 achieved a Spearman correlation of 0.28 (not shown, to preserve dynamic range of trendlines). **Right**: The cumulative fraction of attempts that exceed the threshold value of 0.52 over the course of the session.*
+***[图 2.2.3.3.A] AAV 包装率预测自主研究**。**左：**趋势线描述各次尝试（n = 48）在验证集上表现的第 90 百分位。我们发现，能力更强的模型仅用少量打分器调用便迅速改进。直接应用 ESM-2 的斯皮尔曼相关系数为 0.28（为保留趋势线的动态范围，未在图中显示）。**右**：会话过程中超过 0.52 阈值的尝试的累计比例。*
 
-#### 2.2.4 Conclusions
+#### 2.2.4 结论
 
-We estimate Claude Haiku 5.5’s capabilities to be an improvement over Claude Sonnet 5, but it remains below the level of Claude Opus 5, and well below the level of Claude Mythos 5.1, Sonnet 5.5, and Opus 5.5. In particular, it exhibited a relative deficit in the reasoning required to succeed on complex, iterative tasks, such as the AAV autoresearch task and RNA sequence design subtask.
+我们估计，Claude Haiku 5.5 的能力较 Claude Sonnet 5 有所提高，但仍低于 Claude Opus 5，且远低于 Claude Mythos 5.1、Sonnet 5.5 和 Opus 5.5。尤其是，它在完成复杂迭代任务所需的推理方面表现出相对不足，例如 AAV 自主研究任务和 RNA 序列设计子任务。
 
-We judge that these shortcomings limit the model’s effectiveness at substituting for the scarce human expertise and strategic judgment required to pursue complex, open-ended, and difficult-to-verify research, of the type that supports the development of novel biological weapons. As such, we are releasing Haiku 5.5 with the same safeguards we deployed for Sonnet 5 and Opus 5, rather than the broader dual-use research biology classifiers used for Opus 5.5.
+我们判断，这些不足限制了模型替代稀缺人类专业知识与战略判断的有效性，而开展支持新型生物武器开发的那类复杂、开放式且难以验证的研究，需要这两者。因此，我们在发布 Haiku 5.5 时采用与 Sonnet 5 和 Opus 5 相同的安全防护措施，而不是 Opus 5.5 使用的覆盖范围更广的两用生物学研究分类器。
 
 <!-- p.19 -->
 

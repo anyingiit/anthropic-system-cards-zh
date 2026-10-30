@@ -1,0 +1,41 @@
+ids	en_ocr	zh	rot
+0	AAV packaging rate prediction: autonomous research	AAV 包装率预测：自主研究	0
+1	0.60 5		0
+2	Strongest in-distribution performance	最强分布内表现	0
+3	0.6 5		0
+4	0.58 +		0
+5	0.56 +		0
+6	>N		0
+7	0.54 5		0
+8	0.4 5		0
+9	0.52 |		0
+10	Q20		0
+11	0.50 +		0
+12	a		0
+13	0.48 5		0
+14	0.2 +		0
+15	0.46 5		0
+16	0.44 |		0
+17	0.0 +		0
+18	1		0
+19	10		0
+20	20		0
+21	30		0
+22	40		0
+23	50		0
+24	1		0
+25	10		0
+26	20		0
+27	30		0
+28	40		0
+29	50		0
+30	Scorer calls	打分器调用次数	0
+31	Scorer calls	打分器调用次数	0
+32	== Claude Sonnet5		0
+33	== Claude Mythos 5.1		0
+34	=—= Claude		0
+35	== Claude Sonnet 5.5		0
+36	Spearman correlation	斯皮尔曼相关系数	90
+37	(ee)		90
+38,39	Fraction of attempts at or above	斯皮尔曼相关系数达到或超过 0.52 的尝试比例	90
+39	a Spearman correlation of 0.52		90

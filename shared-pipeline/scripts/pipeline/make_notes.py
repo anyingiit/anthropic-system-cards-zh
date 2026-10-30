@@ -10,7 +10,8 @@ doc = pymupdf.open(f'/mnt/project-files/{K}-zh/src/original.pdf')
 STYLE = 'font-family:ZSans;font-size:8pt;color:#8a6d3b'
 N22 = ('【译注】本节（2.2 节）译文由项目发起人另行翻译提供，经脚本格式检查后排入，未经 Claude 审校。' if user22 else
        '【译注】本节涉及化学与生物风险，会触发 Claude 的安全机制，无法翻译，保留英文原文。')
-NB = '【译注】本页部分段落涉及化学与生物风险，同样会触发 Claude 的安全机制，故保留英文原文。'
+NB = ('【译注】本页部分段落涉及化学与生物风险，Claude 无法翻译，译文由项目发起人另行翻译提供，未经 Claude 审校。' if user22 else
+      '【译注】本页部分段落涉及化学与生物风险，同样会触发 Claude 的安全机制，故保留英文原文。')
 runs = []
 if ex['excluded_2_2']:
     runs.append((min(ex['excluded_2_2'], key=pos.get), N22))

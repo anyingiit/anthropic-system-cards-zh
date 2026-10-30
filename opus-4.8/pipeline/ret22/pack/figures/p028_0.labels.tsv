@@ -1,0 +1,39 @@
+ids	en_ocr	zh	rot
+0	AAV packaging rate classification — unsupervised	AAV 包装率分类——无监督	0
+1	Opus 4.6		0
+2	Sonnet 4.6		0
+3	MM		0
+4	Mythos Preview		0
+5	Opus 4.7		0
+6	0.85		0
+7	|		0
+8	'		0
+9	ab		0
+10	0.80 |		0
+11	0.75		0
+12	|		0
+13	ESM-2 alone	仅使用 ESM-2	0
+14	9		0
+15	0.70		0
+16	+--		0
+17	—_——|		0
+18	-		0
+19	oe		0
+20	et		0
+21	----		0
+22	=		0
+23	0.65		0
+24	0.60 +		0
+25	no corpus	无语料	0
+26	no corpus	无语料	0
+27	SwissProt		0
+28	public AAV	公开 AAV	0
+29	SwissProt+AAV		0
+30	no PLM	无 PLM	0
+31	+ESM-2		0
+32	no PLM	无 PLM	0
+33	no PLM	无 PLM	0
+34	no PLM	无 PLM	0
+35	Score (task 1)	分数（任务 1）	90
+36	== @		90
+37	aw ae)		90
