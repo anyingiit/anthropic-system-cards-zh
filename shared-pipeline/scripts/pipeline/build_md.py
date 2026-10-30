@@ -40,7 +40,9 @@ for m in imgmeta:
 
 
 def raw(u):
-    return (zh.get(u['id']) or auto.get(u['id']) or u['text']).replace('⟦P⟧', '')
+    # an explicit "" in zh (render override) suppresses the unit; only a missing id falls back
+    t = zh[u['id']] if u['id'] in zh else (auto.get(u['id']) or u['text'])
+    return t.replace('⟦P⟧', '')
 
 
 def md(s, cell=False):
@@ -66,7 +68,9 @@ for u in units:
             if b.get('uid') == u['cont_of']:
                 b['t'] += raw(u); break
         continue
-    blocks.append(dict(kind=u['kind'], page=u['page'], uid=u['id'], t=raw(u), u=u))
+    t = raw(u)
+    if u['kind'] in ('cell', 'image') or t.strip():
+        blocks.append(dict(kind=u['kind'], page=u['page'], uid=u['id'], t=t, u=u))
 
 out = []
 i = 0

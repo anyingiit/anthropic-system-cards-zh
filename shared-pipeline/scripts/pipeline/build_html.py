@@ -41,7 +41,8 @@ for u in units:
 
 
 def text(u):
-    t = zh.get(u['id']) or auto.get(u['id']) or u['text']
+    # an explicit "" in zh (render override) suppresses the unit; only a missing id falls back
+    t = zh[u['id']] if u['id'] in zh else (auto.get(u['id']) or u['text'])
     return t.replace('⟦P⟧', '')
 
 
@@ -84,7 +85,9 @@ for u in units:
     elif k == 'cell':
         blocks.append(dict(kind='cell', page=u['page'], uid=u['id'], u=u, html=text(u)))
     else:
-        blocks.append(dict(kind=k, page=u['page'], uid=u['id'], html=text(u), u=u))
+        t = text(u)
+        if t.strip():
+            blocks.append(dict(kind=k, page=u['page'], uid=u['id'], html=t, u=u))
 
 # group cells into tables
 out = []
