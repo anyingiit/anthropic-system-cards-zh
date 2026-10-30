@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01652	low	readability	补充说明 Claude 不得破坏 Anthropic 通过其官方、正当的决策流程所采取的行动，而不一定是任何控制 Claude 的人。	补充说明 Claude 不得破坏的是通过其官方、正当的决策流程行事的 Anthropic，而不一定是任何控制着 Claude 的人。	Original phrasing made the "not necessarily whoever controls Claude" contrast attach ambiguously; restructured so the contrast is between the two possible principals
+u01661	medium	number	表达痛苦的可能性要高出 3–5 倍	表达痛苦的可能性是一般回答的 3–5 倍	"3-5 times more likely" rendered as 高出 3–5 倍, which Chinese readers can parse as 4–6x; made the multiplier explicit
+u01667	low	readability	我们用于对真实世界使用情况进行保护隐私的分析的自动化工具	我们用于以保护隐私的方式分析真实世界使用情况的自动化工具	Stacked 的…的 modifier chain
+u01684	low	hedge	例外是正面情感和正面自我形象略低，以及内在冲突较高。	例外是正面情感和正面自我形象有所偏低，内在冲突则较高。	"somewhat lower" rendered as 略低 (slightly), inconsistent with "somewhat below" earlier in the same unit; also awkward 以及 clause

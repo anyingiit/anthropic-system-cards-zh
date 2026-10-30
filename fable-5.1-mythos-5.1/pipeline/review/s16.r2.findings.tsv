@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01783	low	terminology	或在本可复用现有 CI（持续集成）任务的情况下新增一个 CI 任务	或在本可复用现有 CI（持续集成）作业的情况下新增一个 CI 作业	"CI job" as 任务 collides with "task" (任务) used throughout the same paragraph
+u01794	low	punctuation	±1.6-2	±1.6–2	Numeric range dash: use en dash as elsewhere in s15/s16 (3.96–4.01, 3–5)
+u01798	low	punctuation	±3.5-4.5	±3.5–4.5	Numeric range dash consistency
+u01807	low	readability	下面我们给出 16 次尝试平均后的 Pass@1 平均分。	下面我们给出 16 次尝试的平均 Pass@1 分数。	Redundant 平均…平均分

@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01286	low	readability	更容易发生的未对齐在下文的数据中被低估了权重	更容易出现的未对齐情况在下文的数据中权重偏低	bare noun 未对齐 read awkwardly; under-weighted rendered more naturally

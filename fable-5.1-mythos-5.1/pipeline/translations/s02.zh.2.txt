@@ -1,0 +1,48 @@
+@@ u00370
+<b>2.3.1.1 Claude Mythos 5.1 如何影响或改变我们最近一份风险</b>
+
+@@ u00371
+<b>报告中的分析</b>
+
+@@ u00372
+我们目前的判定是：
+
+@@ u00373
+<b>自主性威胁模型 1 适用于 Mythos 5.1</b>，正如它适用于我们之前的一些 AI 模型一样。我们将在第 2.4 节中讨论，为什么我们认为该威胁模型下的风险水平仍处于“低”水平，与我们 <a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月风险</a><a href="https://anthropic.com/aug-2026-risk-report">报告</a>中的评估一致。
+
+@@ u00374
+<b>自主性威胁模型 2 不适用于 Mythos 5.1。</b>Mythos 5.1 的 AI 研发能力与 Claude Mythos 5 所确立的能力前沿相当。我们的结论是，Mythos 5.1 没有跨越风险阈值，理由与我们在评估 Mythos 5 时讨论的两点相同：（1）我们没有观察到 AI 研发进展速度出现持续的、可归因于 AI 的 2 倍加速；（2）该模型远未能够替代 Anthropic 的研究科学家和研究工程师，尤其是相对资深的研究科学家和研究工程师。我们的 2026 年 8 月风险报告将该威胁模型下的风险评估为低，同时指出，我们对这一评估的信心低于以往报告，原因有二：一是我们最具体的基于任务的评估已经饱和，二是我们正在看到潜在加速的早期迹象。我们对 Mythos 5.1 的观察结果仍与该评估一致。
+
+@@ u00375
+2.3.2 关于我们判定依据的概要说明
+
+@@ u00376
+Anthropic ECI 是 Epoch AI 的 <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a> 的一个分支版本，它将 Claude Mythos 5.1 置于前沿位置，其在 AI 研发任务上的能力与 Claude Mythos 5 相当。在 Anthropic ECI 上，它的点估计为 161.98（95% 置信区间 [158.20, 169.00]，n=46）。
+
+@@ u00377
+我们针对自主性威胁模型 2 评估 Mythos 5.1 风险阈值的方式，沿用了 <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview 系统</a><a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">卡</a>第 2.3 节、<a href="https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf">Claude Fable 5 &amp; Claude Mythos 5 系统卡</a>第 2.3 节以及 <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude Opus 5 系统卡</a>第 2.3 节中确立的相同方法。
+
+@@ u00378
+我们的 RSP 和 FCF 规定，如果我们判定满足以下任一条件，即达到自动化 AI 研发阈值：（1）我们的模型能够以有竞争力的成本（相差不超过五倍）完全替代 Anthropic 的所有研究科学家和研究工程师；或（2）AI 进展速度出现了“剧烈加速”，且其原因很可能与 AI 研发的自动化有关。我们的评估涵盖了这两个条件：
+
+@@ u00379
+<b>关于替代（条件 1）。</b>与以往模型一样，我们作出判定时最重要的因素是：在发布前阶段，我们在自己的日常研究和工程工作中广泛使用了 Mythos 5.1，而它似乎远未能够替代我们的研究科学家和研究工程师，尤其是相对资深的研究科学家和研究工程师。第 2.3.3 节讨论了我们从 Claude 在可比任务上未达到称职人类研究人员水平的案例中得出的概要观察。
+
+@@ u00380
+<b>关于剧烈加速（条件 2）。</b>我们通过两种方式评估 AI 研发的进展速度。第一，Anthropic ECI 将 Mythos 5.1 置于<i>历史</i>能力随时间变化的趋势线之上，但大致处于我们自 Claude Mythos Preview 以来所看到的同一趋势上。我们认为这一数据点并不表明出现了进一步加速。第二，我们在 2026 年 8 月风险报告中讨论的 AI 驱动的研究加速内部衡量指标（其中许多较为敏感，已从该报告的公开版本中删去）并未显示我们的进展速度出现持续的、可归因于 AI 的 2 倍加速。
+
+@@ u00381
+近期模型已在 <a href="https://anthropic.com/claude-opus-4-6-system-card">Claude Opus 4.6 系统</a><a href="https://anthropic.com/claude-opus-4-6-system-card">卡</a>第 8.3 节所述的许多基于任务的自动化 AI 研发评估中超越了最高的人类基线，因此这类任务的结果已不再是我们 RSP 和 FCF 能力阈值判定中的重要组成部分。因此，我们没有对 Mythos 5.1 运行这些自动化评估。
+
+@@ u00382
+2.3.3 Claude Mythos 5.1 相对于人类
+
+@@ u00383
+研究人员在定性层面的不足
+
+@@ u00384
+与以往的一些系统卡一样，我们收集并检视了 Claude Mythos 5.1 在真实内部使用中的案例，在这些案例中，它的表现未达到我们对熟练人类研究人员的预期，或未能充分替代或自动化人类的指导。（其中许多问题与行为方面或与对齐（alignment）相关的问题有关，但这些问题仍以某种方式限制了我们在内部利用该模型实现工作自动化的能力，因此与能力评估相关。）
+
+@@ u00385
+我们在本系统卡中不引用具体示例，但总体而言，我们发现与 Anthropic 研究人员相比，Mythos 5.1 仍有许多弱点，尽管这些弱点比以往一些模型的要小。
+

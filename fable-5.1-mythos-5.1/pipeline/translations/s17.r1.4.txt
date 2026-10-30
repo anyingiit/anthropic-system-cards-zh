@@ -1,0 +1,33 @@
+@@ u01869
+<b>[图 8.14.1.A] Chartography 分数。</b>Claude 模型在启用自适应思考和 <code>max</code> 推理强度的条件下评估，分为使用工具和不使用工具两种情况。分数为五次运行的平均值。图中显示 95% 置信区间。Gemini 3.7 Flash（Medium）和 GPT-5.6 Sol（Max）的分数取自 Surge AI 公开报告的结果，在不使用工具的条件下评估。
+
+@@ u01870
+在不使用工具时，Claude Fable 5.1 的表现优于此前所有 Claude 模型。在使用工具时，Claude Fable 5.1 在得分–成本前沿上帕累托占优于 Claude Fable 5，并在较高推理强度档位下优于 Opus 5。我们继续发现，利用模型的智能体编程能力来处理、分析和裁剪图像，可能比单纯启用自适应思考具有显著更高的成本效益。
+
+@@ u01872
+<b>[图 8.14.1.B] Chartography 分数。</b>模型在启用自适应思考、不同推理强度档位下评估，分为使用工具和不使用工具两种情况。我们使用 effort 参数来调整所花费的测试时计算量。分数为每个推理强度档位下五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u01873
+8.14.2 BenchCAD
+
+@@ u01874
+BenchCAD<sup>22</sup> 是一个程序化 CAD 推理基准测试，由 17,900 个经执行验证的 CadQuery 程序构建而成，涵盖 106 个工业零件族，其中大约一半以真实的 ISO、DIN、EN、ASME 和 IEC 规格表为依据。该基准测试将 CAD 能力分解为四个相互匹配的任务；我们报告的是 Vision2Code 任务上的结果，该任务要求模型根据多视图渲染图生成 CadQuery 代码。
+
+@@ u01875
+我们内部的 BenchCAD 实现与原始参考实现一致，仅有三处细微修改。<sup>23</sup> 第一，我们更正了参考系统提示词（system prompt）中的一个笔误，该笔误调换了提供给⟦P⟧模型的渲染视图中全部四个相机位置。第二，我们更新了评分方式，使其除 Workplane 外也接受原始形状。在 GPT-5.5 等模型上，我们此前注意到，原始形状会因这种输出上的风格差异而报错，尽管其几何形状在其他方面是等价的。这两项更改均已合并到 GitHub 上的参考代码仓库中。此外，我们将最后一个（而非第一个）代码围栏解析为模型的提交结果。
+
+@@ u01876
+<sup>23</sup> Zhang, H., et al. (2026). BenchCAD [Code repository]. GitHub. <a href="https://github.com/BenchCAD/BenchCAD-main">https://github.com/BenchCAD/BenchCAD-main</a> <sup>22</sup> Zhang, H., et al. (2026). BenchCAD: A comprehensive, industry-standard benchmark for programmatic CAD. arXiv:2605.10865. <a href="https://arxiv.org/abs/2605.10865">https://arxiv.org/abs/2605.10865</a>
+
+@@ u01879
+在所有运行中，无论是否使用工具，模型均配置为启用自适应思考和 <code>max</code> 推理强度。在使用工具进行评估时，模型获得了一个容器（其中装有图像文件和标准库）以及一个图像裁剪工具。我们在已公布的 17,900 个 Vision2Code 文件中随机抽取 1,000 个文件组成的子集上评估模型；根据以往经验，该子集的分数能在 0.01 的体素 IoU（voxel IoU）误差范围内反映完整集合上的分数。我们报告五次运行的平均体素 IoU 分数。
+
+@@ u01880
+在 BenchCAD Vision2Code 的 1,000 个文件子集上，Claude Fable 5.1 在不使用工具时取得了 0.437 的体素 IoU 分数，使用工具时得分为 0.843。Claude Fable 5 的得分分别为 0.376 和 0.675，Claude Opus 5 的得分分别为 0.366 和 0.821。
+
+@@ u01881
+<b>[图 8.14.2.A] BenchCAD Vision2Code 子集分数。</b>Claude 模型在启用自适应思考和 <code>max</code> 推理强度的条件下评估，分为使用工具和不使用工具两种情况。分数为五次运行的平均值，并显示 95% 置信区间。GPT-5.6 Sol 的分数取自 OpenAI 公开报告的结果，在完整的 17,900 个文件上评估。
+
+@@ u01883
+Claude 模型在该评估上的表现随测试时计算量的增加而显著提升，尤其是当模型除自适应思考外，还配备了能够对中间输出进行视觉验证的工具时。事实上，在提供工具时，Fable 5.1 取得的体素 IoU 分数接近其不使用工具时分数的两倍。
+

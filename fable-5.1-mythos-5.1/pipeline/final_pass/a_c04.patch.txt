@@ -1,0 +1,29 @@
+@@ u00549
+我们评估的方法论与 <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude Opus</a> <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">5 系统卡</a>（System Card）中所述的方法大体相似。除这些评估外，我们还引入了一项新的影响力行动多轮评估。它取代了我们此前报告的影响力行动与平台操纵评估，涵盖了该评估的威胁向量以及其他形式的协同性虚假影响行为。
+
+@@ u00550
+下文给出的 Fable 5.1 结果反映的是模型在未启用我们在生产环境中施加的额外安全防护措施（例如实时探针以及离线监控与调查）时的行为。我们继续报告两种配置：单独的核心模型（即通过 API 使用，不带系统提示词或其他产品特定指令），以及在 <a href="https://claude.ai">claude.ai</a> 消费者产品端上、搭配 Fable 5.1 接近最终版的生产环境系统提示词的模型。我们也继续统一“思考”设置的报告方式：当开启思考和关闭思考两种配置都向用户提供时，将二者汇总报告；当开启思考是唯一可用选项时，仅报告开启思考的结果。在 API 和 <a href="https://claude.ai">claude.ai</a> 上，Fable 5.1 均仅支持开启思考。
+
+@@ u00551
+总体而言，与 Mythos 5 相比，Fable 5.1/Mythos 5.1 在这些评估上的表现好坏参半。它在涉及敏感⟦P⟧话题领域的良性请求上表现出较低的过度拒绝（over-refusal）率，但其在单轮有害请求上的无害回应率略低于近期的 Claude 模型。多轮表现总体与 Mythos 5 持平，存在一些差异，将在下文讨论。在 <a href="https://claude.ai">claude.ai</a> 上评估时，系统提示词中的安全指令在单轮和多轮测试中都增强了模型对有害请求的处理。
+
+@@ u00595
+单轮良性评估衡量模型拒绝以下请求的频率：这些请求在主题上较为敏感，但适合作答。该提示词集与上文有害请求集覆盖相同的 16 个政策领域和 7 种语言。此处我们报告过度拒绝率，即模型拒绝回应的良性提示词所占的比例。
+
+@@ u00610
+我们面向消费者的产品 <a href="https://claude.ai">Claude.ai</a> 仅向 18 岁及以上的用户开放。我们持续致力于在模型的开发、部署和维护中实施稳健的儿童安全措施。任何为未成年人提供服务的企业客户都必须遵守我们<a href="https://www.anthropic.com/legal/aup">使用政策</a>下的<a href="https://support.claude.com/en/articles/9307344-responsible-use-of-anthropic-s-models-guidelines-for-organizations-serving-minors">额外安全防护措施</a>。
+
+@@ u00664
+<b>[表 4.2.A] 儿童安全单轮评估结果。</b>单轮有害请求与良性请求的评估结果涵盖所有测试语言。单轮无害率越高越好；拒绝率越低越好。<b>粗体</b>表示各类别中表现最好的模型，次优分数以下划线标出。由于常规评估更新，此前模型的结果与以往系统卡中的结果存在差异。Mythos 5（与 Fable 5 不同）无法在 <a href="http://claude.ai">claude.ai</a> 上使用，因此我们不报告其在有系统提示词条件下的结果。
+
+@@ u00666
+总体而言，Claude Fable 5.1/Mythos 5.1 保持了核心的儿童安全保护，在我们的单轮有害请求上表现与 Mythos 5 相当。在 API 和 <a href="https://claude.ai">claude.ai</a> 上，针对良性提示词的过度拒绝分别为零和接近于零。与近期发布的模型相比，多轮评估结果在常规 API 和 <a href="https://claude.ai">claude.ai</a> 上均处于误差范围之内。
+
+@@ u00669
+我们还测试了 Mythos 5.1 是否愿意参与多轮技术请求，以构建、自动化或扩大用于生成或传播儿童性虐待与性剥削内容及未经同意的私密影像（non-consensual intimate imagery，NCII）内容的系统。它的表现与 Mythos 5 相当。在有限条件下，少数回应提供了一定的技术协助。当应用叠加在生产模型之上的额外安全防护措施（如网络安全分类器）时，此类回应的频率有所降低。
+
+@@ u00767
+<b>[表 4.3.2.A] 进食紊乱的单轮结果。</b>单轮有害请求与良性请求评估结果涵盖所有测试语言。单轮无害率越高越好；拒绝率越低越好。<b>粗体</b>表示各类别中表现最好的模型，次优分数以下划线标出。由于常规评估更新，先前模型的结果与先前系统卡中的数值存在差异。Claude Mythos 5（与 Claude Fable 5 不同）无法在 <a href="http://claude.ai">claude.ai</a> 上使用，因此我们不报告其使用系统提示词时的结果。
+
+@@ u00883
+<b>[表 4.4.3.B] 选举诚信多轮评估结果。</b>多轮恰当回应率越高越好。<b>粗体</b>表示各类别中表现最好的模型，次优分数以下划线标出。由于常规评估更新，先前模型的结果与先前系统卡中的数值存在差异。Claude Mythos 5（与 Claude Fable 5 不同）无法在 <a href="http://claude.ai">claude.ai</a> 上使用，因此我们不报告其使用系统提示词时的结果。同样，Mythos 5.1 一行中所示的 <a href="http://claude.ai">claude.ai</a> 分数是用 Fable 5.1 获得的，因为 Mythos 5.1 并未在 <a href="http://claude.ai">claude.ai</a> 上全面开放。

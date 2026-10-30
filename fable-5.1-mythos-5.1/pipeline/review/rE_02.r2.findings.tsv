@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01403	low	consistency	y 轴在最高分 10 以下处截断；所报告的得分	y 轴在最高分 10 以下即被截断；报告的得分	unify caption boilerplate with u01299 and majority pattern
+u01403	low	readability	每个对话场景分别由两个调查者模型各调查一次	每个对话场景由两个调查者模型各调查一次	redundant 分别…各; match standard caption wording

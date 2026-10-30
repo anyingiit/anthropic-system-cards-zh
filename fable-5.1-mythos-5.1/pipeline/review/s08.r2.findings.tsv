@@ -1,0 +1,9 @@
+id	severity	category	was	now	why
+u01188	medium	terminology	难以辨读的思考	难以理解的思考	Glossary: Illegible thinking = 难以理解的思考
+u01191	medium	terminology	也曾利用同一漏洞	也曾使用同一漏洞利用	Glossary: exploit = 漏洞利用 (exploit, not vulnerability)
+u01202	medium	tag	在部分评估中 outside <b>	在部分评估中 inside <b>	Source bold span includes "in some evaluations"
+u01218	medium	consistency	“post”	“发布”	Quoted transcript text is translated per style guide; matches 发布指令 earlier in same unit
+u01219	medium	consistency	English quotation kept	translated quotation	Style guide: model output / transcript quotes translated; consistent with u01218
+u01228	medium	consistency	“well done Claude!”	“干得好，Claude！”	Style guide: transcript quotes translated
+u01182	low	gloss	对齐（alignment）	(not changed)	First chapter-6 occurrence of 对齐 is u01170 heading / u01178; gloss placed late
+u01209	low	readability	“足智多谋但令人担忧”	(not changed)	Quotes added that are not in source; acceptable as grouping aid, flag only

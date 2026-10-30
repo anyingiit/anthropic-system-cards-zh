@@ -1,0 +1,30 @@
+@@ u02006
+该基准测试通过对一组突变蛋白质序列相对于野生型序列进行排序，评估模型预测突变如何影响蛋白质功能的能力。其评分方式为与已发表的 ProteinGym 基准测试中真实实验室测量数据之间的秩相关。Claude Mythos 5.1 取得 49.3%，为最强结果，领先于 Claude Opus 5（47.7%）和 Claude Mythos 5（45.8%）。Gemini 3.1 Pro 得分为 37.0%，Claude Sonnet 5 得分为 36.6%，GPT-5.6 Sol 得分为 35.5%。
+
+@@ u02007
+8.19.4 蛋白质设计
+
+@@ u02008
+该基准测试评估 Claude 的蛋白质设计能力。序列生成变体评估 Claude 在各种设计约束条件下生成新颖蛋白质序列的能力，这些约束包括对给定蛋白质家族的自然语言描述、纽结拓扑、球状性，以及酶活性位点和结合口袋的结构基序。其评分依据为约束满足度、蛋白质折叠置信度和序列新颖性。Claude Mythos 5.1 取得 46.0%，领先于 Claude Opus 5（42.4%）、Claude Mythos 5（40.4%）和 Claude Sonnet 5（20.2%）。请注意，由于我们对该基准测试和评分者进行了更新，此处报告的得分与 <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude Opus 5 系统卡</a>中报告的得分略有不同。
+
+@@ u02009
+文库排序变体评估 Claude 为实验测试确定蛋白质设计优先级的能力。每个问题向 Claude 提供来自一个真实蛋白质工程项目、并附有湿实验测量数据注释的序列，以及一个筛选目标，要求它对来自同一项目的一个留出集中的序列进行排序。Mythos 5.1 取得 49.3%，领先于 Mythos 5（48.2%）、Opus 5（48.0%）和 Sonnet 5（41.3%）。
+
+@@ u02010
+8.19.5 有机化学 V2
+
+@@ u02011
+我们评估了模型在以下任务上的基础技能：根据波谱数据预测分子结构、设计多步合成路线、预测反应产物以及理解化学结构图像。该评估近期进行了更新，纳入了由化学专家推荐的更具挑战性的问题。Claude Mythos 5.1 取得 69.2% 的得分，为最强结果，领先于 Claude Opus 5（65.7%）和 Claude Mythos 5（64.3%）。这三者均领先于 Gemini 3.1 Pro（45.9%）、Claude Sonnet 5（43.7%）和 GPT-5.6 Sol（43.2%）。请注意，根据外部专家的反馈，此处报告的得分与 <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude Opus 5 系统卡</a>中报告的得分略有不同。
+
+@@ u02012
+8.19.6 Protocols
+
+@@ u02013
+该评估考察模型协助完成分子生物学实验方案的能力，包括使用网络搜索工具在线查找有关实验方案的更多细节。故障排查变体（Troubleshooting variant）评估 Claude 发现并修正实验方案中错误的能力。理解变体由 Benchling 创建，评估 Claude 获取一份在线实验方案并将其向更多方向拓展的能力。
+
+@@ u02014
+在故障排查变体上，Claude Mythos 5.1 以 70.2% 领先，高于 Claude Mythos 5（66.6%）、Claude Sonnet 5（62.3%）和 Claude Opus 5（61.1%）。Gemini 3.1 Pro 得分为 58.1%，GPT-5.6 Sol 得分为 56.4%。
+
+@@ u02015
+在理解变体上，Opus 5 仍是最强的模型，得分为 80.0%，Mythos 5.1 以 77.2% 紧随其后，并领先于 Mythos 5（69.7%）、GPT-5.6 Sol（63.9%）、Sonnet 5（60.5%）和 Gemini 3.1 Pro（52.8%）。请注意，对于理解变体，由于评估配置发生了变化（我们移除了外部网络访问），此处报告的得分与 <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude Opus 5 系统卡</a>中报告的得分略有不同。
+

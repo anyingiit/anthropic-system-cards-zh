@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00451	low	readability	这些层级决定了…	这些层级为我们确定…提供依据	"inform" is weaker than "determine"; avoid overstating
+u00454	low	readability	并将其标记为与网络安全相关的任何流量上报	并上报所有被它标记为与网络安全相关的流量	Ambiguous structure read as the probe labeling all traffic; clarify that only flagged traffic is escalated

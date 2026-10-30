@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00964	low	readability	运行，该变体的无害性训练有所减少，以评估模型的原始能力。	为评估模型的原始能力，本评估针对……运行，该变体的无害性训练有所减少。	Purpose clause read as attached to the reduced training rather than to running the evaluation; moved it forward.

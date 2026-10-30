@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01287	low	readability	越狱技巧主要用于考察潜在的用户滥用	而主要是利用越狱技巧来考察潜在的用户滥用	keep audits as subject of second clause, as in source
+u01331	low	readability	为满足用户请求而采取超出用户要求范围、且可能造成难以逆转的副作用的后果重大的操作	为满足用户请求而采取后果重大的操作，这些操作超出了用户的要求范围，且可能造成难以逆转的副作用	overlong stacked attributive
+u01333	low	readability	略为诚实	稍更诚实	comparative "somewhat more honest" clearer
+u01359	low	readability	其他第三方工作	其他第三方的工作	ambiguous attachment of 工作
+u01370	low	readability	箭头标示的是发生率较高（↑）或较低（↓）明显更好的行为	箭头标示出发生率较高（↑）或较低（↓）明显更好的行为	smoother phrasing

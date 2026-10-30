@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00573	medium	consistency	以往模型的结果与之前系统卡中的结果存在差异	先前模型的结果与以往系统卡中的结果存在差异	unify recurring caption sentence with u00596/u00602
+u00551	low	gloss	过度拒绝率	(unchanged)	over-refusal is keep_en=first; if this is its first occurrence in chapter 4 the gloss 过度拒绝（over-refusal） may belong here; left for final gloss pass

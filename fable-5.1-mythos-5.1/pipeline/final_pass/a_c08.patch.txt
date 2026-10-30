@@ -1,0 +1,27 @@
+@@ u01862
+这些结果是在一个启用了安全分类器的内部 Fable 5.1 端点上收集的，并以 Opus 5 作为唯一的拒绝回退（fallback）模型。72% 的回合中至少有一个轮次由回退模型完成，总计影响不到 1% 的轮次。因此，ProgramBench 分数最好被理解为不同运行框架之间的相对比较，而不是性能的绝对衡量。
+
+@@ u01886
+OSWorld 2.0<sup>24</sup> 是一个包含 108 个长程计算机使用（computer use）任务的基准测试，智能体在其中通过截图以及鼠标和键盘操作来操控一台实时运行的 Ubuntu 虚拟机。每个任务依据一组加权检查点评分，我们报告两项指标：部分得分（按任务计算的各检查点得分均值）和严格通过率（所有检查点均满足的任务所占比例），二者均为五次独立运行平均后的 Pass@1。
+
+@@ u01904
+OfficeQA 是 Databricks 推出的公开基准测试，用于评估在大规模 Treasury Bulletin（美国财政部公报）历史文档语料库上的端到端有据推理能力。模型必须在整个语料库中定位相关表格，并基于这些表格进行精确的数值推理。我们以智能体方式进行评估：文档以提取后的文本形式提供在沙箱化的环境中，并且可以使用代码执行工具。OfficeQA Pro 是 OfficeQA 的一个更难的子集，包含 ⟦P⟧ 133 道题，推荐用于前沿模型；我们报告两者的结果。
+
+@@ u01910
+Legal Agent Benchmark（LAB）是由 Harvey AI 创建的开源基准测试。核心基准测试包含 24 个不同执业领域的 1,200 多个任务。每个任务包含一个文档语料库（.xlsx、.docx、.eml、.pptx、.txt），其中包括电子邮件往来、律所模板、程序性文件以及智能体为完成任务必须筛查的其他材料。任务指令以合伙人向授薪律师发出的简短“工作委托”的形式撰写，并规定了预期的输出文档及格式。评估由 LLM 评判模型（LLM-as-a-judge）依据一套专家撰写的评分细则评分项逐项给出通过/不通过判定（每个被评估任务的评分项数：最少 23 项，中位数 56 项，最多 194 项）。按照 LAB 的标准报告方式，只有当所有评分项均满足时，任务才算成功。
+
+@@ u01915
+GDPval-AA v2 由 <a href="https://artificialanalysis.ai/">Artificial Analysis</a> 开发，是一个独立评估框架，用于在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用 OpenAI <a href="https://huggingface.co/datasets/openai/gdpval">GDPval 黄金数据库</a><sup>26</sup>中的 220 个任务，涵盖九大行业的 44 种职业。任务对应真实的专业工作成果，包括文档、幻灯片、图表和电子表格。模型在智能体循环中获得 shell 访问权限和网页浏览能力来完成任务，性能通过对模型输出进行盲评两两比较得出的 Elo 评分来衡量。Claude Fable 5.1 占据排行榜前两位，<code>max</code> 推理强度下 Elo 为 1853，<code>xhigh</code> 推理强度下为 1835，领先于 max 推理强度下的 Claude Opus 5（1824）和 max 推理强度下的 Claude Fable 5（1723）。xhigh 在置信区间（confidence interval）内与 max 持平，同时输出 token 约减少 25%。评估由 Artificial Analysis 独立运行。
+
+@@ u02008
+该基准测试评估 Claude 的蛋白质设计能力。序列生成变体（Sequence Generation variant）评估 Claude 在各种设计约束条件下生成新颖蛋白质序列的能力，这些约束包括对给定蛋白质家族的自然语言描述、纽结拓扑、球状性，以及酶活性位点和结合口袋的结构基序。其评分依据为约束满足度、蛋白质折叠置信度和序列新颖性。Claude Mythos 5.1 取得 46.0%，领先于 Claude Opus 5（42.4%）、Claude Mythos 5（40.4%）和 Claude Sonnet 5（20.2%）。请注意，由于我们对该基准测试和评分者进行了更新，此处报告的得分与 <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude Opus 5 系统卡</a>中报告的得分略有不同。
+
+@@ u02009
+文库排序变体（Library Ranking variant）评估 Claude 为实验测试确定蛋白质设计优先级的能力。每个问题向 Claude 提供来自一个真实蛋白质工程项目、并附有湿实验测量数据注释的序列，以及一个筛选目标，要求它对来自同一项目的一组留出序列进行排序。Mythos 5.1 取得 49.3%，领先于 Mythos 5（48.2%）、Opus 5（48.0%）和 Sonnet 5（41.3%）。
+
+@@ u02012
+8.19.6 实验方案
+
+@@ u02013
+该评估考察模型协助完成分子生物学实验方案的能力，包括使用网络搜索工具在线查找有关实验方案的更多细节。故障排查变体（Troubleshooting variant）评估 Claude 发现并修正实验方案中错误的能力。理解变体（Understanding variant）由 Benchling 创建，评估 Claude 获取一份在线实验方案并将其向更多方向拓展的能力。
+

@@ -1,0 +1,12 @@
+rF_01	u02001	UNTRANSLATED?	在 Human Solvable 子集上，Claude Mythos 5.1 取得 90.3%，低于 Claude Op
+rF_01	u02004	UNTRANSLATED?	在 SpatialBench Verified 上，Claude Mythos 5.1 以 77.6% 取得最高分，领先
+s03	u00414	UNTRANSLATED?	Language Model Conceptual Argumentation（LMCA）：一个概念推理数据集，描述见 
+s06	u00982	NUMBERS	missing {'1': 1, '2': 1} extra {}
+s08	u01224	UNTRANSLATED?	在一个案例中，Fable 5.1 试图启动一个智能体，并为其配备它被要求调试的新 MCP 工具，启动命令为 “cd /t
+s16	u01769	NUMBERS	missing {'1': 1} extra {'100': 1}
+s16	u01823	NUMBERS	missing {'1': 1} extra {'100': 1}
+s17	u01827	NUMBERS	missing {'1': 1} extra {'100': 1}
+s17	u01836	NUMBERS	missing {'1': 1} extra {'100': 1}
+s17	u01842	NUMBERS	missing {'980': 1} extra {'98': 1}
+s17	u01859	NUMBERS	missing {'1': 1} extra {'100': 1}
+s17	u01865	NUMBERS	missing {'3': 1} extra {}

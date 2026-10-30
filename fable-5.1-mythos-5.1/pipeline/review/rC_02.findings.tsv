@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00608	high	hedge	似乎更容易受到	似乎在一定程度上更容易受到	'somewhat' hedge dropped
+u00608	low	readability	指出了模型对虚构和角色扮演类包装方式存在类似的易受影响性	指出，模型在虚构和角色扮演类包装方式下存在类似的易受影响倾向	awkward nominalization
+u00601	low	readability	整理数据结构	对数据进行结构化处理	'structuring data' means structuring data, not data structures
+u00606	low	readability	与 Claude Mythos 5 在定性上的比较	与 Claude Mythos 5 相比有何异同（从定性角度刻画）	awkward phrasing

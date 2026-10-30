@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00463	low	readability	范围从覆盖范围和崩溃复现	涵盖从覆盖率和崩溃复现	"coverage" here is a code-coverage flag; avoid the 范围…覆盖范围 repetition
+u00469	low	gloss	运行框架（harness）	(unchanged)	harness gloss first in ch.3 here; correct placement, later repeats should be dropped in final pass

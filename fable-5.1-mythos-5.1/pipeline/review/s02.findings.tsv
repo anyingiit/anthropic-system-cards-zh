@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u00393	high	meaning	这进一步证明 Mythos 5.1 并不满足这一标准	这是表明 Mythos 5.1 并不满足这一标准的又一证据	"further evidence against" overstated as "proves"; hedge lost
+u00392	low	meaning	略低于…略高于 Mythos 5…略低于 Claude Mythos Preview	略低于…比 Mythos 5 高出一些…比 Claude Mythos Preview 低一些	"slightly" vs "somewhat" distinction collapsed
+u00392	low	readability	略为有用	更有用一些	"somewhat more useful" comparative unclear
+u00381	low	meaning	，因此这类任务的结果已不再是	，这类任务的结果也已不再是	added causal "因此" not in source; duplicated with following 因此
+u00395	low	readability	跨领域综合指标	综合性指标	"cross-cutting" does not mean cross-domain
+u00396	low	readability	我们在<a…>我们最近一份风险报告</a>	我们在<a…>最近一份风险报告</a>	duplicated 我们
+u00396	low	readability	关联并不紧密	关联没有那么紧密	"not as strongly coupled" is comparative

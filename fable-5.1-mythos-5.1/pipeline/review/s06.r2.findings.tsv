@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00883	medium	consistency	以往模型的结果与此前系统卡中的结果存在差异 / 未在 claude.ai 上提供使用，因此我们不报告其带系统提示词的结果	先前模型的结果与先前系统卡中的数值存在差异 / 无法在 claude.ai 上使用，因此我们不报告其使用系统提示词时的结果	Identical English boilerplate rendered differently from u00767/u00777 etc.; unified to majority pattern; also 每个类别→各类别
+u00976	low	punctuation	系统卡</a> 中所宣布的	系统卡</a>中所宣布的	No space needed between Chinese characters across tag (cf. u00773)
+u00971	low	gloss	提示词注入	(unchanged)	First occurrence of prompt injection (keep_en=first) in chapter 5 within this stretch has no gloss; check whether glossed earlier in ch.5 (units u00887-u00968 not in these batches)
+u01037	low	gloss	间接提示词注入（indirect prompt injection）	(unchanged)	indirect prompt injection already glossed at u00976 in the same chapter; second gloss likely redundant
+u00977	low	gloss	回退	(unchanged)	fallback (keep_en=first) appears unglossed here while later terms are glossed; verify first-use gloss in ch.5

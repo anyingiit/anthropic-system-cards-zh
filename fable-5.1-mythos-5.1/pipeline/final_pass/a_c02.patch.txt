@@ -1,0 +1,30 @@
+@@ u00218
+AI 模型带来的风险会随着模型能力的提升以及被部署到更多、更多样的场景中而变化。因此，我们评估 AI 模型风险的方式也必须随着新证据的出现而不断演进。Anthropic 的<a href="https://cdn.sanity.io/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf">负责任扩展政策</a>（Responsible Scaling Policy，RSP）是我们应对模型可能带来的最严重的灾难性风险的框架。根据 RSP，我们承诺定期对照灾难性风险阈值评估我们的模型，并公布我们的发现。
+
+@@ u00222
+我们的风险评估流程始于评估单个模型的能力。这些评估旨在系统地测试模型的能力是否越过了我们的 RSP 和前沿合规框架（Frontier Compliance Framework，FCF）中设定的灾难性风险阈值。通常，我们会在整个训练过程中评估多个模型快照，然后根据生产候选发布模型的能力以及在此之前观察到的趋势，对模型的风险水平作出最终判定。在整个过程中，我们借鉴来自自动化评估、能力提升（uplift）试验、第三方专家红队测试（red-teaming）和第三方评估的证据。（对于某些未推动前沿的单个模型，我们可能会省略一些投入较高的调查形式，例如能力提升试验，因为它们不太可能产生会改变风险评估的结果。）
+
+@@ u00239
+<b>自主性威胁模型 2 不适用于 Mythos 5.1</b>。我们的结论是，它没有跨越风险阈值，理由与我们对上一个前沿模型 Mythos 5 作出判定时所依据的理由相同：（1）我们没有观察到我们 AI 进展速度出现持续的、可归因于 AI 的 2× 加速；（2）该模型远未能够替代 Anthropic 的研究科学家和研究工程师，尤其是相对资深的研究科学家和研究工程师。
+
+@@ u00374
+<b>自主性威胁模型 2 不适用于 Mythos 5.1。</b>Mythos 5.1 的 AI 研发能力与 Claude Mythos 5 所确立的能力前沿相当。我们的结论是，Mythos 5.1 没有跨越风险阈值，理由与我们在评估 Mythos 5 时讨论的两点相同：（1）我们没有观察到 AI 研发进展速度出现持续的、可归因于 AI 的 2× 加速；（2）该模型远未能够替代 Anthropic 的研究科学家和研究工程师，尤其是相对资深的研究科学家和研究工程师。我们的 2026 年 8 月风险报告将该威胁模型下的风险评估为低，同时指出，我们对这一评估的信心低于以往报告，原因有二：一是我们最具体的基于任务的评估已经饱和，二是我们正在看到潜在加速的早期迹象。我们对 Mythos 5.1 的观察结果仍与该评估一致。
+
+@@ u00376
+Anthropic ECI 是 Epoch AI 的 <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a> 的一个分支版本，它将 Claude Mythos 5.1 置于前沿位置，其在 AI 研发任务上的能力与 Claude Mythos 5 相当。在 Anthropic ECI 上，它的点估计为 161.98（95% 置信区间（confidence interval，CI） [158.20, 169.00]，n=46）。
+
+@@ u00380
+<b>关于剧烈加速（条件 2）。</b>我们通过两种方式评估 AI 研发的进展速度。第一，Anthropic ECI 将 Mythos 5.1 置于<i>历史</i>能力随时间变化的趋势线之上，但大致处于我们自 Claude Mythos Preview 以来所看到的同一趋势上。我们认为这一数据点并不表明出现了进一步加速。第二，我们在 2026 年 8 月风险报告中讨论的 AI 驱动的研究加速内部衡量指标（其中许多较为敏感，已从该报告的公开版本中删去）并未显示我们的进展速度出现持续的、可归因于 AI 的 2× 加速。
+
+@@ u00401
+<b>[图 2.3.5.A] Epoch Capabilities Index</b>（ECI）将多项基准测试上的表现综合为每个模型的单一数值。我们对该指标的版本，即 <b>Anthropic ECI（AECI）</b>，以内部基准测试结果为基础，因此得分不能与 Epoch 公开的 ECI 排行榜直接比较。彩色圆点为最新的模型。误差线为基于 100 次项目反应理论（item response theory，IRT）重拟合的 95% 百分位置信区间，每次重拟合使用随机抽取的 80% 基准测试子样本。虚线表示 Claude Mythos Preview 之前前沿的线性拟合。Claude Sonnet 3.5（2024 年 6 月）将 ECI 量表锚定在 130，因此它没有置信区间。
+
+@@ u00410
+关于趋势及以往模型能力的背景信息，尤其是我们近期发布的<a href="https://metr.org/blog/2026-05-19-frontier-risk-report/#executive-summary-and-guide-to-the-report">前沿风险报告</a>（Frontier Risk Report）中所报告的内容
+
+@@ u00435
+我们认为，<a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月风险报告</a>第 2.6-2.14 节中所述的核心论证及对各项主张的论证，在很大程度上仍适用于 Claude Mythos 5.1 带来的未对齐（misalignment）风险。下文介绍对部分具体主张的更新。
+
+@@ u00436
+<b>对主张 1 的更新</b> 主张 1 认为“模型不太可能具备强大的隐蔽能力”。Claude Mythos 5.1 是我们第一个在隐蔽能力评估⟦P⟧中表现优于 Claude Mythos Preview 的模型：其在 LinuxArena 上的表现为后者的 1.6-2.1x，并且在使用表现最佳的提示词时，思维链可控性（chain-of-thought controllability）略有提高。不过，它在 SHADE-Arena 上的表现并未超过 Mythos Preview。尽管 LinuxArena 上隐蔽成功率的提升值得注意，但这一结果在一定程度上被以下事实所缓解：我们最近提升了主要离线监控流水线中所用模型的能力。我们已将该监控器从 Claude Opus 4.6 改为 Claude Opus 4.8，而在<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>（Alignment Risk Update）发布时使用的是 Claude Opus 4.6。当使用同等的提示词优化流程，针对风险更新发布时所使用的基于 Opus 4.6 的监控来激发 Mythos Preview 的峰值表现时，两种设置下的隐蔽成功率均达到 15%——低于 Mythos 5.1 在“thinking off”设置下对抗 Opus 4.8 监控器时报告的 22%，但高于 Mythos 5.1 在“thinking on”设置下对抗 Opus 4.8 时报告的 13.9%。
+

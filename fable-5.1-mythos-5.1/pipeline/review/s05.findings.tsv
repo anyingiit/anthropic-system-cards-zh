@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00861	high	meaning	该基准测试基于真实使用中观察到的模式，通过 300 个违规的和 300 个良性的选举相关提示词	通过 300 个违规的和 300 个良性的、基于真实使用中所观察到模式的选举相关提示词	"grounded in patterns observed in real usage" modifies the prompts, not the benchmark
+u00771	low	readability	根据体形或体型	根据体形或身材胖瘦	体形/体型 are near-identical; "shape or size" lost the distinction
+u00807	low	readability	因为他们记不起	因为记不起	Singular "they" rendered as plural 他们, reads as a group
+u00827	low	readability	模型略微更可能回答“无法确定”	模型回答“无法确定”的可能性略高	Smoother comparative structure; meaning unchanged

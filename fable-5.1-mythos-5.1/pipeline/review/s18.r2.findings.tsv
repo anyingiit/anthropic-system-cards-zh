@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01884	medium	consistency	各模型在不同推理强度档位下使用自适应思考进行评估，分别在使用工具和不使用工具的条件下测试。我们通过 effort 参数调整…各推理强度档位下的得分为…	模型在启用自适应思考、不同推理强度档位下评估，分为使用工具和不使用工具两种情况。我们使用 effort 参数来调整…得分为每个推理强度档位下…	Source caption body is identical to u01872 (s17); use one rendering
+u01901	low	consistency	各模型使用自适应思考和 max 推理强度进行评估，分别在使用工具和不使用工具的条件下测试。	各模型在启用自适应思考和 max 推理强度的条件下评估，分为使用工具和不使用工具两种情况。	Align "evaluated with adaptive thinking and max effort, with and without tools" with u01869/u01881
+u01954	low	consistency	各模型使用自适应思考和 max 推理强度进行评估；	各模型在启用自适应思考和 max 推理强度的条件下评估；	Same caption pattern as u01869/u01881/u01901
+u01959	low	ambiguity	相比 max 推理强度下的 Claude Opus 5（26.9%）和 Claude Fable 5（17.05%）	(unchanged)	max could be read as applying to Fable 5 too; English is equally ambiguous, left as is

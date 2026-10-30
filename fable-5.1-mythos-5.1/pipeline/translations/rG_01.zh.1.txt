@@ -1,0 +1,3 @@
+@@ u00197
+Claude Fable 5.1 和 Claude Mythos 5.1 是 Anthropic 一款全新大语言模型（large language model）的两种配置，二者共享完全相同的模型权重。Fable 5.1 面向全面开放发布，并配有额外的安全防护措施，用于拦截高风险、两用知识领域中的任务。这些安全防护措施针对的是恶意行为者的滥用：例如，在生物学领域，利用该模型协助开发生物武器；或在网络安全领域，利用它破坏关键公共基础设施。Mythos 5.1 为经审核的个人和组织放宽了其中某些特定领域的安全防护措施：通过我们的生命科学验证计划（Life Sciences Verification Program）放宽生命科学安全防护措施，并在不久的将来通过我们的<a href="http://portal.anthropic.com/programs/cvp">网络安全验证计划（Cyber Verification Program）</a>放宽网络安全防护措施。另外，<a href="https://claude.com/product/claude-security">Claude Security</a> 是我们的一款产品，可扫描代码库以查找漏洞并提出补丁建议供人工审核；它面向所有 Claude Enterprise 企业客户开放，并由 Mythos 5.1 驱动。
+

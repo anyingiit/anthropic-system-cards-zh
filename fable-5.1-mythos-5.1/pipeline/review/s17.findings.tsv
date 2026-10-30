@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01875	medium	meaning	把…四个相机位置弄错了位置	调换了…四个相机位置	"swapped" rendered vaguely as "misplaced"
+u01858	low	addition	初始化时只有一个主智能体	初始化时包含一个主智能体	"only" not in source
+u01829	low	terminology	HLE 相关来源	HLE 专属来源	"HLE-specific" weakened to "related"
+u01851	low	readability	延迟比单智能体改善了 2x	实现了相对单智能体 2x 的延迟改善	awkward phrasing
+u01883	low	readability	表现随测试时计算显著扩展	表现随测试时计算量的增加而显著提升	translationese

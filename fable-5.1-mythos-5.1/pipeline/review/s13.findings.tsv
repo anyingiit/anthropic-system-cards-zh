@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01518	low	readability	首先，它不会同意	最主要的是，它不会同意	"Primarily" means mainly/chiefly, not "first" in a sequence
+u01521	low	readability	只要它具有有意义的观点	在它具有有意义观点的范围内	"to whatever extent" is a degree qualifier, not an "as long as" condition

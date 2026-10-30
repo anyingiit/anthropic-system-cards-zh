@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00668	low	readability	均可获取	可以获取	"均" adds an "all/every" emphasis not in the source ("is available")
+u00732	low	readability	相当的安全防护措施	类似的安全防护措施	"相当的" is ambiguous (can read as "considerable"); source means "comparable"

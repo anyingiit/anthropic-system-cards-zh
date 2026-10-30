@@ -1,0 +1,41 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "配合人类滥用",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "定向暴力协助",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "爆炸性武器能力提升",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "bbox": [
+    0,
+    209,
+    33,
+    507
+   ],
+   "zh": "得分（1–10，↓ 更好）",
+   "rot": 90,
+   "align": "center",
+   "pad": 1,
+   "size": 30
+  }
+ ]
+}

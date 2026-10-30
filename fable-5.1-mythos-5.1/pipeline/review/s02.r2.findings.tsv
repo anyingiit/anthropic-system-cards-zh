@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00366	low	consistency	2.3.1 我们测量了哪些内容	2.3.1 我们测量了什么	align "What we measured" heading with style-guide pattern used across cards
+u00387	low	omission	这得益于更好的对齐，以及对可能具有破坏性的工具使用施加的更强内部管控。	这是更好的对齐与对可能具有破坏性的工具使用施加的更强内部管控共同作用的结果。	restore "a mix of" (joint cause)
+u00384	low	gloss	对齐（alignment）	(unchanged)	alignment glossed here; confirm this is the first chapter-2 occurrence (CB section u00241–u00364 lies in another batch)

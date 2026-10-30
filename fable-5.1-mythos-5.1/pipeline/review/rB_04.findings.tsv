@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00526	low	readability	会话中被派生	会话中启动	"spawns in a session" is the attacker starting in a session; passive 派生 reads awkwardly
+u00537	low	readability	被展示目标或总体目的	被展示攻击目标或总体目的	disambiguate "target" (attack target) from "objective"

@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01837	medium	terminology	论文的实验方案	论文的评估方案	"the paper's protocol" is rendered 评估方案 in s18 (u01952, u01954); glossary 实验方案 is the bio/chem lab sense
+u01869	medium	consistency	Chartography 分数。/ 分数为五次运行的平均值	Chartography 得分。/ 得分为五次运行的平均值	Chapter 8 figure captions use 得分 for "scores" (s16, s18); unify
+u01872	medium	consistency	Chartography 分数。/ 分数为每个推理强度档位下…	Chartography 得分。/ 得分为每个推理强度档位下…	Same caption pattern as u01884; unify on 得分
+u01881	medium	consistency	子集分数。/ 分数为五次运行的平均值	子集得分。/ 得分为五次运行的平均值	Identical title "BenchCAD Vision2Code subset scores." rendered 子集得分 in u01884

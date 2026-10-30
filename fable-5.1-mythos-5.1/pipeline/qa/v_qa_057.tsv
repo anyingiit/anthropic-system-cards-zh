@@ -1,0 +1,4 @@
+page	severity	what	where
+62	low	Section cross-reference link styling lost (original "Section 4.1" is a blue underlined link; Chinese "第 4.1 节" is plain text)	first line of paragraph
+64	med	Abnormally large vertical gaps between the three body paragraphs of 4.1.4 (much larger than paragraph spacing in original), pushing text down unevenly	between paragraphs 1-2 and 2-3 of section 4.1.4
+64	low	Section cross-reference links lost (original "Sections 4.2, 4.3, and 4.4.3" are blue links; Chinese "4.2、4.3 和 4.4.3" is plain text)	paragraph 1 of 4.1.4, line 3

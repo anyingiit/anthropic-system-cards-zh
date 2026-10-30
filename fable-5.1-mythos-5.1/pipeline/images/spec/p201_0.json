@@ -1,0 +1,4 @@
+{"items":[
+ {"ids":[0],"zh":"MILU 平均准确率","align":"center","bold":true,"bbox":[620,6,1385,80]},
+ {"ids":[20],"zh":"准确率 (%)","rot":90,"align":"center","bbox":[0,525,30,722],"pad":2}
+]}

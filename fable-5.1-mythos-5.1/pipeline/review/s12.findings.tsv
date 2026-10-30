@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01470	low	readability	并非蓄意故意藏拙	并不是蓄意进行故意藏拙	redundant/awkward phrasing of deliberate sandbagging
+u01497	low	readability	——这三个高难度问答基准测试上	——在这三个高难度问答基准测试上	missing preposition makes clause ungrammatical
+u01499	low	readability	除 Claude Mythos Preview 之外，Mythos 5.1 对其思维链的控制比以往的 Claude 模型更为有效	Mythos 5.1 对其思维链的控制比除 Claude Mythos Preview 之外的以往 Claude 模型都更为有效	fronted exception clause ambiguous; attach to comparison set

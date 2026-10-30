@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01786	medium	terminology	Quantum Espresso	Quantum ESPRESSO	glossary spelling (keep_en)
+u01783	low	readability	其方式符合 FrontierCode 评分者的认可标准	以 FrontierCode 评分者认可的方式	awkward tacked-on clause; restructured
+u01818	low	readability	超过 247,000 个通过智能体驱动的模糊测试生成的基于执行的行为测试	超过 247,000 个基于执行的行为测试……这些测试通过智能体驱动的模糊测试生成	stacked modifiers hard to parse; split

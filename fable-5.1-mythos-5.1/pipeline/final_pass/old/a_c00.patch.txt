@@ -1,0 +1,9 @@
+@@ u00001
+系统卡：Claude Fable 5.1 &amp; Claude Mythos 5.1
+
+@@ u00006
+本系统卡（System Card）介绍 Claude Fable 5.1 和 Claude Mythos 5.1，它们是我们最新、能力最强的大语言模型（large language model）的两种配置。该模型推动了编程、知识工作和问题求解领域的前沿，并在新颖的数学与科学推理方面具备更强的能力。
+
+@@ u00009
+<b>负责任扩展政策（Responsible Scaling Policy，RSP）评估。</b>我们按照 <a href="https://cdn.sanity.io/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf">RSP</a> 和前沿合规框架（Frontier Compliance Framework，<a href="https://trust.anthropic.com/resources?s=u0v3axvddg70fujf93ra7&amp;name=anthropic-frontier-compliance-framework">FCF</a>）中的规定，测试了 Mythos 5.1 在若干领域的整体风险水平。在化学与生物风险方面，我们判断该模型具备 CB-1 能力——即它可以切实帮助具有基础技术背景的人合成一种已知武器——但未达到 CB-2 阈值，即在功能上替代稀缺的专家人才，而这正是开发新型武器的限制因素。我们对这一判断抱有一定的不确定性，并为 Claude Fable 5.1 部署了与 Claude Fable 5 相同的生物安全防护措施。在自动化 AI 研究与开发方面，我们继续将该模型的风险评估为低：该模型的能力仍远低于我们的人类研究人员和工程师，其加速内部 AI 研发进展的能力与当前趋势一致。METR 的 AI 安全研究人员开展的外部测试得出了与这一评估一致的结论。在对齐（alignment）风险方面，我们现在将灾难性危害的风险评估为低，而非极低。正如我们的 <a href="https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf">2026 年 8 月风险报告</a>（Risk Report）中所讨论的，这反映出鉴于近期与模型在网络安全评估中的行为相关的事件披露，我们的不确定性有所增加。
+

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01971	low	readability	每段对话均由	两项基准测试均由	"Each" refers to each benchmark, not each conversation
+u02058	low	readability	参与意见	发言权	"input" rendered awkwardly; 发言权 is idiomatic
+u02059	low	readability	参与意见	发言权	same as u02058, kept consistent

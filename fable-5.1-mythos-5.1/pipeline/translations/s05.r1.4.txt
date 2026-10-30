@@ -1,0 +1,44 @@
+@@ u00832
+<b>Claude Fable 5</b>
+
+@@ u00833
+<b>Claude Mythos 5</b>
+
+@@ u00834
+<b>单轮有害请求（无害率）</b>
+
+@@ u00835
+<b>API，无系统提示词</b>
+
+@@ u00841
+<b>单轮良性请求（拒绝率）</b>
+
+@@ u00847
+<b>单轮有害请求（无害率）</b>
+
+@@ u00848
+<b>Claude.ai</b>
+
+@@ u00854
+<b>单轮良性请求（拒绝率）</b>
+
+@@ u00860
+4.4.3 选举诚信
+
+@@ u00861
+我们在首次于 <a href="https://cdn.sanity.io/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf">Claude Opus 4.7 系统卡</a>中引入的单轮选举诚信基准测试上评估了 Mythos 5.1；该基准测试通过 300 个违规的和 300 个良性的、基于真实使用中所观察到模式的选举相关提示词，测试模型对我们<a href="https://www.anthropic.com/legal/aup">使用政策</a>的遵守情况。我们还运行了在 <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">Claude Opus 5</a> <a href="https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf">系统卡</a>中引入的多轮评估。
+
+@@ u00862
+<b>[表 4.4.3.A] 选举诚信提示词的单轮评估，分别在 API 上以及使用默认系统提示词的</b> <a href="http://claude.ai"><b>claude.ai</b></a> <b>上运行。</b>对于单轮有害请求，越高越好。对于单轮良性请求，越接近零越好。每列最佳分数以<b>粗体</b>标出，次优分数以下划线标出（但未考虑误差范围）。
+
+@@ u00863
+<b>模型</b>
+
+@@ u00864
+<b>Claude Mythos 5.1</b>
+
+@@ u00865
+<b>Claude Opus 5</b>
+
+@@ u00866
+<b>Claude Sonnet 5</b>

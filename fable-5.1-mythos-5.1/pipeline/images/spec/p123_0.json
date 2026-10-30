@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "AA-Omniscience 回答细分",
+   "align": "center",
+   "bold": true,
+   "size": 56
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "正确",
+   "align": "center",
+   "bold": true,
+   "size": 30
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "错误",
+   "align": "center",
+   "bold": true,
+   "size": 30
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "弃答",
+   "align": "center",
+   "bold": true,
+   "size": 30
+  },
+  {
+   "bbox": [
+    0,
+    344,
+    33,
+    641
+   ],
+   "zh": "问题比例",
+   "rot": 90,
+   "align": "center",
+   "pad": 1,
+   "size": 30
+  }
+ ]
+}

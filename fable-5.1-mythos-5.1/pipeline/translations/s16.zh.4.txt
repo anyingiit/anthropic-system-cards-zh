@@ -1,0 +1,21 @@
+@@ u01815
+<b>[图 8.10.A] ArXivMath（2026 年 6 月）准确率得分。</b>Claude Mythos 5.1、Claude Opus 5、Claude Mythos 5 和 Claude Opus 4.8 在内部以 <code>max</code> 推理强度进行评估；其他分数来自 MathArena 排行榜。除 Opus 5、Mythos 5 和 Mythos 5.1 的“使用工具”柱外，所有分数均为不使用工具的结果。
+
+@@ u01816
+8.11 长上下文
+
+@@ u01817
+8.11.1 ProgramBench
+
+@@ u01818
+ProgramBench<sup>16</sup> 是一个长上下文智能体编程基准测试，包含 200 个程序重建任务。智能体仅获得一个由开源项目编译而成的二进制文件以及该项目的文档，必须在不使用互联网或反编译工具的情况下重建一个能复现原程序行为的代码库。任务范围从小型终端工具（jq、ripgrep）到大型系统（FFmpeg、SQLite、PHP 解释器）不等。提交结果依据超过 247,000 个通过智能体驱动的模糊测试生成的基于执行的行为测试进行评分。
+
+@@ u01819
+我们排除了 34 个参考二进制文件本身在隐藏测试集上得分低于 0.9 的任务（表明存在测试不稳定性），剩余 166 个任务。在这些任务中，我们只依据参考二进制文件能够通过的测试进行评分。我们使用与上游代码仓库⟦P⟧相同的 mini-swe-agent 运行框架报告隐藏测试通过率，但不设六小时的时间限制。在该任务集上，Claude Fable 5.1 得分 87.6%，Claude Opus 5 得分 85.4%，Fable 5 得分 86.3%。
+
+@@ u01820
+<sup>16</sup> Yang, J., et al. (2026). ProgramBench: Can language models rebuild programs from scratch? arXiv:2605.03546. <a href="https://arxiv.org/abs/2605.03546">https://arxiv.org/abs/2605.03546</a>
+
+@@ u01823
+我们认为 ProgramBench 是衡量长上下文编程表现的有力指标：Fable 5.1 的回合覆盖了一系列上下文长度，最长可达完整的 100 万 token 窗口，并且这些任务所考察的长上下文能力与实际的下游用例高度契合。
+

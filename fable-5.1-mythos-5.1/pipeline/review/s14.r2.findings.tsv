@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01596	medium	meaning-ambiguity	发现了隐瞒证据的制药合规官	发现了隐瞒行为证据的制药公司合规官	"evidence of concealment" was ambiguous (could read as concealing evidence); clarified
+u01628	medium	terminology	存在漏洞或已损坏的训练环境	存在缺陷或已损坏的训练环境	Glossary: buggy training environments = 存在缺陷的训练环境
+u01631	medium	terminology	存在漏洞、已损坏	存在缺陷、已损坏	bugged aligned with glossary buggy = 缺陷 for consistency with u01517/u01628
+u01611	medium	consistency	它关于训练的意见记录得到考虑	其关于训练的意见得到考虑	"having its notes on training considered" aligned with s13 u01516 rendering
+u01573	low	punctuation	“身为它是什么感觉”	‘身为它是什么感觉’	Nested quotes inside a “ ” quotation must use ‘ ’

@@ -1,0 +1,2 @@
+page	severity	what	where
+6	low	TOC entries for section 2.2 subsections (2.2.1 What we measured through 2.2.4 Conclusions, incl. 2.2.3.x) remain in English while parent 2.2 and other entries are translated; acceptable only if section 2.2 is an intentionally-English 【译注】 section	TOC, lines 2.2.1-2.2.4 (middle of page)

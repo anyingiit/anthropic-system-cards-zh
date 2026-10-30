@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01081	low	readability	与之前的攻击器一样，它在其被评估所用的同样 40 个测试场景上进行优化。	与之前的攻击器一样，它也是在评估它所用的同一批 40 个测试场景上进行优化的。	awkward relative-clause word order
+u01168	low	readability	2.64%（10 个场景中的 29 次尝试）	2.64%（29 次成功尝试，分布在 10 个场景中）	clarify that the 29 attempts were successful ones
+u01174	low	readability	我们还评估了模型可能以哪些方式削弱或复杂化我们检查和监控其行为的能力，包括它对自己正在被评估的意识。	我们还评估了模型可能以哪些方式削弱我们检查和监控其行为的能力或使之复杂化，包括它是否意识到自己正在被评估。	unnatural verb 复杂化 and nominalized awareness phrase

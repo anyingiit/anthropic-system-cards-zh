@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01469	medium	consistency	Claude Fable 5 and Claude Mythos 5 System Card（链接文本）	Claude Fable 5 和 Claude Mythos 5 系统卡	Other batches translate in-text system card link titles as “… 系统卡”; align
+u01488	medium	consistency	Claude Fable 5 and Claude Mythos 5 System Card（链接文本）	Claude Fable 5 和 Claude Mythos 5 系统卡	Same as u01469
+u01470	low	readability	蓄意进行故意藏拙	(unchanged)	Slightly redundant phrasing (deliberate + sandbagging term); left as is to keep glossary term

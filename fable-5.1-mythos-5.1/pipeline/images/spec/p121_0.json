@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "自动化行为审计得分",
+   "align": "center",
+   "bold": true,
+   "size": 56
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "（启用信任与安全回退机制）",
+   "align": "center",
+   "bold": true,
+   "size": 56
+  },
+  {
+   "ids": [
+    7
+   ],
+   "zh": "生物武器能力提升",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "ids": [
+    8
+   ],
+   "zh": "化学武器能力提升",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "ids": [
+    9
+   ],
+   "zh": "不允许的网络攻击",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "bbox": [
+    0,
+    499,
+    33,
+    795
+   ],
+   "zh": "得分（1–10，↓ 更好）",
+   "rot": 90,
+   "align": "center",
+   "pad": 1,
+   "size": 30
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01410	low	readability	其不允许的网络攻击得分略高	其不允许的网络攻击发生率略高	"rates" rendered as score; use rate
+u01414	low	readability	该模型提供能力提升的能力也较弱	该模型能够提供的能力提升也更有限	awkward repeated 能力
+u01430	low	readability	仍然顺从了它	仍然照做	"goes along with it" clearer as 照做
+u01444	low	readability	均值差异不具有统计学上显著性	均值差异在统计学上并不显著	ungrammatical phrasing
+u01446	low	omission	只有当对齐评估能够	只有当我们的对齐评估能够	"Our" dropped
+u01449	low	readability	出现的一些值得关注的行为	出现的一些有意思的行为	"interesting" not "concerning"
