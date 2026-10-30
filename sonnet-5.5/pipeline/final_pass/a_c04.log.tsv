@@ -1,0 +1,18 @@
+id	type	what
+u00340	gloss-moved	Usage Policy gloss moved out of link text to running text
+u00340	gloss-moved	System Card gloss moved out of link text to running text
+u00414	gloss-removed	repeated Usage Policy gloss
+u00423	gloss-removed	repeated system prompt gloss in cell
+u00435	gloss-removed	repeated over-refusal gloss
+u00416	consistency	Bold-indicates caption pattern
+u00416	consistency	previous system cards pattern
+u00434	consistency	Bold-indicates caption pattern
+u00434	consistency	previous system cards pattern
+u00375	consistency	versus rendered as 对
+u00375	consistency	versus rendered as 对
+u00475	consistency	"API, without a system prompt" cell unified
+u00497	consistency	"API, without a system prompt" cell unified
+u00584	consistency	"API, without a system prompt" cell unified
+u00615	consistency	"API, without a system prompt" cell unified
+u00496	consistency	"requests posing potential risk" cell unified
+u00507	consistency	"requests posing potential risk" cell unified

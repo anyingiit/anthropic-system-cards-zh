@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u01391	high	meaning	Claude Sonnet 5.5 都能以相同或更低的估计每任务成本，取得比 Sonnet 5 更高的通过率	Claude Sonnet 5.5 的通过率都高于 Sonnet 5 在相同或更低估计每任务成本下所达到的通过率	Cost condition "at the same or lower cost" attaches to Sonnet 5 in the source, not to Sonnet 5.5; r1 shifted the referent
+u01313	medium	consistency	BenchCAD Vision2Code 子集在使用工具与不使用工具情况下的得分；调节；每个推理强度档位的得分为……。图中显示 95% 置信区间。	使用与不使用工具时的 BenchCAD Vision2Code 子集得分；调整；得分为每个推理强度档位下五次运行的平均值，并显示 95% 置信区间。	Align with identical caption wording in Figure 8.13.1.B (s11 u01302)
+u01343	medium	consistency	任务提示	任务提示词	prompt → 提示词 used everywhere else in s11/s12
+u01388	medium	consistency	提示	提示词	prompt → 提示词 consistency
+u01388	low	readability	针对特定环境的环境配置补丁	针对特定环境的配置补丁	Redundant repetition of 环境
+u01397	low	gloss	系统提示词（system prompt）	(unchanged)	Already glossed earlier in chapter 8 (s11 u01272); repeated first-use gloss
+u01331	low	gloss	大语言模型（LLM）	(unchanged)	LLM already appears unglossed as 大语言模型 in u01258 and glossed as LLM 评判模型（LLM judge） in u01247; chapter-8 first-use placement should be checked

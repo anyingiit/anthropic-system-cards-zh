@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u00315	low	consistency	柱状图显示在	柱形表示在	"Bars show" rendered as 柱形表示 in Figure 3.2.2.A caption (u00301); unified
+u00325	low	readability	也涵盖（在全面开放情况下的）高风险两用层级	也涵盖全面开放情况下的高风险两用层级	Awkward parenthetical removed; meaning unchanged
+u00335	medium	consistency	网络能力不及	网络安全能力不及	"cyber capable/capabilities" is 网络安全能力 elsewhere in chapter 3 (u00282, u00317)
+u00317	low	gloss	网络安全验证计划（Cyber Verification Program）	(unchanged)	Gloss repeated; already glossed at first chapter-3 use in u00283
+u00318	low	gloss	系统卡（System Card）	(unchanged)	Gloss repeated; System Card already glossed in u00283 in same chapter
+u00329	low	gloss	运行框架（harness）	(unchanged)	Gloss repeated; harness already glossed in u00283 in same chapter

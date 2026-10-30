@@ -1,0 +1,6 @@
+page	severity	what	where
+51	high	Table row misplaced: "Claude Sonnet 5.5 开启思考" squeezed into the model cell in tiny font and the thinking-mode cell is left empty	Table 5.2.2.1.A, first data row (Claude Sonnet 5.5)
+51	high	Table cells shifted: "关闭思考 40.30%" merged into the thinking-mode cell, leaving the Attempts column of that row empty	Table 5.2.2.1.A, last row (Claude Sonnet 5 without thinking)
+48	med	Header text "恶意（%）（拒绝率）" rendered far smaller than other header cells	Table 5.1.1.A, header row, second column
+52	low	Caption first line touches/overlaps the bottom border of the table	Table 5.2.2.2.A caption
+47	low	Italic run-in labels (Malicious use / Dual-use and benign) lost their italic emphasis	Section 5.1.1 bullet list

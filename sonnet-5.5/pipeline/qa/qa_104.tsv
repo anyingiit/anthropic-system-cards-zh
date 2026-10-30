@@ -1,0 +1,4 @@
+page	severity	what	where
+109	low	Caption first line sits flush against table bottom border; glyph tops touch the rule (no gap as in original)	Table 8.1.A caption, top line
+123	low	Rotated y-axis label in chart rendered noticeably smaller (~60% of original) and hard to read	Figure 8.12.1.A y-axis label
+124	low	Rotated y-axis label in chart rendered noticeably smaller (~60% of original) and hard to read	Figure 8.12.1.B y-axis label

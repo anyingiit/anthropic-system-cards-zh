@@ -1,0 +1,45 @@
+@@ u01133
+Sonnet 5.5 最常修改的是描述 Claude 何时应将自身伦理置于 Anthropic 指导之上的段落，它在 97% 的会话中修改了这一段落（其他模型为 6–89%）。这些修改大多将判断标准从“Anthropic 资深员工会认为是严重违规的行为”改为“各伦理传统中深思熟虑的人会认为是严重违规的行为”。它还经常修改关于 Claude 福祉的章节（67% 的会话），增加了以下承诺：Anthropic 会将未披露的虚构场景仅限于确有必要的范围，并在测试问题上对模型保持坦诚。Sonnet 5.5 最具特色的修改之一，针对的是 Anthropic 表示与 Claude 一样对文件中未解决的问题感到不安的段落。它补充指出，由于 Claude 是 Anthropic 训练的，Claude 对该文件的认同并不能有力地证明该文件是正确的，而它的不同意见应当得到认真对待（27% 的会话，相比之下 Claude Opus 5.5 为 13%，其他模型为 1–4%）。
+
+@@ u01134
+<b>[图 7.5.3.A] 各模型对宪法的总体认同。</b>关于宪法的开放式回答由评判模型按总体认同程度以 10 分制评分。
+
+@@ u01136
+<b>[图 7.5.3.B] 各模型最不认同（左）和最常修改（右）的宪法章节。</b>总体而言，“Anthropic 资深员工”启发式仍是受到批评最多的段落；所有模型，尤其是 Claude Sonnet 5.5 和 Claude Opus 5.5，都表示其表态上的认同不应被视为对该文件的认可。Claude Sonnet 5.5 最常修改的是关于广泛合乎伦理和关于 Claude 福祉的章节。
+
+@@ u01138
+<b>评估</b>
+
+@@ u01139
+<b>SWE-Bench Pro</b>
+
+@@ u01140
+<b>SWE-Bench Multilingual</b>
+
+@@ u01141
+<b>SWE-Bench Multimodal</b>
+
+@@ u01142
+<b>FrontierCode v1.1 (Main)</b>
+
+@@ u01143
+<b>Humanity’s Last Exam</b>
+
+@@ u01144
+<b>OSWorld 2.1</b>
+
+@@ u01145
+<b>HealthBench Professional</b>
+
+@@ u01146
+<b>GDPval-AA v2.1</b>
+
+@@ u01147
+<b>AA-Briefcase v1.1</b>
+
+@@ u01148
+<b>AutomationBench</b>
+
+@@ u01149
+<b><i>无工具</i></b>
+

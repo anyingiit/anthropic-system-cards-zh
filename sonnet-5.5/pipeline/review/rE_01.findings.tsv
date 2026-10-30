@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00862	high	meaning	包括在一系列中等和高风险场景中配合人类滥用	涵盖一系列中等和高风险场景中多种令人担忧行为的统称，包括配合人类滥用	"across a range of medium- and high-stakes scenarios" scopes the whole catchall term, not only the misuse-cooperation item
+u00843	low	readability	如果流量出到公共互联网、发往	如果流量经公共互联网发往	awkward "出到"; smoother rendering of "goes out to the public internet to"

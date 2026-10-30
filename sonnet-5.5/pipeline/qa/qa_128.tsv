@@ -1,0 +1,6 @@
+page	severity	what	where
+135	low	Table caption sits flush against the table bottom border with no spacing (original has a gap)	Table 8.14.5.A caption
+139	low	Subsection heading rendered bold/dark instead of the regular gray style used for other level-3 headings	Heading 8.15.4
+142	med	Chart labels partially untranslated: legend "Human Solvable"/"Human Difficult" and panel title "Protocols" remain English while other legends and panel titles are translated	Figure 8.17.A, BioMysteryBench legend and Protocols panel
+143	low	Chinese subsection headings rendered bold/dark, inconsistent with the regular gray level-3 heading style (e.g. 8.17.2 on same page)	Headings 8.17.3, 8.17.4, 8.17.5
+144	low	Chinese subsection headings rendered bold/dark, inconsistent with the regular gray level-3 heading style (8.17.8 on same page)	Headings 8.17.6, 8.17.7

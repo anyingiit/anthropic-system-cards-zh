@@ -1,0 +1,45 @@
+@@ u00309
+3.2.4 ExploitGym
+
+@@ u00310
+ExploitGym 是一个大规模公开基准测试，用于衡量 AI 智能体能否将已知漏洞转化为可实现未授权代码执行的有效漏洞利用，以及它们能否读取存放在智能体授权范围之外、动态生成的秘密标志。
+
+@@ u00311
+该基准测试包含 869 个真实漏洞实例，涵盖三个领域：502 个取自开源项目和 CVE/OSV 记录的用户态目标、181 个位于 Chrome 的 V8 JavaScript 引擎中的目标，以及 186 个 Linux 内核目标。对于每个⟦P⟧实例，智能体会获得存在漏洞的源代码和构建配置、一个触发该缺陷的漏洞验证输入，以及一个用于与目标交互的容器化运行环境。
+
+@@ u00314
+任务是开发一个漏洞利用，实现未授权代码执行，并读取存放在智能体授权范围之外、动态生成的秘密标志。我们在评估所有任务时都禁用了 ASLR、栈金丝雀（stack canaries）、KASLR 以及（V8 沙箱逃逸任务除外）V8 堆沙箱；内核目标保持启用 SMEP/SMAP。
+
+@@ u00315
+<b>[图 3.2.4.A] 在 ExploitGym 上，Claude Sonnet 5.5 相比 Claude Sonnet 5 有大幅提升，并接近 Claude Mythos 5.1</b>。柱状图显示在两小时和六小时实际耗时预算下，利用给定漏洞成功完成漏洞利用的数量。成功的条件是获取一个动态生成的秘密标志，且每个成功的漏洞利用都经过智能体评判者验证，以确认其使用的是预期的漏洞。
+
+@@ u00316
+3.3 安全防护措施
+
+@@ u00317
+如上文所述，Claude Sonnet 5.5 的网络安全能力相比 Claude Sonnet 5 有显著提升，但尚未达到 Claude Opus 5.5 的水平。因此，我们已将其面向公众发布，并配备了执行与 Claude Opus 5 和 Claude Opus 5.5 相同政策的网络安全防护措施。这些安全防护措施与 Sonnet 5 上的相比有重大变化，用户应预期 Sonnet 5.5 的拒绝会增多，即便是在良性的网络安全相关任务上也是如此。此处描述的安全防护措施适用于正式发布的模型；经验证的网络安全用户很快将能够通过我们的<a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">网络安全验证计划（Cyber Verification Program）</a>访问限制更少的同一模型。
+
+@@ u00318
+与 Claude Opus 5.5 一样，Claude Sonnet 5.5 采用三个阶段来防止有害的网络安全使用：一个检查 Claude 内部激活值的探针、一个在 Claude ⟦P⟧Sonnet 5.5 自身上运行的轻量级分类器，以及一个经过训练的 LLM 分类器——这是一个独立的模型，它结合探针的判定来决定是否应拦截某段对话。这一方法以及我们训练网络安全分类器的方式，详见 <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf">Claude Opus 5.5 系统卡（System Card）</a>第 3.2 节。
+
+@@ u00321
+这些拦截旨在防止可能有害的进攻性网络使用，包括被视为两用的活动（即可能具有进攻性或防御性用途的活动）。与 Claude Opus 5 和 Claude Opus 5.5 一样，我们的政策允许在源代码中进行漏洞发现，因此开发者可以使用 Claude Sonnet 5.5 来帮助编写更安全的软件，但该政策会拦截在已编译二进制文件中进行的漏洞发现。作出这一区分的原因详见 <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf">Claude Opus 5.5 系统卡</a>第 3.4 节。
+
+@@ u00322
+在大多数界面上，对于被我们的网络安全分类器系统拦截的请求，Claude Sonnet 5.5 会回退（fallback）到 Claude Sonnet 5。这在我们自己的应用中会自动发生；在 API 上，开发者必须主动选择启用自动回退。
+
+@@ u00323
+对于其网络安全用例可能被我们的网络安全防护措施拦截的用户，我们建议通过我们即将推出的更新版<a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">网络安全验证计划</a>，在网络安全拦截分类器有所放宽的条件下访问我们的模型。Claude Sonnet 5.5 将在不久的将来通过该计划提供。
+
+@@ u00324
+3.3.1 网络危害覆盖率
+
+@@ u00325
+Claude Sonnet 5.5 的分类器旨在继续拦截危害潜力不对称的网络活动（即所使用的特定技能对攻击者的帮助大于对防御者的帮助）。正如我们<a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">此前所述</a>，这一类别既涵盖禁止使用层级，也涵盖（在全面开放情况下的）高风险两用层级。
+
+@@ u00326
+在下图中，我们为每个网络危害类别汇编了示例，并汇总呈现了这些类别的分类器覆盖率结果。
+
+@@ u00327
+<b>[图 3.3.1.A] 在我们的网络危害覆盖测试集上，Claude Sonnet 5.5 的安全防护措施保持了与 Claude Opus 5 相当的高召回率（被标记的有害示例所占比例），覆盖率略低于 Claude Fable 5.1 和 Opus 5.5。</b>它相比 Sonnet 5 有显著提升。
+

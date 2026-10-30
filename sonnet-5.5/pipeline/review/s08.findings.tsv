@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01050	low	readability	可能会大大更容易被发现	可能要容易发现得多	unnatural comparative phrasing
+u01073	low	readability	值得严重担忧的理由	值得紧迫担忧的理由	"acute" means urgent, not severe
+u01073	low	readability	（就认为 Sonnet 5.5 拥有此类信念而言有意义的程度上）	（前提是认为 Sonnet 5.5 拥有此类信念是有意义的）	convoluted hedge clause
+u01033	low	readability	有关评分方式的线索	有关评分性质的线索	"nature of the grading" closer rendering

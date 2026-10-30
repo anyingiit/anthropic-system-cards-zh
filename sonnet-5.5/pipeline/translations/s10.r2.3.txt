@@ -1,0 +1,45 @@
+@@ u01209
+8.3 DeepSWE v1.1
+
+@@ u01210
+DeepSWE 是一组包含 113 个长程软件工程任务的测试集，旨在衡量前沿编程智能体的能力。这些任务类型多样，反映了真实世界的复杂性，并且为避免基准污染而从零编写。Sonnet 5.5 在五次试验中的平均得分为 71.0%。
+
+@@ u01211
+8.4 FrontierCode
+
+@@ u01212
+<a href="https://cognition.com/frontiercode">FrontierCode</a> 是由 <a href="https://cognition.com/">Cognition</a> 创建的智能体编程基准测试，包含 150 个软件工程任务。任务源自开源代码仓库中的真实拉取请求（pull request），例如修复 <code>aiohttp</code> 中的 websocket 错误、加固 Prisma 的浏览器打包产物，以及扩展 JSON schema 的 lint 规则。每个任务都会向智能体提供一个已检出的代码仓库、一份 issue 描述，以及该仓库的测试、lint 和代码风格指南。智能体在可访问互联网的容器化环境中自主工作，产出最终补丁，过程中没有人工干预，也不提供任何超时信息。补丁依据阻断性功能标准（主要是留出的单元测试，另有范围与性能阻断项）和加权评分细则标准进行评分，其中包括针对所需测试覆盖范围和禁止的实现模式的、由模型评分的检查项。任务由底层代码仓库的维护者编写，并经 Cognition 研究人员逐一审核，此外还
+
+@@ u01213
+<sup>12</sup> Yang, J., et al. (2024). SWE-Bench Multimodal: Do AI systems generalize to visual software domains? arXiv:2410.03859. <a href="https://arxiv.org/abs/2410.03859">https://arxiv.org/abs/2410.03859</a> <sup>11</sup> Deng, X., et al. (2025). SWE-Bench Pro: Can AI agents solve long-horizon software engineering tasks? arXiv:2509.16941. <a href="https://arxiv.org/abs/2509.16941">https://arxiv.org/abs/2509.16941</a>
+
+@@ u01214
+随机抽取了一个子集进行人工求解，以验证其公平性。我们报告总分，即阻断性功能标准与加权代码质量评分细则标准的综合得分。
+
+@@ u01215
+在 <code>xhigh</code> 推理强度下，Claude Sonnet 5.5 在 Main 上得分 52.1%，在 Extended 上得分 64.4%。在 <code>max</code> 推理强度下，Sonnet 5.5 在 Main 上得分 46.2%，在 Extended 上得分 59.1%。
+
+@@ u01216
+注：该评估的目标是无需人工修改即可合并的代码 diff。其评分会惩罚超出范围的修改，即使这些修改质量很高或有所帮助。我们报告的 Sonnet 5.5 在该基准测试上的分数基于官方评估，未做任何改动。
+
+@@ u01217
+<b>[图 8.4.A] 不同推理强度（reasoning effort）档位下 FrontierCode v1.1 Main 得分与每任务平均输出 token 数的关系</b>（<code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code> 和 <code>max</code>；GPT-6 Astra 另含 <code>none</code>）。图中所有模型的评估均由 Cognition 运行并报告结果；Claude 模型在 Claude Code 中运行，GPT 模型在 Codex CLI 中运行。Cognition 的结果文件报告了每个模型的 token 数，但未报告 Claude Sonnet 5.5 的成本，因此 x 轴以对数刻度显示每任务平均输出 token 数。Claude Sonnet 5.5 的每个数据点都标注了其推理强度档位；对于其他每个模型，标注的点为其最低和最高推理强度档位，以及其得分最高的档位（GPT-6 Astra 另标注了 <code>low</code>）。未标注的点按推理强度顺序沿折线排列。结果文件未提供不确定性区间，因此图中未显示；Cognition 发布的图表报告了误差线。请注意，y 轴从 27% 而非零开始，因此各点之间的差异在视觉上被放大。
+
+@@ u01219
+<b>[图 8.4.B] 不同推理强度档位下 FrontierCode v1.1 Extended 得分与每任务平均输出 token 数的关系</b>（<code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code> 和 <code>max</code>；GPT-6 Astra 另含 <code>none</code>）。图中所有模型的评估均由 Cognition 运行并报告结果；Claude 模型在 Claude Code 中运行，GPT 模型在 Codex CLI 中运行。Cognition 的结果文件报告了每个模型的 token 数，但未报告 Claude Sonnet 5.5 的成本，因此 x 轴以对数刻度显示每任务平均输出 token 数。Claude Sonnet 5.5 的每个数据点都标注了其推理强度档位；对于其他每个模型，标注的点为其最低和最高推理强度档位，以及其得分最高的档位（GPT-6 Astra 另标注了 <code>low</code> 和 <code>xhigh</code>）。未标注的点按推理强度顺序沿折线排列。结果文件未提供不确定性区间，因此图中未显示；Cognition 发布的图表报告了误差线。请注意，y 轴从 41% 而非零开始，因此各点之间的差异在视觉上被放大。
+
+@@ u01220
+8.5 Terminal-Bench 4.0
+
+@@ u01221
+Terminal-Bench 4.0 在容器化的终端和命令行环境中，以真实世界的工作测试模型。它包含 66 个任务，侧重于与科学相关的问题和前沿工程问题，例如计算生物学、物理仿真、CAD、形式化证明以及 GPU 性能优化工作。
+
+@@ u01223
+此前的 Terminal-Bench 版本<a href="https://www.anthropic.com/engineering/infrastructure-noise">对超时和资源非常敏感</a>：4.0 通过延长超时时间，并在少数可从中受益的任务中自适应地提高 RAM 和 CPU 配额，在很大程度上解决了这些问题。在少数任务中，沙箱服务提供商仍可能是一个混杂因素，但我们预计其作用将显著小于以往版本。我们还发现，此次升级降低了各种运行框架（harness）带来的混杂效应（例如 CLI 内存占用、上下文压缩（compaction）策略和容器通信协议），最终使 Terminal-Bench 成为一项更稳定、更严谨的评估。
+
+@@ u01224
+Claude Sonnet 5.5 在启用安全防护措施的情况下，在 Terminal-Bench 4.0 上得分 70.6%；被安全防护措施标记的请求按照默认的服务端回退策略，由回退（fallback）模型作答（占请求的 1.2%，影响了 1.5% 的试验，其中有一次尝试中止而未作答）。我们在不允许互联网出站访问的条件下运行评估，基于历史运行日志预先缓存模型运行所需的资源，并据此重新构建镜像。原则上，这可能对分数产生负面影响（如果模型想使用在线资源却被阻止），但我们在 Sonnet 5.5 上尚未观察到这种情况。
+
+@@ u01225
+作为对比，Claude Opus 5.5 得分 66.4%（2.5% 的请求被安全防护措施标记，影响了 10% 的试验），Claude Mythos 5.1 得分 60.9%，Claude Fable 5.1 得分 55.8%，Claude Opus 5 得分 52.3%。分数取平均值的方式为：Sonnet 5.5 和 Opus 5.5 每个任务五次试验（共 330 次试验），Mythos 5.1 每个任务 10 次试验（共 660 次试验），Opus 5 每个任务 15 次试验（共 990 次试验）。若将试验视为相互独立，Sonnet 5.5 的标准误为 ±2.5 分，Opus 5.5 为 ±2.6 分，其他模型为 ±1.6–2 分。报告的数字使用 <code>--bare</code> 模式下的 Claude Code、<code>max</code> 推理强度（thinking effort）测得，但 Opus 5.5 除外，它与其自身系统卡一致，报告的是 <code>xhigh</code> 推理强度下的结果（在 <code>max</code> 推理强度下它得分 64.8%，与 <code>xhigh</code> 的差异在噪声范围内）。
+

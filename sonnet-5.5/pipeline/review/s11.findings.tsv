@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01284	low	readability	在小型多智能体团队中协作运行的能力	在小型多智能体团队中运行的能力	Source says "operate in", not "collaborate"; removed added nuance

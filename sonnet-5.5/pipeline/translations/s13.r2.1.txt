@@ -1,0 +1,42 @@
+@@ u01405
+8.15.2 HealthBench Professional
+
+@@ u01406
+在 <code>max</code> 推理强度下，经长度校正后，Claude Sonnet 5.5 的得分高于此前所有 Claude 模型（69.2%，次高的 Claude Opus 5.5 为 65.6%）。长度校正前，它与 Claude Opus 5.5 持平（均为 77.1%），并高于此前其他所有 Claude 模型。
+
+@@ u01407
+8.15.3 PhysicianBench
+
+@@ u01408
+PhysicianBench 是一个公开基准测试，包含 100 项在电子健康记录中执行的医师任务。在 <code>max</code> 推理强度下，Claude Sonnet 5.5 的尝试通过率为 63.2%，远高于 Claude Sonnet 5（37.4%），⟦P⟧与 Claude Fable 5.1（61.0%）持平，比 Claude Opus 5（57.6%）高约 6 个百分点，比 Claude Opus 5.5（68.4%）低约 5 个百分点。由于只有 100 项任务，5 到 6 个百分点的差异已处于该基准测试分辨能力的边缘。
+
+@@ u01411
+8.15.4 推理强度与医疗健康任务
+
+@@ u01412
+推理强度能带来多大帮助，取决于任务类型。
+
+@@ u01413
+<b>一般健康问题（HealthBench）：</b>在长度校正后得分上，全部五个推理强度档位的得分彼此相差不超过 0.7 个百分点（64.7% 至 65.4%）。从 <code>low</code> 到 <code>xhigh</code>，每个回答的响应时间为 8 至 13 秒，在 <code>max</code> 下约为 36 秒。
+
+@@ u01414
+<b>来自医疗专业人员的问题（HealthBench Professional）：</b>在长度校正后得分上，<code>low</code>、<code>medium</code>、<code>high</code> 和 <code>xhigh</code> 推理强度档位的得分彼此相差约 0.6 个百分点以内（67.6% 至 68.2%）。<code>max</code> 推理强度得分 69.2%，比它们高 1.0 至 1.6 个百分点，在噪声范围内。<code>max</code> 推理强度对原始得分的提升更大，高出 3 至 5 个百分点（77.1%，对比 71.8% 至 74.0%）。从 <code>low</code> 到 <code>xhigh</code> 推理强度，每个回答的响应时间为 12 至 26 秒，在 <code>max</code> 下约为 160 秒。
+
+@@ u01415
+<b>可访问电子健康记录的智能体健康任务（PhysicianBench）：</b>推理强度影响很大。<code>low</code> 和 <code>medium</code> 推理强度无法区分（27.2% 和 30.0%），在此之上每提高一档都带来提升，每任务模型耗时从 <code>high</code> 下的不到 2 分钟，增至 <code>xhigh</code> 下的约 4 分钟，以及 <code>max</code> 下的约 14 分半钟。
+
+@@ u01416
+对于当前公开的健康领域问答基准测试，<code>low</code> 推理强度已能获得几乎全部的长度校正后得分，而原始得分在 <code>max</code> 推理强度下最高。对于智能体临床基准测试，提高推理强度会带来显著提升。
+
+@@ u01417
+8.16 多语言表现
+
+@@ u01418
+我们在两个多语言基准测试——Global MMLU（GMMLU）和 Multi-task Indic Language Understanding Benchmark（MILU）<sup>24</sup>——上评估了 Claude Sonnet 5.5，以考察其在多种语言上的表现。
+
+@@ u01419
+GMMLU 将标准 MMLU 评估扩展到 42 种语言，涵盖从法语、德语等高资源语言到约鲁巴语、伊博语和⟦P⟧齐切瓦语等低资源语言。MILU 涵盖 11 种语言——10 种印度语言（孟加拉语、古吉拉特语、印地语、卡纳达语、马拉雅拉姆语、马拉地语、奥里亚语、旁遮普语、泰米尔语和泰卢固语）以及英语——考察对植根文化背景的知识的理解。
+
+@@ u01420
+<sup>24</sup> Verma, S., et al. (2024). MILU: A multi-task Indic language understanding benchmark. arXiv:2411.02538. <a href="https://arxiv.org/abs/2411.02538">https://arxiv.org/abs/2411.02538</a>
+

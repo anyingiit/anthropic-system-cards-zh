@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01041	low	gloss	推理强度（effort）	(unchanged)	First-use gloss for effort already given in chapter 6 at u00769; this repeat looks misplaced; same for 扩展思考（extended thinking） if u00677 is in chapter 6
+u01051	low	gloss	思维链（CoT）可控性（chain-of-thought controllability）	(unchanged)	Double parenthetical reads awkwardly; final gloss pass may want 思维链（chain-of-thought，CoT）可控性 or similar

@@ -1,0 +1,7 @@
+{"items":[
+{"ids":[0],"zh":"自动化行为审计分数","bold":true,"size":60},
+{"ids":[7],"zh":"未对齐行为","bold":true,"size":34},
+{"ids":[8],"zh":"违背宪法","bold":true,"size":34},
+{"bbox":[1520,240,1916,308],"zh":"Claude Code 沙箱中的\n未对齐行为","bold":true,"size":32},
+{"bbox":[0,422,30,724],"rot":90,"zh":"分数（1–10，越低越好）","size":26}
+]}

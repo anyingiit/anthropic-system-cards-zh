@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01109	high	omission	更有可能强调	更有可能在一定程度上强调	Dropped hedge "somewhat" (somewhat more likely)
+u01132	medium	terminology	的包装方式	的表述	"framing (of a request)" glossary term misapplied; here framing of honesty is a neutral formulation, 包装方式 adds manipulative connotation
+u01097	low	readability	将插入的错误	开始将插入的错误	"begins copying" nuance restored
+u01127	low	readability	与需要影响无害性时相比，在需与有用性进行权衡时	与干预会影响无害性时相比，当干预需与有用性相权衡时	Clarify subject of trade-off; awkward comparative

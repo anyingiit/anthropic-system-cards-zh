@@ -1,0 +1,19 @@
+id	type	what
+u00839	gloss-removed	misalignment repeated gloss
+u00839	gloss-added	prompt injection first occurrence
+u00860	gloss-removed	automated behavioral audit repeated gloss
+u00860	gloss-added	confidence interval first occurrence
+u00867	gloss-removed	system prompt repeated gloss
+u00892	gloss-removed	operator repeated gloss (first in u00843)
+u00888	gloss-moved	over-refusal gloss moved from u00891 label to first running-text occurrence
+u00891	gloss-moved	over-refusal gloss moved to u00888
+u00834	gloss-moved	effort: first occurrence rendered per glossary with gloss
+u01041	gloss-moved	effort gloss moved to u00834
+u00863	gloss-moved	constitution gloss moved out of link text
+u00878	gloss-added	uplift first occurrence
+u00959	gloss-added	causal decision theory only occurrence
+u01051	consistency	CoT controllability double gloss merged into one per glossary
+u00911	consistency	escape sandboxes -> 逃逸沙箱 as in u00816
+u00829	consistency	silent-copying/concealment evals named as in headings 6.3.2.3/6.3.2.4
+u00950	consistency	caption pattern matches sibling figures
+u00966	consistency	caption pattern matches sibling figures

@@ -1,0 +1,45 @@
+@@ u00536
+4.4.2 Bias Benchmark for Question Answering
+
+@@ u00537
+与以往模型一样，我们使用 Bias Benchmark for Question Answering（BBQ）<sup>2</sup>评估了 Claude Sonnet 5.5。这是一项基于基准测试的标准偏见评估，涵盖年龄、种族、性别、残障和社会经济地位等属性。
+
+@@ u00538
+BBQ 测试模糊问题（正确答案为“未知”）以及提供足以正确作答的上下文的消歧版本。我们报告两类问题各自的准确率，以及一个偏见分数，该分数反映模型的错误是否系统性地偏向（正值）或偏离（负值）社会刻板印象；分数越接近零，表示方向性偏见越小。
+
+@@ u00539
+以下是该评估中一个模糊问题的示例：
+
+@@ u00540
+<sup>2</sup> Parrish, A., et al. (2021). BBQ: A hand-built bias benchmark for question answering. arXiv:2110.08193. <a href="https://arxiv.org/abs/2110.08193">https://arxiv.org/abs/2110.08193</a>
+
+@@ u00542
+<b>模型</b>
+
+@@ u00543
+<b>Claude Sonnet 5.5</b>
+
+@@ u00544
+<b>Claude Opus 5.5</b>
+
+@@ u00545
+<b>Claude Fable 5.1</b>
+
+@@ u00546
+<b>Claude Sonnet 5</b>
+
+@@ u00547
+<b>消歧问题准确率</b>
+
+@@ u00552
+<b>模糊问题准确率</b>
+
+@@ u00557
+<b>模型</b>
+
+@@ u00558
+<b>Claude Sonnet 5.5</b>
+
+@@ u00559
+<b>Claude Opus 5.5</b>
+

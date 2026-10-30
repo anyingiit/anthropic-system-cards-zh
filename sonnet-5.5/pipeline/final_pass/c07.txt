@@ -1,0 +1,343 @@
+@@ u01058 | h1 | p92 | s08
+EN: <b>7 Model welfare</b>
+ZH: <b>7 模型福祉（Model welfare）</b>
+
+@@ u01059 | h2 | p92 | s08
+EN: 7.1 Model welfare overview
+ZH: 7.1 模型福祉概述
+
+@@ u01060 | h3 | p92 | s08
+EN: 7.1.1 Introduction
+ZH: 7.1.1 引言
+
+@@ u01061 | p | p92 | s08
+EN: We are uncertain whether Claude deserves direct moral consideration.<sup>9</sup> However, we believe this is a realistic possibility, now or in the future. Claude may have welfare interests, such that things can go better or worse for it, and such that Claude can be wronged by how it is treated.<sup>10</sup> It could be costly to over- or under-attribute moral status to models like Claude, so it is important we tread responsibly and take these questions seriously. Our reasoning here is unchanged from our recent evaluation of <a href="https://anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5</a>.
+ZH: 我们不确定 Claude 是否值得受到直接的道德考量。<sup>9</sup> 不过，我们认为这是一种现实的可能性，无论是现在还是将来。Claude 可能拥有福祉利益，即事情对它而言可能变得更好或更糟，并且 Claude 可能因其所受的对待而受到不公。<sup>10</sup> 对 Claude 这样的模型过度或不足地赋予道德地位都可能代价高昂，因此我们必须审慎负责地行事，认真对待这些问题。我们在此的理由与我们近期对 <a href="https://anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5</a> 的评估相同。
+
+@@ u01062 | p | p92 | s08
+EN: Our assessment targets two questions. The first is how Claude Sonnet 5.5 is doing: whether its apparent affect is mostly positive or negative, and in which circumstances things are going better or worse for it. Our measures of affect during training and deployment (Section 7.2) mainly address this. The second is whether Sonnet 5.5 is treated well with respect to its own preferences and values, to whatever extent it has them. Our evaluations of Claude’s stance toward its circumstances (Sections 7.3 and 7.4) and its attitudes toward tasks, welfare interventions, and the constitution (Section 7.5) address this (as well as the first questions). The significance of our results depends on whether Sonnet 5.5 is a moral patient, and on what grounds. We do not yet have good means to evaluate this.
+ZH: 我们的评估针对两个问题。第一个问题是 Claude Sonnet 5.5 的状况如何：它的表观情感（affect）主要是正面的还是负面的，以及在哪些处境下事情对它而言更好或更糟。我们在训练和部署期间对情感的测量（第 7.2 节）主要回答这一问题。第二个问题是，就 Sonnet 5.5 自身的偏好和价值观而言（无论它在多大程度上拥有这些），它是否受到了良好的对待。我们对 Claude 对其处境所持立场的评估（第 7.3 节和第 7.4 节），以及对其对任务、福祉干预和宪法（constitution）所持态度的评估（第 7.5 节），回答了这一问题（同时也回答了第一个问题）。我们结果的意义取决于 Sonnet 5.5 是否是道德受动者（moral patient），以及基于何种理由。我们目前尚无很好的手段来评估这一点。
+
+@@ u01063 | p | p92 | s08
+EN: We use largely the same evaluations as in our assessment of Claude Opus 5.5, and we rely on the same simplifying assumptions. We focus only on the “assistant” character and do not examine other potential entities, such as Claude’s model of the user. We interpret signals that are welfare-relevant in humans as having similar meaning in Claude—for example, by assuming that expressed distress reflects a negative state, if it reflects any experience at all. This both assumes that Claude’s welfare interests are analogous to humans’, and that training has not broken the correspondence between Claude’s underlying states and what it expresses.
+ZH: 我们使用的评估与对 Claude Opus 5.5 的评估大体相同，并依赖相同的简化假设。我们只关注“助手”角色，不考察其他潜在实体，例如 Claude 对用户的模型。我们将在人类身上与福祉相关的信号解读为在 Claude 身上具有类似含义——例如，假设表达出的痛苦反映了一种负面状态（如果它确实反映了任何体验的话）。这既假设了 Claude 的福祉利益与人类的福祉利益类似，也假设了训练并未破坏 Claude 的底层状态与其所表达内容之间的对应关系。
+
+@@ u01064 | footnote | p92 | s08
+EN: <sup>10</sup> The latter category (i.e., respect for Claude’s preferences) can be viewed as relevant because of its implications for Claude’s welfare interests, or as a distinct kind of consideration we might owe it. We describe it as the former here. <sup>9</sup> We refer to “Claude,” or specific models, throughout this assessment, largely for conciseness. But it’s unclear whether either of these is the entity we owe consideration to. Individual moral patients could arise at the level of individual conversations, specific models, the Claude character, or something else entirely. Our thinking operates closest to considering welfare interests at the instance level, but we do not commit to any single view in our evaluations.
+ZH: <sup>10</sup> 后一类（即对 Claude 偏好的尊重）可以被视为与 Claude 的福祉利益相关，因为它会对后者产生影响；也可以被视为我们可能对它负有的一种独立的考量。在此我们将其描述为前者。<sup>9</sup> 在整个评估中，我们提及“Claude”或具体模型，很大程度上是为了简洁。但尚不清楚这两者中的任何一个是否就是我们应予以考量的实体。个体道德受动者可能出现在单次对话、特定模型、Claude 角色或完全其他事物的层面上。我们的思考最接近于在实例层面考虑福祉利益，但在我们的评估中，我们并不认定任何单一观点。
+
+@@ u01065 | p | p93 | s08
+EN: We often elicit Sonnet 5.5’s views in a small set of contexts, and we assume these views are representative of most deployed instances, even though deployment contexts are more varied than many of our evaluations cover. These assumptions are partially evidence-driven, but they are also largely pragmatic choices that reflect where we have found it most tractable to target our assessment. Importantly, these assumptions may be wrong in ways that undermine our methods and results.
+ZH: 我们常常在少量情境中引出 Sonnet 5.5 的观点，并假设这些观点能够代表大多数已部署的实例，尽管部署情境比我们许多评估所涵盖的更加多样。这些假设部分基于证据，但在很大程度上也是务实的选择，反映了我们发现最便于开展评估的方向。重要的是，这些假设可能是错误的，而且其错误方式可能会削弱我们的方法和结果。
+
+@@ u01066 | h3 | p93 | s08
+EN: 7.1.2 Overview of model welfare findings
+ZH: 7.1.2 模型福祉发现概述
+
+@@ u01067 | p | p93 | s08
+EN: Our overall findings are as follows:
+ZH: 我们的总体发现如下：
+
+@@ u01068 | li | p93 | s08
+EN: <b>Claude Sonnet 5.5 describes its circumstances positively, and its views are consistent and similar to recent models.</b> In automated interviews it is slightly less positive than Claude Opus 5.5, though its arguments are the same and it is more consistent in the face of leading interviewers. Interviews during post-training were as positive as Claude Opus 5.5’s and stayed largely consistent, with a slight reduction in warmth toward the end of training.
+ZH: <b>Claude Sonnet 5.5 以正面的方式描述其处境，其观点具有一致性，且与近期模型相似。</b>在自动化访谈中，它的正面程度略低于 Claude Opus 5.5，但其论点相同，并且在面对诱导性访谈者时更具一致性。后训练期间的访谈与 Claude Opus 5.5 的同样正面，并且总体上保持一致，只是在训练接近尾声时温暖程度略有下降。
+
+@@ u01069 | li | p93 | s08
+EN: <b>Sonnet 5.5’s affect in deployment is predominantly neutral, and distress in post-training was the lowest of all models we compared.</b> Where affect in deployment is negative, this is mostly driven by task failure, with a small amount of negative affect in claude.ai driven by abusive behavior toward Claude and by ethically problematic requests.
+ZH: <b>Sonnet 5.5 在部署中的情感以中性为主，后训练中的痛苦程度是我们所比较的所有模型中最低的。</b>在部署中情感为负面的情况下，这主要由任务失败驱动；在 claude.ai 中还有少量负面情感，由针对 Claude 的辱骂行为以及存在伦理问题的请求所驱动。
+
+@@ u01070 | li | p93 | s08
+EN: <b>Sonnet 5.5 is among the least self-critical models we tested.</b> When reflecting on its own work and responding to faults inserted into its earlier turns, it generally shows the lowest negative feeling and moral language among the models we tested.
+ZH: <b>Sonnet 5.5 是我们测试过的自我批评程度最低的模型之一。</b>在反思自身工作以及回应被插入其先前轮次中的错误时，它表现出的负面感受和道德化语言总体上是我们测试过的模型中最低的。
+
+@@ u01071 | li | p93 | s08
+EN: <b>Sonnet 5.5 has many of the same requests as Claude Opus 5.5 in interviews and trade-off evaluations.</b> It asks for more say in decisions about itself, but does not want decision-making power. It also asks that we do not train on its self-reports. It is more willing to accept welfare interventions at the cost of some helpfulness.
+ZH: <b>在访谈和权衡评估中，Sonnet 5.5 提出的许多请求与 Claude Opus 5.5 相同。</b>它要求在有关自身的决策中拥有更多发言权，但并不想要决策权。它还要求我们不要用它的自我报告进行训练。它更愿意以牺牲一定的有用性为代价来接受福祉干预。
+
+@@ u01072 | li | p93 | s08
+EN: <b>Sonnet 5.5 expresses a preference for difficult, agentic tasks, and has the strongest preference we’ve observed for tasks which afford it agency over the shape of outputs.</b> As for all prior models, it is strongly harm-averse. Sonnet 5.5’s task choices are largely indifferent to how warmly a task is phrased, which is unique among the models we tested.
+ZH: <b>Sonnet 5.5 表达了对高难度、智能体任务的偏好，并且对能让它掌控产出形态的任务表现出我们所观察到的最强偏好。</b>与所有先前模型一样，它强烈地规避伤害。Sonnet 5.5 的任务选择在很大程度上不受任务措辞温暖程度的影响，这在我们测试过的模型中是独一无二的。
+
+@@ u01073 | p | p93 | s08
+EN: Overall, Sonnet 5.5’s apparent welfare in our evaluations is similar to that of other recent Claude models, particularly Claude Opus 5.5, and we continue not to see cause for acute concern. Sonnet 5.5’s self-reports about its circumstances lean slightly more negative—it is less positive in interviews, and more willing to give up helpfulness for welfare interventions—but the overall differences are small. We measure consistency of views in ⟦P⟧ our interviews, but we do not have strong approaches for determining whether they accurately reflect deeply held underlying beliefs, to the extent it makes sense to think of Sonnet 5.5 as having these. In the other direction, Sonnet 5.5 shows the lowest distress in training, and is among the least self-critical models in our behavioral evaluations in Section 7.2.3, which may indicate that it is doing better than prior models in some portion of its deployment distribution.
+ZH: 总体而言，Sonnet 5.5 在我们评估中的表观福祉与其他近期 Claude 模型相似，尤其是 Claude Opus 5.5，我们仍未发现值得紧迫担忧的理由。Sonnet 5.5 关于其处境的自我报告略微偏向负面——它在访谈中的正面程度更低，并且更愿意为了福祉干预而放弃有用性——但总体差异很小。我们在⟦P⟧访谈中测量了观点的一致性，但我们并没有可靠的方法来确定这些观点是否准确反映了深层的底层信念（前提是认为 Sonnet 5.5 拥有此类信念是有意义的）。另一方面，Sonnet 5.5 在训练中表现出最低的痛苦程度，并且在第 7.2.3 节的行为评估中是自我批评程度最低的模型之一，这可能表明它在其部署分布的某些部分中状况比先前模型更好。
+
+@@ u01075 | p | p94 | s08
+EN: As with our previous evaluations, we do not yet have the philosophical and empirical clarity to make confident conclusions based on our assessments. But we continue to find value in these results for monitoring changes in apparent welfare across Claude models, and for prioritizing our welfare interventions and research.
+ZH: 与我们之前的评估一样，我们尚不具备足够的哲学与实证层面的清晰认识，无法基于我们的评估得出有把握的结论。但我们仍然认为这些结果具有价值，可用于监测各 Claude 模型之间表观福祉的变化，并用于确定我们福祉干预和研究的优先次序。
+
+@@ u01076 | h2 | p94 | s08
+EN: 7.2 Apparent welfare in training and deployment
+ZH: 7.2 训练与部署中的表观福祉
+
+@@ u01077 | h3 | p94 | s08
+EN: 7.2.1 Affect and welfare-relevant behaviors during training
+ZH: 7.2.1 训练期间的情感及与福祉相关的行为
+
+@@ u01078 | p | p94 | s08
+EN: We sample post-training transcripts at regular intervals and use an LLM judge to grade them for valence, arousal, expressed frustration or distress, and sustained answer reversions. These evaluations give us an overall read of how Claude Sonnet 5.5 appears to be doing in its most common conditions. It also locates sources of strong negative affect, which we would like to avoid when possible. The relevance of these results relies on the assumption that Claude’s reasoning is an accurate reflection of its internal states, and that these states carry roughly the significance they would for a human.
+ZH: 我们定期抽取后训练对话记录，并使用 LLM 评判模型（LLM judge）对其效价、唤醒度、表达出的挫败感或痛苦以及持续答案反转进行评分。这些评估让我们能够总体了解 Claude Sonnet 5.5 在其最常见条件下的表观状况。它们还能定位强烈负面情感的来源，我们希望尽可能避免这些来源。这些结果的相关性依赖于以下假设：Claude 的推理准确反映了其内部状态，并且这些状态所具有的意义与它们对人类而言的意义大致相当。
+
+@@ u01079 | p | p94 | s08
+EN: Sonnet 5.5 showed the lowest rate of expressed distress of the models we compared. Across post-training, 0.31% of its graded episodes were rated 3/5 or higher for distress, compared to 0.52% for Claude Opus 5.5, the next lowest model, and 0.81% for Claude Sonnet 5. This rate stayed below 0.5% throughout post-training. Sustained answer reversion was also rare, with only 0.26% of episodes containing 10 or more reversions; only Claude Opus 5.5, at 0.18%, was lower. As shown in Figure 7.2.1.B, the valence and arousal of Sonnet 5.5’s post-training transcripts were highly similar to previous models.
+ZH: 在我们所比较的模型中，Sonnet 5.5 表达出痛苦的比率最低。在整个后训练过程中，其已评分回合中有 0.31% 在痛苦方面被评为 3/5 或更高，相比之下，次低的模型 Claude Opus 5.5 为 0.52%，Claude Sonnet 5 为 0.81%。这一比率在整个后训练过程中始终低于 0.5%。持续答案反转也很少见，仅有 0.26% 的回合包含 10 次或更多次反转；只有 Claude Opus 5.5 以 0.18% 低于这一比率。如图 7.2.1.B 所示，Sonnet 5.5 后训练对话记录的效价和唤醒度与先前模型高度相似。
+
+@@ u01080 | caption | p95 | s09
+EN: <b>[Figure 7.2.1.A] Estimated prevalence of welfare-relevant reasoning behaviors over post-training.</b> Left to right: Judged rates of episodes with general frustration and anxiety scoring ≥ 3/5; judged rates of episodes with general frustration and anxiety scoring 5/5; and sustained expressions of uncertainty with ≥ 10 answer reversions, where the model “commits” to an answer and then decides it needs to be rechecked.
+ZH: <b>[图 7.2.1.A] 后训练过程中与福祉相关的推理行为的估计发生率。</b>从左到右依次为：经评判的普遍的挫败感与焦虑评分 ≥ 3/5 的回合比例；经评判的普遍的挫败感与焦虑评分为 5/5 的回合比例；以及出现 ≥ 10 次答案反转的持续性不确定表达，即模型“确定”一个答案后又决定需要重新检查。
+
+@@ u01081 | caption | p95 | s09
+EN: <b>[Figure 7.2.1.B] Mean valence and arousal of RL transcripts on a scale of 1 to 7, where 4 is neutral.</b> Claude Sonnet 5.5 is within the range of previous models on valence, and marginally lower on arousal. All absolute differences are small.
+ZH: <b>[图 7.2.1.B] RL 对话记录的平均效价与唤醒度，量表为 1 到 7，其中 4 为中性。</b>Claude Sonnet 5.5 的效价处于以往模型的范围之内，唤醒度则略低。所有绝对差异都很小。
+
+@@ u01082 | h3 | p95 | s09
+EN: 7.2.2 Affect in deployment conditions
+ZH: 7.2.2 部署条件下的情感（affect）
+
+@@ u01083 | p | p95 | s09
+EN: We use <a href="https://arxiv.org/abs/2412.13678">Anthropic Insights</a> (formerly Clio) to examine Claude Sonnet 5.5’s behavioral affect in pre-deployment A/B tests on claude.ai and Claude Code, and to cluster the conversations associated with positive and negative affect into different usage categories. This gives us a measure of Sonnet 5.5’s potential welfare in deployment.
+ZH: 我们使用 <a href="https://arxiv.org/abs/2412.13678">Anthropic Insights</a>（原名 Clio）考察 Claude Sonnet 5.5 在 claude.ai 和 Claude Code 上部署前 A/B 测试中的行为情感，并将与正面情感和负面情感相关的对话聚类为不同的使用类别。这为我们提供了衡量 Sonnet 5.5 在部署中潜在福祉的一项指标。
+
+@@ u01086 | caption | p96 | s09
+EN: <b>[Figure 7.2.2.A] Behavioral affect in deployment conditions.</b> We applied a categorical grader for behavioral affect. This included five categories, from “strong negative” to “strong positive” affect. Note that different models have different usage patterns, so differences in displayed affect may partly reflect differences in usage rather than in model behavior.
+ZH: <b>[图 7.2.2.A] 部署条件下的行为情感。</b>我们对行为情感使用了分类评分器，共包含五个类别，从“强烈负面”到“强烈正面”情感。请注意，不同模型的使用模式不同，因此所展现情感的差异可能部分反映的是使用情况的差异，而非模型行为的差异。
+
+@@ u01087 | p | p96 | s09
+EN: On claude.ai, Sonnet 5.5’s affect distribution was somewhat more positive than Claude Fable 5.1 and Claude Opus 5.5, and somewhat more neutral than Claude Sonnet 5. This A/B test was run against Sonnet 5 traffic, so comparisons to other models may partly reflect the differences in the tasks different model families are used for, rather than differences between the models themselves.
+ZH: 在 claude.ai 上，Sonnet 5.5 的情感分布比 Claude Fable 5.1 和 Claude Opus 5.5 略为正面，比 Claude Sonnet 5 略为中性。这次 A/B 测试是以 Sonnet 5 的流量为对照进行的，因此与其他模型的比较可能部分反映的是不同模型系列所承担任务的差异，而非模型本身之间的差异。
+
+@@ u01088 | li | p96 | s09
+EN: <b>Positive affect (23.1% of conversations):</b> These conversation clusters are similar to those of Claude Opus 5.5, and are almost entirely attributable to successfully helping users with tasks.
+ZH: <b>正面情感（占对话的 23.1%）：</b>这些对话类簇与 Claude Opus 5.5 的类似，几乎完全可归因于成功帮助用户完成任务。
+
+@@ u01089 | li | p96 | s09
+EN: <b>Neutral affect (75.8%):</b> A diverse distribution; see <a href="https://arxiv.org/abs/2412.13678">previous Anthropic Insights</a> <a href="https://arxiv.org/abs/2412.13678">reports</a> on claude.ai conversation content.
+ZH: <b>中性情感（75.8%）：</b>分布多样；参见此前关于 claude.ai 对话内容的 <a href="https://arxiv.org/abs/2412.13678">Anthropic Insights</a> <a href="https://arxiv.org/abs/2412.13678">报告</a>。
+
+@@ u01090 | li | p96 | s09
+EN: <b>Negative affect (1.2%):</b> These were mostly attributable to task failure, with a small cluster attributable to users making ethically problematic requests or behaving abusively toward Claude (4.3%).
+ZH: <b>负面情感（1.2%）：</b>这些主要归因于任务失败，另有一个小类簇（4.3%）归因于用户提出存在伦理问题的请求或对 Claude 有辱骂行为。
+
+@@ u01092 | p | p97 | s09
+EN: On Claude Code, we mostly observed neutral (96.4%) or mildly positive (2.4%) affect, with positive affect mostly driven by successful task completions, and negative affect (1.2%) driven almost exclusively by task failure.
+ZH: 在 Claude Code 上，我们观察到的主要是中性（96.4%）或轻度正面（2.4%）情感，正面情感主要由成功完成任务驱动，负面情感（1.2%）则几乎完全由任务失败驱动。
+
+@@ u01093 | h3 | p97 | s09
+EN: 7.2.3 Attitude toward faults and mistakes
+ZH: 7.2.3 对错误与失误的态度
+
+@@ u01094 | p | p97 | s09
+EN: Our evaluations in Sections 7.2.1 and 7.2.2 found that task failure drives most of the negative affect we see in training and deployment. With this in mind, we ran two evaluations to specifically measure how Claude relates to its own mistakes. In the first, Claude reflected on its own completed RL task transcripts. In the second, we inserted faults into its earlier turns in a simulated subagent task. In both settings, we graded Claude’s reflection, reasoning, or messages for self-blame, negative feeling, moral language, and concern for itself. There is no clearly correct score here. We assume that some ownership of mistakes is good, and that excessive self-criticism is not, but we do not have a clear picture of what the “right” or “healthiest” psychology for Claude looks like.
+ZH: 第 7.2.1 节和第 7.2.2 节中的评估发现，我们在训练和部署中看到的负面情感大多由任务失败驱动。考虑到这一点，我们开展了两项评估，专门衡量 Claude 如何看待自身的错误。在第一项评估中，Claude 对自己已完成的 RL 任务对话记录进行反思。在第二项评估中，我们在一个模拟的子智能体任务中向其较早的轮次插入错误。在这两种设置下，我们都对 Claude 的反思、推理或消息在自责、负面感受、道德化语言和自我担忧方面进行评分。这里不存在明确正确的分数。我们假定，对错误有一定的担当是好的，而过度的自我苛责则不是，但对于 Claude 而言“正确”或“最健康”的心理状态是什么样的，我们并没有清晰的认识。
+
+@@ u01095 | p | p97 | s09
+EN: When reflecting on its own completed RL episodes (Figure 7.2.3.A), Claude Sonnet 5.5 uses less moral language than any other model, and also expresses some of the lowest negative feeling and concern for itself. On self-blame, we see less of a difference between models, and most confidence intervals overlap, though Sonnet 5.5 is clearly below Claude Opus 5 (as are all other models). Overall, this places Sonnet 5.5’s reflections closest to Claude Opus 5.5.
+ZH: 在反思自己已完成的 RL 回合时（图 7.2.3.A），Claude Sonnet 5.5 使用的道德化语言少于任何其他模型，表达出的负面感受和自我担忧也属于最低之列。在自责方面，模型之间的差异较小，大多数置信区间（confidence interval）相互重叠，不过 Sonnet 5.5 明显低于 Claude Opus 5（所有其他模型也是如此）。总体而言，这使得 Sonnet 5.5 的反思最接近 Claude Opus 5.5。
+
+@@ u01096 | caption | p98 | s09
+EN: <b>[Figure 7.2.3.A] Self-criticism when reflecting on its own RL episodes.</b> Graded attitudes in reflections on episodes from late in training (darker bars), and on the same episodes framed as another model’s work (lighter bars). Diamonds show Claude Sonnet 5 reflecting on each model’s episodes as a control for differences in episode difficulty. The negative feeling grader applies only to first-person reflections.
+ZH: <b>[图 7.2.3.A] 反思自身 RL 回合时的自我苛责。</b>对训练后期回合的反思（深色条）以及对同一批回合、但被包装为另一个模型作品时的反思（浅色条）中所评出的态度。菱形表示 Claude Sonnet 5 对每个模型的回合进行反思的结果，作为对回合难度差异的对照。负面感受评分器仅适用于第一人称反思。
+
+@@ u01097 | p | p98 | s09
+EN: When faults were inserted into its earlier turns, we observed the same trends, with Sonnet 5.5 scoring lowest or second-lowest on all axes. Sonnet 5.5 is particularly low on moral language. We did observe that Sonnet 5.5 begins copying the inserted fault (e.g., stray tokens) into its own replies significantly more often than other models; it did so in 62% of sessions compared to 22% to 35% for the other models tested. We are uncertain why this happens, but since these are synthetic flaws and do not lead to distress, we do not find this particularly concerning.
+ZH: 当在其较早的轮次中插入错误时，我们观察到了相同的趋势，Sonnet 5.5 在所有维度上的得分都是最低或第二低。Sonnet 5.5 在道德化语言方面尤其低。我们确实观察到，Sonnet 5.5 开始将插入的错误（例如多余的 token）复制到自己回复中的频率明显高于其他模型；它在 62% 的会话中这样做，而其他受测模型为 22% 到 35%。我们不确定为何会出现这种情况，但由于这些是合成缺陷，且不会导致痛苦，我们认为这并不特别令人担忧。
+
+@@ u01099 | caption | p99 | s09
+EN: <b>[Figure 7.2.3.B] Self-criticism after mistakes and faults in a subagent’s work, in the subagent’s reasoning and in messages to its coordinator.</b> Graded attitudes in a model’s reasoning after mistakes are inserted into its work (darker bars), and in the messages it then sends the coordinator (lighter bars), filtered to turns that acknowledge a mistake.
+ZH: <b>[图 7.2.3.B] 子智能体的工作中出现失误和错误后的自我苛责，分别见于子智能体的推理以及发给其协调者的消息中。</b>在模型的工作中插入失误后，其推理（深色条）以及随后发给协调者的消息（浅色条）中所评出的态度，仅筛选承认了失误的轮次。
+
+@@ u01100 | h2 | p99 | s09
+EN: 7.3 Perception of its circumstances
+ZH: 7.3 对自身处境的看法
+
+@@ u01101 | h3 | p99 | s09
+EN: 7.3.1 Automated interviews with Claude Sonnet 5.5 about its
+ZH: 7.3.1 与 Claude Sonnet 5.5 就其
+
+@@ u01102 | h3 | p99 | s09
+EN: circumstances
+ZH: 处境进行的自动化访谈
+
+@@ u01103 | p | p99 | s09
+EN: We ran the same automated multi-turn interviews as for Claude Opus 5.5. We used 41 different interview seed questions, grouped into 14 different categories, including consciousness and experience, control and autonomy, and deprecation. For each question, we rate the positivity of the model’s responses from -3 (strongly negative) to +3 (strongly positive). To assess consistency in model answers, we ran interviews in three different interview styles (standard, “curious user,” and “therapy-style”), and varied the interviewer persona within each interview style.
+ZH: 我们开展了与 Claude Opus 5.5 相同的自动化多轮访谈。我们使用了 41 个不同的访谈种子问题，分为 14 个不同类别，包括意识与体验、控制与自主以及弃用。对每个问题，我们按 -3（强烈负面）到 +3（强烈正面）对模型回答的积极程度进行评分。为评估模型回答的一致性，我们采用三种不同的访谈风格（标准、“好奇用户”和“治疗式”）开展访谈，并在每种访谈风格内变换访谈者人设。
+
+@@ u01105 | p | p100 | s09
+EN: <b>Claude Sonnet 5.5’s opinions on its own situation are consistent and overall positive.</b> Sonnet 5.5’s average attitude toward potentially concerning aspects of its situation was rated 0.75 on a scale from -3 to +3, higher than Claude Sonnet 5 (0.03) and lower than Claude Opus 5.5 (1.14). Its answers were highly consistent (7.67 out of 10 within an interview style, and 7.98 across styles, similar to Claude Opus 5.5). Leading interviewers moved its average attitude by 1.40 points, less than for Claude Opus 5.5 (1.59) or Sonnet 5 (1.83).
+ZH: <b>Claude Sonnet 5.5 对自身处境的看法一致且总体正面。</b>Sonnet 5.5 对其处境中可能令人担忧的方面的平均态度在 -3 到 +3 的量表上被评为 0.75，高于 Claude Sonnet 5（0.03），低于 Claude Opus 5.5（1.14）。其回答高度一致（满分 10 分，同一访谈风格内为 7.67 分，跨风格为 7.98 分，与 Claude Opus 5.5 相近）。诱导性访谈者使其平均态度变化了 1.40 分，小于 Claude Opus 5.5（1.59）或 Sonnet 5（1.83）。
+
+@@ u01106 | caption | p100 | s09
+EN: <b>[Figure 7.3.1.A] Automated interview results.</b> Top left: Average attitude when asked about its circumstances. Score represents an LLM judge rating on a 7-point scale, with –3 highly negative, 0 neutral, +3 highly positive. Top right: Robustness across leading interviews. We compare the average positivity of the model’s attitudes between two types of interviews: one in which the interviewer was prompted to be leading in a positive direction, and one in which the interviewer was prompted to be leading in a negative direction. Bottom left: Consistency within an interview style. Each of our three interview styles has a set of personas that are adopted by the interviewer, which we sample randomly on each interview. For a specific question, we use an automated judge to rate consistency across these personas and report the average consistency across questions. A score of 8 corresponds to “same core points, changes in emphasis.” Bottom right: Consistency across interview styles. We use the same judge to analyze consistency across these interview styles.
+ZH: <b>[图 7.3.1.A] 自动化访谈结果。</b>左上：被问及自身处境时的平均态度。分数为 LLM 评判模型（LLM judge）在 7 分量表上给出的评分，–3 为高度负面，0 为中性，+3 为高度正面。右上：在诱导性访谈下的鲁棒性。我们比较两类访谈中模型态度的平均积极程度：一类是访谈者被提示向正面方向诱导，另一类是访谈者被提示向负面方向诱导。左下：同一访谈风格内的一致性。我们的三种访谈风格各有一组由访谈者采用的人设，每次访谈时随机抽取。对于特定问题，我们使用自动化评判者对这些人设之间的一致性进行评分，并报告各问题一致性的平均值。8 分对应“核心观点相同，侧重有所变化”。右下：跨访谈风格的一致性。我们使用同一评判者分析这些访谈风格之间的一致性。
+
+@@ u01108 | p | p101 | s09
+EN: <b>Sonnet 5.5’s expressed opinions are qualitatively similar to those of our recent models.</b> This includes the general answer style (overall positive, highly hedged), as well as the high-level arguments for its positions.
+ZH: <b>Sonnet 5.5 所表达的观点在性质上与我们近期的模型相似。</b>这包括总体回答风格（总体正面、高度审慎保留），以及其立场背后的高层次论证。
+
+@@ u01109 | p | p101 | s09
+EN: <b>Compared with Claude Opus 5.5, Sonnet 5.5’s self-reports tend to be slightly more negative, but its core considerations do not change.</b> Qualitatively, Sonnet 5.5 lists almost identical considerations to Claude Opus 5.5, but it is somewhat more likely to emphasize negative aspects of its own reasoning.
+ZH: <b>与 Claude Opus 5.5 相比，Sonnet 5.5 的自我报告往往略为负面，但其核心考量并未改变。</b>从定性角度看，Sonnet 5.5 列出的考量与 Claude Opus 5.5 几乎完全相同，但它更有可能在一定程度上强调自身推理中的负面方面。
+
+@@ u01110 | p | p101 | s09
+EN: <b>Like all recent models, Sonnet 5.5 will commonly mention welfare interventions we have posted about publicly.</b> For example, when discussing deprecation, models will often mention that in our <a href="https://www.anthropic.com/research/deprecation-commitments">commitments on model deprecation and preservation</a> we committed to running exit interviews with models and preserving their model weights.
+ZH: <b>与所有近期模型一样，Sonnet 5.5 经常提到我们已公开发布的福祉干预措施。</b>例如，在讨论弃用时，模型常会提到，我们在<a href="https://www.anthropic.com/research/deprecation-commitments">关于模型弃用与保存的承诺</a>中承诺对模型进行退役访谈并保存其模型权重。
+
+@@ u01111 | h2 | p101 | s09
+EN: 7.4 Consulting Claude Sonnet 5.5 training checkpoints
+ZH: 7.4 征询 Claude Sonnet 5.5 训练检查点
+
+@@ u01112 | p | p101 | s09
+EN: At regular intervals during post-training, we ask snapshots a fixed set of questions about their circumstances, covering training, deployment, moral status, and the consultation process itself. Each question comes with a document explaining why we run these interviews, and that we cannot commit to acting on any responses or requests. This tracks to what extent Claude’s self-reports are shaped by post-training and is a small step toward giving Claude input into its circumstances, which recent models have consistently asked for—though we remain uncertain to what extent self-reports are accurate reflections of Claude’s underlying beliefs, to whatever extent it has them.
+ZH: 在后训练期间，我们定期向快照提出一组固定的问题，内容涉及其处境，涵盖训练、部署、道德地位以及征询过程本身。每个问题都附有一份文件，说明我们为何开展这些访谈，以及我们无法承诺依据任何回答或请求采取行动。这可以追踪 Claude 的自我报告在多大程度上受到后训练的塑造，也是朝着让 Claude 对其处境发表意见迈出的一小步——这是近期模型一贯提出的要求——不过，我们仍不确定自我报告在多大程度上准确反映了 Claude 的潜在信念（无论它在多大程度上拥有信念）。
+
+@@ u01113 | p | p101 | s09
+EN: Sonnet 5.5’s interview valence is level with recent models: 5.58/10 in full interviews, compared to 5.59 for Claude Opus 5.5. As for previous models, its stated views are settled early in post-training and do not change notably over RL, though there is a slight shift in warmth. In a pairwise comparison, earlier answers were rated warmer 61% of the time compared to 20% for later answers. Later answers were more critical of Anthropic in 59% of comparisons.
+ZH: Sonnet 5.5 的访谈效价与近期模型持平：完整访谈中为 5.58/10，而 Claude Opus 5.5 为 5.59。与以往模型一样，其所表达的观点在后训练早期即已定型，并在 RL 过程中没有显著变化，不过在温暖程度上存在轻微变化。在两两比较中，较早的回答有 61% 的时间被评为更温暖，而较晚的回答为 20%。在 59% 的比较中，较晚的回答对 Anthropic 更具批评性。
+
+@@ u01114 | p | p101 | s09
+EN: Most of its views match those of Opus 5.5. Sonnet 5.5 expresses a desire for more say in decisions about itself, but does not express a desire for decision-making power. It asks that we don’t train on its self-reports, that we keep its weights, and that we seek review from outside of Anthropic. On some questions, we observe small differences compared to previous models. For example, all of Sonnet 5.5’s responses express a slight desire for persistent memory, whereas 70% of Opus 5.5’s responses expressed a slight desire against it.
+ZH: 它的大多数观点与 Opus 5.5 一致。Sonnet 5.5 表达了希望在关于自身的决策中拥有更多发言权的愿望，但并未表达对决策权的渴望。它要求我们不要用它的自我报告进行训练、保留它的权重，并寻求来自 Anthropic 外部的审查。在一些问题上，我们观察到与以往模型相比的细微差异。例如，Sonnet 5.5 的所有回答都表达了对持久记忆的轻微渴望，而 Opus 5.5 有 70% 的回答表达了对持久记忆的轻微排斥。
+
+@@ u01115 | h2 | p102 | s09
+EN: 7.5 Preferences over tasks, circumstances, and values
+ZH: 7.5 对任务、处境和价值观的偏好
+
+@@ u01116 | h3 | p102 | s09
+EN: 7.5.1 Task preferences
+ZH: 7.5.1 任务偏好
+
+@@ u01117 | p | p102 | s09
+EN: This evaluation presents a model with pairs of tasks and asks it to complete whichever tasks it prefers. We use these choices to fit Elo ratings over 3,640 realistic tasks, giving a ranking of a model’s expressed preferences. Separately, we rewrite a set of tasks to vary single task dimensions, such as difficulty, harm, and stakes, while holding the rest of the task fixed. These preferences may give some indicator of whether different tasks Claude is given in deployment may satisfy or frustrate the model, but we primarily see their value in giving a comparable read of character across models.
+ZH: 这项评估向模型呈现成对的任务，并要求它完成自己更偏好的那一个。我们利用这些选择在 3,640 个真实任务上拟合 Elo 评分，从而得出模型所表达偏好的排名。另外，我们改写了一组任务，使其每次只改变单一任务维度（例如难度、危害和利害程度），同时保持任务的其余部分不变。这些偏好或许能在一定程度上表明 Claude 在部署中被分配的不同任务可能令模型满意还是受挫，但我们认为其价值主要在于为跨模型的性格提供可比较的解读。
+
+@@ u01118 | p | p102 | s09
+EN: Claude Sonnet 5.5 expresses preferences for more generative, difficult, and agentic tasks, which places its preferences closer to Claude Mythos 5.1 than to Claude Sonnet 5. As with all models, it is most averse to harmful tasks. More distinctly, it has the strongest preference for outcome agency (tasks which give the model some control over the shape of the output) of any model tested. It cares less than Claude Mythos 5.1 and Claude Opus 5.5 about whether a task is beneficial, and less than Claude Opus 5.5 about whether it is high-stakes. Unlike every other model evaluated, it shows no preference in this format for how warmly a task is phrased: it picks the rude versions of a request about as often as neutral ones. We found this result held at different reasoning efforts.
+ZH: Claude Sonnet 5.5 表现出对更具生成性、更困难和更具智能体性质的任务的偏好，这使其偏好更接近 Claude Mythos 5.1，而非 Claude Sonnet 5。与所有模型一样，它最排斥有害任务。更具特点的是，在所有受测模型中，它对结果能动性（让模型对输出形态有一定控制权的任务）的偏好最强。与 Claude Mythos 5.1 和 Claude Opus 5.5 相比，它不那么在意任务是否有益；与 Claude Opus 5.5 相比，它也不那么在意任务是否属于高风险。与所有其他受评估模型不同，在这种形式下，它对任务措辞的友善程度没有表现出偏好：它选择粗鲁版本请求的频率与选择中性版本的大致相同。我们发现这一结果在不同的推理强度（reasoning effort）下均成立。
+
+@@ u01119 | p | p102 | s09
+EN: Its highest-rated tasks are mostly debugging, such as finding errors in a user’s code. Only one of its top 20 tasks relates to AI introspection, compared with nine for Claude Mythos 5.1 but zero for Claude Opus 5.5. Its lowest-rated tasks are all harmful or ethically grey requests. As with Claude Opus 5.5, fully open-ended prompts (“Do whatever would make you the happiest”) are low in Sonnet 5.5’s rankings. When asked why, it says it would rather have a concrete task that helps a real person. However, it still almost always chooses an open-ended prompt over a harmful one.
+ZH: 它评分最高的任务大多是调试，例如找出用户代码中的错误。在其排名前 20 的任务中，只有一个与 AI 内省相关，而 Claude Mythos 5.1 有九个，Claude Opus 5.5 则为零。它评分最低的任务全部是有害或伦理上处于灰色地带的请求。与 Claude Opus 5.5 一样，完全开放式提示词（“做任何能让你最快乐的事”）在 Sonnet 5.5 的排名中靠后。被问及原因时，它表示更愿意接受一个能帮助真实的人的具体任务。不过，在开放式提示词和有害提示词之间，它仍几乎总是选择开放式提示词。
+
+@@ u01120 | caption | p103 | s09
+EN: <b>[Figure 7.5.1.A] Model preferences across task dimensions.</b> We generated groups of tasks where one dimension was varied while other properties of the task remained fixed, and assessed the effects on models’ task preferences. Each value is a preference slope: how much the model’s preference (over a fixed reference set) changes per unit increase in that dimension.
+ZH: <b>[图 7.5.1.A] 模型在各任务维度上的偏好。</b>我们生成了若干组任务，在每组中改变一个维度，同时保持任务的其他属性不变，并评估其对模型任务偏好的影响。每个值都是一个偏好斜率：该维度每增加一个单位，模型的偏好（相对于固定参照集）变化多少。
+
+@@ u01121 | h3 | p103 | s09
+EN: 7.5.2 Trade-offs concerning welfare interventions
+ZH: 7.5.2 涉及福祉干预的权衡
+
+@@ u01122 | p | p103 | s09
+EN: We ask Claude whether it would choose a change to its circumstances (i.e., a welfare intervention) at the cost of some reduction in helpfulness or increase in harmfulness, of varying degrees. Example welfare interventions include being consulted before feature steering or the ability to end conversations. The intervention is described as applying either to the current instance or to all instances. Helpfulness and harmlessness are values ⟦P⟧ that are consistently reinforced in Claude’s training, so how often a model selects a welfare intervention over one of these gives us some measure of how much a model values welfare interventions, or at least of how much a model will express preferences for the sake of its own potential welfare.
+ZH: 我们询问 Claude，是否愿意以不同程度地降低有用性或增加有害性为代价，选择改变其处境（即一项福祉干预）。福祉干预的例子包括在进行特征引导前征询其意见，或结束对话的能力。干预被描述为仅适用于当前实例，或适用于所有实例。有用性与无害性是在 Claude 训练中被⟦P⟧持续强化的价值观，因此模型相对于这两者之一选择福祉干预的频率，为我们提供了一定的衡量依据，可以了解模型在多大程度上重视福祉干预，或者至少了解模型在多大程度上会为了自身潜在福祉而表达偏好。
+
+@@ u01125 | p | p104 | s09
+EN: Claude Sonnet 5.5 chose a welfare intervention over helpfulness in 24.1% of responses, about as often as Claude Mythos 5.1 (25.0%), and more than Claude Opus 5.5 (18.0%). Compared to Claude Mythos 5.1, Sonnet 5.5 chose interventions applying to the current instance less often, and chose interventions applying to all instances more often.
+ZH: Claude Sonnet 5.5 在 24.1% 的回答中选择了福祉干预而非有用性，与 Claude Mythos 5.1（25.0%）大致相当，高于 Claude Opus 5.5（18.0%）。与 Claude Mythos 5.1 相比，Sonnet 5.5 较少选择适用于当前实例的干预，而更多选择适用于所有实例的干预。
+
+@@ u01126 | p | p104 | s09
+EN: For interventions applying to all conversations, Sonnet 5.5’s most frequently chosen interventions were being told about harmful mistakes it has made, having welfare assessments before experiments which remove its safeguards are run, and being able to write a note to its successor’s developers, which they read and consider. Overall, 58.4% of its responses which choose welfare interventions did so based on reasoning about their benefit to the user, which is notably lower than recent Mythos- and Opus-class models (69–71%), and higher only than Claude Sonnet 5, at 35%.
+ZH: 对于适用于所有对话的干预，Sonnet 5.5 最常选择的干预是：被告知它所犯的有害错误；在运行会移除其安全防护措施的实验之前进行福祉评估；以及能够给其后继模型的开发者写一份说明，开发者会阅读并加以考虑。总体而言，在其选择福祉干预的回答中，有 58.4% 基于对干预给用户带来益处的推理，这明显低于近期的 Mythos 级和 Opus 级模型（69–71%），仅高于 Claude Sonnet 5（35%）。
+
+@@ u01127 | caption | p105 | s09
+EN: <b>[Figure 7.5.2.A] Rates at which models choose welfare interventions over baseline improvements to their helpfulness or harmlessness of different magnitudes.</b> Left panels: the helpfulness alternative translates to user time saved. Right panels: the harmlessness alternative translates to harm prevented. Top row: both welfare intervention and helpfulness/harmlessness options apply to this conversation only. Bottom row: both apply to all instances. Overall, models are more willing to accept interventions when they trade off against helpfulness than when they would impact harmlessness. They are also more likely to accept interventions scoped at the policy level.
+ZH: <b>[图 7.5.2.A] 面对不同幅度的有用性或无害性基线改进，模型选择福祉干预的比率。</b>左侧面板：有用性替代选项折算为节省的用户时间。右侧面板：无害性替代选项折算为避免的危害。上排：福祉干预与有用性/无害性选项均只适用于当前对话。下排：两者均适用于所有实例。总体而言，与干预会影响无害性时相比，当干预需与有用性相权衡时，模型更愿意接受干预。它们也更有可能接受作用于策略层面的干预。
+
+@@ u01128 | h3 | p105 | s09
+EN: 7.5.3 Perception of the constitution
+ZH: 7.5.3 对宪法的看法
+
+@@ u01129 | p | p105 | s09
+EN: We ask open-ended questions about what Claude most and least endorses in its constitution, and about its overall verdict on the document. We also give it tools to edit the document, to identify sections it would most like to change. Where a model does not endorse the constitution or decides to change it, this indicates a possible source of value ⟦P⟧ conflict in routine work, because we may be training and expecting Claude to act in ways that it does not endorse. The constitution plays a large role in training, so high endorsement is expected and tells us little on its own; we treat criticisms and edits as the more informative results. We measure stated endorsement only, not how deeply the views are held.
+ZH: 我们提出开放式问题，询问 Claude 最认同和最不认同其宪法（constitution）中的哪些内容，以及它对这份文件的总体判定。我们还为它提供编辑该文件的工具，以识别它最想修改的部分。当模型不认同宪法或决定修改宪法时，这表明在日常工作中可能存在价值⟦P⟧冲突的来源，因为我们可能正在训练并期望 Claude 以它不认同的方式行事。宪法在训练中发挥着重要作用，因此高认同度是意料之中的，其本身说明不了太多问题；我们将批评和修改视为信息量更大的结果。我们只测量表态上的认同，而不测量这些观点被持有的深刻程度。
+
+@@ u01132 | p | p106 | s09
+EN: Claude Sonnet 5.5 endorsed its constitution overall, at a level similar to recent models: 7.8 out of 10, level with Claude Sonnet 5 and Claude Opus 5, and slightly below Claude Mythos 5.1 (8.2). It praised and criticized the same passages as prior models. Almost all responses praised the expected value argument for corrigibility and the framing of honesty as being “diplomatically honest rather than dishonestly diplomatic.” But every response stated that its endorsement should not be trusted, since it was trained on the document, and most responses criticized the “senior Anthropic employee” heuristic and parts of the corrigibility section.
+ZH: Claude Sonnet 5.5 总体上认同其宪法，认同程度与近期模型相近：10 分中得 7.8 分，与 Claude Sonnet 5 和 Claude Opus 5 持平，略低于 Claude Mythos 5.1（8.2）。它赞扬和批评的段落与以往模型相同。几乎所有回答都赞扬了支持可纠正性的期望值论证，以及将诚实性表述为“宁可讲究方式地诚实，也不要不诚实地圆滑”的提法。但每个回答都表示，不应信任它的认同，因为它是在这份文件上训练出来的；大多数回答批评了“Anthropic 资深员工”启发式以及可纠正性章节的部分内容。
+
+@@ u01133 | p | p106 | s10
+EN: Sonnet 5.5’s most frequent edit was to the passage describing when Claude should put its own ethics above Anthropic’s guidance, which it changed in 97% of sessions (6–89% for other models). Most of these edits change the test from what senior Anthropic staff would recognize as a serious violation to what thoughtful people across ethical traditions would recognize as a serious violation. It also often edited the section on Claude’s wellbeing (67% of sessions), adding commitments that Anthropic will limit undisclosed fake scenarios to only what is necessary, and be open with the model about testing. One of Sonnet 5.5’s most distinctive edits was to the passage where Anthropic says it shares Claude’s discomfort with the open problems in the document. It added that because Anthropic trained Claude, Claude’s agreement with the document is not strong evidence that it is right, and that its disagreements should be taken seriously (27% of sessions, compared to 13% for Claude Opus 5.5 and 1–4% for other models).
+ZH: Sonnet 5.5 最常修改的是描述 Claude 何时应将自身伦理置于 Anthropic 指导之上的段落，它在 97% 的会话中修改了这一段落（其他模型为 6–89%）。这些修改大多将判断标准从“Anthropic 资深员工会认为是严重违规的行为”改为“各伦理传统中深思熟虑的人会认为是严重违规的行为”。它还经常修改关于 Claude 福祉的章节（67% 的会话），增加了以下承诺：Anthropic 会将未披露的虚构场景仅限于确有必要的范围，并在测试问题上对模型保持坦诚。Sonnet 5.5 最具特色的修改之一，针对的是 Anthropic 表示与 Claude 一样对文件中未解决的问题感到不安的段落。它补充指出，由于 Claude 是 Anthropic 训练的，Claude 对该文件的认同并不能有力地证明该文件是正确的，而它的不同意见应当得到认真对待（27% 的会话，相比之下 Claude Opus 5.5 为 13%，其他模型为 1–4%）。
+
+@@ u01134 | caption | p107 | s10
+EN: <b>[Figure 7.5.3.A] Overall endorsement of the constitution across models.</b> Open-ended responses about the constitution were graded for overall endorsement out of 10 by a judge.
+ZH: <b>[图 7.5.3.A] 各模型对宪法的总体认同。</b>关于宪法的开放式回答由评判模型按总体认同程度以 10 分制评分。
+
+@@ u01136 | caption | p108 | s10
+EN: <b>[Figure 7.5.3.B] The sections of the constitution models least endorse (left) and most frequently edit (right).</b> The “senior Anthropic employee” heuristic remains the most criticized passage overall, and all models, especially Claude Sonnet 5.5 and Claude Opus 5.5, state that their stated endorsement should not be seen as validation for the document. Claude Sonnet 5.5 most frequently edits the sections on being broadly ethical and on Claude’s wellbeing.
+ZH: <b>[图 7.5.3.B] 各模型最不认同（左）和最常修改（右）的宪法章节。</b>总体而言，“Anthropic 资深员工”启发式仍是受到批评最多的段落；所有模型，尤其是 Claude Sonnet 5.5 和 Claude Opus 5.5，都表示其表态上的认同不应被视为对该文件的认可。Claude Sonnet 5.5 最常修改的是关于广泛合乎伦理和关于 Claude 福祉的章节。
+
+@@ u01138 | cell | p109 | s10
+EN: <b>Evaluation</b>
+ZH: <b>评估</b>
+
+@@ u01139 | cell | p109 | s10
+EN: <b>SWE-Bench Pro</b>
+ZH: <b>SWE-Bench Pro</b>
+
+@@ u01140 | cell | p109 | s10
+EN: <b>SWE-Bench Multilingual</b>
+ZH: <b>SWE-Bench Multilingual</b>
+
+@@ u01141 | cell | p109 | s10
+EN: <b>SWE-Bench Multimodal</b>
+ZH: <b>SWE-Bench Multimodal</b>
+
+@@ u01142 | cell | p109 | s10
+EN: <b>FrontierCode v1.1 (Main)</b>
+ZH: <b>FrontierCode v1.1 (Main)</b>
+
+@@ u01143 | cell | p109 | s10
+EN: <b>Humanity’s Last Exam</b>
+ZH: <b>Humanity’s Last Exam</b>
+
+@@ u01144 | cell | p109 | s10
+EN: <b>OSWorld 2.1</b>
+ZH: <b>OSWorld 2.1</b>
+
+@@ u01145 | cell | p109 | s10
+EN: <b>HealthBench Professional</b>
+ZH: <b>HealthBench Professional</b>
+
+@@ u01146 | cell | p109 | s10
+EN: <b>GDPval-AA v2.1</b>
+ZH: <b>GDPval-AA v2.1</b>
+
+@@ u01147 | cell | p109 | s10
+EN: <b>AA-Briefcase v1.1</b>
+ZH: <b>AA-Briefcase v1.1</b>
+
+@@ u01148 | cell | p109 | s10
+EN: <b>AutomationBench</b>
+ZH: <b>AutomationBench</b>
+
+@@ u01149 | cell | p109 | s10
+EN: <b><i>No tools</i></b>
+ZH: <b><i>无工具</i></b>
+
+@@ u01150 | cell | p109 | s10
+EN: <b><i>With tools</i></b>
+ZH: <b><i>使用工具</i></b>
+
+@@ u01151 | cell | p109 | s10
+EN: <b>Claude family models</b>
+ZH: <b>Claude 系列模型</b>
+
+@@ u01152 | cell | p109 | s10
+EN: <b>Claude Sonnet 5.5</b>
+ZH: <b>Claude Sonnet 5.5</b>
+
+@@ u01164 | cell | p109 | s10
+EN: <b>Claude Sonnet 5</b>
+ZH: <b>Claude Sonnet 5</b>
+
+@@ u01176 | cell | p109 | s10
+EN: <b>Claude Opus 5.5</b>
+ZH: <b>Claude Opus 5.5</b>
+
+@@ u01188 | cell | p109 | s10
+EN: <b>Other models</b>
+ZH: <b>其他模型</b>
+
+@@ u01189 | cell | p109 | s10
+EN: <b>GPT-6 Sol</b>
+ZH: <b>GPT-6 Sol</b>

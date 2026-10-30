@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01112	low	readability	（如果它确有信念的话）	（无论它在多大程度上拥有信念）	Source hedge "to whatever extent it has them" is a matter of degree, not a binary condition
+u01132	low	readability	……的表述（表述 repeated）	……的提法	Repeated word 表述 in one clause read awkwardly
+u01082	low	gloss	情感（affect）	(unchanged)	affect already glossed earlier in chapter 7 (u01062); duplicate first-use gloss, also inside a heading
+u01106	low	gloss	LLM 评判模型（LLM judge）	(unchanged)	LLM judge already glossed earlier in chapter 7 (u01078); duplicate gloss
+u01129	low	gloss	宪法（constitution）	(unchanged)	constitution already glossed earlier in chapter 7 (u01062); duplicate gloss

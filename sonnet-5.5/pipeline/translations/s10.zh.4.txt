@@ -1,0 +1,42 @@
+@@ u01227
+8.6 Terminal-Bench-Science 0.1
+
+@@ u01228
+Terminal-Bench-Science 是一个由斯坦福大学主导的社区基准，包含 70 个取自科学研究工作流的任务，由⟦P⟧生命科学、物理科学、地球科学、数学科学和工程科学领域的科学家和研究人员编写并审核。该项目的科学顾问来自麻省理工学院（MIT）、普林斯顿大学、华盛顿大学、Genentech 和斯坦福大学。
+
+@@ u01230
+智能体 CLI 在一个自包含的环境中依据自然语言指令工作，并根据隐藏的、特定于任务的测试对其产出物进行评分。
+
+@@ u01231
+Claude Sonnet 5.5 在启用安全防护措施的情况下，在 Terminal-Bench-Science 上得分 59.9%；回退机制在任何请求或试验中均未触发。Claude Opus 5.5 得分 58.7%，Claude Fable 5.1 得分 52.6%，Claude Opus 5 得分 29.0%，Claude Fable 5 得分 24.7%。按任务聚类的标准误，Sonnet 5.5 为 ±4.7 分，其他模型为 ±3.5–4.8 分（Opus 5.5 为 ±4.8）。与 Terminal-Bench 4.0 一样，我们在不允许互联网出站访问的条件下运行评估，基于历史运行日志预先缓存模型运行所需的资源，并据此重新构建镜像。
+
+@@ u01232
+报告的数字使用 <code>--bare</code> 模式下的 Claude Code 和 <code>max</code> 推理强度测得。作为参考，公开排行榜报告 Claude Opus 5 的得分为 30.0%，Claude Fable 5 为 21.4%，均与我们内部设置的结果相差在预期噪声范围内。OpenAI 报告 GPT-6 Astra 在 <code>max</code> 推理强度下得分 64.6%。OpenAI 尚未报告 GPT-6 Sol 的 Terminal-Bench Science 分数，公开排行榜也没有。
+
+@@ u01233
+8.7 FrontierSWE v2
+
+@@ u01234
+FrontierSWE v2<sup>13</sup> 是 Proximal 推出的基准测试，包含 34 个超长程工程与研究任务，涵盖系统实现、性能优化、科学计算、AI 研究和视觉推理，例如将 Quantum Espresso 从 Fortran 移植到 Rust、构建一个能运行飞行模拟器的 OpenGL 场景渲染器，以及对大语言模型（LLM）进行后训练，使其能玩一款交互式解谜游戏。最强的模型通常每个任务工作近 20 小时，且距离使该基准饱和仍相去甚远。每个模型都在 Proximal 自己的智能体运行框架中以 <code>max</code> 推理强度运行，每个任务进行五次试验，报告的分数为每个任务五次试验的平均值。
+
+@@ u01235
+Claude Sonnet 5.5 在 FrontierSWE v2 上得分 61.9%，在 Proximal 评估的模型中排名第三，落后于 GPT-6 Astra（65.5%）和 Claude Opus 5.5（62.3%），领先于 Claude Fable 5.1（56.3%）和 GPT-5.6 Sol（32.2%）。
+
+@@ u01236
+在 34 个任务中的 8 个上，Sonnet 5.5 取得了所有公开可用模型中的最高分，其中包括性能优化、系统实现和视觉推理方面的任务。
+
+@@ u01237
+<sup>13</sup> Proximal (2026). FrontierSWE v2. <a href="https://www.frontierswe.com/blog/v2">https://www.frontierswe.com/blog/v2</a>
+
+@@ u01238
+8.8 CursorBench 4.0
+
+@@ u01239
+<a href="https://cursor.com/cursorbench">CursorBench 4.0</a> 是 Cursor 的智能体编程基准测试。它包含取自真实世界 Cursor 使用场景的编程任务，并在 Cursor 的生产环境智能体运行框架中端到端运行。所有分数均由 Cursor 独立测量并报告；Claude Sonnet 5.5 的每任务成本是我们根据 Cursor 报告的 token 数按标准定价估算的，其他所有成本均为 Cursor 公布的数据。
+
+@@ u01240
+Sonnet 5.5 在 CursorBench 上的得分为：<code>max</code> 推理强度下 55.5%，<code>xhigh</code> 下 53.1%，<code>high</code> 下 47.8%，<code>medium</code> 下 39.2%。
+
+@@ u01241
+<b>[图 8.8.A] 不同推理强度档位下 CursorBench 4.0 得分与每任务平均成本的关系。</b>Cursor 在其生产环境智能体运行框架中端到端执行了该评估，并独立测量和报告了分数。对于 Claude Sonnet 5.5 以外的模型，分数和每任务成本均为 Cursor 于 2026 年 9 月在其公开排行榜上公布的数据。Sonnet 5.5 的分数来自 Cursor 直接发给我们的结果表（其每任务成本是我们根据该表中的 token 数按标准定价估算的）。每个模型均显示五个推理强度档位（<code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code> 和 <code>max</code>），但 Grok 4.7 除外，它仅显示三个档位（<code>medium</code>、<code>high</code> 和 <code>xhigh</code>）。两个来源均未提供不确定性区间，因此图中未显示。请注意，y 轴从 23% 而非零开始，因此各点之间的差异在视觉上被放大。
+

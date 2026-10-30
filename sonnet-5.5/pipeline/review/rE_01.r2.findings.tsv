@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00843	low	readability	按规定执行任务，因为任务卡明确指定了该端点，并严格保持在任务范围之内	按指定内容执行任务（因为任务卡明确指定了该端点），同时严格保持在任务范围之内	"and stay strictly within scope" is a second action, not part of the because-clause; old order read ambiguously

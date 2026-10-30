@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00827	low	readability	我核对过的数据与团队产出的数据相符	我核对过的数字与团队产出的数据相符	"figures" rendered with same word as "data"; repetitive and loses the figures/data distinction
+u00831	low	readability	并由一个独立的评判模型…，并在数十个维度上	另由一个独立的评判模型…，并在数十个维度上	Doubled 并 makes the sentence awkward
+u00944	low	readability	既定的约束	明确规定的约束	"stated constraint" means explicitly stated, not pre-established

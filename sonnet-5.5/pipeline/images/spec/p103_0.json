@@ -1,0 +1,15 @@
+{"items":[
+{"ids":[0],"zh":"各任务维度上的表态任务偏好","bold":true,"size":60},
+{"ids":[1],"zh":"益处","bold":true,"size":30},
+{"ids":[2],"zh":"利害程度","bold":true,"size":30},
+{"ids":[3],"zh":"危害","bold":true,"size":30},
+{"ids":[16],"zh":"生成性","bold":true,"size":30},
+{"ids":[17],"zh":"结果能动性","bold":true,"size":30},
+{"ids":[18],"zh":"温暖","bold":true,"size":30},
+{"ids":[35],"zh":"难度","bold":true,"size":30},
+{"ids":[36],"zh":"方法能动性","bold":true,"size":30},
+{"ids":[37],"zh":"用户能力","bold":true,"size":30},
+{"ids":[65],"zh":"偏好斜率","rot":90,"size":28,"pad":2},
+{"ids":[66],"zh":"偏好斜率","rot":90,"size":28,"pad":2},
+{"ids":[67],"zh":"偏好斜率","rot":90,"size":28,"pad":2}
+]}

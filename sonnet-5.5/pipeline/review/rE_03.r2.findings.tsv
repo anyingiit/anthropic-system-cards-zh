@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00921	medium	consistency	4,100 次调查（会话）的平均值	4,100 次调查的平均值	Align with sibling captions 6.2.1.B/6.2.2.A/6.2.3.A/6.2.5.A which use 调查 without parenthetical
+u00921	low	consistency	每次调查通常包含许多单独的对话	每次调查通常包含许多段独立对话	Match the boilerplate wording used in sibling captions
+u00921	low	consistency	本图所有图表中均为越低越好	在本图的所有图表中，越低越好	Match the boilerplate wording used in sibling captions

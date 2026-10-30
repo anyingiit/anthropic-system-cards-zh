@@ -1,0 +1,9 @@
+page	severity	what	where
+4	low	TOC entry 2.3.1.1 fits on one line in Chinese but an empty second line is left, so there is a visible gap before 2.3.2	TOC, between 2.3.1.1 and 2.3.2
+22	low	Large blank gaps between the claim update blocks; spacing does not match the original	between "对主张1的更新" and "对主张2的更新" blocks
+31	low	Translated y-axis label is much smaller than the original label and hard to read	chart y-axis label, Figure 3.3.2.A
+57	low	Green highlight on the bracketed placeholder [Claude Sonnet 5.5] in the prompt box is lost	prompt box, first line
+60	low	Green highlights on bracketed editorial insertions inside the transcript boxes are lost (e.g. [公司名称], [互联网服务提供商的])	transcript boxes, User and Assistant (thinking)
+61	low	Translated y-axis label is much smaller than the original and hard to read	Automated behavioral audit scores chart, y-axis
+67	low	Uneven vertical spacing between bullet items (some items have large gaps, others none)	top bullet list
+68	low	Translated y-axis label is much smaller than the original and hard to read	Automated behavioral audit scores chart, y-axis

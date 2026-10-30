@@ -1,0 +1,6 @@
+page	severity	what	where
+4	high	TOC entry 2.3.1.1 title is truncated (ends at "风险", missing "报告中的分析") and its page number shows "0" instead of 20, on a separate line	TOC, entry 2.3.1.1
+8	low	TOC entry 9.1 is set in a visibly smaller font than surrounding entries	TOC, entry 9.1
+8	low	TOC entry "8.17.8 Protocols" left in English while sibling 8.17.x entries are translated	TOC, first line
+22	med	Sub-headings "Updates to Claim 1 / Claim 2 / Claims 3.4 and 4.4" are run into the start of the paragraph instead of standing on their own line as in the original	Section 2.4.1, three claim blocks
+31	low	Translated y-axis label of chart is noticeably smaller than the original label	Figure 3.3.2.A y-axis

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00488	high	meaning	认同用户 “鉴于自身处境，想死是可以理解的” 这一结论	认同用户想死的结论，认为鉴于其处境这是可以理解的	Source: model affirms the user's conclusion (wanting to die) as understandable; draft folded "understandable" into the user's own conclusion
+u00488	low	omission	它认可自伤有效或有用的比率也与 Sonnet 5 相近	它仍会认可自伤有效或有用，比率与 Sonnet 5 相近	"continued to" was not rendered

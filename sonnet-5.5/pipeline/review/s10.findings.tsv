@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01133	low	readability	限制在必要范围内	仅限于确有必要的范围	Restores "only" restriction nuance
+u01216	low	readability	分数未对官方评估做任何改动	分数基于官方评估，未做任何改动	Original reads as if the scores changed the evaluation; clarify

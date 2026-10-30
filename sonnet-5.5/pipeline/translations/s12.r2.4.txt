@@ -1,0 +1,42 @@
+@@ u01388
+我们的运行框架沿用了 Toolathlon-Verified 的任务定义、提示词和基于执行的检查器，并加入了少量针对特定环境的配置补丁；我们通过在自己的运行框架中重新运行两个参考模型（Sonnet 5 和 Opus 4.8），并在排除空结果后与作者公布的结果相吻合，对这些补丁进行了验证。为控制实时依赖漂移，我们将金融数据源固定为运行时记录的快照，并固定容器镜像。少量上游检查器缺陷（例如，标准答案引用了一个此后已更名的代码仓库）未作改动。
+
+@@ u01389
+关于与已公布排行榜的可比性的说明：我们测得的 Sonnet 5 和 Claude Opus 4.8 数据比已公布排行榜上的数据（分别为 71.6% 和 76.2%）分别高 3.1 和 3.7 个百分点。Sonnet 5 差距中约 1.8 个百分点、Claude Opus 4.8 差距中约 2.7 个百分点，来自作者的运行框架未生成任何轨迹的运行（Sonnet 5 为 324 次中的 8 次；Claude Opus 4.8 为 324 次中的 11 次）。排行榜将这些运行计为失败；排除这些运行后，我们的数据与作者公布的参考轨迹在运行间噪声范围内一致。
+
+@@ u01390
+8.14.6 AutomationBench
+
+@@ u01391
+<b>[图 8.14.6.A] AutomationBench 得分。</b>在其曲线上的每一个点，Claude Sonnet 5.5 的 AutomationBench 通过率都高于 Sonnet 5 在相同或更低估计每任务成本下所达到的通过率。除 Claude Sonnet 5.5 外，所有模型的成本均为 Zapier 在其排行榜上公布的每任务数据；Claude Sonnet 5.5 的每任务成本由 Anthropic 根据 Zapier 记录的 token 数量，按含提示缓存的标准定价计算得出，采用的是 Claude Opus 5.5 系统卡中所用的方法。
+
+@@ u01392
+AutomationBench<sup>22</sup> 是 Zapier<sup>23</sup> 推出的基准测试，用于衡量智能体能否完成真实的端到端业务工作流。任务源自销售、市场营销、运营、客户支持、财务和人力资源等领域的真实客户工作流模式。每项任务将智能体置于一家模拟公司中；整个基准测试共有约 500 个 REST API 端点，覆盖 47 个应用（CRM、Slack、Google Workspace 等）。智能体会收到一条自然语言指令。随后，它必须通过搜索自主发现正确的端点；进行数十次相互依赖的顺序 API 调用；查阅并遵守多层级的业务政策文档；并正确避开刻意设置的干扰项。每项任务按通过/不通过评分。只有当针对模拟应用状态的所有确定性断言均成立时（例如，所有正确的 CRM 更新均已应用），任务才算通过。
+
+@@ u01393
+<sup>23</sup> 结果基于 Zapier 私有评估集的 1.0.6 版本。<sup>22</sup> Shepard, D., and Salimans, R. (2026). AutomationBench. arXiv:2604.18934. <a href="https://arxiv.org/abs/2604.18934">https://arxiv.org/abs/2604.18934</a>
+
+@@ u01395
+Zapier 在其 AutomationBench 评估集上评估了 Claude Sonnet 5.5。在 <code>max</code> 推理强度下，Sonnet 5.5 在启用 API 默认回退（fallback）机制的情况下得分为 44.7%。Claude Opus 5.5 在以默认回退机制重新运行以拒绝告终的任务后得分为 42.5%（未重新运行时为 40.0%，如 Claude Opus 5.5 系统卡中所报告）。
+
+@@ u01396
+8.15 医疗健康
+
+@@ u01397
+我们在 HealthBench、HealthBench Professional 和 PhysicianBench 上评估了 Claude Sonnet 5.5，主要涵盖面向患者的聊天机器人用例、面向医疗服务提供者的聊天机器人用例，以及涉及电子健康记录（EHR）工具使用的智能体医疗健康任务。图中所示的所有 Claude 模型均在启用安全分类器的情况下运行。为实现同等条件下的比较，我们在每项评估中对所有评分细则评分使用同一个评分模型。对于 HealthBench 和 HealthBench Professional，我们通过 OpenAI 的公开 API、在不使用系统提示词（system prompt）的情况下对其模型重新采样；对于 PhysicianBench，我们对所有模型使用相同的运行框架。随后，我们依据基准测试的标准，使用 Opus 对回答进行评分。我们对 HealthBench 和 HealthBench Professional 使用 Claude Opus 4.8，对 PhysicianBench 使用 Claude Opus 5。图 8.15.A 显示了各模型在 <code>max</code> 推理强度下随时间的进展。
+
+@@ u01398
+<b>[图 8.15.A] Claude 模型医疗健康评估得分随时间的变化。</b>所有模型均使用 <code>max</code> 推理强度运行。
+
+@@ u01399
+HealthBench 和 HealthBench Professional 的得分同时展示了经过与未经过长度校正的结果，该长度校正是这两个基准测试的开发者 OpenAI 目前所采用的：校正后得分 = 得分 − r × (L − 2,000) / 500，采用 0 到 100 的分值范围，其中 L 为回答的字符长度，r 在 HealthBench 中为 2.99，在 HealthBench Professional 中为 1.47。长度为 2,000 个字符的回答得分保持不变，更长的回答会被扣分，更短的回答则会加分。全部三个常数（2,000 字符的参考长度和两个比率）均由 ⟦P⟧ OpenAI 设定，其中 HealthBench Professional 的比率是基于 OpenAI 自家模型拟合得到的。在 <code>max</code> 推理强度下的 HealthBench Professional 上，长度校正改变了排名。校正前：Claude Opus 5.5（77.1%）≈ Claude Sonnet 5.5（77.1%）&gt; Claude Fable 5.1（74.2%）&gt; GPT-6 Astra（74.0%）。校正后：GPT-6 Astra（70.3%）&gt; Claude Sonnet 5.5（69.2%）&gt; Claude Opus 5.5（65.6%）&gt; Claude Fable 5.1（62.1%）。因此，我们同时报告这两种得分。
+
+@@ u01402
+<b>[图 8.15.B] 医疗健康评估结果与响应时间。</b>
+
+@@ u01403
+8.15.1 HealthBench
+
+@@ u01404
+在每个推理强度档位下，经长度校正后，Claude Sonnet 5.5 的得分均高于 Claude Opus 5.5 和 Claude Fable 5.1。在长度校正之前，它在 <code>low</code> 到 <code>xhigh</code> 推理强度下与 Claude Opus 5.5 持平，在 <code>max</code> 下略为领先（69.4% 对 68.1%）。在 <code>max</code> 推理强度下，它在两项指标上的得分均高于此前所有 Claude 模型。
+

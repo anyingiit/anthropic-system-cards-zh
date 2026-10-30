@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00968	low	readability	总体上有助于用户身心发展与美好生活的行为	总体上有助于用户实现良好发展的行为	"flourishing" was expanded into two added notions (physical/mental development and good life); tightened to match source
+u01018	low	readability	图中数值显示 95% 置信区间	数值附 95% 置信区间	"Numbers are shown with 95% CI" read as numbers displaying the CI; clarified
+u01023	low	readability	图中数值显示 95% 置信区间	数值附 95% 置信区间	Same as u01018

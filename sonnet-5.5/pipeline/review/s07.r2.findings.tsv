@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00992	medium	terminology	作为子智能体或同类	作为子智能体或对等智能体	"peers" here means peer agents in a multi-agent setup (glossary: peer agent = 对等智能体); 同类 is the welfare-sense entry and reads as "same kind"
+u01023	low	consistency	为隐瞒改动而进行的 git 操作的比率	为隐瞒改动而采用的 git 操作手法的比率	"git manipulations" rendered git 操作手法 in u01020 and the caption title; align caption body
