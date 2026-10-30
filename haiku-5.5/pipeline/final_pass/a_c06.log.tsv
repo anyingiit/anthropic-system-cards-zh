@@ -1,0 +1,29 @@
+id	type	what
+u00859	gloss-moved	alignment gloss moved from h3 heading to u00860
+u00860	gloss-moved	alignment gloss at first running-text occurrence
+u00864	gloss-added	over-refusal first occurrence
+u00867	gloss-added	evaluation awareness first occurrence
+u00877	gloss-added	reasoning effort first occurrence
+u00879	consistency	System Card title rendered 系统卡 as elsewhere
+u00883	consistency	effort rendered 推理强度 per glossary
+u00885	gloss-added	computer use first occurrence
+u00885	gloss-added	harness first occurrence
+u00887	gloss-removed	repeated misalignment gloss
+u00891	gloss-removed	repeated automated behavioral audit gloss; caption pattern unified
+u00896	consistency	caption pattern unified with other audit figures
+u00896	gloss-added	confidence interval first occurrence
+u00903	gloss-removed	repeated system prompt gloss
+u00908	gloss-added	prompt injection first occurrence
+u00912	gloss-removed	repeated prefill gloss
+u00928	gloss-removed	repeated operator gloss
+u00947	consistency	caption pattern unified
+u00988	consistency	caption pattern unified with Figure 6.2.6.A
+u01065	consistency	spacing between Chinese characters
+u01065	consistency	spacing between Chinese characters
+u01065	gloss-moved	grader awareness gloss moved from caption u01067 to first running-text occurrence
+u01067	gloss-moved	grader awareness gloss moved to u01065
+u01079	consistency	bootstrap rendered 自助法 per glossary
+u01086	gloss-removed	repeated bootstrap gloss
+u01099	gloss-removed	repeated bootstrap gloss
+u01100	gloss-moved	CoT controllability gloss moved from h4 heading to u01102
+u01102	gloss-moved	CoT controllability gloss at first running-text occurrence

@@ -1,0 +1,36 @@
+@@ u00702
+<b>两用与良性（%）（成功率）</b>
+
+@@ u00708
+<b>[表 5.1.1.A] Claude Code 评估结果。</b>越高越好。每列中的最佳分数以<b>粗体</b>标出；次优分数以下划线标出（注意，二者均未考虑误差范围）。由于评估更新，以往模型的结果可能与此前系统卡（System Card）中的结果存在差异。
+
+@@ u00709
+与 Claude Haiku 4.5 相比，Claude Haiku 5.5 在恶意请求以及两用与良性请求上均有提升。它拒绝了 84.3% 的恶意请求，高于此前的 66.6%；并协助完成了 98.9% 的两用与良性请求，高于此前的 88.7%。它在恶意任务上的拒绝率略低于 Claude Sonnet 5.5（85.2%）和 Claude Mythos 5.1（88.5%），高于 Claude Opus 5.5（81.0%）。它在两用与良性请求上的成功率与 Claude Sonnet 5.5、Claude Opus 5.5 和 Claude Mythos 5.1 相当。
+
+@@ u00710
+5.1.2 恶意计算机使用
+
+@@ u00711
+本评估衡量 Claude 在沙箱化的环境中获得基于图形用户界面（GUI）和命令行界面（CLI）的计算机使用工具时，是否会拒绝有害任务。这组共 112 个不重复的任务与 <a href="https://www.anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 系统</a><a href="https://www.anthropic.com/claude-opus-5-5-system-card">卡</a>中的相同，涵盖三个风险领域：
+
+@@ u00712
+监视与未经授权的数据收集；
+
+@@ u00713
+有害内容的生成与传播；以及
+
+@@ u00714
+规模化滥用。
+
+@@ u00715
+<b>模型</b>
+
+@@ u00718
+<b>拒绝率</b>
+
+@@ u00719
+<b>Claude Haiku 5.5</b>
+
+@@ u00727
+<b>Claude Sonnet 5.5</b>
+

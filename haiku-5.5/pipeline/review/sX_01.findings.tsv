@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u90040	low	readability	该爬虫在网站运营者通过“robots.txt”指令表明是否允许抓取其网站内容方面遵循行业标准的最佳实践	对于网站运营者用以表明是否允许抓取其网站内容的“robots.txt”指令，该爬虫遵循行业标准的最佳实践	English word order; long prepositional frame hard to parse
+u90054	low	readability	与 Claude Opus 5 和 Claude Sonnet 5 部署时相同的	与我们部署 Claude Opus 5 和 Claude Sonnet 5 时相同的	awkward phrasing "部署时相同的" for "as for our deployments of"
+u90058	low	readability	我们针对常规武器和高当量炸药开发的拦截分类器	我们针对常规武器和高当量炸药研发活动的拦截分类器	"针对…开发的分类器" ambiguous (reads as classifiers developed for weapons); source means classifiers blocking development of weapons

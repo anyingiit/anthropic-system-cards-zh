@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00560	low	readability	不那么令人应接不暇	不那么让人难以承受	"overwhelming" here means emotionally overwhelming, not too much to handle at once
+u00575	low	readability	基于标准基准测试的偏见评估	标准的、基于基准测试的偏见评估	"standard" modifies the evaluation, not the benchmark

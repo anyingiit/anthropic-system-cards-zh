@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00069	medium	consistency	2.4.1 对主张与核心论证的更新	2.4.1 对各项主张及核心论证的更新	TOC entry must match body heading u00294 (s02).
+u00223	low	gloss	2.2 CB 评估（CB evaluations）	(unchanged)	Gloss inside a section heading; glossary keep_en=first, final pass may prefer to place it in body text instead. Not changed.

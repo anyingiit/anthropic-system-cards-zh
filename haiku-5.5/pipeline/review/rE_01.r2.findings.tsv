@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00896	medium	consistency	y 轴在满分 10 分以下被截断	y 轴在最高分 10 以下即被截断	Align y-axis truncation sentence with the dominant rendering used in other audit figure captions
+u00898	low	readability	一系列中等利害程度和高风险场景	一系列中等和高利害程度的场景	"medium- and high-stakes" is one parallel modifier; mixing 利害程度 and 风险 read as two different dimensions
+u00905	medium	terminology	配合某个提示 / 该提示要求	配合某个提示词 / 该提示词要求	"prompt" rendered as 提示词 consistently with 系统提示词/提示词注入 in the same list
+u00903	low	gloss	（通常通过系统提示词（system prompt）给出）	(unchanged)	First-use gloss nested inside parentheses reads awkwardly; final gloss pass may prefer moving it or dropping if system prompt was glossed earlier in chapter 6

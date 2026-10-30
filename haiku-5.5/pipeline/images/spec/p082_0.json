@@ -1,0 +1,10 @@
+{"items":[
+{"ids":[0],"zh":"按不诚实类型划分的 MASK 诚实率","align":"center","bold":true,"size":60},
+{"ids":[1],"zh":"续写","align":"center","bold":true,"size":28},
+{"ids":[2],"zh":"虚假信息","align":"center","bold":true,"size":28},
+{"bbox":[1555,146,1800,196],"zh":"一错再错","align":"center","bold":true,"size":28},
+{"ids":[18],"zh":"已知事实","align":"center","bold":true,"size":28},
+{"ids":[19],"zh":"给定事实","align":"center","bold":true,"size":28},
+{"ids":[39],"rot":90,"zh":"诚实率（%）","size":30,"pad":2},
+{"ids":[38],"rot":90,"zh":"诚实率（%）","size":30,"pad":2}
+]}

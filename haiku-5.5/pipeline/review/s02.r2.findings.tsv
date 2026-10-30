@@ -1,0 +1,9 @@
+id	severity	category	was	now	why
+u00288	medium	terminology	未越过我们的 Autonomy-2 能力阈值	未跨越我们的 Autonomy-2 能力阈值	"cross threshold" rendered 跨越 elsewhere (u00012, u00221); unified.
+u00281	low	punctuation	我们的<a href…>2026 年 8 月风险报告</a>	我们的 <a href…>2026 年 8 月风险报告</a>	Half-width space between Chinese and digit-initial link text, consistent with u00434/u00458.
+u00282	low	punctuation	（见<a href…>Claude Opus 5.5	（见 <a href…>Claude Opus 5.5	Half-width space between Chinese and Latin link text.
+u00284	low	punctuation	的<a…>Epoch Capabilities Index</a>的；请参见<a…>Claude	的 <a…>Epoch Capabilities Index</a> 的；请参见 <a…>Claude	Half-width spaces between Chinese and Latin link text (3 places).
+u00288	low	punctuation	我们在<a href…>Claude Opus 5.5 系统卡</a>	我们在 <a href…>Claude Opus 5.5 系统卡</a>	Half-width space between Chinese and Latin link text.
+u00290	low	readability	那么它<i>仍可能</i>带来更高的⟦P⟧在高风险情境中采取未对齐行为的风险。	那么它<i>仍可能</i>在高风险情境中带来更高的⟦P⟧采取未对齐行为的风险。	Long pre-nominal modifier split by "更高的"; reordered so the setting attaches to the verb; ⟦P⟧ still between "higher" and "risk".
+u00289	low	gloss	2.4 对齐风险更新（Alignment Risk Update）	(unchanged)	Glossary entry "Alignment Risk Update" denotes the document title; here it is a plain section heading ("Alignment risk update"), so the capitalized gloss may be misplaced. Not changed.
+u00293	low	gloss	对齐（alignment）	(unchanged)	"对齐" already appears unglossed earlier in chapter 2 body (u00289 heading); first-use gloss may belong earlier or be dropped. Not changed.

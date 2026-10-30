@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01289	low	readability	Claude Opus 4.6 作为评分模型。	由 Claude Opus 4.6 担任评分模型。	sentence lacked a verb; reads as a fragment

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00868	low	consistency	内部一致程度	内部一致性	Align with u00974 and glossary "internal consistency" (内部一致性).
+u00859	low	gloss	安全与对齐（alignment）方面的关键发现	(unchanged)	First-use gloss of alignment sits in a 6.1.2 heading although 对齐 already appears unglossed in the chapter 6 heading; final pass should place it at first body use.

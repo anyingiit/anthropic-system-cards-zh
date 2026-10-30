@@ -1,0 +1,36 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "间接提示词注入鲁棒性：Gray Swan IPI 基准测试",
+   "align": "center",
+   "bold": true,
+   "size": 44
+  },
+  {
+   "bbox": [
+    946,
+    92,
+    1103,
+    114
+   ],
+   "zh": "越低越好",
+   "align": "center",
+   "size": 20
+  },
+  {
+   "bbox": [
+    0,
+    280,
+    22,
+    717
+   ],
+   "rot": 90,
+   "zh": "k 次尝试内成功的概率（%）",
+   "align": "center",
+   "size": 21
+  }
+ ]
+}

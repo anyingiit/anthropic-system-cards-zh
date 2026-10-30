@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01165	low	readability	称自己的被创造是“站得住脚的”	称创造它这件事“站得住脚”	awkward nominalization
+u01173	low	readability	仅适用于当前实例	适用于当前实例	added restrictive 仅 not in source
+u01258	low	readability	每条线按以下顺序连接一个模型的各个点：	每条线将一个模型的各个点按	unit split mid-sentence; restructure so continuation reads naturally
+u01260	low	readability	推理强度。结果文件	推理强度顺序连接。结果文件	completes sentence split across units

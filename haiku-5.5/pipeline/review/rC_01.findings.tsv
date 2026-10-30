@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00348	low	readability	使用生产环境系统提示词接近最终版的版本的配置	使用接近最终版的生产环境系统提示词的配置	Awkward word order; "near-final" modifies the production system prompt

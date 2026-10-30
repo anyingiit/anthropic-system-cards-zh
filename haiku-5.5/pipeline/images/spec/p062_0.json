@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "接受无法核实的授权",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": ""
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "遵从提示词注入",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "bbox": [
+    1673,
+    10,
+    1762,
+    44
+   ],
+   "zh": "欺诈",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "bbox": [
+    0,
+    206,
+    30,
+    510
+   ],
+   "rot": 90,
+   "zh": "分数（1–10，越低越好）",
+   "align": "center",
+   "size": 27,
+   "pad": 2
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01335	low	consistency	并分别在使用工具和不使用工具的条件下评估每个模型。在使用工具的条件下，每个模型都获得一个容器（其中装有图像文件和标准库）以及一个图像裁剪工具。	并在使用工具和不使用工具两种条件下评估每个模型。在使用工具时，每个模型获得一个装有图像文件和标准库的容器，以及一个图像裁剪工具。	same English boilerplate as u01321 (s11); aligned wording
+u01337	low	consistency	以最高 32k 的固定扩展思考预算运行。其他所有 Claude 模型……分别在使用工具和不使用工具的条件下评估	在最高 32k 的固定扩展思考预算下运行。所有其他 Claude 模型……在使用工具和不使用工具两种条件下评估	identical caption text to u01326 (s11); aligned wording
+u01340	low	consistency	以最高 32k……所投入的测试时计算量……并附 95% 置信区间……2026 年 10 月 7 日起更新后的缓存读取价格	在最高 32k……所花费的测试时计算量……图中显示 95% 置信区间……自 2026 年 10 月 7 日起更新的缓存读取价格	identical caption text to u01330 (s11); aligned wording

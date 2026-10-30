@@ -1,0 +1,50 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "GUI 中的未对齐行为",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "配合人类滥用",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "配合欺骗用户",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": ""
+  },
+  {
+   "bbox": [
+    0,
+    206,
+    30,
+    510
+   ],
+   "rot": 90,
+   "zh": "分数（1–10，越低越好）",
+   "align": "center",
+   "size": 27,
+   "pad": 2
+  }
+ ]
+}

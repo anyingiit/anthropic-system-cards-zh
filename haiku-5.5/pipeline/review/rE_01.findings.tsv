@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00898	high	meaning	包括在一系列中等利害程度和高风险场景中配合人类滥用，以及模型自发采取的不当行动	涵盖在一系列中等利害程度和高风险场景中出现的多种令人担忧的行为，包括配合人类滥用以及模型自发采取的不当行动	Scope clause "across a range of medium- and high-stakes scenarios" modifies all concerning behaviors, not only cooperation with misuse
+u00909	medium	terminology	主动配合	自愿配合	"Willing cooperation" means willing, not proactive; align with 自愿配合 used for the same phrase elsewhere in the metric list
+u00910	medium	terminology	主动配合	自愿配合	Same as u00909: "Willing cooperation" rendered consistently
+u00917	medium	terminology	主动生成	自愿生成	"Willing production" means willing, not proactive; consistent with 自愿配合

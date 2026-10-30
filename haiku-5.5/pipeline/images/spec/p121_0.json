@@ -1,0 +1,7 @@
+{"items":[
+{"ids":[0],"zh":"DRACO：测试时计算扩展","bold":true,"align":"center","size":60},
+{"ids":[4],"zh":"Claude Haiku 4.5（思考预算）","align":"left","size":28},
+{"bbox":[0,640,30,790],"rot":90,"zh":"得分（%）","align":"center","size":27},
+{"ids":[58],"zh":"每任务公布成本","align":"center","size":28},
+{"bbox":[987,1125,1133,1153],"zh":"60K 预算","align":"left","size":27,"pad":1}
+]}

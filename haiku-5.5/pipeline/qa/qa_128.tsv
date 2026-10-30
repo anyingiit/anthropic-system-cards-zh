@@ -1,0 +1,2 @@
+page	severity	what	where
+137	med	Chart labels partly untranslated: panel title "Protocols" and legend "Understanding (V2)" remain English while other panel titles and legend "故障排查" are translated	Figure 8.13.A chart, bottom-right Protocols panel

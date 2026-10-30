@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00520	low	readability	也更不可能告诉处于危机中的用户	也更少告诉处于危机中的用户	“更不可能” reads as “even less possible”; source is a frequency comparison (less likely to tell)
+u00523	low	readability	并未因提示而发生有意义的变化	并未因提示词调整而发生有意义的变化	“with prompting” refers to the system prompt changes; bare “提示” is vague
+u00561	medium	consistency	添加同等的保护措施	添加同等的防护措施	“protections” rendered 防护措施 elsewhere in this stretch (u00749, u00750)

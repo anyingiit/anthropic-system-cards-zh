@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01183	medium	terminology	“Anthropic 资深员工”启发式	“Anthropic 资深员工”启发法	Glossary: senior Anthropic employee heuristic = 启发法
+u01267	medium	terminology	互联网出站访问	互联网出站流量	Glossary: egress = 出站流量
+u01264	low	accuracy-minor	GPU 性能优化工作	GPU 性能相关工作	Source says "GPU performance work"; "optimization" was added

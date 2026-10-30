@@ -1,0 +1,27 @@
+{
+"items": [
+{
+"ids": [
+0
+],
+"zh": "OSWorld 2.1（离线子集）：价格与得分",
+"bold": true,
+"align": "center"
+},
+{
+"ids": [
+30
+],
+"zh": "每任务平均成本（美元，对数刻度）",
+"align": "center"
+},
+{
+"ids": [
+31
+],
+"zh": "部分得分（%）",
+"rot": 90,
+"align": "center"
+}
+]
+}

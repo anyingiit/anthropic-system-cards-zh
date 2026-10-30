@@ -1,0 +1,6 @@
+{"items":[
+{"bbox":[176,180,320,206],"zh":"使用工具","align":"left","size":28},
+{"ids":[13],"zh":"不使用工具","align":"left","size":28},
+{"ids":[51],"rot":90,"zh":"准确率（%）","align":"center","size":27},
+{"ids":[50],"zh":"每任务成本（美元，对数刻度）","align":"center","size":28}
+]}

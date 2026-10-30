@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u90055	low	readability	针对网络安全滥用，我们部署了针对特定有害网络活动的拦截分类器	针对网络安全滥用，我们部署了以特定有害网络活动为目标的拦截分类器	repeated 针对 in one sentence
+u90056	low	gloss	前沿大语言模型（LLM）	(unchanged)	large language model already glossed in u90038 within chapter 1; LLM gloss here likely redundant for final gloss pass
+u90047	low	gloss	前沿合规框架（Frontier Compliance Framework）（FCF）	(unchanged)	double parentheses from gloss + source (FCF); final pass may merge to （Frontier Compliance Framework，FCF） if anchor placement allows
+u90054	low	gloss	回退模型	(unchanged)	fallback is keep_en=first; first ch1 occurrence (u90054) has no gloss - final pass to decide

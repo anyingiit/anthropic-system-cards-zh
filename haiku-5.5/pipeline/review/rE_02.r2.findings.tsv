@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00947	medium	consistency	y 轴在最高分 10 以下处被截断；报告的得分…次调查（会话）的平均值；数值越低表示；本图所有图表；仅在适用的	y 轴在最高分 10 以下即被截断；所报告的得分…次调查的平均值；数值越低，表示；本图中所有图表；仅在其适用的	Same boilerplate caption as Figure 6.2.1.A (u00891/u00896); unified wording and removed stray glossary label 会话 from 调查

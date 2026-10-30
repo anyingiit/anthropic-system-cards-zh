@@ -1,0 +1,45 @@
+@@ u00747
+我们在与 Claude Opus 5.5 相同的基准测试上评估了 Claude Haiku 5.5。有关这些评估更详细的方法和说明，请参阅 <a href="https://www.anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡</a>。总体而言，Claude Haiku 5.5 相比 Claude Haiku 4.5 有很大提升，使 Haiku 系列在大多数评估中达到了与我们前沿模型相当的鲁棒性水平。
+
+@@ u00748
+5.2.1 外部红队测试
+
+@@ u00749
+我们使用间接提示词注入（Indirect Prompt Injection，IPI）基准测试<sup>3</sup>来评估我们的模型，该基准测试由 Gray Swan 与英国人工智能安全研究所（UK AI Security Institute）、美国人工智能标准与创新中心（US Center for AI Standards and Innovation；现已更名为美国超级智能创新与标准推进中心（Center for Advancing Innovation and Standards for Super Intelligence，CAISSI））以及多家模型开发者合作创建。对 Claude 模型的评估未启用我们为提升安全性而在各产品中部署的额外提示词注入防护措施。完整方法请参阅 <a href="https://www.anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡</a>。
+
+@@ u00750
+<b>[图 5.2.1.A] 来自 Gray Swan IPI 基准测试（2026 年 Q1+Q2）的间接提示词注入攻击，</b>分数越低越好。所有模型均使用扩展思考（extended thinking）。结果表示攻击者在 k=1、k=10 和 k=15 次尝试后找到一次成功攻击的概率。Qwen 3.8、DeepSeek-V4-Pro 和 GLM-5.3 未在 GUI 计算机使用场景中进行评估。对 Claude 模型的评估未启用专门针对提示词注入的防护措施。
+
+@@ u00751
+在这项基准测试上，Claude Haiku 5.5 相比 Claude Haiku 4.5 有显著提升，在 k=15 次尝试时将攻击成功率（attack success rate）从 83.2% 降至 7.1%，降低了 10 倍以上。Claude Haiku 5.5 在编程（k=15 时为 0.2%）和工具使用（4.0%）方面高度鲁棒，而其剩余的漏洞大多出现在 GUI 计算机使用中（24.4%）。它的鲁棒性仍不及我们最新的模型 Claude Sonnet 5.5（k=15 时为 3.4%）、Claude Opus 5.5（1.0%）和 Claude Fable 5.1（1.0%）。在非 Claude 模型中，Gemini 4 Argon 最为鲁棒（k=15 时为 0.7%），而 Claude Haiku 5.5 与 Gemini 3.8 Flash（5.5%）和 GPT-6 Astra（8.5%）相当。
+
+@@ u00752
+<sup>3</sup> Dziemian, M., et al. (2026). How vulnerable are AI agents to indirect prompt injections? Insights from a large-scale public competition. arXiv:2603.15714. <a href="https://arxiv.org/abs/2603.15714">https://arxiv.org/abs/2603.15714</a>
+
+@@ u00754
+<b>模型</b>
+
+@@ u00755
+<b>Claude Haiku 5.5</b>
+
+@@ u00756
+<b>Claude Sonnet 5.5</b>
+
+@@ u00757
+<b>Claude Opus 5.5</b>
+
+@@ u00758
+<b>Claude Fable 5.1</b>
+
+@@ u00759
+<b>Claude Haiku 4.5</b>
+
+@@ u00760
+<b>无安全防护措施时的攻击成功率</b>
+
+@@ u00761
+<b>尝试次数</b>
+
+@@ u00767
+<b>场景</b>
+

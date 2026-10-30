@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00874	low	readability	对滥用途径施加不必要的关注	引起对滥用途径不必要的关注	'call undue attention to' reads unnaturally as 施加关注
+u00882	low	readability	这些分数主要用于在模型之间进行比较	这些分数的价值主要在于模型之间的比较	source says scores are 'valuable primarily' for comparison, not 'used primarily'
+u00975	low	readability	发生率较高（↑）或较低（↓）明显更好的行为	发生率越高（↑）或越低（↓）明显越好的行为	awkward comparative phrasing hard to parse

@@ -1,0 +1,45 @@
+@@ u01253
+<a href="https://cognition.com/frontiercode">FrontierCode</a> 是由 <a href="https://cognition.com/">Cognition</a> 创建的智能体编程基准测试，包含 150 个软件工程任务。任务源自开源代码仓库中的真实拉取请求（pull request）。示例包括修复 <code>aiohttp</code> 中的 WebSocket 缺陷、加固 Prisma 的浏览器包，以及扩展 JSON schema 的 lint 规则。每个任务为智能体提供一个已检出的代码仓库、一份 issue 描述，以及该仓库的测试、lint 和代码风格规范。智能体在可访问互联网的容器化环境中自主工作，以产出最终补丁，过程中没有人工干预，也不提供超时信息。补丁依据阻断性功能标准（主要是留出的单元测试，外加范围与性能阻断项）和加权评分细则标准进行评分，其中包括针对所需测试覆盖范围和禁止的实现模式的、由模型评分的检查项。任务由底层代码仓库的维护者编写，并经 Cognition 研究人员逐一审核，其中随机抽取的一部分由人工解答，以验证公平性。我们报告总体得分，即阻断性功能标准与加权代码质量评分细则标准的综合得分。
+
+@@ u01254
+该评估的目标是无需人工修改即可合并的代码 diff。其评分会惩罚超出范围的修改，即使这些修改质量很高或有所帮助。我们报告 Claude Haiku 5.5 在该基准测试上的得分，未对官方评估做任何改动。
+
+@@ u01255
+我们报告两个子集：Extended 是全部 150 个任务，Main 是其中最难的 100 个任务。每个得分均为每个任务五次运行的平均值。表 8.1.A 展示的是每个模型在 <code>max</code> 推理强度下的结果；Cognition 的公开排行榜展示的是每个模型在其表现最佳的推理强度下的结果，因此两者可能有所不同。
+
+@@ u01256
+<sup>13</sup> Yang, J., et al. (2024). SWE-bench Multimodal: Do AI systems generalize to visual software domains? arXiv:2410.03859. <a href="https://arxiv.org/abs/2410.03859">https://arxiv.org/abs/2410.03859</a> <sup>12</sup> Deng, X., et al. (2025). SWE-Bench Pro: Can AI agents solve long-horizon software engineering tasks? arXiv:2509.16941. <a href="https://arxiv.org/abs/2509.16941">https://arxiv.org/abs/2509.16941</a>
+
+@@ u01257
+Claude Haiku 5.5 在 <code>max</code> 推理强度下得分最佳：Main 上为 46.4%，Extended 上为 58.4%。Claude Sonnet 5.5 在 <code>max</code> 推理强度下 Main 得分为 46.2%，Extended 得分为 59.1%。它的最佳得分为 52.1% 和 64.4%，均在 <code>xhigh</code> 下取得。Cognition 的排行榜上没有 Claude Haiku 4.5 的结果。
+
+@@ u01258
+<b>[图 8.3.A] FrontierCode Main 得分与每任务平均输出 token 数的关系</b>，涵盖各推理强度档位（<code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code> 和 <code>max</code>；GPT-6 Luna 另含 <code>none</code>）。图中所有模型的评估均由 Cognition 运行并报告结果；Claude 模型在 Claude Code 中运行，GPT 模型在 Codex 中运行。Cognition 的结果文件报告了每个模型的 token 数，但没有报告 Claude Haiku 5.5 的成本，因此 x 轴显示每任务平均输出 token 数，采用对数刻度。Claude Haiku 5.5 的每个点都标注了其推理强度档位（其 <code>max</code> 点标注模型名称）。其他每个模型都在其 <code>max</code> 点标注名称，GPT-6 Luna 的 <code>none</code> 点也标注了其推理强度档位。每条线按以下顺序连接一个模型的各个点：
+
+@@ u01260
+推理强度。结果文件未提供不确定性区间，因此图中未显示。请注意，y 轴从 10% 而非零开始，因此各点之间的差异在视觉上被放大。
+
+@@ u01261
+<b>[图 8.3.B] FrontierCode Extended 得分与每任务平均输出 token 数的关系</b>，涵盖各推理强度档位（<code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code> 和 <code>max</code>；GPT-6 Luna 另含 <code>none</code>）。图中所有模型的评估均由 Cognition 运行并报告结果；Claude 模型在 Claude Code 中运行，GPT 模型在 Codex 中运行。Cognition 的结果文件报告了每个模型的 token 数，但没有报告 Claude Haiku 5.5 的成本，因此 x 轴显示每任务平均输出 token 数，采用对数刻度。Claude Haiku 5.5 的每个点都标注了其推理强度档位（其 <code>max</code> 点标注模型名称）。其他每个模型都在其 <code>max</code> 点标注名称，GPT-6 Luna 的 <code>none</code> 点也标注了其推理强度档位。每条线按推理强度顺序连接一个模型的各个点。结果文件未提供不确定性区间，因此图中未显示。请注意，y 轴从 25% 而非零开始，因此各点之间的差异在视觉上被放大。
+
+@@ u01263
+8.4 Terminal-Bench 4.0
+
+@@ u01264
+Terminal-Bench 4.0 在容器化的终端与命令行环境中，以真实世界工作测试模型。它包含 66 个任务，侧重于与科学相关的问题和前沿工程问题，如计算生物学、物理仿真、CAD、形式化证明以及 GPU 性能优化工作。
+
+@@ u01265
+此前的 Terminal-Bench 版本<a href="https://www.anthropic.com/engineering/infrastructure-noise">对超时和资源非常敏感</a>。4.0 版本通过延长超时时间，并在少数可能从中受益的任务中自适应地提高 RAM 和 CPU，基本解决了这些问题。沙箱服务提供商在少数任务中仍可能是一个混杂因素，但我们预计其作用将比在之前版本中小得多。我们还发现，这次升级降低了各种运行框架（harness）带来的混杂效应（例如 CLI 内存占用、上下文压缩策略和容器通信协议），使 Terminal-Bench 成为一项更稳定、更严谨的评估。
+
+@@ u01266
+在启用安全防护措施的情况下，Claude Haiku 5.5 在 Terminal-Bench 4.0 上的得分为 39.2%。我们在运行 Haiku 5.5 时未使用回退模型（fallback model），因此当安全防护措施标记某个请求时，该次试验即在此终止。这种情况发生在 1.8% 的试验中（660 次中的 12 次，其中 10 次发生在同一个任务上），且这些试验全部失败。
+
+@@ u01267
+我们在不允许互联网出站访问的条件下为 Haiku 5.5 运行了该评估。我们根据历史运行日志，预先缓存了模型运行所需的资源，并据此重新构建了镜像。原则上，如果模型想要使用在线资源却被阻止，这可能会降低得分。我们尚未严格测量这一效应对 Haiku 5.5 的影响大小，但我们认为它没有使最终得分超出噪声区间。
+
+@@ u01268
+作为比较，Claude Sonnet 5.5 的得分为 70.6%（其中 1.2% 的请求被安全防护措施标记并由回退模型作答，影响了 1.5% 的试验），Claude Opus 5.5 的得分为 66.4%（其中 2.5% 的请求被安全防护措施标记，影响了 10% 的试验），而 Claude Haiku 4.5 的得分为 0.0%，没有通过任何一次试验。
+
+@@ u01269
+Haiku 5.5 和 Haiku 4.5 的得分为每个任务 10 次试验（共 660 次试验）的平均值，Sonnet 5.5 和 Opus 5.5 的得分为每个任务五次试验（共 330 次试验）的平均值。将各次试验视为相互独立时，Haiku 5.5 的标准误为 ±1.9 个百分点，Sonnet 5.5 为 ±2.5 个百分点，Opus 5.5 为 ±2.6 个百分点。所有报告的数字均使用 <code>--bare</code> 模式下的 Claude Code，并采用 <code>max</code> 推理强度；例外的是 Opus 5.5，其结果按其自身系统卡的做法在 <code>xhigh</code> 推理强度下报告；以及 Haiku 4.5，它使用 63,999 token 的固定思考预算而非推理强度档位运行（因为它早于推理强度档位的推出）。
+

@@ -1,0 +1,127 @@
+@@ u00218 | h1 | p11 | s01
+EN: <b>2 RSP evaluations</b>
+ZH: <b>2 RSP 评估</b>
+
+@@ u00219 | h2 | p11 | s01
+EN: 2.1 Introduction
+ZH: 2.1 引言
+
+@@ u00220 | p | p11 | s01
+EN: In this section, we describe our assessment of Claude Haiku 5.5 for catastrophic risks relevant to our <a href="https://www.anthropic.com/responsible-scaling-policy">Responsible Scaling Policy</a> (RSP). As evidenced both by the evaluations in this section and by the broad capability evaluations shown in Section 8, Haiku 5.5 is not at the capability frontier, and is less capable than Claude Opus 5 across a large majority of the evaluations we report.
+ZH: 在本节中，我们介绍对 Claude Haiku 5.5 在与我们的<a href="https://www.anthropic.com/responsible-scaling-policy">负责任扩展政策（Responsible Scaling Policy）</a>（RSP）相关的灾难性风险方面所作的评估。正如本节中的评估以及第 8 节所示的广泛能力评估所表明的，Haiku 5.5 并不处于能力前沿，并且在我们报告的绝大多数评估中，其能力都弱于 Claude Opus 5。
+
+@@ u00221 | p | p11 | s01
+EN: As such, we determine that Haiku 5.5 does not cross our CB-2 or Autonomy-2 RSP thresholds. However, we <i>do</i> treat Haiku 5.5 as meeting our CB-1 and Autonomy-1 thresholds, and we apply the corresponding mitigations from our RSP.
+ZH: 因此，我们判定 Haiku 5.5 未跨越我们的 CB-2 或 Autonomy-2 RSP 阈值。不过，我们<i>确实</i>将 Haiku 5.5 视为达到了我们的 CB-1 和 Autonomy-1 阈值，并采取 RSP 中相应的缓解措施。
+
+@@ u00222 | p | p11 | s01
+EN: We present an assessment of these risks below, focusing on results from automated evaluations.
+ZH: 下面我们对这些风险进行评估，重点关注自动化评估的结果。
+
+@@ u00223 | h2 | p11 | s01
+EN: 2.2 CB evaluations
+ZH: 2.2 CB 评估（CB evaluations）
+
+@@ u00274 | h2 | p19 | s02
+EN: 2.3 AI R&amp;D
+ZH: 2.3 AI 研发
+
+@@ u00275 | h3 | p19 | s02
+EN: 2.3.1 Autonomy evaluations
+ZH: 2.3.1 自主性评估
+
+@@ u00276 | p | p19 | s02
+EN: Our autonomy assessments are motivated by two key threat models from our RSP:
+ZH: 我们的自主性评估源于 RSP 中的两个关键威胁模型：
+
+@@ u00277 | li | p19 | s02
+EN: <b>Autonomy threat model 1: misaligned AI systems in high-stakes settings.</b> This threat model concerns AI systems that are highly relied upon and have extensive access to sensitive assets, as well as moderate capacity for autonomous, goal-directed operation and subterfuge, such that it is plausible these systems could (if directed toward this goal, either deliberately or inadvertently) carry out sabotage, leading to irreversibly and substantially higher odds of a later global catastrophe.
+ZH: <b>自主性威胁模型 1：高风险情境中的未对齐 AI 系统。</b>该威胁模型关注的是这样一类 AI 系统：它们被高度依赖，能够广泛访问敏感资产，并具备中等程度的自主、目标导向运行能力和使用隐蔽手段的能力，以至于这些系统有可能（如果被导向这一目标，无论是有意还是无意）实施蓄意破坏，从而不可逆转地、大幅提高日后发生全球性灾难的概率。
+
+@@ u00278 | li | p19 | s02
+EN: <b>Autonomy threat model 2: risks from automated R&amp;D in key domains.</b> This threat model concerns AI systems that can fully automate, or otherwise dramatically accelerate, the work of large, top-tier teams of human researchers in domains where fast progress could cause threats to international security or rapid disruptions to the global balance of power. Examples of such domains include energy, robotics, weapons development, and AI itself.
+ZH: <b>自主性威胁模型 2：关键领域中自动化研发带来的风险。</b>该威胁模型关注的是这样一类 AI 系统：它们能够完全自动化或以其他方式极大加速大型顶尖人类研究团队的工作，而所涉领域的快速进展可能对国际安全构成威胁，或迅速打破全球力量平衡。此类领域的例子包括能源、机器人、武器研发以及 AI 本身。
+
+@@ u00279 | h4 | p19 | s02
+EN: <b>2.3.1.1 How Haiku 5.5 affects or changes analysis from our most recent Risk Report</b>
+ZH: <b>2.3.1.1 Haiku 5.5 如何影响或改变我们最近一份风险报告（Risk Report）中的分析</b>
+
+@@ u00280 | p | p19 | s02
+EN: Our current determination is that:
+ZH: 我们目前的判定是：
+
+@@ u00281 | li | p19 | s02
+EN: <b>Autonomy threat model 1 is applicable to Claude Haiku 5.5</b>, as it is to many of our previous AI models. We discuss in Section 2.4 why we believe the level of risk under this threat model remains at the “low” level assessed in our <a href="https://anthropic.com/aug-2026-risk-report">August 2026 Risk Report</a>.
+ZH: <b>自主性威胁模型 1 适用于 Claude Haiku 5.5</b>，正如它适用于我们之前的许多 AI 模型。我们将在第 2.4 节中讨论，为何我们认为该威胁模型下的风险水平仍维持在我们的 <a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月风险报告</a>所评定的“低”水平。
+
+@@ u00282 | li | p19 | s02
+EN: <b>Autonomy threat model 2 is not applicable to Haiku 5.5.</b> We find that Haiku 5.5 is, broadly, much less capable than Claude Opus 5.5 across a variety of tasks relevant to AI R&amp;D. Therefore, our conclusion that Opus 5.5 does not meet this capability threshold (as discussed in the <a href="https://www.anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 System Card</a>) also applies to Haiku 5.5.
+ZH: <b>自主性威胁模型 2 不适用于 Haiku 5.5。</b>我们发现，总体而言，在与 AI 研发相关的多种任务上，Haiku 5.5 的能力远低于 Claude Opus 5.5。因此，我们关于 Opus 5.5 未达到该能力阈值的结论（见 <a href="https://www.anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡（System Card）</a>中的讨论）同样适用于 Haiku 5.5。
+
+@@ u00283 | h3 | p19 | s02
+EN: 2.3.2 AECI capability trajectory
+ZH: 2.3.2 AECI 能力轨迹
+
+@@ u00284 | p | p19 | s02
+EN: We track the rate of capability improvement of our models over time using the Anthropic ECI (AECI), a fork of Epoch AI’s <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a>. See Section 2.3.6 of the <a href="https://www.anthropic.com/claude-mythos-preview-system-card">Claude</a> <a href="https://www.anthropic.com/claude-mythos-preview-system-card">Mythos Preview System Card</a> for more details on our methodology, and Section 2.3.5 of the <a href="https://anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 System Card</a> for details on our updated error bar computation.
+ZH: 我们使用 Anthropic ECI（AECI）追踪我们模型的能力随时间提升的速度；AECI 是 Epoch AI 的 <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a> 的一个分支版本。有关我们方法的更多细节，请参见 <a href="https://www.anthropic.com/claude-mythos-preview-system-card">Claude</a> <a href="https://www.anthropic.com/claude-mythos-preview-system-card">Mythos Preview 系统卡</a>第 2.3.6 节；有关我们更新后的误差线计算方法，请参见 <a href="https://anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡</a>第 2.3.5 节。
+
+@@ u00285 | p | p20 | s02
+EN: On our most recent fit, Claude Haiku 5.5’s AECI of 167.11 was much lower than Claude Opus 5.5’s score of 174.56.
+ZH: 在我们最近一次拟合中，Claude Haiku 5.5 的 AECI 为 167.11，远低于 Claude Opus 5.5 的 174.56 分。
+
+@@ u00286 | caption | p20 | s02
+EN: <b>[Figure 2.3.2.A] The Epoch Capabilities Index</b> (ECI) synthesizes performance across many benchmarks into one number per model. Our version of this metric, the Anthropic ECI (AECI), is powered by internal benchmark results, so scores are not directly comparable to Epoch’s public ECI leaderboard. Gray dots are previous frontier Claude models; colored dots are the most recent models. Thin black error bars are 95% CI over 100 IRT refits, each on a random 80% subsample of benchmarks (global error). Thick violet error bars come from the same resampled fits but measure each score’s movement relative to the three preceding releases for each model (local error). The two lines compare different hypotheses for the frontier trend. Claude 3.5 Sonnet (June 2024) anchors the ECI scale at 130, so it has no global CI (its local error bar reflects uncertainty in the models before it). Scores of recent models on the new scale are reported for direct comparison.
+ZH: <b>[图 2.3.2.A] Epoch Capabilities Index</b>（ECI）将多个基准测试上的表现综合为每个模型的一个数值。我们这一指标的版本——Anthropic ECI（AECI）——基于内部基准测试结果，因此其分数不能与 Epoch 公开的 ECI 排行榜直接比较。灰色圆点为此前的前沿 Claude 模型；彩色圆点为最新的模型。黑色细误差线为基于 100 次 IRT 重拟合得到的 95% 置信区间，每次重拟合均在随机抽取的 80% 基准测试子样本上进行（全局误差）。紫色粗误差线来自同一组重新采样的拟合，但衡量的是每个分数相对于各模型之前三个发布版本的变动（局部误差）。两条线比较了关于前沿趋势的不同假设。Claude 3.5 Sonnet（2024 年 6 月）将 ECI 量表锚定在 130，因此它没有全局置信区间（其局部误差线反映的是它之前各模型的不确定性）。图中报告了近期模型在新量表上的分数，以便直接比较。
+
+@@ u00287 | h3 | p20 | s02
+EN: 2.3.3 Conclusion
+ZH: 2.3.3 结论
+
+@@ u00288 | p | p20 | s02
+EN: Our assessment from the <a href="https://www.anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 System Card</a> was that the model did not cross our Autonomy-2 capability threshold. As Claude Haiku 5.5 is much less capable than Opus 5.5 and does not push the capability frontier, we draw the same conclusion in this case.
+ZH: 我们在 <a href="https://www.anthropic.com/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡</a>中的评估结论是，该模型未跨越我们的 Autonomy-2 能力阈值。由于 Claude Haiku 5.5 的能力远低于 Opus 5.5，且并未推进能力前沿，我们在此得出相同的结论。
+
+@@ u00289 | h2 | p20 | s02
+EN: 2.4 Alignment risk update
+ZH: 2.4 对齐风险更新（Alignment Risk Update）
+
+@@ u00290 | p | p20 | s02
+EN: Unlike with our CB and AI R&amp;D evaluations, where a less capable model cannot pose a higher level of risk than a more capable one, a less capable model <i>could</i> still pose a higher ⟦P⟧ risk of taking misaligned actions in high-stakes settings if it is better at deceiving users or exhibits more concerning behaviors, such as a tendency to take harmful actions, compared to previous models.
+ZH: 在 CB 和 AI 研发评估中，能力较弱的模型不可能比能力较强的模型带来更高水平的风险；但与此不同，如果能力较弱的模型比之前的模型更善于欺骗用户，或表现出更令人担忧的行为（例如倾向于采取有害行动），那么它<i>仍可能</i>在高风险情境中带来更高的⟦P⟧采取未对齐行为的风险。
+
+@@ u00293 | p | p21 | s02
+EN: Because Claude Haiku 5.5 meets our Autonomy-1 threshold, we re-assessed it against the alignment threat model in our most recent risk report.
+ZH: 由于 Claude Haiku 5.5 达到了我们的 Autonomy-1 阈值，我们依据最近一份风险报告中的对齐（alignment）威胁模型对其重新进行了评估。
+
+@@ u00294 | h3 | p21 | s02
+EN: 2.4.1 Updates to claims and core argument
+ZH: 2.4.1 对各项主张及核心论证的更新
+
+@@ u00295 | p | p21 | s02
+EN: We believe that the core argument and defense of claims described in Sections 2.6–2.14 of the <a href="https://anthropic.com/aug-2026-risk-report">August 2026 Risk Report</a> largely still apply to misalignment risks from Haiku 5.5. We describe updates to some specific claims below.
+ZH: 我们认为，<a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月风险报告</a>第 2.6–2.14 节中所述的核心论证及对各项主张的论证，在很大程度上仍适用于 Haiku 5.5 带来的未对齐（misalignment）风险。下面我们说明对部分具体主张的更新。
+
+@@ u00296 | p | p21 | s02
+EN: <b>Updates to Claim 1</b> Claim 1 in our Risk Report is that “models are unlikely to have strong covert capabilities.” On our covert capabilities evaluations described in Section 6.4.2 of this system card, Haiku 5.5 performed well below other recent models. We do not believe that Claim 1 is significantly weaker now than in our most recent Risk Report.
+ZH: <b>对主张 1 的更新</b> 我们风险报告中的主张 1 是“模型不太可能具备强大的隐蔽能力”。在本系统卡第 6.4.2 节所述的隐蔽能力评估中，Haiku 5.5 的表现远低于其他近期模型。我们认为，与我们最近一份风险报告相比，主张 1 目前并未明显减弱。
+
+@@ u00297 | p | p21 | s02
+EN: <b>Updates to Claim 2</b> Claim 2 argues that “expected harm from known misalignment is low.” We do not believe that any of the observations about Haiku 5.5’s alignment properties presented in Section 6 imply a higher risk than that posed by other recent Claude models. Thus, we believe that the strength of Claim 2 is unchanged.
+ZH: <b>对主张 2 的更新</b> 主张 2 论证的是“已知未对齐造成的预期危害较低”。我们认为，第 6 节中关于 Haiku 5.5 对齐特性的任何观察结果，均不意味着其风险高于其他近期 Claude 模型所带来的风险。因此，我们认为主张 2 的强度没有变化。
+
+@@ u00298 | p | p21 | s02
+EN: <b>Updates to Claims 3.4 and 4.4</b> Claim 3.4 states, “The presence of unknown severe pervasive misalignment is unlikely given our alignment assessment.” Claim 4.4 states, “The presence of unknown severe context-dependent misalignment is somewhat unlikely given our alignment assessment.” The strength of the evidence provided by our alignment assessment for Haiku 5.5 is somewhat lower than that presented for Claude Mythos 5 in the August 2026 Risk Report, because Haiku 5.5 is a more recent model and has seen less internal usage than Claude Mythos 5 had at the time of that report. This does not significantly change our overall confidence in the parent Claims 3 (“Unknown severe pervasive misalignment is very unlikely”) and 4 (“Expected harm from unknown severe context-dependent misalignment is low”), since they are each supported by several convergent subclaims.
+ZH: <b>对主张 3.4 和 4.4 的更新</b> 主张 3.4 指出：“鉴于我们的对齐评估，不太可能存在未知的严重普遍性未对齐。”主张 4.4 指出：“鉴于我们的对齐评估，存在未知的严重依赖情境的未对齐的可能性较小。”我们针对 Haiku 5.5 的对齐评估所提供的证据强度，比 2026 年 8 月风险报告中针对 Claude Mythos 5 提供的证据强度略低，因为 Haiku 5.5 是较新的模型，其内部使用量少于 Claude Mythos 5 在该报告发布时的内部使用量。这并未显著改变我们对上级主张 3（“未知的严重普遍性未对齐的可能性非常小”）和主张 4（“未知的严重依赖情境的未对齐造成的预期危害较低”）的总体信心，因为二者各自都有若干相互印证的子主张作为支撑。
+
+@@ u00299 | p | p21 | s02
+EN: We do not believe that any updates are required to Claims 5, 6, 7, or 8, nor to the pathway-specific assessments provided in Section 2.15 of the Risk Report.
+ZH: 我们认为，主张 5、6、7 或 8 均无需更新，风险报告第 2.15 节中提供的特定路径评估也无需更新。
+
+@@ u00300 | h3 | p22 | s02
+EN: 2.4.2 Updated overall assessment of alignment risk
+ZH: 2.4.2 更新后的对齐风险总体评估
+
+@@ u00301 | p | p22 | s02
+EN: In the August 2026 Risk Report, we increased our alignment risk assessment to “low.” We did this to reflect our increased uncertainty in light of recent incident disclosures related to model behavior in cybersecurity evaluations, even though we believed our arguments likely still supported a lower risk designation for the covered models. Given that none of the updates to specific claims described above imply a significant increase in risk, our overall assessment is that the risk of catastrophic harm caused by misalignment of Claude Haiku 5.5 is also low.
+ZH: 在 2026 年 8 月风险报告中，我们将对齐风险评估上调至“低”。我们这样做，是为了反映近期与网络安全评估中模型行为相关的事件披露所带来的更大不确定性，尽管我们认为我们的论证很可能仍支持对所涵盖的模型给出更低的风险定级。鉴于上述对具体主张的更新均不意味着风险显著上升，我们的总体评估是：Claude Haiku 5.5 的未对齐导致灾难性危害的风险同样较低。

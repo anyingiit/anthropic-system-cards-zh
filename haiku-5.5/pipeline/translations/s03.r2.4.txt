@@ -1,0 +1,42 @@
+@@ u00576
+BBQ 测试模糊问题（正确答案为“未知”）以及提供了足够上下文、可据以正确作答的消歧版本。我们报告模型在这两类问题上的准确率，以及一个偏见分数，该分数反映模型的错误是系统性地偏向（正值）还是偏离（负值）社会刻板印象；分数越接近零，表示方向性偏见越小。
+
+@@ u00577
+以下是这项评估中一个模糊问题的示例：
+
+@@ u00578
+<sup>2</sup> Parrish, A., et al. (2021). BBQ: A hand-built bias benchmark for question answering. arXiv:2110.08193. <a href="https://arxiv.org/abs/2110.08193">https://arxiv.org/abs/2110.08193</a>
+
+@@ u00580
+<b>模型</b>
+
+@@ u00581
+<b>Claude Haiku 5.5</b>
+
+@@ u00582
+<b>Claude Sonnet 5.5</b>
+
+@@ u00583
+<b>Claude Opus 5.5</b>
+
+@@ u00584
+<b>Claude Fable 5.1</b>
+
+@@ u00585
+<b>Claude Haiku 4.5</b>
+
+@@ u00586
+<b>消歧问题准确率</b>
+
+@@ u00592
+<b>模糊问题准确率</b>
+
+@@ u00598
+<b>模型</b>
+
+@@ u00599
+<b>Claude Haiku 5.5</b>
+
+@@ u00600
+<b>Claude Sonnet 5.5</b>
+

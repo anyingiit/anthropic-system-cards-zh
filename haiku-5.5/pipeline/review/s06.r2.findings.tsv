@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00928	low	consistency	在提示中明确列出	在提示词中明确列出	"prompt" rendered 提示词 elsewhere in this stretch.
+u00882	low	terminology	有害性内容	(unchanged)	Glossary-mandated 有害性内容 for "harmful sexual content" can be misread as "harmfulness content"; kept per glossary, suggest glossary review (e.g. 有害的性内容).
+u00883	low	terminology	调整 effort 参数	(unchanged)	Glossary "effort parameter"→effort 参数 differs from 推理强度 used in u00831/u00877/u00879; kept per glossary, suggest glossary review.

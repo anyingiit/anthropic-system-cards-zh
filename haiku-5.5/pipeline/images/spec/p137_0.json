@@ -1,0 +1,14 @@
+{"items":[
+{"ids":[0],"zh":"生命科学能力评估","align":"center","bold":true,"size":60},
+{"ids":[1],"zh":"LatchBio 生物信息学","align":"center","bold":true,"size":30,"maxw":600},
+{"ids":[2],"zh":"形态–分子匹配","align":"center","bold":true,"size":30},
+{"ids":[53],"zh":"药物化学","align":"center","bold":true,"size":30},
+{"ids":[54],"zh":"蛋白质设计","align":"center","bold":true,"size":30},
+{"ids":[98],"zh":"生物医学图像分析","align":"center","bold":true,"size":30},
+{"bbox":[1296,755,1566,788],"zh":"序列生成","align":"left","size":26},
+{"bbox":[1649,752,1842,790],"zh":"文库排序","align":"left","size":26},
+{"bbox":[1298,1311,1506,1344],"zh":"故障排查","align":"left","size":26},
+{"ids":[160],"zh":"得分 (0–1)","rot":90,"align":"center","size":24},
+{"ids":[161],"zh":"得分 (0–1)","rot":90,"align":"center","size":24},
+{"ids":[162],"zh":"得分 (0–1)","rot":90,"align":"center","size":24}
+]}

@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00394	medium	terminology	<b>粗体</b>表示	<b>加粗</b>表示	Glossary: "Bold indicates the highest rate" = 加粗表示最高; matches Table 4.1.1.A
+u00394	low	consistency	单轮良性请求评估结果，涵盖所有测试语言。	单轮良性请求评估结果，所有测试语言。	Match caption pattern of Table 4.1.1.A
+u00394	low	consistency	先前模型的结果可能与此前系统卡	先前模型的结果可能与以往系统卡	Unified recurring caption sentence across batches
+u00398	low	consistency	先前模型的结果可能与此前系统卡	先前模型的结果可能与以往系统卡	Unified recurring caption sentence across batches

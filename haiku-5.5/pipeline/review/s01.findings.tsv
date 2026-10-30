@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00009	low	readability	而用于以文字分析这些评估或其结果的篇幅较少	而以较少篇幅对这些评估或其结果进行文字分析	awkward word order
+u00013	low	readability	网络安全防护措施所触发的活动范围明显小于其他近期发布的模型	网络安全防护措施所触发的活动范围明显小于其他近期发布模型的相应措施	comparison mismatched safeguards vs models
+u00041	low	readability	我们测量了哪些内容	我们测量了什么	align with style guide heading example

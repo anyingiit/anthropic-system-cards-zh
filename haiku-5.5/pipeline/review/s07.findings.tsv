@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01008	low	readability	在受控的测试环境中	在封闭的测试环境中	"contained" means isolated, not controlled
+u01018	low	readability	在上述数值中被低估了	在上述数值中所占权重偏低	"under-weighted" is about weighting, not estimation
+u01020	low	terminology	寻找沙箱中的漏洞	寻找沙箱中的缺口	"holes" kept distinct from glossary vulnerability=漏洞

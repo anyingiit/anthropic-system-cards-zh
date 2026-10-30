@@ -1,0 +1,51 @@
+@@ u01370
+8.11.2 PhysicianBench 结果
+
+@@ u01371
+<b>[图 8.11.2.A] PhysicianBench 是一个公开基准测试，包含 100 项在电子</b>
+
+@@ u01374
+<b>健康记录（EHR）中执行的医生任务。</b>Claude Haiku 5.5 通过了 43.0% 的尝试（每项任务尝试五次）。这比 GPT-6 Luna 的 33.6% 高出 9.4 个百分点（按任务配对的 95% 置信区间为 2.6 至 16.2 个百分点），但远低于 Claude Sonnet 5.5 的 63.2% 和 Claude Opus 5.5 的 68.4%，后者是截至目前 Claude 的最高得分。
+
+@@ u01375
+8.11.3 推理强度与医疗健康任务
+
+@@ u01376
+图 8.11.3.A 展示了各推理强度档位下的得分和响应时间。在 HealthBench Professional 上（每个档位五次运行），Haiku 5.5 的长度校正后得分从 <code>low</code> 推理强度下的 57.9%（原始得分 61.6%）升至 <code>high</code> 下的 61.3%，API 默认档位 <code>medium</code> 为 59.9%；<code>high</code> 与 <code>xhigh</code>（61.0%）之间无法区分。<code>Max</code> 推理强度得分最高，为 64.8%（原始得分 71.0%）；在 10 月 4 日（即较低档位运行的同一天）以 <code>max</code> 进行的十三次重复运行平均得分为 64.2%。从 <code>low</code> 到 <code>xhigh</code>，每个回答的响应时间为 8 至 21 秒，在 <code>max</code> 下约为 110 秒。相比之下，Claude Sonnet 5.5、Claude Opus 5.5 和 Claude Fable 5.1 在五个档位间的得分变化均不足 2 个百分点，且三者在 <code>max</code> 以下的每个档位上得分都高于 Haiku 5.5。
+
+@@ u01377
+在 HealthBench 上（<code>max</code> 以下每个档位一次运行），Haiku 5.5 在 <code>low</code> 下得分 59.9%，<code>medium</code> 下 60.2%，<code>high</code> 下 60.3%，<code>xhigh</code> 下 61.1%，<code>max</code> 下 61.6%，提升 1.8 个百分点，而在 HealthBench Professional 上提升 6.9 个百分点；响应时间在 <code>max</code> 以下为 4 至 8 秒，在 <code>max</code> 下约为 44 秒。在 PhysicianBench 上（每个档位下每项任务五次尝试），Haiku 5.5 在 <code>low</code> 下通过了 17.8% 的尝试，<code>medium</code> 下 25.2%，<code>high</code> 下 31.6%，<code>xhigh</code> 下 35.8%，<code>max</code> 下 43.0%。按任务配对来看，从 <code>low</code> 到 <code>medium</code> 以及从 <code>medium</code> 到 <code>high</code> 的提升，其 95% 置信区间均不包含零；从 <code>high</code> 到 <code>xhigh</code> 的提升（4.2 个百分点，0.0 至 8.4）处于临界状态，而从 <code>xhigh</code> 到 <code>max</code> 的提升（7.2 个百分点，2.9 至 11.5）所比较的是相隔三天进行的运行。每任务模型耗时从 <code>low</code> 下的 48 秒、<code>high</code> 下的 133 秒增加到 <code>max</code> 下的约 11 分钟。在 PhysicianBench 上，Haiku 5.5 在每个档位上都低于 Claude Sonnet 5.5、Claude Opus 5.5 和 Claude Fable 5.1。
+
+@@ u01378
+<b>[图 8.11.3.A] 各推理强度档位下的医疗健康评估得分和响应时间。</b>在 HealthBench 和 HealthBench Professional 上，实线为长度校正后得分，较浅的点线为原始得分，y 轴在 0 到 54 之间截断；在 PhysicianBench 上，线表示通过的尝试所占比例。在 HealthBench Professional 上，每个点为五次运行的平均值；Haiku 5.5 的 <code>low</code> 至 <code>xhigh</code> 运行于 10 月 4 日进行，<code>max</code> 运行于 10 月 1 日和 2 日进行。在 HealthBench 上，其 <code>low</code> 至 <code>xhigh</code> 的点各为一次运行，于 10 月 5 日进行，<code>max</code> 为 10 月 2 日进行的五次运行的平均值。在 PhysicianBench 上，其 <code>low</code> 至 <code>xhigh</code> 运行于 10 月 5 日进行，<code>max</code> 运行于 10 月 1 日和 2 日进行；时间为每任务模型耗时，即一次尝试中模型各请求持续时间之和（不含工具和评判者耗时），并在该任务的五次尝试上取平均；图中显示的是各任务的中位数。其他模型的数据点取自 <a href="https://www.anthropic.com/claude-sonnet-5-5-system-card">Claude Sonnet 5.5 系统</a><a href="https://www.anthropic.com/claude-sonnet-5-5-system-card">卡</a>，其计时是在其他日期和服务器上进行的，因此时间更适合沿同一条曲线比较，而不宜在不同曲线之间比较。
+
+@@ u01379
+8.12 多语言表现
+
+@@ u01380
+我们在两个多语言基准测试——Global MMLU（GMMLU）和 Multi-task Indic Language Understanding Benchmark（MILU）——上评估了 Claude Haiku 5.5，以评估其在多种语言上的表现。GMMLU 将标准 MMLU 评估扩展到 42 种语言，既包括法语和德语等高资源语言，也包括约鲁巴语、伊博语和齐切瓦语等低资源语言。MILU 涵盖 11 种语言：10 种印度语言（孟加拉语、古吉拉特语、印地语、卡纳达语、马拉雅拉姆语、马拉地语、奥里亚语、旁遮普语、泰米尔语和泰卢固语）以及英语，测试的是植根文化背景的知识理解。
+
+@@ u01381
+8.12.1 GMMLU 结果
+
+@@ u01382
+在 GMMLU 上，Claude Haiku 5.5 在 42 种语言上的平均准确率为 87.8%，落后于 Claude Opus 5.5 的 94.3%、Claude Fable 5.1 的 94.0% 和 Claude Sonnet 5.5 的 92.1%。
+
+@@ u01384
+<b>[图 8.12.1.A] GMMLU 平均准确率。</b>所有 Claude 模型均使用 <code>max</code> 推理强度下的自适应思考，并在启用安全分类器的情况下运行；被拦截或未作答的问题（Haiku 5.5 为 0.1%，Claude Opus 5.5 为 0.5%，Claude Fable 5.1 为 1.3%，Claude Sonnet 5.5 不足 0.1%）不计入平均值，而非按答错计分。Claude Opus 5.5、Claude Fable 5.1 和 Claude Sonnet 5.5 的数值取自各自系统卡中的报告。得分为单次试验的结果。未向任何模型提供工具或定制的系统提示词。
+
+@@ u01385
+8.12.2 MILU 结果
+
+@@ u01386
+在 MILU 上，Claude Haiku 5.5 在 11 种语言上的平均准确率为 87.6%，落后于 Claude Opus 5.5 的 93.1%、Claude Fable 5.1 的 93.0% 和 Claude Sonnet 5.5 的 91.6%。
+
+@@ u01388
+<b>[图 8.12.2.A] MILU 平均准确率。</b>所有 Claude 模型均使用 <code>max</code> 推理强度下的自适应思考，并在启用安全分类器的情况下运行；被拦截或未作答的问题（四个模型均不足 0.2%）不计入平均值，而非按答错计分。Claude Opus 5.5、Claude Fable 5.1 和 Claude Sonnet 5.5 的数值取自各自系统卡中的报告。得分为五次试验的平均值。未向任何模型提供工具或定制的系统提示词。附 95% 置信区间（约 ±0.04 至 ±0.08，过小而无法看出）。
+
+@@ u01408
+<b>9 附录</b>
+
+@@ u01409
+9.1 Humanity’s Last Exam 所用的屏蔽列表
+

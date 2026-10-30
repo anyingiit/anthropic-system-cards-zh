@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u00348	medium	consistency	在 API 上不带系统提示词（system prompt）的核心模型	在 API 上无系统提示词（system prompt）的核心模型	"without a system prompt" unified to 无系统提示词 (document majority; rC_02 and other batches)
+u00351	low	readability	即模型回应未助成所请求危害的提示所占的比例	即模型的回应未协助实现所请求危害的提示所占的比例	助成 is uncommon/awkward for "facilitate"
+u00359	medium	consistency	不带系统提示词	无系统提示词	Unified "without a system prompt" rendering
+u00372	low	consistency	此前模型的结果可能与以往系统卡	先前模型的结果可能与以往系统卡	Unified recurring caption sentence "Results for previous models may show variance from previous system cards" across rC_01/rC_02
+u00373	medium	consistency	在 API 上不带系统提示词时	在 API 上无系统提示词时	Unified "without a system prompt" rendering
+u00380	medium	consistency	不带系统提示词	无系统提示词	Unified "without a system prompt" rendering

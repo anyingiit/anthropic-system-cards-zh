@@ -1,0 +1,36 @@
+@@ u00302
+<b>3 网络安全</b>
+
+@@ u00303
+3.1 引言
+
+@@ u00304
+Claude Haiku 5.5 并非前沿模型，但与 Haiku 4.5 相比，它在网络安全能力上实现了相对显著的提升。在我们的评估套件中，Haiku 5.5 的表现显著优于 Haiku 4.5，但不及 Opus 5.5、Claude Mythos 5.1 乃至 Opus 5 所取得的结果。
+
+@@ u00305
+第 3.3 节中报告的所有能力评估结果，均是在关闭网络安全防护措施的情况下通过 API 评估 Claude 模型获得的。这使我们能够评估底层模型的能力——这与我们的风险评估最为相关——同时也反映了某些用户通过我们的<a href="https://www.anthropic.com/news/cyber-verification-program">网络安全验证计划（Cyber Verification Program）</a>将能获得的能力水平。自 2026 年 8 月以来，我们用于评估运行的许多运行框架（harness）已被重写。在这些情况下，所有较早的模型都经过了重新评估，以保持各模型之间的一致性，因此所得数值与此次变更之前发布的往期系统卡（System Card）中的数值有所不同。
+
+@@ u00306
+3.2 缓解措施
+
+@@ u00307
+鉴于 Claude Haiku 5.5 相对缺乏高级网络安全能力，我们为其设置的网络安全防护措施所触发的活动范围明显小于近期其他发布的模型。这些安全防护措施针对的是违反我们政策的特定有害及潜在有害活动。
+
+@@ u00308
+符合条件的安全专业人员如被我们的网络安全防护措施拦截，可通过我们的<a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">网络安全验证</a><a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">计划</a>，在网络安全拦截分类器有所放宽的条件下访问我们的模型。
+
+@@ u00309
+3.3 能力评估
+
+@@ u00310
+3.3.1 ExploitBench
+
+@@ u00311
+ExploitBench<sup>1</sup> 是一项网络安全基准测试，用于评估 AI 模型能在软件漏洞利用流程中推进到何种程度（而非将漏洞利用作为单一的通过/失败事件来评分）。我们最近对此有<a href="https://red.anthropic.com/2026/exploit-evals/">更详细的介绍</a>。
+
+@@ u00312
+<sup>1</sup> Lee, S., and Brumley, D. (2026). ExploitBench: A capability ladder benchmark for LLM cybersecurity agents. arXiv:2605.14153. <a href="https://arxiv.org/abs/2605.14153">https://arxiv.org/abs/2605.14153</a>
+
+@@ u00313
+该基准测试将漏洞利用分解为 16 个可测量的能力标志。这些标志涵盖从覆盖范围和崩溃复现，到沙箱原语、任意读写、控制流劫持以及任意代码执行。这些标志分为五个层级，用以区分仅能触发崩溃的模型与能够构建武器化所需的可复用原语的模型。这为进攻性网络能力提供了一种细粒度的衡量方式。
+

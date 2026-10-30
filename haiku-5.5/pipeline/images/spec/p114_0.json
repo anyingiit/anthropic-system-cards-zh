@@ -1,0 +1,4 @@
+{"items":[
+{"ids":[41],"rot":90,"zh":"FrontierCode 得分（%）","align":"center","size":28},
+{"ids":[40],"zh":"每任务平均输出 token 数（对数刻度）","align":"center","size":30}
+]}

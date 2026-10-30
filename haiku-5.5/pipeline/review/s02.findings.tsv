@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00298	low	readability	因为 Haiku 5.5 是更新的模型	因为 Haiku 5.5 是较新的模型	更新 reads as "updated"; source means "more recent"
+u00458	low	readability	多轮恰当回应率均处于与 Haiku 4.5 相差不超过误差范围的水平	多轮恰当回应率与 Haiku 4.5 的差异均在误差范围之内	awkward phrasing of "within the margin of error"

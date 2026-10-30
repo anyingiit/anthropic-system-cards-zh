@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01080	low	readability	在没有扩展思考以及推理可见的情况下	在无扩展思考设置和推理可见设置下	Two separate settings (respectively); draft read as one combined condition
+u01071	low	readability	因此它知道这是一场测试应当影响较小	因此模型知道这是测试这一点应当没那么重要	Awkward clause; clarify that knowing it is a test should matter less

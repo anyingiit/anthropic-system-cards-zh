@@ -1,0 +1,51 @@
+@@ u00071
+2.4.2 更新后的对齐风险总体评估
+
+@@ u00073
+<b>3 网络安全</b>
+
+@@ u00075
+3.1 引言
+
+@@ u00077
+3.2 缓解措施
+
+@@ u00079
+3.3 能力评估
+
+@@ u00081
+3.3.1 ExploitBench
+
+@@ u00083
+3.3.2 CyScenarioBench
+
+@@ u00085
+3.3.3 Binary Exploitation Benchmark（原名 OSS-Fuzz）
+
+@@ u00087
+3.3.4 ExploitGym
+
+@@ u00089
+<b>4 安全防护与无害性</b>
+
+@@ u00091
+4.1 有害请求评估
+
+@@ u00218
+<b>2 RSP 评估</b>
+
+@@ u00219
+2.1 引言
+
+@@ u00220
+在本节中，我们介绍对 Claude Haiku 5.5 在与我们的<a href="https://www.anthropic.com/responsible-scaling-policy">负责任扩展政策（Responsible Scaling Policy）</a>（RSP）相关的灾难性风险方面所作的评估。正如本节中的评估以及第 8 节所示的广泛能力评估所表明的，Haiku 5.5 并不处于能力前沿，并且在我们报告的绝大多数评估中，其能力都弱于 Claude Opus 5。
+
+@@ u00221
+因此，我们判定 Haiku 5.5 未跨越我们的 CB-2 或 Autonomy-2 RSP 阈值。不过，我们<i>确实</i>将 Haiku 5.5 视为达到了我们的 CB-1 和 Autonomy-1 阈值，并采取 RSP 中相应的缓解措施。
+
+@@ u00222
+下面我们对这些风险进行评估，重点关注自动化评估的结果。
+
+@@ u00223
+2.2 CB 评估（CB evaluations）
+
