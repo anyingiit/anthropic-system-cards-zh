@@ -22,8 +22,10 @@ const FACES = [
 // 译文里有、固定字体子集里没有的字：这些字会退回系统字体，结果就又取决于机器了
 function missingChars(html) {
   const have = new Set(fs.readFileSync(path.join(FONTS, 'chars.txt'), 'utf8'));
-  const text = html.replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/g, '').replace(/data:[^"') ]+/g, '')
-    .replace(/<[^>]+>/g, '').replace(/&(#\d+|#x[0-9a-f]+|[a-z]+);/gi, '');
+  // 数字字符引用（&#20159; 等）先换回字符，否则用引用写出的新字查不到
+  const text = html.replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/g, '').replace(/data:[^"') ]+/g, '').replace(/<[^>]+>/g, '')
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d)).replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&[a-z]+;/gi, '');
   return [...new Set(text)].filter(c => /[⺀-鿿＀-￯　-〿]/.test(c) && !have.has(c));
 }
 
@@ -50,6 +52,22 @@ async function findOverlaps(file, { browser = 'chromium', widths = [1280, 390], 
       });
       await page.goto('http://cards.test/card.html', { waitUntil: 'load', timeout: 300000 });
       await page.addStyleTag({ content: (systemFonts ? '' : FACES) + 'body{letter-spacing:var(--check-spacing,0)}' });
+      // 字体列表里没有中文字体的地方（如代码用的 Roboto Mono），汉字会退回机器上的字体；
+      // 检查时在列表末尾补上固定的中文字体（serif 补宋体类，其余补黑体类）
+      if (!systemFonts) {
+        const left = await page.evaluate(() => {
+          const CJK = /noto (serif|sans) (cjk )?sc|songti|lora|georgia|poppins/i, HAN = /[\u2e80-\u9fff\uff00-\uffef\u3000-\u303f]/;
+          const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+          const els = new Set();
+          for (let n; (n = w.nextNode());) if (HAN.test(n.data) && !n.parentElement.closest('script,style')) els.add(n.parentElement);
+          for (const el of els) {
+            const f = getComputedStyle(el).fontFamily;
+            if (!CJK.test(f)) el.style.fontFamily = f + (/\bserif\s*$/.test(f) && !/sans-serif\s*$/.test(f) ? ", 'Noto Serif CJK SC'" : ", 'Noto Sans CJK SC'");
+          }
+          return [...els].filter(el => !CJK.test(getComputedStyle(el).fontFamily)).length;
+        });
+        if (left) throw new Error(`${left} 处汉字没有固定的中文字体`);
+      }
       const failed = await page.evaluate(async () => {
         await Promise.allSettled([...document.fonts].map(f => f.load()));
         return [...document.fonts].filter(f => f.status !== 'loaded').map(f => f.family);
