@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00598	medium	meaning-hedge	显然并不存在的	看来并不存在的	"apparently nonexistent" is a hedge; 显然 overstates certainty
+u00602	low	omission-minor	标记过这个问题	标记过正是这个问题	"this exact concern" - "exact" dropped
+u00622	low	meaning-hedge	少数情况下	极少数情况下	"In rare cases" weakened to "a few cases"
+u00632	low	readability	…的可能性较低，而这些情况在不变得显而易见的前提下…的可能性也较低	不太可能…也不太可能在未被明显察觉的情况下…	awkward nested construction; restructured
+u00640	low	readability	由第三方植入的被植入后门的行为	源自第三方的被植入后门的行为	redundant 植入…被植入

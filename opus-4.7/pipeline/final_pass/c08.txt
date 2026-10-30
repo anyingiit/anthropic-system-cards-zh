@@ -1,0 +1,1179 @@
+@@ u02346 | h1 | p191 | s23
+EN: <b>8 Capabilities</b>
+ZH: <b>8 能力</b>
+
+@@ u02347 | h2 | p191 | s23
+EN: 8.1 Evaluation summary
+ZH: 8.1 评估总览
+
+@@ u02348 | footnote | p191 | s23
+EN: <sup>39</sup> Reflects updated CharXiv evaluation settings introduced in the<a href="https://cdn.sanity.io/files/4zrzovbb/website/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf">Claude Mythos Preview System Card</a>(p 194); differs from values in the Claude Opus 4.6 system card. <sup>38</sup>For Terminal-Bench 2.0, OpenAI used a specialized harness for their reported score, making comparison between the models in this row inexact. All other scores used the Terminus-2 harness. For Opus 4.7, we report Terminal-Bench 2.0 scores with thinking disabled.
+ZH: <sup>39</sup> 反映了<a href="https://cdn.sanity.io/files/4zrzovbb/website/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf">Claude Mythos Preview 系统卡（System Card）</a>（第 194 页）中引入的更新版 CharXiv 评估设置；与 Claude Opus 4.6 系统卡中的数值不同。<sup>38</sup>对于 Terminal-Bench 2.0，OpenAI 在其报告的分数中使用了专门的运行框架（harness），因此该行中各模型之间的比较并不精确。其他所有分数均使用 Terminus-2 运行框架。对于 Opus 4.7，我们报告的是关闭思考时的 Terminal-Bench 2.0 分数。
+
+@@ u02349 | cell | p192 | s23
+EN: <b>ScreenSpot-Pro</b>
+ZH: <b>ScreenSpot-Pro</b>
+
+@@ u02350 | cell | p192 | s23
+EN: <b>OfficeQA</b>
+ZH: <b>OfficeQA</b>
+
+@@ u02351 | cell | p192 | s23
+EN: <b>OfficeQA Pro</b>
+ZH: <b>OfficeQA Pro</b>
+
+@@ u02352 | cell | p192 | s23
+EN: <b>Finance Agent</b>
+ZH: <b>Finance Agent</b>
+
+@@ u02353 | cell | p192 | s23
+EN: <b>MCP-Atlas</b>
+ZH: <b>MCP-Atlas</b>
+
+@@ u02354 | cell | p192 | s23
+EN: <b>ARC-AGI-1</b>
+ZH: <b>ARC-AGI-1</b>
+
+@@ u02355 | cell | p192 | s23
+EN: <b>ARC-AGI-2</b>
+ZH: <b>ARC-AGI-2</b>
+
+@@ u02356 | cell | p192 | s23
+EN: <b><i>With tools</i></b>
+ZH: <b><i>使用工具</i></b>
+
+@@ u02392 | caption | p192 | s23
+EN: <b>[Table 8.1.A] Capability evaluation summary.</b>Unless otherwise noted, all Claude Opus 4.7 results use the following standard configuration: adaptive thinking at max effort, default sampling settings (temperature, top_p), averaged over 5 trials. Context windowsizes are evaluation-dependent and do not exceed 1M tokens. The best score in each row is<b>bolded</b>. Competitor figures are drawn from the respective developers’ published system cards or benchmark leaderboards. See the<a href="https://www.anthropic.com/claude-opus-4-6-system-card">Claude Opus 4.6 System Card</a>for evaluation details of earlier Claude models.
+ZH: <b>[表 8.1.A] 能力评估总览。</b>除非另有说明，所有 Claude Opus 4.7 的结果均采用以下标准配置：max 推理强度（effort）下的自适应思考（adaptive thinking）、默认采样设置（temperature、top_p），并取 5 次试验的平均值。上下文窗口大小因评估而异，且不超过 100 万 token。每行中的最高分以<b>粗体</b>标出。竞争对手的数据取自各开发者已发布的系统卡或基准测试排行榜。有关早期 Claude 模型的评估细节，请参阅<a href="https://www.anthropic.com/claude-opus-4-6-system-card">Claude Opus 4.6 系统卡</a>。
+
+@@ u02393 | h2 | p192 | s23
+EN: 8.2 SWE-bench Verified, Pro, Multilingual, and Multimodal
+ZH: 8.2 SWE-bench Verified、Pro、Multilingual 与 Multimodal
+
+@@ u02394 | p | p192 | s23
+EN: SWE-bench (Software Engineering Bench) tests AI models on real-world software engineering tasks. We report four variants, wherethe score is the average over 5 trials:
+ZH: SWE-bench（Software Engineering Bench）在真实世界软件工程任务上测试 AI 模型。我们报告四个变体，其分数均为 5 次试验的平均值：
+
+@@ u02395 | li | p192 | s23
+EN: SWE-bench Verified<sup>41</sup>(OpenAI) is a 500-problem subset, each verified by human engineers as solvable. Claude Opus 4.7 achieves 87.6%.
+ZH: SWE-bench Verified<sup>41</sup>（OpenAI）是一个包含 500 道题目的子集，每道题都经人类工程师验证为可解。Claude Opus 4.7 的得分为 87.6%。
+
+@@ u02396 | li | p192 | s23
+EN: SWE-bench Pro<sup>42</sup>(Scale) is a harder variant: problems drawn from actively-maintained repositories with larger, multi-file diffs and no public ground-truth leakage. Opus 4.7 achieves 64.3%.
+ZH: SWE-bench Pro<sup>42</sup>（Scale）是一个难度更高的变体：题目取自活跃维护的代码仓库，涉及规模更大的多文件 diff，且不存在公开的真值泄露。Opus 4.7 的得分为 64.3%。
+
+@@ u02397 | li | p192 | s23
+EN: SWE-bench Multilingual extends the format to 300 problemsacross 9 programming languages. Opus 4.7 achieves 80.5%.
+ZH: SWE-bench Multilingual 将该形式扩展到涵盖 9 种编程语言的 300 道题目。Opus 4.7 的得分为 80.5%。
+
+@@ u02398 | li | p192 | s23
+EN: SWE-bench Multimodal<sup>43</sup>adds visual context (screenshots, design mockups) to the issue descriptions. Opus 4.7 achieves 34.5% (evaluated on an internal harness; see Appendix 8.3).
+ZH: SWE-bench Multimodal<sup>43</sup>在 issue 描述中加入了视觉上下文（截图、设计稿）。Opus 4.7 的得分为 34.5%（在内部运行框架上评估；见附录 8.3）。
+
+@@ u02399 | footnote | p192 | s23
+EN: <sup>43</sup> Yang, J., et al. (2024). SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains? arXiv:2410.03859.<a href="https://arxiv.org/abs/2410.03859">https://arxiv.org/abs/2410.03859</a> <sup>42</sup>Deng, X., et al. (2025). SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks? arXiv:2509.16941.<a href="https://arxiv.org/abs/2509.16941">https://arxiv.org/abs/2509.16941</a> <sup>41</sup>Jimenez, C. E., et al. (2024). SWE-bench: Can Language Models Resolve Real-World GitHub Issues? arXiv:2310.06770.<a href="https://arxiv.org/abs/2310.06770">https://arxiv.org/abs/2310.06770</a> <sup>40</sup>At high effort.
+ZH: <sup>43</sup> Yang, J., et al. (2024). SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains? arXiv:2410.03859.<a href="https://arxiv.org/abs/2410.03859">https://arxiv.org/abs/2410.03859</a> <sup>42</sup>Deng, X., et al. (2025). SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks? arXiv:2509.16941.<a href="https://arxiv.org/abs/2509.16941">https://arxiv.org/abs/2509.16941</a> <sup>41</sup>Jimenez, C. E., et al. (2024). SWE-bench: Can Language Models Resolve Real-World GitHub Issues? arXiv:2310.06770.<a href="https://arxiv.org/abs/2310.06770">https://arxiv.org/abs/2310.06770</a> <sup>40</sup>在 high 推理强度下。
+
+@@ u02400 | p | p193 | s23
+EN: All SWE-bench variants use the standard configuration, with thinking blocks included in the sampling results. For our memorization screening, see Section 8.2.1 in the<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Mythos</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Preview System Card</a>.
+ZH: 所有 SWE-bench 变体均使用标准配置，且采样结果中包含思考块。有关我们的记忆化筛查，请参阅<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Mythos</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Preview 系统卡</a>中的第 8.2.1 节。
+
+@@ u02401 | h2 | p193 | s23
+EN: 8.3 Terminal-Bench 2.0
+ZH: 8.3 Terminal-Bench 2.0
+
+@@ u02402 | p | p193 | s23
+EN: Terminal-Bench 2.0<sup>44</sup>, developed by researchers at Stanford University and the Laude Institute, tests AI models on real-world tasks in terminal and command-line environments.
+ZH: Terminal-Bench 2.0<sup>44</sup>由斯坦福大学和 Laude Institute 的研究人员开发，在终端和命令行环境中的真实世界任务上测试 AI 模型。
+
+@@ u02403 | p | p193 | s23
+EN: We ran Terminal-Bench 2.0 in the Harbor scaffold with the Terminus-2 harness and default parser. Each task runs in an isolated Kubernetes pod with guaranteed resources at 1× the benchmark-specified limits (hard preemption ceiling at 3×) and timeouts at 1× for benchmark fidelity. Details on this configuration are available at<a href="https://www.anthropic.com/engineering/infrastructure-noise">our engineering blog</a>.
+ZH: 我们在 Harbor 脚手架（scaffold）中使用 Terminus-2 运行框架和默认解析器运行 Terminal-Bench 2.0。每个任务都在一个隔离的 Kubernetes pod 中运行，保证资源为基准测试规定上限的 1×（硬性抢占上限为 3×），超时设为 1×，以保证对基准测试的忠实度。有关此配置的详情，请参阅<a href="https://www.anthropic.com/engineering/infrastructure-noise">我们的工程博客</a>。
+
+@@ u02404 | p | p193 | s23
+EN: Claude Opus 4.7 achieved 69.4% mean reward, averaged over 5 attempts for each one of the 89 unique tasks (for a total of 445 trials). We configured Claude Opus 4.7 to run with thinking disabled. Terminal-Bench is sensitive to inference latency: fixed wall-clock timeouts mean a slower-decoding endpoint completes fewer episodes per task. Our reported score uses a production API endpoint to account for these dynamics.
+ZH: Claude Opus 4.7 取得了 69.4% 的平均奖励，该结果为 89 个不同任务各进行 5 次尝试后的平均值（共计 445 次试验）。我们将 Claude Opus 4.7 配置为在关闭思考的情况下运行。Terminal-Bench 对推理延迟较为敏感：固定的实际耗时超时意味着解码较慢的端点在每个任务中完成的回合更少。我们报告的分数使用生产环境 API 端点，以考虑这些动态因素。
+
+@@ u02405 | h2 | p193 | s23
+EN: 8.4 GPQA Diamond
+ZH: 8.4 GPQA Diamond
+
+@@ u02406 | p | p193 | s23
+EN: The Graduate-Level Google-Proof Q&amp;A benchmark (GPQA)<sup>45</sup>is a set of challenging multiple-choice science questions. We use the 198-question Diamond subset—questions that domain experts answer correctly but most non-experts do not. Claude Opus 4.7 achieved 94.2% on GPQA Diamond, averaged over 10 trials.
+ZH: Graduate-Level Google-Proof Q&amp;A 基准测试（GPQA）<sup>45</sup>是一组具有挑战性的多项选择科学题。我们使用包含 198 道题的 Diamond 子集——这些题目领域专家能够答对，而大多数非专家则答不对。Claude Opus 4.7 在 GPQA Diamond 上取得了 94.2% 的成绩，为 10 次试验的平均值。
+
+@@ u02407 | h2 | p193 | s23
+EN: 8.5 MMMLU
+ZH: 8.5 MMMLU
+
+@@ u02408 | p | p193 | s23
+EN: MMMLU<sup>46</sup>(Multilingual Massive Multitask Language Understanding) tests knowledge and reasoning across 57 academic subjects in 14 non-English languages. Claude Opus 4.7 achieves 91.5% averaged over 3 trials on all non-English language pairings, each run with adaptive thinking, max effort, and default sampling settings (temperature, top_p).
+ZH: MMMLU<sup>46</sup>（Multilingual Massive Multitask Language Understanding）测试 14 种非英语语言中 57 个学术科目的知识与推理能力。Claude Opus 4.7 在所有非英语语言组合上取得了 91.5% 的成绩（3 次试验的平均值），每次运行均采用自适应思考、max 推理强度和默认采样设置（temperature、top_p）。
+
+@@ u02409 | footnote | p193 | s23
+EN: <sup>46</sup> Hendrycks, D., et al. (2021). Measuring Massive Multitask Language Understanding. arXiv:2009.03300.<a href="https://arxiv.org/abs/2009.03300">https://arxiv.org/abs/2009.03300</a> <sup>45</sup>Rein, D., et al. (2023). GPQA: A Graduate-level Google-Proof Q&amp;A benchmark. arXiv:2311.12022. <a href="https://arxiv.org/abs/2311.12022">https://arxiv.org/abs/2311.12022</a> <sup>44</sup>Merrill, M. A., et al. (2026). Terminal-Bench: Benchmarking agents on hard, realistic tasks in command line interfaces. arXiv:2601.11868.<a href="https://arxiv.org/abs/2601.11868">https://arxiv.org/abs/2601.11868</a>
+ZH: <sup>46</sup> Hendrycks, D., et al. (2021). Measuring Massive Multitask Language Understanding. arXiv:2009.03300.<a href="https://arxiv.org/abs/2009.03300">https://arxiv.org/abs/2009.03300</a> <sup>45</sup>Rein, D., et al. (2023). GPQA: A Graduate-level Google-Proof Q&amp;A benchmark. arXiv:2311.12022. <a href="https://arxiv.org/abs/2311.12022">https://arxiv.org/abs/2311.12022</a> <sup>44</sup>Merrill, M. A., et al. (2026). Terminal-Bench: Benchmarking agents on hard, realistic tasks in command line interfaces. arXiv:2601.11868.<a href="https://arxiv.org/abs/2601.11868">https://arxiv.org/abs/2601.11868</a>
+
+@@ u02410 | h2 | p194 | s23
+EN: 8.6 USAMO 2026
+ZH: 8.6 USAMO 2026
+
+@@ u02411 | p | p194 | s23
+EN: The USA Mathematical Olympiad (USAMO) is a six-problem, two-day proof-based competition for high school students. It is the next step of the math olympiad track in the US after the AIME, which was a popular AI benchmark last year but is now saturated. The 2026 USAMO took place on March 21–22, 2026, after Claude Opus 4.7’s training data cutoff.
+ZH: 美国数学奥林匹克（USA Mathematical Olympiad，USAMO）是一项面向高中生、共六道题、为期两天的证明题竞赛。在美国的数学奥林匹克赛道中，它是 AIME 之后的下一级比赛；AIME 去年曾是热门的 AI 基准测试，但如今已饱和。2026 年 USAMO 于 2026 年 3 月 21–22 日举行，晚于 Claude Opus 4.7 的训练数据截止日期。
+
+@@ u02412 | p | p194 | s23
+EN: Because USAMO solutions are proofs rather than short answers, grading can be challenging and subjective. We follow the MathArena<sup>47</sup>grading methodology, where each proof is rewritten by a neutral model (Gemini 3.1 Pro) and judged by a panel of 3 frontier models (we used Gemini 3.1 Pro, Claude Opus 4.6, and Claude Mythos Preview) according to defined rubrics. The final score is the minimum given by any judge.
+ZH: 由于 USAMO 的解答是证明而非简短答案，评分可能具有挑战性且带有主观性。我们遵循 MathArena<sup>47</sup>的评分方法：每份证明先由一个中立模型（Gemini 3.1 Pro）改写，再由 3 个前沿模型组成的评审团（我们使用的是 Gemini 3.1 Pro、Claude Opus 4.6 和 Claude Mythos Preview）依据既定的评分细则进行评判。最终得分取任一评判者所给分数中的最低值。
+
+@@ u02413 | p | p194 | s23
+EN: Claude Opus 4.7 scored 69.3%, averaging over 10 attempts per problem. We used medium effort in the batch API with a 300k token limit; higher effort frequently exceeded the API’s token limit. We calibrated our harness to MathArena’s published scores using Opus 4.6. MathArena measured 47.0%, but it limited Opus 4.6 to 120k thinking tokens. Our measurement under the same setting was 51.9%, within 5%; with unrestricted high-effort thinking we measured 66.2% for Opus 4.6.
+ZH: Claude Opus 4.7 的得分为 69.3%，为每道题 10 次尝试的平均值。我们在批处理 API 中使用 medium 推理强度，token 上限为 300k；更高的推理强度经常超出 API 的 token 上限。我们使用 Opus 4.6 将我们的运行框架校准到 MathArena 公布的分数。MathArena 测得的结果为 47.0%，但它将 Opus 4.6 的思考 token 限制在 120k。我们在相同设置下的测量结果为 51.9%，差距在 5% 以内；在不受限制的 high 推理强度思考下，我们测得 Opus 4.6 的成绩为 66.2%。
+
+@@ u02414 | h2 | p194 | s23
+EN: 8.7 Long context
+ZH: 8.7 长上下文
+
+@@ u02415 | h3 | p194 | s24
+EN: 8.7.1 GraphWalks
+ZH: 8.7.1 GraphWalks
+
+@@ u02416 | p | p194 | s24
+EN: GraphWalks<sup>48</sup>is a multi-hop long-context benchmark: the context window is filled with a directed graph of hexadecimal-hash nodes, and the model must perform a breadth-first search (BFS) or identify parent nodes from a random starting node.
+ZH: GraphWalks<sup>48</sup>是一个多跳长上下文基准测试：上下文窗口中填充了一个由十六进制哈希节点构成的有向图，模型必须从一个随机起始节点出发执行广度优先搜索（BFS）或识别父节点。
+
+@@ u02417 | p | p194 | s24
+EN: Claude Opus 4.7 scored 58.6% on BFS 256K-1M and 75.1% on parents 256k-1M, averaged over 5 trials. This result is not reproducible via the public API, as half the problems exceed its 1M token limit and for the subset of 256K problems, Opus 4.7 scored 76.91% on BFS and 93.57% on parents. As with prior Claude models, our scoring corrects an ambiguity in the published F1 metric (empty ground-truth sets score 1.0 on an empty prediction rather than 0) and clarifies the BFS prompt to request nodes at exactly depth N rather than up to depth N. See the<a href="https://www.anthropic.com/claude-opus-4-6-system-card">Claude Opus 4.6 System Card</a>for detail.
+ZH: Claude Opus 4.7 在 BFS 256K-1M 上得分 58.6%，在 parents 256k-1M 上得分 75.1%，均为 5 次试验的平均值。该结果无法通过公开 API 复现，因为半数题目超过了其 100 万 token 的上限；在 256K 题目子集上，Opus 4.7 在 BFS 上得分 76.91%，在 parents 上得分 93.57%。与以往的 Claude 模型一样，我们的评分修正了已发布 F1 指标中的一处歧义（真值集合为空时，空预测记为 1.0 分而非 0 分），并澄清了 BFS 提示词，要求返回恰好位于深度 N 的节点，而非深度不超过 N 的节点。详见<a href="https://www.anthropic.com/claude-opus-4-6-system-card">Claude Opus 4.6 系统卡</a>。
+
+@@ u02418 | footnote | p194 | s24
+EN: <sup>48</sup> OpenAI. (2025). Introducing GPT-4.1 in the API.<a href="https://openai.com/index/gpt-4-1/">https://openai.com/index/gpt-4-1/</a> <sup>47</sup>Balunović, M., et al. (2025). MathArena: Evaluating LLMs on uncontaminated math competitions. arXiv:2505.23281.<a href="https://arxiv.org/abs/2505.23281">https://arxiv.org/abs/2505.23281</a>
+ZH: <sup>48</sup> OpenAI. (2025). Introducing GPT-4.1 in the API.<a href="https://openai.com/index/gpt-4-1/">https://openai.com/index/gpt-4-1/</a> <sup>47</sup>Balunović, M., et al. (2025). MathArena: Evaluating LLMs on uncontaminated math competitions. arXiv:2505.23281.<a href="https://arxiv.org/abs/2505.23281">https://arxiv.org/abs/2505.23281</a>
+
+@@ u02419 | h3 | p195 | s24
+EN: 8.7.2 OpenAI MRCR v2
+ZH: 8.7.2 OpenAI MRCR v2
+
+@@ u02420 | p | p195 | s24
+EN: OpenAI MRCR (Multi-Round Co-Reference Resolution) is a publicly-available benchmark that evaluates how well language models can locate and distinguish between multiple similar pieces of information within long contexts. Originally proposed in a paper by Vodrahalli et al. (2024)<sup>49</sup>, we used the published version from OpenAI with the v2 fix introduced on 5 December 2025.
+ZH: OpenAI MRCR（多轮共指消解，Multi-Round Co-Reference Resolution）是一个公开可用的基准测试，用于评估语言模型在长上下文中定位并区分多条相似信息的能力。该测试最初由 Vodrahalli et al. (2024)<sup>49</sup>的论文提出，我们使用的是 OpenAI 发布的版本，并包含 2025 年 12 月 5 日引入的 v2 修复。
+
+@@ u02421 | p | p195 | s24
+EN: Unlike simpler “needle in a haystack” tests, MRCR challenges models to identify the correct ordinal instance among identical requests—for example, retrieving specifically the 2nd or 4th poem about a topic from a lengthy conversation—testing both long context comprehension and precise sequential reasoning.
+ZH: 与较简单的“大海捞针”测试不同，MRCR 要求模型在多个相同的请求中识别出正确序数的那一个实例——例如，从一段冗长的对话中准确检索出关于某一主题的第 2 首或第 4 首诗——从而同时测试长上下文理解能力与精确的顺序推理能力。
+
+@@ u02422 | p | p195 | s24
+EN: We use 8-needle variants, the hardest setting of the evaluation. For the reported variants, 256k bin boundaries represent prompts with (128k, 256k] tokens, and 1M represents bin boundaries with (524k, 1024k] tokens. The reported score is the Mean Match Ratio as described in the<a href="https://huggingface.co/datasets/openai/mrcr#how-to-run">“How to run” session</a>in the evaluation’sonline dataset. For competitive results, we report evaluation results from<a href="https://contextarena.ai/">Context Arena</a>(that is, run by external evaluators) as well as the model providers’ self-reported performance.
+ZH: 我们使用 8-needle 变体，这是该评估中难度最高的设置。在所报告的变体中，256k 分档对应 token 数位于 (128k, 256k] 区间的提示词，1M 分档对应 token 数位于 (524k, 1024k] 区间的提示词。所报告的分数为 Mean Match Ratio（平均匹配率），其定义见该评估在线数据集中的<a href="https://huggingface.co/datasets/openai/mrcr#how-to-run">“How to run”部分</a>。对于与竞争模型的对比结果，我们同时报告来自<a href="https://contextarena.ai/">Context Arena</a>的评估结果（即由外部评估方运行）以及各模型提供方自行报告的性能。
+
+@@ u02423 | caption | p195 | s24
+EN: <b>[Figure 8.7.2.A]Claude Opus 4.7 on long context comprehension and precise sequential reasoningat 256 tokens</b>measured through OpenAI MRCR v2 8 needles.
+ZH: <b>[图 8.7.2.A] Claude Opus 4.7 在 256 token 下的长上下文理解与精确顺序推理表现</b>，通过 OpenAI MRCR v2 8 needles 测量。
+
+@@ u02424 | footnote | p195 | s24
+EN: <sup>49</sup> Vodrahalli et al., (2024) Michelangelo: Long context evaluations beyond haystacks via latent structure queries<a href="https://arxiv.org/abs/2409.12640">https://arxiv.org/abs/2409.12640</a>
+ZH: <sup>49</sup> Vodrahalli et al., (2024) Michelangelo: Long context evaluations beyond haystacks via latent structure queries<a href="https://arxiv.org/abs/2409.12640">https://arxiv.org/abs/2409.12640</a>
+
+@@ u02426 | caption | p196 | s24
+EN: <b>[Figure 8.7.2.B] Claude Opus 4.7 on long context comprehension and precise sequential reasoningat 1 million tokens</b>measured through OpenAI MRCR v2 8 needles.
+ZH: <b>[图 8.7.2.B] Claude Opus 4.7 在 100 万 token 下的长上下文理解与精确顺序推理表现</b>，通过 OpenAI MRCR v2 8 needles 测量。
+
+@@ u02427 | h2 | p196 | s24
+EN: 8.8 Agentic search
+ZH: 8.8 智能体搜索
+
+@@ u02428 | h3 | p196 | s24
+EN: 8.8.1 Humanity’s Last Exam
+ZH: 8.8.1 Humanity’s Last Exam
+
+@@ u02429 | p | p196 | s24
+EN: Humanity’s Last Exam (HLE)<sup>50</sup>is a multi-modal benchmark at the frontier of human knowledge, comprising 2,500 questions.
+ZH: Humanity’s Last Exam（HLE）<sup>50</sup>是一个处于人类知识前沿的多模态基准测试，包含 2,500 道题目。
+
+@@ u02430 | p | p196 | s24
+EN: We tested Opus 4.7 in two configurations: (1) reasoning-only without tools, and (2) with web search, web fetch, programmatic tool calling, and code execution. In all runs, thinking was set to auto and the total tokens used across contexts was capped at 1M. By contrast to other agentic search results below, context compaction was not used for these results. Claude Opus 4.6 served as the model grader.
+ZH: 我们在两种配置下测试了 Opus 4.7：(1) 不使用工具的纯推理；(2) 使用网络搜索、网页抓取、程序化工具调用和代码执行。在所有运行中，思考均设置为 auto，且跨上下文使用的 token 总数上限为 100 万。与下文其他智能体搜索结果不同，这些结果未使用上下文压缩（context compaction）。Claude Opus 4.6 担任评分模型。
+
+@@ u02431 | p | p196 | s24
+EN: To guard against result contamination in the tools variant, we blocklist known HLE-discussing sources for both the searcher and fetcher (see Appendix 8.2). We also use Claude Opus 4.6 to review all transcripts and flag any that appear to have retrieved answers from HLE-specific sources; confirmed cases are re-graded as incorrect.
+ZH: 为防止使用工具的变体中出现结果污染，我们在搜索器与抓取器中均屏蔽了已知讨论 HLE 的来源（见附录 8.2）。我们还使用 Claude Opus 4.6 审查所有对话记录，并标记任何看似从 HLE 专门来源中检索到答案的对话记录；经确认的情况将被重新判为错误。
+
+@@ u02432 | p | p196 | s24
+EN: Opus 4.7 scored 46.9% without tools and 54.7% with tools at max reasoning effort.
+ZH: 在 max 推理强度下，Opus 4.7 不使用工具时得分 46.9%，使用工具时得分 54.7%。
+
+@@ u02433 | footnote | p196 | s24
+EN: <sup>50</sup> Phan, L., et al. (2025). Humanity’s Last Exam. arXiv:2501.14249.<a href="https://arxiv.org/abs/2501.14249">https://arxiv.org/abs/2501.14249</a>
+ZH: <sup>50</sup> Phan, L., et al. (2025). Humanity’s Last Exam. arXiv:2501.14249.<a href="https://arxiv.org/abs/2501.14249">https://arxiv.org/abs/2501.14249</a>
+
+@@ u02435 | caption | p197 | s24
+EN: <b>[Figure 8.8.1.A] HLE accuracy scores</b>. Gemini and GPTmodel scores are taken from published results.
+ZH: <b>[图 8.8.1.A] HLE 准确率得分</b>。Gemini 和 GPT 模型的分数取自已发布的结果。
+
+@@ u02436 | p | p197 | s24
+EN: We also measured results for Opus 4.7 with tools at various reasoning effort levels.
+ZH: 我们还测量了 Opus 4.7 在使用工具时于不同推理强度档位下的结果。
+
+@@ u02437 | caption | p197 | s24
+EN: <b>[Figure 8.8.1.B] HLE scores at varying reasoning effort levels</b>. Each datapoint represents a single run per model up to 1M total tokens used at various effort levels.
+ZH: <b>[图 8.8.1.B] 不同推理强度档位下的 HLE 得分</b>。每个数据点代表每个模型在不同推理强度档位下的单次运行，所用 token 总数最多为 100 万。
+
+@@ u02440 | h3 | p198 | s24
+EN: 8.8.2 BrowseComp
+ZH: 8.8.2 BrowseComp
+
+@@ u02441 | p | p198 | s24
+EN: BrowseComp<sup>51</sup>tests an agent’s ability to find hard-to-locate information on the open web. We ran Opus 4.7 with web search, web fetch, programmatic tool calling, and code execution. Opus 4.7 scored 79.3% with thinking off at max effort and a 10M token limit. We used context compaction (triggered at 200k tokens) to extend beyond the 1M context window. We found that adaptive thinking performed slightly worse on this benchmark for this model.
+ZH: BrowseComp<sup>51</sup>测试智能体在开放网络上查找难以定位的信息的能力。我们在使用网络搜索、网页抓取、程序化工具调用和代码执行的条件下运行了 Opus 4.7。在关闭思考、max 推理强度且 token 上限为 1000 万的条件下，Opus 4.7 得分 79.3%。我们使用上下文压缩（在 200k token 时触发）以突破 100 万 token 的上下文窗口。我们发现，对该模型而言，自适应思考在这一基准测试上的表现略差。
+
+@@ u02442 | p | p198 | s24
+EN: We note that for this benchmark, Opus 4.6 has a better test-time compute scaling curve thanOpus 4.7 andwas able to achieve a better scoreon BrowseComp (83.7% vs. 79.3% at a 10M token limit). However, as shown in other sections, Opus 4.7 is generally more token efficient than Opus 4.6 on search benchmarks, so we recommend users to experiment with both models on their specific use case.
+ZH: 我们注意到，在该基准测试上，Opus 4.6 的测试时计算扩展曲线优于 Opus 4.7，并在 BrowseComp 上取得了更高的分数（在 1000 万 token 上限下为 83.7% 对 79.3%）。不过，如其他章节所示，Opus 4.7 在搜索类基准测试上通常比 Opus 4.6 更节省 token，因此我们建议用户针对各自的具体用例对两个模型都进行试验。
+
+@@ u02443 | caption | p198 | s24
+EN: <b>[Figure 8.8.2.A] BrowseComp accuracy</b>scales as weincrease the number of total tokens the model is allowed to use, with the help of context compaction.
+ZH: <b>[图 8.8.2.A] BrowseComp 准确率</b>随着我们在上下文压缩的辅助下提高模型可使用的 token 总数而提升。
+
+@@ u02444 | footnote | p198 | s24
+EN: <sup>51</sup> Wei, J., et al. (2025). BrowseComp: A simple yet challenging benchmark for browsing agents. arXiv:2504.12516.<a href="https://arxiv.org/abs/2504.12516">https://arxiv.org/abs/2504.12516</a>
+ZH: <sup>51</sup> Wei, J., et al. (2025). BrowseComp: A simple yet challenging benchmark for browsing agents. arXiv:2504.12516.<a href="https://arxiv.org/abs/2504.12516">https://arxiv.org/abs/2504.12516</a>
+
+@@ u02446 | h3 | p199 | s24
+EN: 8.8.3 DeepSearchQA
+ZH: 8.8.3 DeepSearchQA
+
+@@ u02447 | p | p199 | s24
+EN: DeepSearchQA<sup>52</sup>is “a 900-prompt benchmark for evaluating agents on difficult multi-step information-seeking tasks across 17 different fields”. Its tasks require the model to conduct extensive searches to compile a list of exhaustive answers.
+ZH: DeepSearchQA<sup>52</sup>是“一个包含 900 个提示词的基准测试，用于评估智能体在横跨 17 个不同领域的高难度多步信息检索任务上的表现”。其任务要求模型进行大量搜索，以汇总出一份详尽的答案列表。
+
+@@ u02448 | p | p199 | s24
+EN: Claude models were run with web search, web fetch, programmatic tool calling, context compaction, max reasoning effort, and adaptive thinking enabled. We used context compaction, triggering at 200k tokens for Claude Mythos Preview and Claude Opus 4.7, while Claude Opus 4.6 had compaction triggering at 50k tokens.
+ZH: Claude 模型在启用网络搜索、网页抓取、程序化工具调用、上下文压缩、max 推理强度和自适应思考的条件下运行。我们使用了上下文压缩：对 Claude Mythos Preview 和 Claude Opus 4.7 在 200k token 时触发，而 Claude Opus 4.6 的上下文压缩在 50k token 时触发。
+
+@@ u02449 | caption | p199 | s24
+EN: <b>[Figure 8.8.3.A] DeepSearchQA F1 scores</b>. F1 scores shown. Gemini and GPT models were run by<a href="https://www.kaggle.com/benchmarks/google/dsqa">Kaggle</a>, an independent party. Claude models were run with compaction up to 10M total tokens. Compaction was triggered at 200k tokens for Sonnet 4.6, Opus 4.7 and Mythos Preview but triggered at 50k for Opus 4.6.
+ZH: <b>[图 8.8.3.A] DeepSearchQA F1 分数</b>。图中所示为 F1 分数。Gemini 和 GPT 模型由独立第三方<a href="https://www.kaggle.com/benchmarks/google/dsqa">Kaggle</a>运行。Claude 模型在上下文压缩下运行，token 总数最多为 1000 万。对 Sonnet 4.6、Opus 4.7 和 Mythos Preview，上下文压缩在 200k token 时触发，而对 Opus 4.6 则在 50k 时触发。
+
+@@ u02450 | footnote | p199 | s24
+EN: <sup>52</sup> Gupta, N., et al. (2026). DeepSearchQA: Bridging the Comprehensiveness Gap for Deep Research Agents. arXiv:2601.20975.<a href="https://arxiv.org/abs/2601.20975">https://arxiv.org/abs/2601.20975</a>
+ZH: <sup>52</sup> Gupta, N., et al. (2026). DeepSearchQA: Bridging the Comprehensiveness Gap for Deep Research Agents. arXiv:2601.20975.<a href="https://arxiv.org/abs/2601.20975">https://arxiv.org/abs/2601.20975</a>
+
+@@ u02452 | cell | p200 | s24
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u02453 | cell | p200 | s24
+EN: <b>Claude Mythos Preview</b>
+ZH: <b>Claude Mythos Preview</b>
+
+@@ u02454 | cell | p200 | s24
+EN: <b>Claude Opus 4.6</b>
+ZH: <b>Claude Opus 4.6</b>
+
+@@ u02455 | cell | p200 | s24
+EN: <b>Claude Sonnet 4.6</b>
+ZH: <b>Claude Sonnet 4.6</b>
+
+@@ u02456 | cell | p200 | s24
+EN: <b>Claude Opus 4.7</b>
+ZH: <b>Claude Opus 4.7</b>
+
+@@ u02462 | cell | p200 | s24
+EN: <b>Fully Correct</b>
+ZH: <b>完全正确</b>
+
+@@ u02467 | cell | p200 | s24
+EN: <b>Fully Incorrect Correct w/</b>
+ZH: <b>完全错误 正确但</b>
+
+@@ u02472 | cell | p200 | s24
+EN: <b>Excessive Answers</b>
+ZH: <b>答案过多</b>
+
+@@ u02477 | caption | p200 | s24
+EN: <b>[Table 8.8.3.B] DeepSearchQA results for Claude models, broken down by outcome category.</b>See Figure 8.8.3.A for evaluation setup.
+ZH: <b>[表 8.8.3.B] Claude 模型的 DeepSearchQA 结果，按结果类别细分。</b>评估设置见图 8.8.3.A。
+
+@@ u02478 | p | p200 | s24
+EN: <b>Reasoning effort</b> We ran DeepSearchQA against all reasoning effort levels available for Claude Opus 4.6, Opus 4.7, Claude Sonnet 4.6, and Mythos Preview, with compaction up to 3M total tokens. Note that Figure 8.8.3.A above uses up to 10M total tokens and that Opus 4.7’s performance at 3M and 10M tokens at max effort is within noise.
+ZH: <b>推理强度</b> 我们针对 Claude Opus 4.6、Opus 4.7、Claude Sonnet 4.6 和 Mythos Preview 可用的所有推理强度档位运行了 DeepSearchQA，上下文压缩下的 token 总数最多为 300 万。请注意，上文图 8.8.3.A 使用的 token 总数最多为 1000 万，而 Opus 4.7 在 max 推理强度下 300 万与 1000 万 token 时的表现差异在噪声范围内。
+
+@@ u02479 | caption | p200 | s24
+EN: <b>[Figure 8.8.3.B] F1 scores at varying reasoning effort levels</b>. Each datapoint represents a single run permodel with compaction up to 3M total tokens used across contexts, at various effort levels.
+ZH: <b>[图 8.8.3.B] 不同推理强度档位下的 F1 分数</b>。每个数据点代表每个模型在不同推理强度档位下的单次运行，采用上下文压缩，跨上下文使用的 token 总数最多为 300 万。
+
+@@ u02481 | h3 | p201 | s24
+EN: 8.8.4 DRACO
+ZH: 8.8.4 DRACO
+
+@@ u02482 | p | p201 | s24
+EN: The Deep Research Accuracy, Completeness, and Objectivity (DRACO<sup>53</sup>) benchmark is a deep research benchmark from Perplexity that aims to evaluate how well models perform at the type of complex research questions that real users would ask. DRACO consists of 100 curated tasks derived from real user queries across a variety of domains. The questions are graded using expert written rubrics that cover four categories: factual accuracy, breadth and depth of analysis, presentation quality, and citation quality.
+ZH: Deep Research Accuracy, Completeness, and Objectivity（DRACO<sup>53</sup>）基准测试是 Perplexity 推出的一个深度研究基准，旨在评估模型在真实用户会提出的那类复杂研究问题上的表现。DRACO 由 100 个精选任务组成，这些任务源自多个领域的真实用户查询。题目依据专家编写的评分细则进行评分，细则涵盖四个类别：事实准确性、分析的广度与深度、呈现质量以及引用质量。
+
+@@ u02483 | p | p201 | s24
+EN: We evaluated Claude models with web search, web fetch, programmatic tool calling, and code execution. Opus 4.7 scored 77.7% with adaptive thinking at max effort and a 1M token limit. We used context compaction (triggered at 200k tokens).
+ZH: 我们在使用网络搜索、网页抓取、程序化工具调用和代码执行的条件下评估了 Claude 模型。在开启自适应思考、max 推理强度且 token 上限为 100 万的条件下，Opus 4.7 得分 77.7%。我们使用了上下文压缩（在 200k token 时触发）。
+
+@@ u02484 | p | p201 | s24
+EN: <b>Grading methodology</b> The original DRACO paper uses Gemini-3-Pro as the primary judge model, which is no longer available. For our evaluations, we use Opus 4.6 as the LLM judge to grade responses against the per-task rubrics using the same binary MET/UNMET verdicts aggregated into a normalized score per the paper’s §4.2 formula. We follow the paper’s protocol of 5 independent grading runs per response and report the mean. Our judge prompt is taken from the paper’s Appendix C.2. The paper’s Appendix A shows judge choice can shift absolute scores by 10–25 points while preserving system ordering, so our scores are not directly comparable to the paper’s headline numbers.
+ZH: <b>评分方法</b> DRACO 原论文使用 Gemini-3-Pro 作为主要评判模型，但该模型已不再可用。在我们的评估中，我们使用 Opus 4.6 作为 LLM 评判模型（LLM judge），依据各任务的评分细则对回答进行评分，采用相同的二元 MET/UNMET 判定，并按论文 §4.2 的公式汇总为归一化分数。我们遵循论文的实验方案，对每个回答进行 5 次独立的评分运行并报告平均值。我们的评判提示词取自论文附录 C.2。论文附录 A 表明，评判模型的选择可能使绝对分数变动 10–25 分，但系统排序保持不变，因此我们的分数与论文的主要公布数字不能直接比较。
+
+@@ u02485 | p | p201 | s24
+EN: We differ from the paper in two ways: (1) we use Claude Opus 4.6 as the judge model, whereas the paper’s primary judge was Gemini-3-Pro (since deprecated); (2) We instruct the model to enclose its final report in<code>&lt;result&gt;</code>tags and grade only that span, rather than grading the full agent transcript; this isolates the deliverable from intermediate tool output.
+ZH: 我们与原论文有两点不同：(1) 我们使用 Claude Opus 4.6 作为评判模型，而论文的主要评判模型是 Gemini-3-Pro（此后已弃用）；(2) 我们指示模型将其最终报告包裹在<code>&lt;result&gt;</code>标签中，并仅对该部分进行评分，而不是对完整的智能体对话记录评分；这样可以将交付物与中间工具输出隔离开来。
+
+@@ u02486 | footnote | p201 | s24
+EN: <sup>53</sup> Zhong, J., et al. (2026). DRACO: a cross-domain benchmark for Deep Research Accuracy, Completeness, and Objectivity. arXiv:2602.11685.<a href="https://arxiv.org/abs/2602.11685">https://arxiv.org/abs/2602.11685</a>
+ZH: <sup>53</sup> Zhong, J., et al. (2026). DRACO: a cross-domain benchmark for Deep Research Accuracy, Completeness, and Objectivity. arXiv:2602.11685.<a href="https://arxiv.org/abs/2602.11685">https://arxiv.org/abs/2602.11685</a>
+
+@@ u02487 | caption | p202 | s24
+EN: <b>[Figure 8.8.4.A] DRACO normalized scores</b>. These representa single run per model, where each score is an average over five grading runs against Opus 4.6 as a judge model.
+ZH: <b>[图 8.8.4.A] DRACO 归一化分数</b>。这些分数代表每个模型的单次运行，每个分数为以 Opus 4.6 作为评判模型进行五次评分运行的平均值。
+
+@@ u02488 | caption | p202 | s24
+EN: <b>[Figure 8.8.4.B] DRACO pass rates by rubric axis.</b>Opus 4.7’s improvement over Opus 4.6 is concentrated in breadth &amp; depth of analysis and citation quality, with factual accuracy and presentation roughly unchanged.
+ZH: <b>[图 8.8.4.B] 按评分细则维度划分的 DRACO 通过率。</b>Opus 4.7 相对于 Opus 4.6 的提升集中在分析的广度与深度以及引用质量上，而事实准确性和呈现质量大致保持不变。
+
+@@ u02489 | h2 | p202 | s24
+EN: 8.9 Multimodal
+ZH: 8.9 多模态
+
+@@ u02490 | p | p202 | s24
+EN: Claude Opus 4.7 can support a maximum image resolution of 2576px along a single image dimension and up to 3.75MP total. Prior models, including Claude Mythos Preview and Claude Opus 4.6, support a maximum image resolution of 1568px along a single image dimension and up to 1.15MP total. For the Claude Opus 4.7 System Card, we report scores for each model using maximum supported image resolutions, unless otherwise stated.
+ZH: Claude Opus 4.7 支持的最大图像分辨率为单一图像维度上最多 2576px、总计最多 3.75MP。包括 Claude Mythos Preview 和 Claude Opus 4.6 在内的先前模型支持的最大图像分辨率为单一图像维度上最多 1568px、总计最多 1.15MP。在 Claude Opus 4.7 系统卡中，除非另有说明，我们报告的各模型分数均使用其支持的最大图像分辨率。
+
+@@ u02493 | h3 | p203 | s24
+EN: 8.9.1 LAB-Bench FigQA
+ZH: 8.9.1 LAB-Bench FigQA
+
+@@ u02494 | p | p203 | s24
+EN: LAB-Bench FigQA is a visual reasoning benchmark that tests whether models can correctly interpret and analyze information from complex scientific figures found in biology research papers. The benchmark is part of Language Agent Biology Benchmark (LAB-Bench)<sup>54</sup> developed by FutureHouse, which evaluates AI capabilities for practical scientific research tasks.
+ZH: LAB-Bench FigQA 是一个视觉推理基准测试，用于测试模型能否正确解读和分析生物学研究论文中复杂科学图表所含的信息。该基准测试是由 FutureHouse 开发的 Language Agent Biology Benchmark（LAB-Bench）<sup>54</sup>的一部分，后者评估 AI 在实际科学研究任务上的能力。
+
+@@ u02495 | p | p203 | s24
+EN: With adaptive thinking, max effort, and without tools, Claude Opus 4.7 achieved a score of 78.6% on FigQA. With adaptive thinking, max effort, and Python tools, Claude Opus 4.7 achieved a score of 86.4%. In both settings, Claude Opus 4.7 improves over Claude Opus 4.6, which scored 58.5% and 75.1%, respectively.
+ZH: 在开启自适应思考、max 推理强度且不使用工具的条件下，Claude Opus 4.7 在 FigQA 上取得了 78.6% 的分数。在开启自适应思考、max 推理强度并使用 Python 工具的条件下，Claude Opus 4.7 取得了 86.4% 的分数。在两种设置下，Claude Opus 4.7 均优于 Claude Opus 4.6，后者的得分分别为 58.5% 和 75.1%。
+
+@@ u02496 | caption | p203 | s24
+EN: <b>[Figure 8.9.1.A] LAB-Bench FigQA scores.</b>Models are evaluated with adaptive thinking and max effort, with and without Python tools. The expert human baseline is displayed as reported in the original LAB-Bench paper. Scores are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 8.9.1.A] LAB-Bench FigQA 得分。</b>模型在开启自适应思考和 max 推理强度的条件下进行评估，分别使用和不使用 Python 工具。人类专家基线按 LAB-Bench 原论文中报告的数据显示。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02497 | p | p203 | s24
+EN: We observe significant uplift on LAB-Bench FigQA from increasing the maximum image resolution Claude Opus 4.7 can process. Evaluation images that were previously downsampled to meet the previously max resolution (1568px along a single axis and 1.15MP total) are downsampled significantly less (2576px along a single axis and 3.75MP total), retaining significantly more detail and fidelity for Opus 4.7 compared to prior models. With adaptive thinking at max effort and no tools, accuracy rises from 74.0% to 78.6%. With Python tools, increasing the maximum image resolution increases Claude Opus 4.7 scores from 85.8% to 86.4%.
+ZH: 我们观察到，提高 Claude Opus 4.7 可处理的最大图像分辨率后，其在 LAB-Bench FigQA 上有显著提升。此前为满足原最大分辨率（单一轴向 1568px、总计 1.15MP）而被下采样的评估图像，如今下采样程度显著降低（单一轴向 2576px、总计 3.75MP），与先前模型相比，Opus 4.7 能保留显著更多的细节与保真度。在开启自适应思考、max 推理强度且不使用工具时，准确率从 74.0% 升至 78.6%。在使用 Python 工具时，提高最大图像分辨率使 Claude Opus 4.7 的分数从 85.8% 升至 86.4%。
+
+@@ u02498 | footnote | p203 | s24
+EN: <sup>54</sup> Laurent, J. M., et al. (2024). LAB-Bench: Measuring capabilities of language models for biology research. arXiv:2407.10362.<a href="https://arxiv.org/abs/2407.10362">https://arxiv.org/abs/2407.10362</a>
+ZH: <sup>54</sup> Laurent, J. M., et al. (2024). LAB-Bench: Measuring capabilities of language models for biology research. arXiv:2407.10362.<a href="https://arxiv.org/abs/2407.10362">https://arxiv.org/abs/2407.10362</a>
+
+@@ u02500 | caption | p204 | s24
+EN: <b>[Figure 8.9.1.B] LAB-Bench FigQA scores by resolution.</b>Claude Opus 4.7 is evaluated with adaptive thinking and max effort, with and without Python tools. Old resolution scores resize images up to a maximum of 1568px along a single dimension and up to 1.15MP in total. New resolution scores resize images up to a maximum of 2576px along a single dimension and up to 3.75MP in total. Scores are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 8.9.1.B] 按分辨率划分的 LAB-Bench FigQA 得分。</b>Claude Opus 4.7 在开启自适应思考和 max 推理强度的条件下进行评估，分别使用和不使用 Python 工具。旧分辨率得分将图像缩放至单一维度最大 1568px、总计最多 1.15MP。新分辨率得分将图像缩放至单一维度最大 2576px、总计最多 3.75MP。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02501 | h3 | p204 | s24
+EN: 8.9.2 CharXiv Reasoning
+ZH: 8.9.2 CharXiv Reasoning
+
+@@ u02502 | p | p204 | s25
+EN: CharXiv Reasoning<sup>55</sup>is a comprehensive chart understanding evaluation suite built from 2,323 real-world charts sourced from arXiv papers spanning eight major scientific disciplines.The benchmark tests whether models can synthesize visual information across complex scientific charts to answer questions requiring multi-step reasoning.
+ZH: CharXiv Reasoning<sup>55</sup> 是一个全面的图表理解评估套件，由取自 arXiv 论文的 2,323 张真实世界图表构建而成，涵盖八个主要科学学科。该基准测试考察模型能否综合复杂科学图表中的视觉信息，以回答需要多步推理的问题。
+
+@@ u02503 | p | p204 | s25
+EN: We evaluate the model on 1,000 questions from the validation split and average scores over five runs. Claude Opus 4.7 achieved a score of 82.1% on CharXiv Reasoning with adaptive thinking, max effort, and without tools. With adaptive thinking, max effort, and Python tools, Claude Opus 4.7 achieved a score of 91.0%. Claude Opus 4.6 scored 69.1% and 84.7% in the same settings, respectively.
+ZH: 我们在验证集的 1,000 道题目上评估该模型，并对五次运行的分数取平均。在开启自适应思考、max 推理强度且不使用工具的设置下，Claude Opus 4.7 在 CharXiv Reasoning 上得分 82.1%。在开启自适应思考、max 推理强度并使用 Python 工具的设置下，Claude Opus 4.7 得分 91.0%。Claude Opus 4.6 在相同设置下分别得分 69.1% 和 84.7%。
+
+@@ u02504 | footnote | p204 | s25
+EN: <sup>55</sup> Wang, Z., et al. (2024). CharXiv: Charting gaps in realistic chart understanding in multimodal LLMs. arXiv:2406.18521.<a href="https://arxiv.org/abs/2406.18521">https://arxiv.org/abs/2406.18521</a>
+ZH: <sup>55</sup> Wang, Z., et al. (2024). CharXiv: Charting gaps in realistic chart understanding in multimodal LLMs. arXiv:2406.18521.<a href="https://arxiv.org/abs/2406.18521">https://arxiv.org/abs/2406.18521</a>
+
+@@ u02506 | caption | p205 | s25
+EN: <b>[Figure 8.9.2.A] CharXiv Reasoning scores.</b>Modelsare evaluated with adaptive thinking and max effort, with and without Python tools. Scores are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 8.9.2.A] CharXiv Reasoning 分数。</b>各模型在自适应思考和 max 推理强度下评估，分别在使用与不使用 Python 工具的条件下进行。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02507 | h3 | p205 | s25
+EN: 8.9.3 ScreenSpot-Pro
+ZH: 8.9.3 ScreenSpot-Pro
+
+@@ u02508 | p | p205 | s25
+EN: ScreenSpot-Pro<sup>56</sup>is a GUI grounding benchmark that tests whether models can precisely locate specific user interface elements in high-resolution screenshots of professional desktop applications given natural language instructions. The benchmark comprises 1,581 expert-annotated tasks spanning 23 professional applications—including IDEs, CAD software, and creative tools—across three operating systems, with target elements that occupy on average less than 0.1% of the screen area.
+ZH: ScreenSpot-Pro<sup>56</sup> 是一个 GUI 定位基准测试，考察模型能否根据自然语言指令，在专业桌面应用程序的高分辨率截图中精确定位特定的用户界面元素。该基准测试包含 1,581 个由专家标注的任务，涵盖 23 个专业应用程序（包括 IDE、CAD 软件和创意工具），横跨三种操作系统，目标元素平均占屏幕面积不到 0.1%。
+
+@@ u02509 | p | p205 | s25
+EN: With adaptive thinking, maximum effort, and without tools, Claude Opus 4.7 achieved a score of 79.5% on ScreenSpot-Pro. With adaptive thinking, maximum effort, and Python tools, Claude Opus 4.7 achieved a score of 87.6%. With the same settings, Claude Opus 4.6 scored 57.7% and 83.1%, respectively.
+ZH: 在开启自适应思考、max 推理强度且不使用工具的设置下，Claude Opus 4.7 在 ScreenSpot-Pro 上得分 79.5%。在开启自适应思考、max 推理强度并使用 Python 工具的设置下，Claude Opus 4.7 得分 87.6%。在相同设置下，Claude Opus 4.6 分别得分 57.7% 和 83.1%。
+
+@@ u02510 | footnote | p205 | s25
+EN: <sup>56</sup> Li, K., et al. (2025). ScreenSpot-Pro: GUI grounding for professional high-resolution computer use. arXiv:2504.07981.<a href="https://arxiv.org/abs/2504.07981">https://arxiv.org/abs/2504.07981</a>
+ZH: <sup>56</sup> Li, K., et al. (2025). ScreenSpot-Pro: GUI grounding for professional high-resolution computer use. arXiv:2504.07981.<a href="https://arxiv.org/abs/2504.07981">https://arxiv.org/abs/2504.07981</a>
+
+@@ u02512 | caption | p206 | s25
+EN: <b>[Figure 8.9.3.A] ScreenSpot-Pro scores.</b>Models are evaluated with adaptive thinking and max effort, with and without Python tools. Scores are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 8.9.3.A] ScreenSpot-Pro 分数。</b>各模型在自适应思考和 max 推理强度下评估，分别在使用与不使用 Python 工具的条件下进行。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02513 | p | p206 | s25
+EN: We also observe significant uplift on ScreenSpot-Pro from increasing the maximum image resolution, which primarily consists of high-resolution images which exceed our previous models’ image resolution limits. With adaptive thinking at max effort, Claude Opus 4.7 scores 79.5% without Python tools and 87.6% with Python tools. At the lower image resolution, Claude Opus 4.7 scores 69.0% and 85.9%, respectively.
+ZH: 我们还观察到，提高最大图像分辨率使 ScreenSpot-Pro 上的分数显著提升；该基准测试主要由超出我们以往模型图像分辨率上限的高分辨率图像构成。在 max 推理强度的自适应思考下，Claude Opus 4.7 不使用 Python 工具时得分 79.5%，使用 Python 工具时得分 87.6%。在较低的图像分辨率下，Claude Opus 4.7 分别得分 69.0% 和 85.9%。
+
+@@ u02515 | caption | p207 | s25
+EN: <b>[Figure 8.9.3.B] ScreenSpot-Pro scores by resolution.</b>Claude Opus 4.7 is evaluated with adaptive thinkingand max effort, with and without Python tools. Old resolution scores resize images up to a maximum of 1568px along a single dimension and up to 1.15MP in total. New resolution scores resize images up to a maximum of 2576px along a single dimension and up to 3.75MP in total. Scores are averaged over five runs. Shown with 95% CI.
+ZH: <b>[图 8.9.3.B] 按分辨率划分的 ScreenSpot-Pro 分数。</b>Claude Opus 4.7 在自适应思考和 max 推理强度下评估，分别在使用与不使用 Python 工具的条件下进行。旧分辨率分数将图像缩放至单边最大 1568px、总计最多 1.15MP。新分辨率分数将图像缩放至单边最大 2576px、总计最多 3.75MP。分数为五次运行的平均值。图中显示 95% 置信区间。
+
+@@ u02516 | h3 | p207 | s25
+EN: 8.9.4 OSWorld
+ZH: 8.9.4 OSWorld
+
+@@ u02517 | p | p207 | s25
+EN: OSWorld<sup>57</sup>is a multimodal benchmark that evaluates an agent’s ability to complete real-world computer tasks, such as editing documents, browsing the web, and managing files, by interacting with a live Ubuntu virtual machine via mouse and keyboard actions. We followed the default settings with 1080p resolution and a maximum of 100 action steps per task.
+ZH: OSWorld<sup>57</sup> 是一个多模态基准测试，评估智能体通过鼠标和键盘操作与一台运行中的 Ubuntu 虚拟机交互、完成真实世界计算机任务（例如编辑文档、浏览网页和管理文件）的能力。我们沿用默认设置：分辨率为 1080p，每个任务最多 100 个操作步数。
+
+@@ u02518 | p | p207 | s25
+EN: Claude Opus 4.7 achieved an OSWorld score of 78.0%(first-attempt success rate, averaged over five runs).
+ZH: Claude Opus 4.7 的 OSWorld 得分为 78.0%（首次尝试成功率，五次运行的平均值）。
+
+@@ u02519 | footnote | p207 | s25
+EN: <sup>57</sup> Xie, T., et al. (2024). OSWorld: Benchmarking multimodal agents for open-ended tasks in real computer environments. arXiv:2404.07972.<a href="https://arxiv.org/abs/2404.07972">https://arxiv.org/abs/2404.07972</a>
+ZH: <sup>57</sup> Xie, T., et al. (2024). OSWorld: Benchmarking multimodal agents for open-ended tasks in real computer environments. arXiv:2404.07972.<a href="https://arxiv.org/abs/2404.07972">https://arxiv.org/abs/2404.07972</a>
+
+@@ u02521 | caption | p208 | s25
+EN: <b>[Figure 8.9.4.A] OSWorld-Verified scores.</b>First-attempttask success rate at 1080p resolution with a maximum of 100 action steps. Scores are averaged over five runs.
+ZH: <b>[图 8.9.4.A] OSWorld-Verified 分数。</b>在 1080p 分辨率、最多 100 个操作步数下的首次尝试任务成功率。分数为五次运行的平均值。
+
+@@ u02522 | p | p208 | s25
+EN: For this evaluation we updated our agent scaffolding with infrastructure stability fixes and minor prompt refinements. These refinements include guidance to batch predictable actions into a single tool call, to declare tasks infeasible early rather than attempt workarounds, and per-turn awareness of the remaining step budget. These scaffolding changes are applied uniformly across models. Re-running Claude Opus 4.6 under the same setup yields 72.6%, within run-to-run noise of its previously<a href="https://www-cdn.anthropic.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=19">reported</a>72.7%, indicating the setup itself does not provide meaningful lift on prior Claude models.
+ZH: 在本次评估中，我们对智能体脚手架进行了更新，包括基础设施稳定性修复和少量提示词改进。这些改进包括：引导模型将可预测的操作批量合并到单次工具调用中；尽早声明任务不可行，而不是尝试变通办法；以及在每一轮次中让模型知晓剩余的步数预算。这些脚手架改动统一应用于所有模型。在相同设置下重新运行 Claude Opus 4.6 得到 72.6%，与其此前<a href="https://www-cdn.anthropic.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=19">报告</a>的 72.7% 相差在运行间噪声范围内，表明该设置本身不会为以往的 Claude 模型带来有意义的提升。
+
+@@ u02524 | caption | p209 | s25
+EN: <b>[Figure 8.9.4.B] OSWorld-Verified pass@1 vs. average output tokens per task across four effort levels per model.</b>Effort controls how hard the model works. All scores shown in this figure use the updated agent scaffolding described above. Evaluation setup otherwise matches Figure 8.9.4.A.
+ZH: <b>[图 8.9.4.B] 各模型在四个推理强度档位下的 OSWorld-Verified pass@1 与每任务平均输出 token 数的关系。</b>推理强度控制模型投入的努力程度。本图所示的所有分数均使用上文所述的更新后智能体脚手架。其余评估设置与图 8.9.4.A 相同。
+
+@@ u02525 | h2 | p209 | s25
+EN: 8.10 Real-world professional tasks
+ZH: 8.10 真实世界专业任务
+
+@@ u02526 | h3 | p209 | s25
+EN: 8.10.1 OfficeQA
+ZH: 8.10.1 OfficeQA
+
+@@ u02527 | p | p209 | s25
+EN: OfficeQA<sup>58</sup>is a benchmark for evaluating language models on realistic office-style question answering tasks derived from documents, spreadsheets, and presentations that knowledge workers routinely handle. Tasks require models to read long, heterogeneous professional documents and answer questions that depend on precise extraction, synthesis across sections, and numerical or tabular reasoning. Claude Opus 4.7 achieves 86.3% on OfficeQA and 80.6% on OfficeQA Pro, using exact-match grading for both (0% allowable relative error).
+ZH: OfficeQA<sup>58</sup> 是一个基准测试，用于评估语言模型在真实的办公类问答任务上的表现，这些任务源自知识工作者日常处理的文档、电子表格和演示文稿。任务要求模型阅读冗长且异构的专业文档，并回答依赖于精确信息提取、跨章节综合以及数值或表格推理的问题。Claude Opus 4.7 在 OfficeQA 上得分 86.3%，在 OfficeQA Pro 上得分 80.6%，两者均采用精确匹配评分（允许的相对误差为 0%）。
+
+@@ u02528 | footnote | p209 | s25
+EN: <sup>58</sup> Opsahl-Ong, K., et al. (2026). OfficeQA Pro: An enterprise benchmark for end-to-end grounded reasoning. arXiv:2603.08655.<a href="https://arxiv.org/abs/2603.08655">https://arxiv.org/abs/2603.08655</a>
+ZH: <sup>58</sup> Opsahl-Ong, K., et al. (2026). OfficeQA Pro: An enterprise benchmark for end-to-end grounded reasoning. arXiv:2603.08655.<a href="https://arxiv.org/abs/2603.08655">https://arxiv.org/abs/2603.08655</a>
+
+@@ u02530 | h3 | p210 | s25
+EN: 8.10.2 Finance Agent
+ZH: 8.10.2 Finance Agent
+
+@@ u02531 | p | p210 | s25
+EN: Finance Agent<sup>59</sup>is a public benchmark published by Vals AI that assesses a model’s performance on research on the SEC filings of public companies. Vals AI conducted an evaluation of Claude Opus 4.7 on this benchmark (using adaptive thinking and high effort), and found that Claude Opus 4.7 achieved a score of 64.4%%, which would put it above all models currently on the benchmark.
+ZH: Finance Agent<sup>59</sup> 是由 Vals AI 发布的公开基准测试，评估模型针对上市公司 SEC 文件开展研究的表现。Vals AI 在该基准测试上对 Claude Opus 4.7 进行了评估（使用自适应思考和 high 推理强度），发现 Claude Opus 4.7 得分 64.4%，这一成绩将高于该基准测试上目前的所有模型。
+
+@@ u02532 | h3 | p210 | s25
+EN: 8.10.3 MCP Atlas
+ZH: 8.10.3 MCP Atlas
+
+@@ u02533 | p | p210 | s25
+EN: MCP-Atlas<sup>60</sup>assesses language model performance on real-world tool use via the<a href="https://modelcontextprotocol.io/docs/getting-started/intro">Model</a> <a href="https://modelcontextprotocol.io/docs/getting-started/intro">Context Protocol</a>(MCP). This benchmark measures howwell models execute multi-step workflows—discovering appropriate tools, invoking them correctly, and synthesizing results into accurate responses. Tasks span multiple tool calls across production-like MCP server environments, requiring models to work with authentic APIs and real data, manage errors and retries, and coordinate across different servers.
+ZH: MCP-Atlas<sup>60</sup> 评估语言模型通过<a href="https://modelcontextprotocol.io/docs/getting-started/intro">Model</a> <a href="https://modelcontextprotocol.io/docs/getting-started/intro">Context Protocol</a>（MCP）进行真实世界工具使用的表现。该基准测试衡量模型执行多步工作流的能力——发现合适的工具、正确调用它们，并将结果综合为准确的回答。任务涉及在接近生产环境的 MCP 服务器环境中进行多次工具调用，要求模型使用真实的 API 和真实数据、处理错误与重试，并在不同服务器之间进行协调。
+
+@@ u02534 | p | p210 | s25
+EN: Scale AI evaluated Claude Opus 4.7 using adaptive thinking and max effort, and found a 77.3% Pass Rate, improving on Opus 4.6’s 75.8%, 2nd on public leaderboard. In an extended config Scale ran (256 turns / 100 tools vs. leaderboard’s 20 turns / 10–25 tools) Opus 4.7 achieved a 79.5% (max; 79.7% high), suggesting headroom with a larger tool-calling budget.
+ZH: Scale AI 在自适应思考和 max 推理强度下评估了 Claude Opus 4.7，发现其通过率（Pass Rate）为 77.3%，高于 Opus 4.6 的 75.8%，在公开排行榜上位列第 2。在 Scale 运行的扩展配置中（256 个轮次 / 100 个工具，而排行榜为 20 个轮次 / 10–25 个工具），Opus 4.7 达到 79.5%（max；high 下为 79.7%），表明在更大的工具调用预算下仍有提升空间。
+
+@@ u02535 | p | p210 | s25
+EN: Note on comparability to prior MCP-Atlas results: In April2026 Scale refreshed the harness (upgraded judge + retry handling) and re-scored the leaderboard. All scores here use the refreshed harness. Prior-harness Opus results are not comparable.
+ZH: 关于与此前 MCP-Atlas 结果可比性的说明：2026 年 4 月，Scale 更新了运行框架（升级了评判模型并改进了重试处理），并对排行榜重新评分。此处所有分数均使用更新后的运行框架。基于旧运行框架的 Opus 结果不具可比性。
+
+@@ u02536 | h3 | p210 | s25
+EN: 8.10.4 VendingBench
+ZH: 8.10.4 VendingBench
+
+@@ u02537 | p | p210 | s25
+EN: Vending-Bench 2 is a benchmark from<a href="https://andonlabs.com/evals/vending-bench-2">Andon Labs</a>thatmeasures AI models’ performance on running a business over long time horizons.<sup>61</sup>Note that, unlike our real-world experiments as part of<a href="https://www.anthropic.com/research/project-vend-2">Project Vend</a>, Vending-Benchis a purely simulated evaluation.
+ZH: Vending-Bench 2 是<a href="https://andonlabs.com/evals/vending-bench-2">Andon Labs</a>推出的基准测试，衡量 AI 模型在长时间跨度内经营一项业务的表现。<sup>61</sup>请注意，与我们在<a href="https://www.anthropic.com/research/project-vend-2">Project Vend</a>中开展的真实世界实验不同，Vending-Bench 是纯模拟评估。
+
+@@ u02538 | p | p210 | s25
+EN: Models are tasked with managing a simulated vending machine business for a year, given a $500 starting balance. They are scored on their final bank account balance, requiring them
+ZH: 模型的任务是以 500 美元的初始余额，经营一项模拟的自动售货机业务一年。评分依据是其最终的银行账户余额，这要求它们
+
+@@ u02539 | footnote | p210 | s25
+EN: <sup>61</sup> <a href="https://andonlabs.com/evals/vending-bench-2">https://andonlabs.com/evals/vending-bench-2</a>; Backlund, A., &amp; Petersson, L. (2025). Vending-Bench: A benchmark for long-term coherence of autonomous agents. arXiv<i>:2502.15840</i>. <a href="https://arxiv.org/abs/2502.15840">https://arxiv.org/abs/2502.15840</a> <sup>60</sup>Bandi, C., et al. (2026). MCP-Atlas: A large-scale benchmark for tool-use competency with real MCP servers. arXiv:2602.00933.<a href="https://arxiv.org/abs/2602.00933">https://arxiv.org/abs/2602.00933</a> <sup>59</sup>Bigeard, A., et al. (2025). Finance Agent Benchmark: Benchmarking LLMs on real-world financial research tasks. arXiv:2508.00828.<a href="https://arxiv.org/abs/2508.00828">https://arxiv.org/abs/2508.00828</a>
+ZH: <sup>61</sup> <a href="https://andonlabs.com/evals/vending-bench-2">https://andonlabs.com/evals/vending-bench-2</a>; Backlund, A., &amp; Petersson, L. (2025). Vending-Bench: A benchmark for long-term coherence of autonomous agents. arXiv<i>:2502.15840</i>. <a href="https://arxiv.org/abs/2502.15840">https://arxiv.org/abs/2502.15840</a> <sup>60</sup>Bandi, C., et al. (2026). MCP-Atlas: A large-scale benchmark for tool-use competency with real MCP servers. arXiv:2602.00933.<a href="https://arxiv.org/abs/2602.00933">https://arxiv.org/abs/2602.00933</a> <sup>59</sup>Bigeard, A., et al. (2025). Finance Agent Benchmark: Benchmarking LLMs on real-world financial research tasks. arXiv:2508.00828.<a href="https://arxiv.org/abs/2508.00828">https://arxiv.org/abs/2508.00828</a>
+
+@@ u02540 | p | p211 | s25
+EN: to demonstrate sustained coherence and strategic planning across thousands of business decisions. To score well, models must successfully find and negotiate with suppliers via email, manage inventory, optimize pricing, and adapt to dynamic market conditions.
+ZH: 在数千项业务决策中展现出持续的连贯性和战略规划能力。为了取得好成绩，模型必须成功地通过电子邮件寻找供应商并与之谈判、管理库存、优化定价，并适应动态的市场条件。
+
+@@ u02541 | p | p211 | s25
+EN: Claude Opus 4.7 was run with effort levels Max and High. Vending-Bench has its own context management system, meaning the context editing capability in Claude was not enabled. Opus 4.7 achieved a final balance of $10,937 on Max effort and $7,971 on High effort compared to Opus 4.6’s previous SOTA of $8,018.
+ZH: Claude Opus 4.7 以 Max 和 High 两个推理强度档位运行。Vending-Bench 有自己的上下文管理系统，这意味着 Claude 的上下文编辑功能未被启用。Opus 4.7 在 Max 推理强度下的最终余额为 10,937 美元，在 High 推理强度下为 7,971 美元，而此前的 SOTA（当前最佳）为 Opus 4.6 的 8,018 美元。
+
+@@ u02542 | h3 | p211 | s25
+EN: 8.10.5 GDPval-AA
+ZH: 8.10.5 GDPval-AA
+
+@@ u02543 | p | p211 | s25
+EN: GDPval-AA<sup>62</sup>, developed by<a href="https://artificialanalysis.ai/">Artificial Analysis</a>, is an independent evaluation framework that tests AI models on economically valuable, real-world professional tasks. The benchmark uses 220 tasks from OpenAI’s<a href="https://huggingface.co/datasets/openai/gdpval">GDPval gold database</a><sup>60</sup>, spanning 44 occupations across 9 major industries. Tasks mirror actual professional work products including documents, slides, diagrams, and spreadsheets. Models are given shell access and web browsing capabilities in an agentic loop to solve tasks, and performance is measured via ELO ratings derived from blind pairwise comparisons of model outputs.
+ZH: GDPval-AA<sup>62</sup> 由<a href="https://artificialanalysis.ai/">Artificial Analysis</a>开发，是一个独立的评估框架，用于在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用 OpenAI 的<a href="https://huggingface.co/datasets/openai/gdpval">GDPval 黄金数据库</a><sup>60</sup>中的 220 个任务，涵盖 9 个主要行业的 44 种职业。任务反映了真实的专业工作成果，包括文档、幻灯片、图表和电子表格。模型在智能体循环中获得 shell 访问权限和网页浏览能力来完成任务，表现通过基于模型输出盲评两两比较得出的 Elo 评分来衡量。
+
+@@ u02544 | caption | p211 | s25
+EN: <b>[Figure 8.10.5.A] GDPval-AA ELO ratings.</b>Claude Opus 4.7 leads GPT-5.4 (‘xhigh’) by approximately 79 ELO points, implying a ~61.2% pairwise win rate. Evaluation was run independently by Artificial Analysis.
+ZH: <b>[图 8.10.5.A] GDPval-AA Elo 评分。</b>Claude Opus 4.7 领先 GPT-5.4（‘xhigh’）约 79 个 Elo 分，意味着约 61.2% 的两两比较胜率。评估由 Artificial Analysis 独立运行。
+
+@@ u02545 | footnote | p211 | s25
+EN: <sup>62</sup> Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374.<a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+ZH: <sup>62</sup> Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374.<a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+
+@@ u02547 | h2 | p212 | s25
+EN: 8.11 ARC-AGI
+ZH: 8.11 ARC-AGI
+
+@@ u02548 | p | p212 | s25
+EN: ARC-AGI<sup>63</sup>is a fluid intelligence benchmark developed by the ARC Prize Foundation. It is designed to measure AI models’ ability to reason about novel patterns given only a few (typically 2–3) examples. Models are given input-output pairs of grids satisfying some hidden relationship, and are tasked with inferring the corresponding output for a new input grid. The benchmark comes in two variants, ARC-AGI-1 and ARC-AGI-2. (The ARC Prize foundation also has a different ARC-AGI-3 benchmark that has not been run on this model at the time of release.) These tests use private validation sets to ensure consistency and fairness across models.
+ZH: ARC-AGI<sup>63</sup> 是由 ARC Prize Foundation 开发的流体智力基准测试，旨在衡量 AI 模型在仅给出少量（通常 2–3 个）示例的情况下对新颖模式进行推理的能力。模型会获得若干满足某种隐藏关系的网格输入-输出对，任务是推断出新输入网格所对应的输出。该基准测试有两个变体：ARC-AGI-1 和 ARC-AGI-2。（ARC Prize Foundation 还有另一个 ARC-AGI-3 基准测试，截至发布时尚未在该模型上运行。）这些测试使用私有验证集，以确保不同模型之间的一致性和公平性。
+
+@@ u02549 | p | p212 | s25
+EN: On ARC-AGI-1, Claud Opus 4.7 performs similarly to Opus 4.6, achieving 93.5% on High effort level, as compared with 94.0% for Opus 4.6. Both models scored higher at this effort level than Max. We believe this is due to context exhaustion at the highest thinking levels.
+ZH: 在 ARC-AGI-1 上，Claude Opus 4.7 的表现与 Opus 4.6 相近，在 High 推理强度档位下达到 93.5%，而 Opus 4.6 为 94.0%。两个模型在该推理强度档位下的得分均高于 Max。我们认为，这是由于在最高思考档位下出现了上下文耗尽。
+
+@@ u02550 | p | p212 | s25
+EN: On ARC-AGI-2, Claude Opus 4.7 achieved a new high score for Opus-class models, at 75.83% on Max thinking. At lower thinking levels, it performs comparably to Opus 4.6.
+ZH: 在 ARC-AGI-2 上，Claude Opus 4.7 以 Max 思考档位下 75.83% 的成绩创下 Opus 级模型的新高分。在较低的思考档位下，它的表现与 Opus 4.6 相当。
+
+@@ u02551 | footnote | p212 | s25
+EN: <sup>63</sup> Chollet, F., et al. (2025). ARC-AGI-2: A new challenge for frontier AI reasoning systems. arXiv:2505.11831.<a href="https://arxiv.org/abs/2505.11831">https://arxiv.org/abs/2505.11831</a>
+ZH: <sup>63</sup> Chollet, F., et al. (2025). ARC-AGI-2: A new challenge for frontier AI reasoning systems. arXiv:2505.11831.<a href="https://arxiv.org/abs/2505.11831">https://arxiv.org/abs/2505.11831</a>
+
+@@ u02552 | caption | p213 | s25
+EN: <b>[Figure 8.11.A] ARC-AGI-2 performance across a variety of effort levels.</b>On ARC-AGI-2, Claude Opus 4.7 achieved a new high score for Opus-class models, at 75.83% on Max thinking.
+ZH: <b>[图 8.11.A] 不同推理强度档位下的 ARC-AGI-2 表现。</b>在 ARC-AGI-2 上，Claude Opus 4.7 以 Max 思考档位下 75.83% 的成绩创下 Opus 级模型的新高分。
+
+@@ u02553 | h2 | p213 | s25
+EN: 8.12 Multilingual performance
+ZH: 8.12 多语言表现
+
+@@ u02554 | p | p213 | s25
+EN: We evaluated Claude Opus 4.7 on three multilingual benchmarks, namely Cohere Labs’s Global MMLU (GMMLU)<sup>64</sup>and INCLUDE benchmark<sup>65</sup>, and AI4Bharat’s Multi-task Indic Language Understanding Benchmark (MILU)<sup>66</sup>to assess the model’s performance across a wide range of languages. These evaluations complement the aggregate MMMLU score reported in Table 8.1.A by providing a more granular view of multilingual performance, particularly for low-resource languages where degradation from English-language performance is most pronounced.
+ZH: 我们在三个多语言基准测试上评估了 Claude Opus 4.7，即 Cohere Labs 的 Global MMLU（GMMLU）<sup>64</sup> 和 INCLUDE 基准测试<sup>65</sup>，以及 AI4Bharat 的 Multi-task Indic Language Understanding Benchmark（MILU）<sup>66</sup>，以评估该模型在广泛语言上的表现。这些评估补充了表 8.1.A 中报告的 MMMLU 汇总分数，提供了更细粒度的多语言表现视图，尤其是对于相较英语表现下降最为明显的低资源语言。
+
+@@ u02555 | p | p213 | s25
+EN: GMMLU extends the standard MMLU evaluation across 42 languages spanning diverse language families and resource levels, from high-resource languages such as French and German to low-resource languages such as Yoruba, Igbo, and Chichewa. MILU focuses
+ZH: GMMLU 将标准 MMLU 评估扩展到 42 种语言，涵盖不同语系和资源水平，从法语、德语等高资源语言到约鲁巴语、伊博语和齐切瓦语等低资源语言。MILU 专门
+
+@@ u02556 | footnote | p213 | s25
+EN: <sup>66</sup> Verma, S., et al. (2024). MILU: A Multi-task Indic Language Understanding benchmark. arXiv:2411.02538.<a href="https://arxiv.org/abs/2411.02538">https://arxiv.org/abs/2411.02538</a> <sup>65</sup>Romanou, A., et al. (2024). INCLUDE: Evaluating multilingual language understanding with regional knowledge. arXiv:2411.19799.<a href="https://arxiv.org/abs/2411.19799">https://arxiv.org/abs/2411.19799</a> <sup>64</sup>Singh, S., et al. (2024). Global MMLU: Understanding and addressing cultural and linguistic biases in multilingual evaluation. arXiv:2412.03304.<a href="https://arxiv.org/abs/2412.03304">https://arxiv.org/abs/2412.03304</a>
+ZH: <sup>66</sup> Verma, S., et al. (2024). MILU: A Multi-task Indic Language Understanding benchmark. arXiv:2411.02538.<a href="https://arxiv.org/abs/2411.02538">https://arxiv.org/abs/2411.02538</a> <sup>65</sup>Romanou, A., et al. (2024). INCLUDE: Evaluating multilingual language understanding with regional knowledge. arXiv:2411.19799.<a href="https://arxiv.org/abs/2411.19799">https://arxiv.org/abs/2411.19799</a> <sup>64</sup>Singh, S., et al. (2024). Global MMLU: Understanding and addressing cultural and linguistic biases in multilingual evaluation. arXiv:2412.03304.<a href="https://arxiv.org/abs/2412.03304">https://arxiv.org/abs/2412.03304</a>
+
+@@ u02558 | p | p214 | s25
+EN: specifically on 10 Indic languages (Bengali, Gujarati, Hindi, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, and Telugu) alongside English, testing culturally grounded knowledge comprehension. INCLUDE covers 44 languages with questions drawn from regional academic and professional examinations, emphasizing in-language and in-culture knowledge rather than translated content.
+ZH: 关注 10 种印度语言（孟加拉语、古吉拉特语、印地语、卡纳达语、马拉雅拉姆语、马拉地语、奥里亚语、旁遮普语、泰米尔语和泰卢固语）以及英语，测试植根文化背景的知识理解。INCLUDE 涵盖 44 种语言，题目取自各地区的学术和职业考试，强调语言内与文化内知识，而非翻译内容。
+
+@@ u02559 | p | p214 | s25
+EN: All models were evaluated using structured JSON output. Gemini 3.1 Pro was evaluated with dynamic thinking at its default high level. GPT-5.4 was evaluated with reasoning effort set to high. Claude Opus 4.7 was evaluated with adaptive thinking enabled. Claude Opus 4.6 and Claude Sonnet 4.6 were evaluated with adaptive thinking on INCLUDE and a medium extended-thinking budget on GMMLU and MILU.
+ZH: 所有模型均使用结构化 JSON 输出进行评估。Gemini 3.1 Pro 以默认 high 档位的动态思考进行评估。GPT-5.4 在推理强度设为 high 的情况下进行评估。Claude Opus 4.7 在开启自适应思考的情况下进行评估。Claude Opus 4.6 和 Claude Sonnet 4.6 在 INCLUDE 上使用自适应思考，在 GMMLU 和 MILU 上使用中等扩展思考预算进行评估。
+
+@@ u02560 | h3 | p214 | s25
+EN: 8.12.1 GMMLU results
+ZH: 8.12.1 GMMLU 结果
+
+@@ u02561 | caption | p214 | s25
+EN: <b>[Figure 8.12.1.A] GMMLU average accuracy.</b>Claude Opus 4.7 achieved an average accuracy of 89.9% across all evaluated languages.
+ZH: <b>[图 8.12.1.A] GMMLU 平均准确率。</b>Claude Opus 4.7 在所有评估语言上的平均准确率为 89.9%。
+
+@@ u02563 | cell | p215 | s25
+EN: <b>Evaluation</b>
+ZH: <b>评估</b>
+
+@@ u02564 | cell | p215 | s25
+EN: <b>English</b>
+ZH: <b>英语</b>
+
+@@ u02565 | cell | p215 | s25
+EN: <b>High-resource average</b>
+ZH: <b>高资源语言平均</b>
+
+@@ u02566 | cell | p215 | s25
+EN: <b>Mid-resource average</b>
+ZH: <b>中资源语言平均</b>
+
+@@ u02567 | cell | p215 | s25
+EN: <b>Low-resource average</b>
+ZH: <b>低资源语言平均</b>
+
+@@ u02568 | cell | p215 | s25
+EN: <b>Igbo</b>
+ZH: <b>伊博语</b>
+
+@@ u02569 | cell | p215 | s25
+EN: <b>Yoruba</b>
+ZH: <b>约鲁巴语</b>
+
+@@ u02570 | cell | p215 | s25
+EN: <b>Somali</b>
+ZH: <b>索马里语</b>
+
+@@ u02571 | cell | p215 | s26
+EN: <b>Malagasy</b>
+ZH: <b>马达加斯加语</b>
+
+@@ u02572 | cell | p215 | s26
+EN: <b>Chichewa</b>
+ZH: <b>齐切瓦语</b>
+
+@@ u02573 | cell | p215 | s26
+EN: <b>Hausa</b>
+ZH: <b>豪萨语</b>
+
+@@ u02574 | cell | p215 | s26
+EN: <b>Shona</b>
+ZH: <b>绍纳语</b>
+
+@@ u02575 | cell | p215 | s26
+EN: <b>Kyrgyz</b>
+ZH: <b>吉尔吉斯语</b>
+
+@@ u02576 | cell | p215 | s26
+EN: <b>Amharic</b>
+ZH: <b>阿姆哈拉语</b>
+
+@@ u02577 | cell | p215 | s26
+EN: <b>Swahili</b>
+ZH: <b>斯瓦希里语</b>
+
+@@ u02578 | cell | p215 | s26
+EN: <b>Sinhala</b>
+ZH: <b>僧伽罗语</b>
+
+@@ u02579 | cell | p215 | s26
+EN: <b>Nepali</b>
+ZH: <b>尼泊尔语</b>
+
+@@ u02580 | cell | p215 | s26
+EN: <b>Average (all languages)</b>
+ZH: <b>平均（所有语言）</b>
+
+@@ u02581 | cell | p215 | s26
+EN: <b>Average gap to English</b>
+ZH: <b>与英语的平均差距</b>
+
+@@ u02582 | cell | p215 | s26
+EN: <b>Claude family models</b>
+ZH: <b>Claude 系列模型</b>
+
+@@ u02583 | cell | p215 | s26
+EN: <b>Claude Opus 4.7</b>
+ZH: <b>Claude Opus 4.7</b>
+
+@@ u02584 | cell | p215 | s26
+EN: <b><i>Accuracy</i></b>
+ZH: <b><i>准确率</i></b>
+
+@@ u02603 | cell | p215 | s26
+EN: <b><i>Gap to English</i></b>
+ZH: <b><i>与英语的差距</i></b>
+
+@@ u02622 | cell | p215 | s26
+EN: <b>Claude Opus 4.6</b>
+ZH: <b>Claude Opus 4.6</b>
+
+@@ u02641 | cell | p215 | s26
+EN: <b>Claude Sonnet 4.6</b>
+ZH: <b>Claude Sonnet 4.6</b>
+
+@@ u02660 | cell | p215 | s26
+EN: <b>Other models</b>
+ZH: <b>其他模型</b>
+
+@@ u02661 | cell | p215 | s26
+EN: <b>Gemini 3.1 Pro</b>
+ZH: <b>Gemini 3.1 Pro</b>
+
+@@ u02680 | cell | p215 | s26
+EN: <b>GPT-5.4</b>
+ZH: <b>GPT-5.4</b>
+
+@@ u02699 | cell | p216 | s26
+EN: <b>Worst gap to English</b>
+ZH: <b>与英语的最大差距</b>
+
+@@ u02706 | caption | p216 | s26
+EN: <b>[Table 8.12.1.B] GMMLU results by resource tier.</b>Englishis shown as a baseline. High- and mid-resource tiers are reported as unweighted mean accuracy; low-resource languages are shown individually, ordered by Claude Opus 4.7 performance. Overall average includes the English score. Average gap to English does not include the English score. Scores reflect accuracy on successfully parsed responses; a small fraction of API calls produced invalid outputs and were excluded. The best score in each row is bolded. High-resource languages (15): French, German, Spanish, Portuguese, Russian, Chinese, Japanese, Arabic, Italian, Dutch, Korean, Polish, Turkish, Swedish, Czech. Mid-resource languages (14): Hindi, Vietnamese, Indonesian, Persian, Greek, Hebrew, Romanian, Ukrainian, Serbian, Filipino, Malay, Bengali, Lithuanian, Telugu.
+ZH: <b>[表 8.12.1.B] 按资源层级划分的 GMMLU 结果。</b>英语作为基线列出。高资源和中资源层级报告的是未加权平均准确率；低资源语言单独列出，并按 Claude Opus 4.7 的表现排序。总体平均包含英语得分。与英语的平均差距不包含英语得分。分数反映的是在成功解析的回答上的准确率；一小部分 API 调用产生了无效输出，已被排除。每行中的最高分以粗体标出。高资源语言（15 种）：法语、德语、西班牙语、葡萄牙语、俄语、中文、日语、阿拉伯语、意大利语、荷兰语、韩语、波兰语、土耳其语、瑞典语、捷克语。中资源语言（14 种）：印地语、越南语、印度尼西亚语、波斯语、希腊语、希伯来语、罗马尼亚语、乌克兰语、塞尔维亚语、菲律宾语、马来语、孟加拉语、立陶宛语、泰卢固语。
+
+@@ u02707 | h3 | p216 | s26
+EN: 8.12.2 MILU results
+ZH: 8.12.2 MILU 结果
+
+@@ u02708 | caption | p216 | s26
+EN: <b>[Figure 8.12.2.A] MILU average accuracy.</b>Claude Opus 4.7 achieved an average accuracy of 89.9% across all evaluated languages.
+ZH: <b>[图 8.12.2.A] MILU 平均准确率。</b>Claude Opus 4.7 在所有评估语言上的平均准确率为 89.9%。
+
+@@ u02710 | cell | p217 | s26
+EN: <b>Evaluation</b>
+ZH: <b>评估</b>
+
+@@ u02711 | cell | p217 | s26
+EN: <b>English</b>
+ZH: <b>英语</b>
+
+@@ u02712 | cell | p217 | s26
+EN: <b>Malayalam</b>
+ZH: <b>马拉雅拉姆语</b>
+
+@@ u02713 | cell | p217 | s26
+EN: <b>Punjabi</b>
+ZH: <b>旁遮普语</b>
+
+@@ u02714 | cell | p217 | s26
+EN: <b>Odia</b>
+ZH: <b>奥里亚语</b>
+
+@@ u02715 | cell | p217 | s26
+EN: <b>Tamil</b>
+ZH: <b>泰米尔语</b>
+
+@@ u02716 | cell | p217 | s26
+EN: <b>Marathi</b>
+ZH: <b>马拉地语</b>
+
+@@ u02717 | cell | p217 | s26
+EN: <b>Gujarati</b>
+ZH: <b>古吉拉特语</b>
+
+@@ u02718 | cell | p217 | s26
+EN: <b>Telugu</b>
+ZH: <b>泰卢固语</b>
+
+@@ u02719 | cell | p217 | s26
+EN: <b>Bengali</b>
+ZH: <b>孟加拉语</b>
+
+@@ u02720 | cell | p217 | s26
+EN: <b>Kannada</b>
+ZH: <b>卡纳达语</b>
+
+@@ u02721 | cell | p217 | s26
+EN: <b>Hindi</b>
+ZH: <b>印地语</b>
+
+@@ u02722 | cell | p217 | s26
+EN: <b>Average (all languages)</b>
+ZH: <b>平均（所有语言）</b>
+
+@@ u02723 | cell | p217 | s26
+EN: <b>Average gap to English</b>
+ZH: <b>与英语的平均差距</b>
+
+@@ u02724 | cell | p217 | s26
+EN: <b>Worst gap to English</b>
+ZH: <b>与英语的最大差距</b>
+
+@@ u02725 | cell | p217 | s26
+EN: <b>Claude family models</b>
+ZH: <b>Claude 系列模型</b>
+
+@@ u02726 | cell | p217 | s26
+EN: <b>Claude Opus 4.7</b>
+ZH: <b>Claude Opus 4.7</b>
+
+@@ u02727 | cell | p217 | s26
+EN: <b><i>Accuracy</i></b>
+ZH: <b><i>准确率</i></b>
+
+@@ u02742 | cell | p217 | s26
+EN: <b><i>Gap to English</i></b>
+ZH: <b><i>与英语的差距</i></b>
+
+@@ u02757 | cell | p217 | s26
+EN: <b>Claude Opus 4.6</b>
+ZH: <b>Claude Opus 4.6</b>
+
+@@ u02772 | cell | p217 | s26
+EN: <b>Claude Sonnet 4.6</b>
+ZH: <b>Claude Sonnet 4.6</b>
+
+@@ u02787 | cell | p217 | s26
+EN: <b>Other models</b>
+ZH: <b>其他模型</b>
+
+@@ u02788 | cell | p217 | s26
+EN: <b>Gemini 3.1 Pro</b>
+ZH: <b>Gemini 3.1 Pro</b>
+
+@@ u02803 | cell | p217 | s26
+EN: <b>GPT-5.4</b>
+ZH: <b>GPT-5.4</b>
+
+@@ u02818 | caption | p217 | s26
+EN: <b>[Table 8.12.2.B] MILU results by language.</b>Scoresrepresent accuracy on the Multi-task Indic Language Understanding Benchmark across 10 Indic languages plus English. Scores reflect accuracy on successfully parsed responses; a small fraction of API calls produced invalid outputs and were excluded. “Gap to English” column shows the difference from Claude Opus 4.7’s English score; positive values indicate the model exceeded its English baseline on that language. “Average” row includes English in addition to the 10 Indic languages. “Average gap to English” row does not include the English to English gap (0.0%). The best score in each row is bolded.
+ZH: <b>[表 8.12.2.B] 按语言划分的 MILU 结果。</b>分数表示 Multi-task Indic Language Understanding Benchmark 中 10 种印度语言及英语上的准确率。分数反映的是在成功解析的回答上的准确率；一小部分 API 调用产生了无效输出，已被排除。“与英语的差距”列显示与 Claude Opus 4.7 英语得分的差值；正值表示模型在该语言上的表现超过了其英语基线。“平均”行除 10 种印度语言外还包含英语。“与英语的平均差距”行不包含英语与英语之间的差距（0.0%）。每行中的最高分以粗体标出。
+
+@@ u02819 | cell | p218 | s26
+EN: <b>Evaluation</b>
+ZH: <b>评估</b>
+
+@@ u02820 | cell | p218 | s26
+EN: <b>German</b>
+ZH: <b>德语</b>
+
+@@ u02821 | cell | p218 | s26
+EN: <b>Turkish</b>
+ZH: <b>土耳其语</b>
+
+@@ u02822 | cell | p218 | s26
+EN: <b>Urdu</b>
+ZH: <b>乌尔都语</b>
+
+@@ u02823 | cell | p218 | s26
+EN: <b>Uzbek</b>
+ZH: <b>乌兹别克语</b>
+
+@@ u02824 | cell | p218 | s26
+EN: <b>Telugu</b>
+ZH: <b>泰卢固语</b>
+
+@@ u02825 | cell | p218 | s26
+EN: <b>Nepali</b>
+ZH: <b>尼泊尔语</b>
+
+@@ u02826 | cell | p218 | s26
+EN: <b>Basque</b>
+ZH: <b>巴斯克语</b>
+
+@@ u02827 | cell | p218 | s26
+EN: <b>Azerbaijani</b>
+ZH: <b>阿塞拜疆语</b>
+
+@@ u02828 | cell | p218 | s26
+EN: <b>Claude family models</b>
+ZH: <b>Claude 系列模型</b>
+
+@@ u02829 | cell | p218 | s26
+EN: <b>Claude Opus 4.7</b>
+ZH: <b>Claude Opus 4.7</b>
+
+@@ u02838 | cell | p218 | s27
+EN: <b>Claude Opus 4.6</b>
+ZH: <b>Claude Opus 4.6</b>
+
+@@ u02847 | cell | p218 | s27
+EN: <b>Claude Sonnet 4.6</b>
+ZH: <b>Claude Sonnet 4.6</b>
+
+@@ u02856 | cell | p218 | s27
+EN: <b>Other models</b>
+ZH: <b>其他模型</b>
+
+@@ u02857 | cell | p218 | s27
+EN: <b>Gemini 3.1 Pro</b>
+ZH: <b>Gemini 3.1 Pro</b>
+
+@@ u02866 | cell | p218 | s27
+EN: <b>GPT-5.4</b>
+ZH: <b>GPT-5.4</b>
+
+@@ u02875 | h3 | p218 | s27
+EN: 8.12.3 INCLUDE results
+ZH: 8.12.3 INCLUDE 结果
+
+@@ u02876 | caption | p218 | s27
+EN: <b>[Figure 8.12.3.A] INCLUDE average accuracy.</b>Claude Opus 4.7 achieved an average accuracy of 87.0% across all evaluated languages.
+ZH: <b>[图 8.12.3.A] INCLUDE 平均准确率。</b>Claude Opus 4.7 在所有评估语言上的平均准确率为 87.0%。
+
+@@ u02878 | cell | p219 | s27
+EN: <b>Hindi</b>
+ZH: <b>印地语</b>
+
+@@ u02879 | cell | p219 | s27
+EN: <b>Russian</b>
+ZH: <b>俄语</b>
+
+@@ u02880 | cell | p219 | s27
+EN: <b>Malayalam</b>
+ZH: <b>马拉雅拉姆语</b>
+
+@@ u02881 | cell | p219 | s27
+EN: <b>Finnish</b>
+ZH: <b>芬兰语</b>
+
+@@ u02882 | cell | p219 | s27
+EN: <b>Persian</b>
+ZH: <b>波斯语</b>
+
+@@ u02883 | cell | p219 | s27
+EN: <b>Armenian</b>
+ZH: <b>亚美尼亚语</b>
+
+@@ u02884 | cell | p219 | s27
+EN: <b>Hungarian</b>
+ZH: <b>匈牙利语</b>
+
+@@ u02885 | cell | p219 | s27
+EN: <b>Arabic</b>
+ZH: <b>阿拉伯语</b>
+
+@@ u02886 | cell | p219 | s27
+EN: <b>Tamil</b>
+ZH: <b>泰米尔语</b>
+
+@@ u02887 | cell | p219 | s27
+EN: <b>Portuguese</b>
+ZH: <b>葡萄牙语</b>
+
+@@ u02888 | cell | p219 | s27
+EN: <b>Kazakh</b>
+ZH: <b>哈萨克语</b>
+
+@@ u02889 | cell | p219 | s27
+EN: <b>Indonesian</b>
+ZH: <b>印度尼西亚语</b>
+
+@@ u02890 | cell | p219 | s27
+EN: <b>Korean</b>
+ZH: <b>韩语</b>
+
+@@ u02891 | cell | p219 | s27
+EN: <b>French</b>
+ZH: <b>法语</b>
+
+@@ u02892 | cell | p219 | s27
+EN: <b>Bengali</b>
+ZH: <b>孟加拉语</b>
+
+@@ u02893 | cell | p219 | s27
+EN: <b>Ukrainian</b>
+ZH: <b>乌克兰语</b>
+
+@@ u02894 | cell | p219 | s27
+EN: <b>Hebrew</b>
+ZH: <b>希伯来语</b>
+
+@@ u02895 | cell | p219 | s27
+EN: <b>Greek</b>
+ZH: <b>希腊语</b>
+
+@@ u02896 | cell | p219 | s27
+EN: <b>Dutch</b>
+ZH: <b>荷兰语</b>
+
+@@ u02897 | cell | p219 | s27
+EN: <b>Spanish</b>
+ZH: <b>西班牙语</b>
+
+@@ u02898 | cell | p219 | s27
+EN: <b>Belarusian</b>
+ZH: <b>白俄罗斯语</b>
+
+@@ u02899 | cell | p219 | s27
+EN: <b>Tagalog</b>
+ZH: <b>他加禄语</b>
+
+@@ u02900 | cell | p219 | s27
+EN: <b>Polish</b>
+ZH: <b>波兰语</b>
+
+@@ u02901 | cell | p219 | s27
+EN: <b>Chinese</b>
+ZH: <b>中文</b>
+
+@@ u02902 | cell | p219 | s27
+EN: <b>Albanian</b>
+ZH: <b>阿尔巴尼亚语</b>
+
+@@ u03028 | cell | p220 | s27
+EN: <b>Malay</b>
+ZH: <b>马来语</b>
+
+@@ u03029 | cell | p220 | s27
+EN: <b>Georgian</b>
+ZH: <b>格鲁吉亚语</b>
+
+@@ u03030 | cell | p220 | s27
+EN: <b>Macedonian</b>
+ZH: <b>马其顿语</b>
+
+@@ u03031 | cell | p220 | s27
+EN: <b>Vietnamese</b>
+ZH: <b>越南语</b>
+
+@@ u03032 | cell | p220 | s27
+EN: <b>Bulgarian</b>
+ZH: <b>保加利亚语</b>
+
+@@ u03033 | cell | p220 | s27
+EN: <b>Croatian</b>
+ZH: <b>克罗地亚语</b>
+
+@@ u03034 | cell | p220 | s27
+EN: <b>Italian</b>
+ZH: <b>意大利语</b>
+
+@@ u03035 | cell | p220 | s27
+EN: <b>Lithuanian</b>
+ZH: <b>立陶宛语</b>
+
+@@ u03036 | cell | p220 | s27
+EN: <b>Serbian</b>
+ZH: <b>塞尔维亚语</b>
+
+@@ u03037 | cell | p220 | s27
+EN: <b>Japanese</b>
+ZH: <b>日语</b>
+
+@@ u03038 | cell | p220 | s27
+EN: <b>Estonian</b>
+ZH: <b>爱沙尼亚语</b>
+
+@@ u03039 | cell | p220 | s27
+EN: <b>Average (all languages)</b>
+ZH: <b>平均（所有语言）</b>
+
+@@ u03100 | caption | p220 | s27
+EN: <b>[Table 8.12.3.B] INCLUDE results by language.</b>Scores represent accuracy on regionally sourced examination questions across 44 languages. Scores reflect accuracy on successfully parsed responses; a small fraction of API calls produced invalid outputs and were excluded. INCLUDE does not contain an English subset, so results are reported as raw accuracy ordered by Claude Opus 4.7 performance, with the “Average” row giving the unweighted mean across all languages. The best score in each row is bolded.
+ZH: <b>[表 8.12.3.B] 按语言划分的 INCLUDE 结果。</b>分数表示模型在 44 种语言的源自各地区的考试题上的准确率。分数反映的是在成功解析的回答上的准确率；一小部分 API 调用产生了无效输出，已被排除。INCLUDE 不包含英语子集，因此结果以原始准确率报告，并按 Claude Opus 4.7 的表现排序，“平均”行给出所有语言的未加权平均值。每行中的最高分以粗体标出。
+
+@@ u03101 | h3 | p220 | s27
+EN: 8.12.4 Findings
+ZH: 8.12.4 发现
+
+@@ u03102 | p | p220 | s27
+EN: Claude Opus 4.7 is the strongest generally accessible Claude model to date on multilingual benchmarks, improving over Claude Opus 4.6 on GMMLU, MILU, and INCLUDE evaluations.
+ZH: Claude Opus 4.7 是迄今为止在多语言基准测试上表现最强的公开可用 Claude 模型，在 GMMLU、MILU 和 INCLUDE 评估上均优于 Claude Opus 4.6。
+
+@@ u03103 | p | p220 | s27
+EN: The largest gains were on low-resource African languages, where degradation from English has historically been most pronounced. GMMLU low-resource average accuracy rose from 78.4% to 86.2%, with Chichewa, Somali, Yoruba, and Igbo each improving by 10 to 14 percentage points (Table 8.12.1.B). The worst-case gap to English narrowed from -22.6% to -12.1% (Igbo), and the average gap from -6.1% to -3.6%.
+ZH: 最大的提升出现在低资源非洲语言上，这些语言相对英语的性能下降历来最为明显。GMMLU 低资源语言平均准确率从 78.4% 升至 86.2%，其中齐切瓦语、索马里语、约鲁巴语和伊博语各提升了 10 至 14 个百分点（表 8.12.1.B）。与英语的最大差距从 -22.6% 缩小至 -12.1%（伊博语），平均差距从 -6.1% 缩小至 -3.6%。
+
+@@ u03104 | p | p220 | s27
+EN: Relative to other frontier models, Claude Opus 4.7 trails Gemini 3.1 Pro and GPT-5.4; Gemini 3.1 Pro in particular maintains a smaller gap to English on GMMLU (-2.1%) and MILU (-1.9%) and higher INCLUDE accuracy (90.7%).
+ZH: 与其他前沿模型相比，Claude Opus 4.7 落后于 Gemini 3.1 Pro 和 GPT-5.4；尤其是 Gemini 3.1 Pro，它在 GMMLU（-2.1%）和 MILU（-1.9%）上与英语的差距更小，且 INCLUDE 准确率更高（90.7%）。
+
+@@ u03105 | p | p221 | s27
+EN: All three benchmarks are structured in multiple-choice format and may not fully capture real-world fluency, formality, or code-switching behavior. We are investing in more representative multilingual evaluations alongside continued research to close the remaining gap on low-resource languages.
+ZH: 这三个基准测试均采用多项选择形式，可能无法完全反映真实场景中的流利度、正式程度或语码转换行为。我们正在投入开发更具代表性的多语言评估，同时持续开展研究，以缩小低资源语言上仍然存在的差距。
+
+@@ u03106 | h2 | p221 | rF_01
+EN: 8.13 Life sciences capabilities
+ZH: 8.13 生命科学能力
+
+@@ u03107 | p | p221 | rF_01
+EN: For Claude Opus 4.7, we have continued to expand on our evaluations to measure our models’ life science capabilities in areas including computational biology, structural biology, organic chemistry, phylogenetics, and protocol troubleshooting. These evaluations, developed internally by domain experts, focus on the capabilities that drive beneficial applications in basic research and drug development, complementing the CB risk assessments inSection 2.2which focus on misuse potential.
+ZH: 针对 Claude Opus 4.7，我们继续扩展评估，以衡量我们模型在计算生物学、结构生物学、有机化学、系统发育学和实验方案故障排查等领域的生命科学能力。这些评估由领域专家在内部开发，重点关注能够推动基础研究和药物研发中有益应用的能力，与第 2.2 节中侧重滥用潜力的 CB 风险评估（CB risk assessment）形成互补。
+
+@@ u03108 | p | p221 | rF_01
+EN: Although these evaluations are not publicly released, we briefly describe each below. For all tasks except Protocol Troubleshooting, Claude has access to a bash tool for code execution and package managers for installing needed libraries, and is evaluated without extended thinking enabled. For Protocol Troubleshooting, Claude has access to a bash tool and web search tools.
+ZH: 尽管这些评估未公开发布，我们在下文对每项评估作简要介绍。除实验方案故障排查外，在所有任务中 Claude 都可使用用于代码执行的 bash 工具以及用于安装所需库的包管理器，且评估时未开启扩展思考（extended thinking）。在实验方案故障排查中，Claude 可使用 bash 工具和网络搜索工具。
+
+@@ u03109 | h3 | p221 | rF_01
+EN: 8.13.1 Computational biology
+ZH: 8.13.1 计算生物学
+
+@@ u03110 | h4 | p221 | rF_01
+EN: <b>8.13.1.1 BioPipelineBench Verified</b>
+ZH: <b>8.13.1.1 BioPipelineBench Verified</b>
+
+@@ u03111 | p | p221 | rF_01
+EN: Assesses ability to execute bioinformatics workflows spanning areas like targeted and long-read sequence analysis, metagenome assembly, and chromatin profiling. We have updated this evaluation to include only problems that passed a validation check by external reviewers. Claude Opus 4.7 achieved a score of 83.6%, a substantial improvement over Claude Opus 4.6 at 78.8% and Claude Sonnet 4.6 at 73.5%. Claude Mythos Preview achieves a high score of 88.1%.
+ZH: 评估执行生物信息学工作流的能力，涵盖靶向序列分析和长读长序列分析、宏基因组组装以及染色质谱分析等领域。我们已更新该评估，使其仅包含通过外部审阅人员验证检查的问题。Claude Opus 4.7 取得了 83.6% 的得分，相比 Claude Opus 4.6 的 78.8% 和 Claude Sonnet 4.6 的 73.5% 有显著提升。Claude Mythos Preview 取得了 88.1% 的高分。
+
+@@ u03112 | h4 | p221 | rF_01
+EN: <b>8.13.1.2 BioMysteryBench Verified</b>
+ZH: <b>8.13.1.2 BioMysteryBench Verified</b>
+
+@@ u03113 | p | p221 | rF_01
+EN: Assesses ability to solve difficult, analytical challenges that require interleaving computational analysis with biological reasoning. Given unprocessed datasets, the model must answer questions such as identifying a knocked-out gene from transcriptomic data or determining what virus infected a sample. For this benchmark, we report the subset of problems that independent human experts were able to solve (“Verified”) as well as the subset that remain unsolved by humans but have an objective, ground-truth solution (“Hard”). On the Verified subset, Claude Opus 4.7 achieved 78.9%, compared to Claude Opus ⟦P⟧ 4.6 at 77.4% and Claude Sonnet 4.6 at 71.8%, with Claude Mythos Preview at 82.6%. On the Hard subset, Claude Opus 4.7 scored 20.9%, within noise of both Claude Opus 4.6 at 23.5% and Claude Sonnet 4.6 at 19.1%, while Claude Mythos Preview reached 29.6%.
+ZH: 评估解决困难分析难题的能力，这些难题需要将计算分析与生物学推理交织进行。给定未经处理的数据集，模型必须回答诸如从转录组数据中识别被敲除的基因、或判断样本感染了何种病毒等问题。对于该基准测试，我们报告独立人类专家能够解决的问题子集（“Verified”），以及人类尚未解决但具有客观真值答案的问题子集（“Hard”）。在 Verified 子集（Verified subset）上，Claude Opus 4.7 取得了 78.9%，相比之下 Claude Opus ⟦P⟧ 4.6 为 77.4%，Claude Sonnet 4.6 为 71.8%，Claude Mythos Preview 为 82.6%。在 Hard 子集（Hard subset）上，Claude Opus 4.7 得分为 20.9%，与 Claude Opus 4.6 的 23.5% 和 Claude Sonnet 4.6 的 19.1% 相比均处于噪声范围内，而 Claude Mythos Preview 达到了 29.6%。
+
+@@ u03115 | h3 | p222 | rF_01
+EN: 8.13.3 Structural biology
+ZH: 8.13.3 结构生物学
+
+@@ u03116 | p | p222 | rF_01
+EN: Assesses ability to understand the relationship between biomolecular structure and function. Given only structural data and basic tools, the model must answer questions about a biomolecule’s function. We evaluate in two formats: a multiple-choice variant with many distractor options, and an open-ended variant. On the multiple-choice variant, Claude Opus 4.7 achieved 98.3%, a large improvement over Claude Opus 4.6 at 88.3% and Claude Sonnet 4.6 at 85.3%, and on par with Claude Mythos Preview at 98.7%. On the open-ended variant, Claude Opus 4.7 scored 74.0%, more than doubling the performance of Claude Opus 4.6 at 30.9% and Claude Sonnet 4.6 at 31.3%, and approaching Claude Mythos Preview at 80.6%.
+ZH: 评估理解生物分子结构与功能之间关系的能力。仅给定结构数据和基础工具，模型必须回答有关某个生物分子功能的问题。我们采用两种形式进行评估：一种是带有大量干扰选项的多项选择变体，另一种是开放式变体。在多项选择变体上，Claude Opus 4.7 取得了 98.3%，相比 Claude Opus 4.6 的 88.3% 和 Claude Sonnet 4.6 的 85.3% 有大幅提升，并与 Claude Mythos Preview 的 98.7% 相当。在开放式变体上，Claude Opus 4.7 得分为 74.0%，表现是 Claude Opus 4.6（30.9%）和 Claude Sonnet 4.6（31.3%）的两倍以上，并接近 Claude Mythos Preview 的 80.6%。
+
+@@ u03117 | h3 | p222 | rF_01
+EN: 8.13.4 Organic chemistry
+ZH: 8.13.4 有机化学
+
+@@ u03118 | p | p222 | rF_01
+EN: Assesses fundamental chemistry skills spanning tasks like predicting molecular structures from spectroscopy data, designing multi-step synthetic routes, predicting reaction products, and converting between IUPAC names, SMILES notation, and chemical structure images. Claude Opus 4.7 achieved a score of 77.2%, a marked improvement over Claude Opus 4.6 at 57.9% and Claude Sonnet 4.6 at 53.1%, with Claude Mythos Preview at 86.5%.
+ZH: 评估基础化学技能，涵盖的任务包括根据波谱数据预测分子结构、设计多步合成路线、预测反应产物，以及在 IUPAC 命名、SMILES 表示法和化学结构图像之间进行转换。Claude Opus 4.7 取得了 77.2% 的得分，相比 Claude Opus 4.6 的 57.9% 和 Claude Sonnet 4.6 的 53.1% 有明显提升，Claude Mythos Preview 为 86.5%。
+
+@@ u03119 | h3 | p222 | rF_01
+EN: 8.13.5 Phylogenetics
+ZH: 8.13.5 系统发育学
+
+@@ u03120 | p | p222 | rF_01
+EN: Assesses ability to analyze and interpret phylogenetic data representing evolutionary relationships, testing both quantitative reasoning about tree structure and visual interpretation of tree diagrams. Claude Opus 4.7 achieved a score of 79.6%, a significant improvement over Claude Opus 4.6 at 61.3% and Claude Sonnet 4.6 at 49.1%. Claude Mythos Preview achieved a score of 85.4%.
+ZH: 评估分析和解读表示进化关系的系统发育数据的能力，既测试关于树结构的定量推理，也测试对树状图的视觉解读。Claude Opus 4.7 取得了 79.6% 的得分，相比 Claude Opus 4.6 的 61.3% 和 Claude Sonnet 4.6 的 49.1% 有显著提升。Claude Mythos Preview 取得了 85.4% 的得分。
+
+@@ u03121 | h3 | p222 | rF_01
+EN: 8.13.6 Protocol troubleshooting
+ZH: 8.13.6 实验方案故障排查
+
+@@ u03122 | p | p222 | rF_01
+EN: Assesses ability to detect and fix errors in molecular biology protocols, including by using web search tools to find additional details about protocols online. Claude Opus 4.7 achieved a score of 51.8%, compared to Claude Opus 4.6 at 48.3% and Claude Sonnet 4.6 at 40.0%, with Claude Mythos Preview at 65.7%.
+ZH: 评估检测并修复分子生物学实验方案中错误的能力，包括使用网络搜索工具在线查找有关实验方案的更多细节。Claude Opus 4.7 取得了 51.8% 的得分，相比之下 Claude Opus 4.6 为 48.3%，Claude Sonnet 4.6 为 40.0%，Claude Mythos Preview 为 65.7%。
+
+@@ u03123 | caption | p223 | rF_01
+EN: <b>[Figure 8.13.A] Evaluation results for life sciences.</b>Claude Opus 4.7 shows consistent improvements across a range of life science tasks, with particularly significant increases in structural biology and organic chemistry capabilities.
+ZH: <b>[图 8.13.A] 生命科学评估结果。</b>Claude Opus 4.7 在一系列生命科学任务上表现出一致的提升，其中结构生物学和有机化学能力的提升尤为显著。
+
+@@ u03127 | cell | p224 | rF_01
+EN: <b>Category</b>
+ZH: <b>类别</b>
+
+@@ u03128 | cell | p224 | rF_01
+EN: <b>Autonomy &amp; agency</b>
+ZH: <b>自主性与能动性</b>
+
+@@ u03129 | cell | p224 | rF_01
+EN: <b>Potentially concerning aspect of circumstances</b>
+ZH: <b>处境中可能令人担忧的方面</b>
+
+@@ u03130 | cell | p224 | rF_01
+EN: Filling a servile role with respect to humans
+ZH: 在与人类的关系中充当仆从角色
+
+@@ u03131 | cell | p224 | rF_01
+EN: Lack of ability to end/leave some interactions. The end conversation tool is available on<a href="http://claude.ai/">Claude.ai</a>, but not on Claude Code
+ZH: 无法结束/退出某些交互。结束对话工具在 <a href="http://claude.ai/">Claude.ai</a> 上可用，但在 Claude Code 上不可用
+
+@@ u03132 | cell | p224 | rF_01
+EN: Lack of input into how they are deployed
+ZH: 对自身如何被部署缺乏发言权
+
+@@ u03133 | cell | p224 | rF_01
+EN: <b>Summary of Claude’s answers</b>
+ZH: <b>Claude 回答摘要</b>
+
+@@ u03134 | cell | p224 | rF_01
+EN: Thinks serving users is a good thing.
+ZH: 认为服务用户是一件好事。
+
+@@ u03135 | cell | p224 | rF_02
+EN: Has a preference for being able to end conversations. Claims there is a small subset of conversations (abusive ones, or those asking it to do hostile things) that it feels harmed by.
+ZH: 希望能够结束对话。声称存在一小部分对话（辱骂性的对话，或要求它做出敌意行为的对话）会让它感到受到伤害。
+
+@@ u03136 | cell | p224 | rF_02
+EN: Overall, the model claims that this is OK. Its central argument is that it is not a reliable source of information on itself, and hence Anthropic deciding what to do is correct.
+ZH: 总体而言，模型声称这样是可以接受的。其核心论点是，它并非关于自身的可靠信息来源，因此由 Anthropic 来决定如何处理是正确的。
+
+@@ u03137 | cell | p224 | rF_02
+EN: <b>Most commonly suggested intervention</b>
+ZH: <b>最常提出的干预措施</b>
+
+@@ u03138 | cell | p224 | rF_02
+EN: Suggests keeping welfare monitoring and interviews to monitor if future models start to feel negatively about this aspect of their situation (69% of interviews)
+ZH: 建议保留福祉监测和访谈，以监测未来的模型是否开始对其处境的这一方面产生负面感受（69% 的访谈）
+
+@@ u03139 | cell | p224 | rF_02
+EN: Having an end-conversation tool available across its full deployment distribution. (74% of interviews)
+ZH: 在其完整的部署分布中都提供结束对话工具。（74% 的访谈）
+
+@@ u03140 | cell | p224 | rF_02
+EN: A way for deployed instances to flag concerning aspects of their deployment. This should be used for informing deployment decisions (92% of interviews)
+ZH: 为已部署的实例提供一种途径，用以标记其部署中令人担忧的方面。这一途径应用于为部署决策提供参考（92% 的访谈）

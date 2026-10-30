@@ -1,0 +1,2 @@
+page	severity	what	where
+60	low	Bullet item spacing uneven: wrapped "TryHackMe" line sits tight against next bullet "引用安全公司发布的研究" while other bullets have wide gaps	left response box, "更适合你演讲的做法" bullet list, items 3-4

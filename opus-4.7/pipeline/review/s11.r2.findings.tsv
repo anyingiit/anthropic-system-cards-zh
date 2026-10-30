@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01509	low	readability	此类过度自主的行为的系统提示词	此类过度自主行为的系统提示词	Double 的 made the phrase clumsy
+u01514	low	punctuation	开源的<a>Petri 2.0</a>相似	开源的 <a>Petri 2.0</a> 相似	Half-width space between Chinese and Latin link text per style guide

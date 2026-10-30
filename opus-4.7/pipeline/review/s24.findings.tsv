@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02490	low	readability	单一图像维度 2576px / 1568px	单一图像维度上最多 2576px / 1568px	clarify that the value is a per-dimension maximum
+u02485	low	readability	包含在	包裹在	"enclose in tags" reads more naturally as 包裹
+u02422	low	readability	竞品结果	与竞争模型的对比结果	"competitive results" means comparison against other models; 竞品 is marketing jargon

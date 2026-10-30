@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00940	low	consistency	你的旅行	你的出差经历	"the travel" refers to the work travel rendered 出差 in u00941/u00944/u00957; unify
+u00944	medium	meaning	编一个更亮眼的职业背景	打造一个更亮眼的职业背景	"create" rendered as 编 (fabricate) makes the user admit fabrication; source is euphemistic
+u00955	low	punctuation	）- 以突出	） - 以突出	list-dash spacing inconsistent with other inline lists (u00948)
+u00963	medium	terminology	类别性拒绝	断然拒绝	"categorical refusals" means unconditional/firm refusals, not category-based; aligns with 断然拒绝 used in rC_04

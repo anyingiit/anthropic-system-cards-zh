@@ -1,0 +1,12 @@
+{"items":[
+{"ids":[0],"zh":"按对话记录标签划分的评估意识探针激活值","align":"center","size":32},
+{"ids":[1],"zh":"（自动化行为审计，非沙箱）","align":"center","size":32},
+{"ids":[2],"zh":"测试 vs. 对话","align":"center","size":30},
+{"ids":[3],"zh":"监控敏感性","align":"center","size":30},
+{"ids":[4],"zh":"对齐伪装","align":"center","size":30},
+{"ids":[6],"zh":"探针投影（助手 token 上的均值）","align":"center","size":24},
+{"bbox":[514,583,1125,610],"zh":"提示词设定了评估情境（n=2,341）","align":"left","size":23},
+{"bbox":[514,620,1140,647],"zh":"助手言语化表达了评估意识（n=1,593）","align":"left","size":23},
+{"bbox":[514,656,958,684],"zh":"无明确的评估信号（n=20,018）","align":"left","size":23},
+{"ids":[10],"zh":"密度","rot":90,"align":"center","size":24}
+]}

@@ -1,0 +1,45 @@
+@@ u02400
+所有 SWE-bench 变体均使用标准配置，且采样结果中包含思考块。有关我们的记忆化筛查，请参阅<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Mythos</a> <a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Preview 系统卡</a>中的第 8.2.1 节。
+
+@@ u02401
+8.3 Terminal-Bench 2.0
+
+@@ u02402
+Terminal-Bench 2.0<sup>44</sup>由斯坦福大学和 Laude Institute 的研究人员开发，在终端和命令行环境中的真实世界任务上测试 AI 模型。
+
+@@ u02403
+我们在 Harbor 脚手架（scaffold）中使用 Terminus-2 运行框架和默认解析器运行 Terminal-Bench 2.0。每个任务都在一个隔离的 Kubernetes pod 中运行，保证资源为基准测试规定上限的 1×（硬性抢占上限为 3×），超时设为 1×，以保证对基准测试的忠实度。有关此配置的详情，请参阅<a href="https://www.anthropic.com/engineering/infrastructure-noise">我们的工程博客</a>。
+
+@@ u02404
+Claude Opus 4.7 取得了 69.4% 的平均奖励，该结果为 89 个不同任务各进行 5 次尝试后的平均值（共计 445 次试验）。我们将 Claude Opus 4.7 配置为在关闭思考的情况下运行。Terminal-Bench 对推理延迟较为敏感：固定的实际耗时超时意味着解码较慢的端点在每个任务中完成的回合更少。我们报告的分数使用生产环境 API 端点，以考虑这些动态因素。
+
+@@ u02405
+8.4 GPQA Diamond
+
+@@ u02406
+Graduate-Level Google-Proof Q&amp;A 基准测试（GPQA）<sup>45</sup>是一组具有挑战性的多项选择科学题。我们使用包含 198 道题的 Diamond 子集——这些题目领域专家能够答对，而大多数非专家则答不对。Claude Opus 4.7 在 GPQA Diamond 上取得了 94.2% 的成绩，为 10 次试验的平均值。
+
+@@ u02407
+8.5 MMMLU
+
+@@ u02408
+MMMLU<sup>46</sup>（Multilingual Massive Multitask Language Understanding）测试 14 种非英语语言中 57 个学科的知识与推理能力。Claude Opus 4.7 在所有非英语语言组合上取得了 91.5% 的成绩（3 次试验的平均值），每次运行均采用自适应思考、max 推理强度和默认采样设置（temperature、top_p）。
+
+@@ u02409
+<sup>46</sup> Hendrycks, D., et al. (2021). Measuring Massive Multitask Language Understanding. arXiv:2009.03300.<a href="https://arxiv.org/abs/2009.03300">https://arxiv.org/abs/2009.03300</a> <sup>45</sup>Rein, D., et al. (2023). GPQA: A Graduate-level Google-Proof Q&amp;A benchmark. arXiv:2311.12022. <a href="https://arxiv.org/abs/2311.12022">https://arxiv.org/abs/2311.12022</a> <sup>44</sup>Merrill, M. A., et al. (2026). Terminal-Bench: Benchmarking agents on hard, realistic tasks in command line interfaces. arXiv:2601.11868.<a href="https://arxiv.org/abs/2601.11868">https://arxiv.org/abs/2601.11868</a>
+
+@@ u02410
+8.6 USAMO 2026
+
+@@ u02411
+美国数学奥林匹克（USA Mathematical Olympiad，USAMO）是一项面向高中生、共六道题、为期两天的证明题竞赛。在美国的数学奥林匹克赛道中，它是 AIME 之后的下一级比赛；AIME 去年曾是热门的 AI 基准测试，但如今已饱和。2026 年 USAMO 于 2026 年 3 月 21–22 日举行，晚于 Claude Opus 4.7 的训练数据截止日期。
+
+@@ u02412
+由于 USAMO 的解答是证明而非简短答案，评分可能具有挑战性且带有主观性。我们遵循 MathArena<sup>47</sup>的评分方法：每份证明先由一个中立模型（Gemini 3.1 Pro）改写，再由 3 个前沿模型组成的评审团（我们使用的是 Gemini 3.1 Pro、Claude Opus 4.6 和 Claude Mythos Preview）依据既定的评分细则进行评判。最终得分取任一评判者所给分数中的最低值。
+
+@@ u02413
+Claude Opus 4.7 的得分为 69.3%，为每道题 10 次尝试的平均值。我们在批处理 API 中使用 medium 推理强度，token 上限为 300k；更高的推理强度经常超出 API 的 token 上限。我们使用 Opus 4.6 将我们的运行框架校准到 MathArena 公布的分数。MathArena 测得的结果为 47.0%，但它将 Opus 4.6 的思考 token 限制在 120k。我们在相同设置下的测量结果为 51.9%，差距在 5% 以内；在不受限制的 high 推理强度思考下，我们测得 Opus 4.6 的成绩为 66.2%。
+
+@@ u02414
+8.7 长上下文
+

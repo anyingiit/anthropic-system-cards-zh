@@ -1,0 +1,12 @@
+{"items":[
+{"ids":[0],"zh":"计算生物学","align":"center","size":22,"bold":true,"color":"#b0603a"},
+{"ids":[1],"zh":"计算生物学","align":"center","size":22,"bold":true,"color":"#b0603a"},
+{"ids":[38],"zh":"得分","rot":90,"size":20,"bold":true,"color":"#222222","align":"center"},
+{"ids":[40],"zh":"得分","rot":90,"size":20,"bold":true,"color":"#222222","align":"center"},
+{"bbox":[836,488,1058,491],"zh":"","pad":1},
+{"bbox":[836,513,1058,516],"zh":"","pad":1},
+{"bbox":[836,488,840,516],"zh":"","pad":1},
+{"bbox":[1054,488,1058,516],"zh":"","pad":1},
+{"bbox":[884,494,966,509],"zh":"Verified 子集","align":"left","size":13,"maxw":80,"color":"#262626","pad":1},
+{"bbox":[1014,494,1100,509],"zh":"Hard 子集","align":"left","size":13,"maxw":86,"color":"#262626","pad":1}
+]}

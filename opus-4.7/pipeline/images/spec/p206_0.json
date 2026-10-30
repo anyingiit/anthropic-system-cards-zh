@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "ids": [
+    1
+   ],
+   "zh": "无工具",
+   "align": "left",
+   "size": 20,
+   "color": "#000000",
+   "maxw": 150
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "Python 工具",
+   "align": "left",
+   "size": 20,
+   "color": "#000000",
+   "maxw": 150
+  },
+  {
+   "ids": [
+    24
+   ],
+   "zh": "准确率",
+   "rot": 90,
+   "align": "center"
+  }
+ ]
+}

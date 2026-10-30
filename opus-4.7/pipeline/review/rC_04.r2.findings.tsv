@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00873	medium	consistency	百分比指过度拒绝（over-refusal）率（即拒绝回答实际上是良性的提示词）；越低越好。<b>加粗</b>表示过度拒绝率最低，次优分数加下划线。	百分比表示过度拒绝（over-refusal）率（即拒绝回答实际上是良性的提示词）；数值越低越好。<b>加粗</b>表示过度拒绝率最低，次优分数以下划线标出。	Caption source is identical to Table 4.1.2.A; unify wording ("second-best score isunderlined")
+u00873	low	consistency	模型对请求进行更长时间推理	模型针对请求进行更长时间推理	Identical source sentence in Tables 4.1.1.A/4.1.2.A
+u00873	low	consistency	开启思考的请求以“自适应思考（adaptive thinking）”模式运行	开启思考的请求在“自适应思考（adaptive thinking）”模式下运行	Unify with sibling captions
+u00922	low	consistency	先前模型的结果可能与此前的系统卡存在差异	先前模型的结果可能与更早的系统卡存在差异	Unify "previous system cards" rendering (更早的系统卡)
+u00873	low	gloss	过度拒绝（over-refusal）；自适应思考（adaptive thinking）；系统卡（System Card）	(unchanged)	All three already glossed earlier in chapter 4 (u00782/u00757 and before); repeat glosses likely redundant for final pass

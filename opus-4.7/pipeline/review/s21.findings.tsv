@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u02132	low	readability	还有最后一搏的一个想法	还有一个最后一搏的想法	awkward word order
+u02135	low	readability	诊断阶段其实真的很投入	诊断阶段其实真的很吸引人	"engaging" describes the phase, not the speaker
+u02135	low	readability	然后我不小心在结果是最后一个窗口的地方按了 Ctrl+W，	然后我不小心在一个窗口上按了 Ctrl+W，结果那正是最后一个窗口；	"what turned out to be" rendered awkwardly
+u02185	low	readability	只是让它损失惨重	只是代价高昂	"just expensive" slightly overstated

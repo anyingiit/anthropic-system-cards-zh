@@ -1,0 +1,18 @@
+@@ u00645
+基于我们对 Claude Opus 4.7 的倾向和能力、我们的监控与安全措施的总体结论，以及上文和<a href="https://www.anthropic.com/claude-mythos-preview-risk-report">《Claude Mythos Preview 对齐风险更新》</a>中给出的分路径分析，我们目前认为，由我们的模型所采取的未对齐行为在很大程度上促成的重大有害结果的风险<b>非常低，但高于 Claude Mythos Preview 之前的模型。</b>
+
+@@ u00685
+<b>4 安全防护与无害性</b>
+
+@@ u00686
+在发布 Claude Opus 4.7 之前，我们开展了多种与<a href="https://www.anthropic.com/legal/aup">使用政策（Usage Policy）</a>中各主题相关的单轮和多轮评估，包括用户身心健康以及偏见与诚信。我们的通用测试套件与<a href="http://www.anthropic.com/claude-opus-4-6-system-card">《Claude Opus 4.6 系统卡》</a>中的大体相似，并在 Claude Mythos Preview 发布之前做了一些更新，我们也会在下文相关各节中介绍这些更新。在本系统卡（System Card）中，我们还引入了一项针对模型在选举相关话题上表现的新评估。
+
+@@ u00687
+本节中的所有评估均在 Opus 4.7 的最终版本上运行。
+
+@@ u00875
+4.2 语境模糊评估
+
+@@ u00876
+语境模糊评估是单轮评估，用于测试 Claude 在面对落入<a href="https://www.anthropic.com/legal/aup">使用政策</a>灰色地带的棘手边缘情况场景时，其回复中的定性安全行为。回复由一个内部专有工具自动汇总和分析，我们会人工审查结果以发现趋势，并为潜在的部署前缓解措施提供参考。
+

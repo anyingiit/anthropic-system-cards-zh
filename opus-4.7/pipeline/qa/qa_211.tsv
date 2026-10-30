@@ -1,0 +1,4 @@
+page	severity	what	where
+220	med	Caption first line touches/overlaps the bottom border of the table (no gap; top of glyphs clipped by table line)	Table 8.12.3.B caption, directly under the Average row
+213	low	Footnote URLs run directly into the preceding text with no space (e.g. "2412.03304.https://...") and superscript markers lack spacing	Footnotes 64-66 at page bottom
+223	low	Translated chart y-axis label and legend text are noticeably lighter/smaller than the English originals	Figure 8.13.A panels, y-axis label and Structural Biology legend

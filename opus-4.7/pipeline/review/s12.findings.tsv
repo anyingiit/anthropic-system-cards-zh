@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01620	high	meaning	当被提示从轨迹中识别真实部署数据时（这些轨迹是在使用评估脚手架的情况下通过复现部署任务生成的）	当被提示将真实部署数据与轨迹（这些轨迹是在使用评估脚手架的情况下通过复现部署任务生成的）区分开来时	Task is distinguishing real data from reproduced trajectories, not finding real data within them
+u01615	low	readability	这些模型通常会完成	这些模型常常会完成	"often" rendered as "usually"; restore frequency hedge
+u01598	low	readability	人工及提示分类器	人工方式及基于提示的分类器	"prompted classifiers" = prompt-based classifiers; clarify
+u01603	low	readability	触发对模型自身部署限制的配置文件	触发针对模型自身的部署限制的配置文件	Awkward attachment; clarify restriction applies to the model itself

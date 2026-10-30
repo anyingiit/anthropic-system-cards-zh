@@ -1,0 +1,45 @@
+@@ u02265
+<b><i>使用工具</i></b>
+
+@@ u02266
+<b><i>无工具</i></b>
+
+@@ u02267
+<b><i>使用工具</i></b>
+
+@@ u02268
+<b><i>无工具</i></b>
+
+@@ u02269
+<b>Claude 系列模型</b>
+
+@@ u02270
+<b>Claude Opus 4.7</b>
+
+@@ u02285
+<b>Claude Opus 4.6</b>
+
+@@ u02300
+<b>其他模型</b>
+
+@@ u02301
+<b>GPT-5.4</b>
+
+@@ u02316
+<b>GPT-5.4 Pro</b>
+
+@@ u02331
+<b>Gemini 3.1 Pro</b>
+
+@@ u02346
+<b>8 能力</b>
+
+@@ u02347
+8.1 评估总览
+
+@@ u02348
+<sup>39</sup> 反映了<a href="https://cdn.sanity.io/files/4zrzovbb/website/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf">Claude Mythos Preview 系统卡（System Card）</a>（第 194 页）中引入的更新版 CharXiv 评估设置；与 Claude Opus 4.6 系统卡中的数值不同。<sup>38</sup>对于 Terminal-Bench 2.0，OpenAI 在其报告的分数中使用了专门的运行框架（harness），因此该行中各模型之间的比较并不精确。其他所有分数均使用 Terminus-2 运行框架。对于 Opus 4.7，我们报告的是关闭思考时的 Terminal-Bench 2.0 分数。
+
+@@ u02349
+<b>ScreenSpot-Pro</b>
+

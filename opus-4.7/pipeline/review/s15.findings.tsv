@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01757	high	omission	似乎没有那么刻意的策略性	似乎略少一些刻意的策略性	hedge "somewhat less" weakened/dropped
+u01812	high	meaning	但这一效应完全可以由以下事实解释	而这一效应完全是由以下事实造成的	source states effect "is entirely explained"; draft softened to "can be" and added contrast
+u01759	low	readability	通过很少地（6.4.3.3）	以极低频率（6.4.3.3）	awkward adverb rendering of "rarely"

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01429	high	meaning	高度契合	契合良好	"align well" intensified to "highly aligned"
+u01442	low	readability	…并能够启动有针对性的子智能体，来审阅…草稿	实例审阅…草稿；该实例能够访问…并能够启动…子智能体	draft order implied the subagents (not the Mythos instance) review the draft
+u01457	low	readability	与对齐相关主题上反复出现的主题	在对齐相关话题上反复出现的主题	redundant 主题…主题 repetition

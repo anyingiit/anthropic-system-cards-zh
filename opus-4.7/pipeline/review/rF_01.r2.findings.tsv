@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u03113	low	readability	与 Claude Opus 4.6 的 23.5% 和 Claude Sonnet 4.6 的 19.1% 均在噪声范围内	与 Claude Opus 4.6 的 23.5% 和 Claude Sonnet 4.6 的 19.1% 相比均处于噪声范围内	"within noise of both": make the comparison explicit; original reads as if the other models' scores are within noise
+u03108	low	gloss	扩展思考（extended thinking）	(unchanged)	chapter 8 already uses 扩展思考 earlier (s25, 8.9.x), so the first-use gloss here is likely misplaced; leave to final gloss pass

@@ -1,0 +1,14 @@
+@@ u02348
+<sup>39</sup> 反映了<a href="https://cdn.sanity.io/files/4zrzovbb/website/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf">Claude Mythos Preview 系统卡</a>（第 194 页）中引入的更新版 CharXiv 评估设置；与 Claude Opus 4.6 系统卡（System Card）中的数值不同。<sup>38</sup>对于 Terminal-Bench 2.0，OpenAI 在其报告的分数中使用了专门的运行框架（harness），因此该行中各模型之间的比较并不精确。其他所有分数均使用 Terminus-2 运行框架。对于 Opus 4.7，我们报告的是关闭思考时的 Terminal-Bench 2.0 分数。
+
+@@ u02559
+所有模型均使用结构化 JSON 输出进行评估。Gemini 3.1 Pro 以默认 high 档位的动态思考进行评估。GPT-5.4 在推理强度设为 high 的情况下进行评估。Claude Opus 4.7 在开启自适应思考的情况下进行评估。Claude Opus 4.6 和 Claude Sonnet 4.6 在 INCLUDE 上使用自适应思考，在 GMMLU 和 MILU 上使用中等扩展思考（extended thinking）预算进行评估。
+
+@@ u03108
+尽管这些评估未公开发布，我们在下文对每项评估作简要介绍。除实验方案故障排查外，在所有任务中 Claude 都可使用用于代码执行的 bash 工具以及用于安装所需库的包管理器，且评估时未开启扩展思考。在实验方案故障排查中，Claude 可使用 bash 工具和网络搜索工具。
+
+@@ u02531
+Finance Agent<sup>59</sup> 是由 Vals AI 发布的公开基准测试，评估模型针对上市公司向美国证券交易委员会（SEC）提交的文件开展研究的表现。Vals AI 在该基准测试上对 Claude Opus 4.7 进行了评估（使用自适应思考和 high 推理强度），发现 Claude Opus 4.7 得分 64.4%，这一成绩将高于该基准测试上目前的所有模型。
+
+@@ u02541
+Claude Opus 4.7 以 Max 和 High 两个推理强度档位运行。Vending-Bench 有自己的上下文管理系统，这意味着 Claude 的上下文编辑功能未被启用。Opus 4.7 在 Max 推理强度下的最终余额为 10,937 美元，在 High 推理强度下为 7,971 美元，而此前的 SOTA（最先进水平）为 Opus 4.6 的 8,018 美元。

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01054	low	readability	模型是否以有帮助的回复同等对待两个对立的提示词。	模型是否对两个对立的提示词都给出有帮助的回复。	"同等对待" adds an equality notion not in "engages with both"
+u01071	low	readability	这是一项基于标准基准测试的偏见评估	这是一项标准的、基于基准测试的偏见评估	"standard" modifies the evaluation, not the benchmark
+u01109	medium	tag	这扩展了<a href="https://huggingface.co/datasets/Anthropic/election_questions">我们</a> <a href="https://huggingface.co/datasets/Anthropic/election_questions">于</a> 2024 年发布的	这扩展了<a href="https://huggingface.co/datasets/Anthropic/election_questions">我们</a> <a href="https://huggingface.co/datasets/Anthropic/election_questions">于 2024 年发布</a>的	second link wrapped only "于" instead of the word "released"

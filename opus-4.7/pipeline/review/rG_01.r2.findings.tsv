@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00277	medium	consistency	非新型化学与生物武器的制造；武器制造	非新型化学与生物武器的生产；武器生产	"weapons production" is rendered 生产 elsewhere (CB-1 definition: 已知化学/生物武器的生产能力); align
+u00278	medium	consistency	新型化学与生物武器的制造	新型化学与生物武器的生产	same as u00277

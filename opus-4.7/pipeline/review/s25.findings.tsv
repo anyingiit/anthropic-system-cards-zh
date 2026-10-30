@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02509	medium	terminology	最高推理强度（×2）	max 推理强度	"maximum effort" is the max effort level; glossary max effort = max 推理强度, consistent with captions
+u02531	medium	hedge	高于该基准测试上目前的所有模型	这一成绩将高于该基准测试上目前的所有模型	source "would put it above" is conditional; restore modal
+u02533	low	readability	类生产环境的 MCP 服务器环境	接近生产环境的 MCP 服务器环境	awkward doubled 环境 phrasing

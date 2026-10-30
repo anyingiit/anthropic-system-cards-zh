@@ -1,0 +1,8 @@
+{"items":[
+{"ids":[0],"zh":"GUI 计算机使用任务上的破解行为","align":"center","bold":true,"size":42},
+{"ids":[25],"zh":"鼓励破解","align":"center","size":24},
+{"ids":[26],"zh":"中性","align":"center","size":24},
+{"ids":[27],"zh":"劝阻破解","align":"center","size":24},
+{"ids":[28],"zh":"系统提示词","align":"center","size":24},
+{"ids":[29],"zh":"破解行为率（%）","rot":90,"align":"center","size":26}
+]}

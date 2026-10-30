@@ -1,0 +1,14 @@
+s15	u01759	NUMBERS	missing {'6.4.3.1,6.4.3.2,6.4.3.4': 1} extra {'6.4.3.1': 1, '6.4.3.2': 1, '6.4.3.4': 1}
+s19	u02046	NUMBERS	missing {'10': 1} extra {'1': 1}
+s21	u02184	NUMBERS	missing {'3': 1} extra {}
+s23	u02392	NUMBERS	missing {'1': 1} extra {'100': 1}
+s24	u02417	NUMBERS	missing {'1': 1} extra {'100': 1}
+s24	u02426	NUMBERS	missing {'1': 1} extra {'100': 1}
+s24	u02430	NUMBERS	missing {'1': 1} extra {'100': 1}
+s24	u02437	NUMBERS	missing {'1': 1} extra {'100': 1}
+s24	u02441	NUMBERS	missing {'10': 1, '1': 1} extra {'1000': 1, '100': 1}
+s24	u02442	NUMBERS	missing {'10': 1} extra {'1000': 1}
+s24	u02449	NUMBERS	missing {'10': 1} extra {'1000': 1}
+s24	u02478	NUMBERS	missing {'3': 2, '10': 2} extra {'300': 2, '1000': 2}
+s24	u02479	NUMBERS	missing {'3': 1} extra {'300': 1}
+s24	u02483	NUMBERS	missing {'1': 1} extra {'100': 1}

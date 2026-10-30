@@ -1,0 +1,4 @@
+page	severity	what	where
+163	low	Green highlight on [...] ellipsis markers lost (plain [...] shown)	Sonnet 4.6, Opus 4.6 and Mythos Preview transcript boxes
+164	low	Green highlight on [...] marker lost; faint ghost highlight rectangle left to the right of the text	Top transcript box, first line
+165	low	Green highlight on [...] marker lost	Top transcript box, end of first paragraph

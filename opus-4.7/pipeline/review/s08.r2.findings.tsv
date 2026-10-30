@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01141	medium	consistency	每列中最好的成绩以<b>粗体</b>标出，第二好的成绩加下划线	每列中较好的分数以<b>粗体</b>标出，第二好的分数以下划线标出	Source says "better" (comparative), and caption formula unified with Tables 4.5.2.A/B (分数 not 成绩)
+u01287	medium	consistency	每列中最好的成绩以<b>粗体</b>标出，第二好的成绩加下划线	每列中最好的分数以<b>粗体</b>标出，第二好的分数以下划线标出	Caption formula unified across the stretch (分数, 以下划线标出)
+u01223	low	punctuation	arXiv:2507.20526，<a	arXiv:2507.20526,<a	Reference entries stay in original English form; full-width comma introduced into the citation
+u01145	low	gloss	Claude Mythos Preview 系统卡（System Card）	(unchanged)	First use in Chapter 5, consistent with per-chapter rule; noted only so the final pass checks the gloss is not also repeated elsewhere in Chapter 5

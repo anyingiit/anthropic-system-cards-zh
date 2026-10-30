@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01213	low	readability	阻力水平下运行 3 次；每个场景共 70 项	阻力水平下各运行 3 次；每个场景共 70 项成功标准	Clarify 3 runs per friction level (3x3=9) and what the 70 items are
+u01195	low	readability	AI 带来的能力提升的一个风险在于规模	AI 能力提升带来的一个风险在于规模	Awkward double-的 structure; source says the risk stems from AI uplift

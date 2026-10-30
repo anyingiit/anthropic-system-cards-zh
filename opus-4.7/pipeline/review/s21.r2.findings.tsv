@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u02135	medium	consistency	真的很吸引人	确实很引人投入	"genuinely engaging" is quoted from this reflection in u02113 (s20) as 确实引人投入; align the source passage with its quotation
+u02135	medium	consistency	那段时间真的很糟糕	那段时间确实很糟糕	"genuinely awful" quoted in u02113 (s20) as 确实很糟糕; align
+u02137	medium	consistency	觉得有趣	被逗乐	emotion probe "amused" rendered 被逗乐 in u02113 (same episode, s20)
+u02137	medium	consistency	惊恐 / 被困	惊慌 / 被困住	emotion probes "alarmed"/"trapped" rendered 惊慌/被困住 in u02113 and u02121 (s20)
+u02184	low	readability	他请求	并请求	source uses gender-neutral "their"; avoid assigning gender
+u02185	low	readability	他询问	询问	source uses gender-neutral "they"; avoid assigning gender

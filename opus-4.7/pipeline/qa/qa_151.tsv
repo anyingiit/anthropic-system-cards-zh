@@ -1,0 +1,14 @@
+page	severity	what	where
+154	low	cross-reference link "Section 7.1.2" lost its blue link styling (plain text 第 7.1.2 节)	paragraph 4, near end
+155	low	cross-reference link "Appendix 9.1" lost its blue link styling (plain text 附录 9.1)	first body paragraph under 7.2.1
+160	low	faint off-white ghost rectangles left where English cell text was erased, visible below Chinese text in many cells	table body, Default and Positive framing columns
+160	low	inconsistent cell alignment: some cells centered (e.g. 意识与体验 default, 关系 default) while others left-aligned	table body
+161	low	faint ghost rectangles from erased English text below Chinese cell text	table rows 知识与局限, 形而上的不确定性
+163	med	orphaned green highlight boxes detached from the [...] markers (floating in empty space)	Sonnet 4.6, Opus 4.6 and Mythos Preview transcript boxes
+163	med	dash list markers lost on bullet items inside transcripts	Sonnet 4.6 box (我在对话之间...) and Opus 4.6 box (我没有强有力的证据...)
+164	med	orphaned green highlight box detached from [...] marker	top transcript box (缺少某种会让它...)
+165	med	orphaned green highlight box floating below transcript text, detached from [...]	top transcript box
+167	med	dash list markers missing on first item of each list (强调真正的有用性..., 可纠正性优先于伦理...) and uneven blank gaps between list items	transcript box, both lists
+168	high	footnote 35 text misplaced into the top transcript box, overlapping transcript line (garbled overprinted text); footnote area at page bottom left empty	top transcript box / footnote area
+168	med	orphaned green highlight box detached from [...] marker	top transcript box, right side
+170	low	cross-reference link "Section 6.2.3" lost its blue link styling	paragraph under 7.3.3

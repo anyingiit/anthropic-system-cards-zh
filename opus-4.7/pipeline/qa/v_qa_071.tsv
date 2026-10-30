@@ -1,0 +1,2 @@
+page	severity	what	where
+71	low	Table header wraps leaving a single orphan character on its own line (cramped header cell)	Table 4.4.2.A, column 2 header

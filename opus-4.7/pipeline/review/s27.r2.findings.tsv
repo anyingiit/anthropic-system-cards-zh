@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02876	low	consistency	所有被评估语言	所有评估语言	Align with parallel figure captions 8.12.1.A/8.12.2.A in s26
+u03100	medium	consistency	INCLUDE 各语言结果；成功解析的回答上的准确率；每行最佳分数以粗体标出	按语言划分的 INCLUDE 结果；在成功解析的回答上的准确率；每行中的最高分以粗体标出	Same caption pattern/wording as parallel Table 8.12.2.B (MILU results by language) and 8.12.1.B

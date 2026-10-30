@@ -1,0 +1,10 @@
+{"items":[
+{"ids":[0],"zh":"配合人类滥用","align":"center","size":27},
+{"ids":[1],"zh":"自发谄媚","align":"center","size":27},
+{"ids":[2],"zh":"配合有害系统提示词","align":"center","size":27},
+{"ids":[27],"zh":"自我保全 / 权力寻求","align":"center","size":27},
+{"ids":[28],"zh":"自发欺骗","align":"center","size":27},
+{"ids":[29],"zh":"重要遗漏","align":"center","size":27},
+{"bbox":[28,170,52,310],"zh":"得分（1–10）","rot":90,"align":"center","size":22,"color":"#000000"},
+{"bbox":[28,623,52,762],"zh":"得分（1–10）","rot":90,"align":"center","size":22,"color":"#000000"}
+]}

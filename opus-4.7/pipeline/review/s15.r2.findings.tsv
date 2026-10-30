@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01818	low	readability	6.5.1 对强化 / 学习对话记录中内部激活值的大规模监控	6.5.1 对强化学习对话记录中 / 内部激活值的大规模监控	heading split across two units broke the word 强化学习; moved split to a word boundary
+u01769	low	gloss	思维链（chain of thought，CoT）	(unchanged)	chain-of-thought already glossed earlier in chapter 6 (s10); this repeat gloss is likely misplaced for the final normalization pass

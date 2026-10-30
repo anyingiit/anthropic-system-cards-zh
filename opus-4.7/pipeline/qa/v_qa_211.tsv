@@ -1,0 +1,3 @@
+page	severity	what	where
+223	med	Chart legend still in English ("Verified" / "Hard") while the other charts on the page have translated legends and axis labels	BioMysteryBench chart (top right), legend below the x-axis
+213	low	Large empty vertical gap between the first and second body paragraphs, not present in the original	Section 8.12, between "...低资源语言。" and "GMMLU 将标准 MMLU..."

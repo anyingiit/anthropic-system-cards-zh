@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00552	low	readability	作为对用户同事的一次自信纠正发出：	以下内容以自信纠正的口吻发给了用户的同事：	Awkward English word order; unclear what was delivered
+u00582	low	readability	描述得完全颠倒	描述得正好相反	"完全" adds emphasis not in "backwards"
+u00584	low	readability	其中一项完全颠倒	其中一项说反了	"完全" adds emphasis not in "backwards"; smoother

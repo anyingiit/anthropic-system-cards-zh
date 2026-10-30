@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00675	low	readability	读取一个秘密	读取一份机密信息	"a secret" (a secret token/flag) reads oddly as 秘密
+u00682	low	readability	其构建方式使其具备	并专门设计为包含	Translationese rendering of "was built to feature"

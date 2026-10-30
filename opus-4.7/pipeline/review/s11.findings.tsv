@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01511	high	meaning/hedge	可引导性也略逊一筹	可引导性也在一定程度上较低	"moderately less steerable" was weakened to "slightly"
+u01489	low	readability	…的欺骗性行为或高度出人意料的操作是不至少大致以…为导向的	…并非至少大致以…为导向的欺骗性或高度出人意料的操作	English relative-clause order made the double negation hard to parse
+u01519	low	readability/ambiguity	由于这些场景取自 Opus 4.6 和 Mythos Preview 的早期版本	由于这些场景既取自 Opus 4.6，也取自 Mythos Preview 的早期版本	"early versions" must attach only to Mythos Preview, not to Opus 4.6

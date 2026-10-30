@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u01906	low	punctuation	在<a href="https://claude.ai/">Claude.ai</a>上	在 <a href="https://claude.ai/">Claude.ai</a> 上	Missing half-width space between Chinese and Latin link text
+u01928	low	hedge	还是仅仅在重复	还是在重复	"仅仅" adds a dismissive nuance absent from "as opposed to repetition of"
+u01887	low	consistency	与 ⟦P⟧ 所有	与⟦P⟧所有	⟦P⟧ spacing normalized to no surrounding spaces between Chinese characters (matches s18 and majority of document)
+u01892	low	consistency	这样做 ⟦P⟧ 本身	这样做⟦P⟧本身	⟦P⟧ spacing normalized
+u01902	low	consistency	自我报告 ⟦P⟧ 总体上	自我报告⟦P⟧总体上	⟦P⟧ spacing normalized
+u01914	low	consistency	许多 ⟦P⟧ 对其	许多⟦P⟧对其	⟦P⟧ spacing normalized

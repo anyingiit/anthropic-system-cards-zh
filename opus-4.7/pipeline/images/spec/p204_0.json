@@ -1,0 +1,58 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "LAB-Bench FigQA（按分辨率）",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "旧分辨率",
+   "align": "left",
+   "size": 20,
+   "maxw": 200
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "新分辨率",
+   "align": "left",
+   "size": 20,
+   "maxw": 200
+  },
+  {
+   "ids": [
+    14
+   ],
+   "zh": "无工具",
+   "align": "center",
+   "size": 22,
+   "color": "#4d4d4d",
+   "maxw": 200
+  },
+  {
+   "ids": [
+    15
+   ],
+   "zh": "Python 工具",
+   "align": "center",
+   "size": 22,
+   "color": "#4d4d4d",
+   "maxw": 200
+  },
+  {
+   "ids": [
+    16
+   ],
+   "zh": "准确率",
+   "rot": 90,
+   "align": "center"
+  }
+ ]
+}

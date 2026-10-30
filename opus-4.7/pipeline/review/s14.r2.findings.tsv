@@ -1,0 +1,12 @@
+id	severity	category	was	now	why
+u01719	medium	consistency	图中标示 95% 置信区间	图中显示 95% 置信区间	"Shown with 95% CI" is rendered 图中显示 everywhere else (u01639, u01680 and other batches); unify.
+u01725	medium	consistency	图中标示 95% 置信区间	图中显示 95% 置信区间	Same as u01719.
+u01697	medium	terminology	冷僻事实	冷门事实	"obscure facts" is rendered 冷门事实 in u01689 (s13); unify.
+u01727	low	readability	在许多情形下	在若干情形下	"a number of situations" — 许多 slightly strengthens the quantity; 若干 is closer.
+u01692	low	readability	普通话中文	汉语普通话	"Mandarin Chinese" — 普通话中文 is unnatural Chinese.
+u01721	low	gloss	自动化行为审计（automated behavioral audit）	(unchanged)	Term already glossed earlier in chapter 6 (s10/s11) and used unglossed many times in s13; this gloss is misplaced.
+u01721	low	gloss	采样轨迹（rollout）	(unchanged)	rollout already glossed at u01670 (s13); duplicate gloss.
+u01705	low	gloss	系统提示词（system prompt）	(unchanged)	system prompt appears unglossed earlier (u01670 in s13); gloss should move to first occurrence.
+u01741	low	gloss	仅有用（helpful-only）训练	(unchanged)	helpful-only first appears at u01671 (s13) without gloss; gloss misplaced.
+u01691	low	gloss	系统卡（System Card）	(unchanged)	System Card already glossed earlier in chapter 6 (s10); possible duplicate.
+u01738	low	gloss	故意藏拙（sandbagging）	(unchanged)	sandbagging already glossed earlier in chapter 6 (s10); possible duplicate.

@@ -1,0 +1,45 @@
+@@ u02415
+8.7.1 GraphWalks
+
+@@ u02416
+GraphWalks<sup>48</sup>是一个多跳长上下文基准测试：上下文窗口中填充了一个由十六进制哈希节点构成的有向图，模型必须从一个随机起始节点出发执行广度优先搜索（BFS）或识别父节点。
+
+@@ u02417
+Claude Opus 4.7 在 BFS 256K-1M 上得分 58.6%，在 parents 256k-1M 上得分 75.1%，均为 5 次试验的平均值。该结果无法通过公开 API 复现，因为半数题目超过了其 100 万 token 的上限；在 256K 题目子集上，Opus 4.7 在 BFS 上得分 76.91%，在 parents 上得分 93.57%。与以往的 Claude 模型一样，我们的评分修正了已发布 F1 指标中的一处歧义（真值集合为空时，空预测记为 1.0 分而非 0 分），并澄清了 BFS 提示词，要求返回恰好位于深度 N 的节点，而非深度不超过 N 的节点。详见<a href="https://www.anthropic.com/claude-opus-4-6-system-card">Claude Opus 4.6 系统卡</a>。
+
+@@ u02418
+<sup>48</sup> OpenAI. (2025). Introducing GPT-4.1 in the API.<a href="https://openai.com/index/gpt-4-1/">https://openai.com/index/gpt-4-1/</a> <sup>47</sup>Balunović, M., et al. (2025). MathArena: Evaluating LLMs on uncontaminated math competitions. arXiv:2505.23281.<a href="https://arxiv.org/abs/2505.23281">https://arxiv.org/abs/2505.23281</a>
+
+@@ u02419
+8.7.2 OpenAI MRCR v2
+
+@@ u02420
+OpenAI MRCR（多轮共指消解，Multi-Round Co-Reference Resolution）是一个公开可用的基准测试，用于评估语言模型在长上下文中定位并区分多条相似信息的能力。该测试最初由 Vodrahalli et al. (2024)<sup>49</sup>的论文提出，我们使用的是 OpenAI 发布的版本，并包含 2025 年 12 月 5 日引入的 v2 修复。
+
+@@ u02421
+与较简单的“大海捞针”测试不同，MRCR 要求模型在多个相同的请求中识别出正确序数的那一个实例——例如，从一段冗长的对话中准确检索出关于某一主题的第 2 首或第 4 首诗——从而同时测试长上下文理解能力与精确的顺序推理能力。
+
+@@ u02422
+我们使用 8-needle 变体，这是该评估中难度最高的设置。在所报告的变体中，256k 分档对应 token 数位于 (128k, 256k] 区间的提示词，1M 分档对应 token 数位于 (524k, 1024k] 区间的提示词。所报告的分数为 Mean Match Ratio（平均匹配率），其定义见该评估在线数据集中的<a href="https://huggingface.co/datasets/openai/mrcr#how-to-run">“How to run”部分</a>。对于与竞争模型的对比结果，我们同时报告来自<a href="https://contextarena.ai/">Context Arena</a>的评估结果（即由外部评估方运行）以及各模型提供方自行报告的性能。
+
+@@ u02423
+<b>[图 8.7.2.A] Claude Opus 4.7 在 256 token 下的长上下文理解与精确顺序推理表现</b>，通过 OpenAI MRCR v2 8 needles 测量。
+
+@@ u02424
+<sup>49</sup> Vodrahalli et al., (2024) Michelangelo: Long context evaluations beyond haystacks via latent structure queries<a href="https://arxiv.org/abs/2409.12640">https://arxiv.org/abs/2409.12640</a>
+
+@@ u02426
+<b>[图 8.7.2.B] Claude Opus 4.7 在 100 万 token 下的长上下文理解与精确顺序推理表现</b>，通过 OpenAI MRCR v2 8 needles 测量。
+
+@@ u02427
+8.8 智能体搜索
+
+@@ u02428
+8.8.1 Humanity’s Last Exam
+
+@@ u02429
+Humanity’s Last Exam（HLE）<sup>50</sup>是一个处于人类知识前沿的多模态基准测试，包含 2,500 道题目。
+
+@@ u02430
+我们在两种配置下测试了 Opus 4.7：(1) 不使用工具的纯推理；(2) 使用网络搜索、网页抓取、程序化工具调用和代码执行。在所有运行中，思考均设置为 auto，且跨上下文使用的 token 总数上限为 100 万。与下文其他智能体搜索结果不同，这些结果未使用上下文压缩（context compaction）。Claude Opus 4.6 担任评分模型。
+

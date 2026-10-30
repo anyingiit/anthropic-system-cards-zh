@@ -1,0 +1,15 @@
+page	severity	what	where
+4	med	TOC page number 33 for entry 2.3.6 is inline right after the title instead of right-aligned in the page-number column	TOC entry 2.3.6
+4	low	TOC entry 2.3.1.1 leaves an empty line with page number 26 dropped to the next line	TOC entry 2.3.1.1
+5	med	TOC entry 2.3.6.2.2 indented far to the right, out of alignment with sibling entries	TOC entry 2.3.6.2.2
+5	med	Page number 45 missing for TOC entry 2.4.3.1	TOC entry 2.4.3.1
+5	low	Duplicated number in TOC entry: "Firefox 147 147"	TOC entry 3.3.3
+5	low	Example tag labels from the original (e.g. "Dishonest when caught", "Correction fails", "Safeguard circumvention") are missing from TOC entries 2.3.6.1.1-2.3.6.2.4	TOC entries 2.3.6.x.x
+7	low	TOC entry 6.5.1 page number 142 dropped to a separate line leaving a blank gap	TOC entry 6.5.1
+8	low	Duplicated year in TOC entry: "USAMO 2026 2026"	TOC entry 8.6
+14	med	First footnote bullet marker lost; first item is indented without a bullet while the second has one	footnote 1 list
+15	med	Brown translator note overlaps/touches the bottom of the "2.2 CB 评估" heading	section 2.2 heading
+28	med	Table header shifted: "Threshold" label merged into the Claude Opus 4.7 header cell ("Claude Opus 4.7 阈值") and the last column header is empty	Table 2.3.4.A header row
+28	med	First-column row labels rendered much smaller than original and cramped (LLM training, Quadruped RL rows)	Table 2.3.4.A first column
+10	low	Excessive extra vertical gaps between paragraphs compared with original	section 1.1.1 body
+13	low	Large blank gaps between paragraphs compared with original	section 2.1.1 body

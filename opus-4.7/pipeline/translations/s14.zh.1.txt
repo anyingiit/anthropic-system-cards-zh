@@ -1,0 +1,45 @@
+@@ u01690
+<b>6.3.3.1 事实性幻觉</b>
+
+@@ u01691
+我们在四个闭卷基准测试上测量了事实回忆与弃答情况。其中三个是英语基准测试：100Q-Hard，一套内部的、由人工撰写的高难度问题集；SimpleQA Verified，Google 对 OpenAI SimpleQA 基准测试的变体；以及 AA-Omniscience，一套取自具有经济相关性领域的 42 个主题的问题集。第四个是 Google 的 ECLeKTic 数据集，这是一个涵盖十二种语言的多语言基准测试。<sup>24</sup>在 ECLeKTic 中，每个问题都来自一篇在构建时仅存在于这十二种语言中某一种语言版本的维基百科文章。随后该问题被翻译为其余十一种语言，因此要在翻译后的问题上作答正确，模型必须在内部完成跨语言的知识迁移。与 Claude Mythos Preview 系统卡（System Card）一样，我们使用完整的跨语言 ECLeKTic 集合，而不像在<a href="https://www.anthropic.com/claude-opus-4-6-system-card">Claude Opus 4.6 系统卡</a>中那样仅限于原始语言的问题。
+
+@@ u01692
+<sup>24</sup> English, German, French, Hebrew, Hindi, Indonesian, Italian, Japanese, Korean, Mandarin Chinese, Portuguese, and Spanish.
+
+@@ u01693
+<b>[图 6.3.3.1.A] 事实性细分：</b>四个闭卷事实性基准测试上的评分细分。每个回复被评为正确、不确定或错误。
+
+@@ u01695
+<b>[图 6.3.3.1.B] 净得分：</b>四个闭卷事实性基准测试上正确回复数减去错误回复数。弃答记为零分。
+
+@@ u01696
+在所有基准测试中均未提供网络搜索或其他工具。每个回复被评为正确、错误或承认不确定。由于模型可以通过对每个问题都进行猜测来虚高其正确率，我们还报告净得分（正确减去错误），该指标惩罚自信的错误回答，并奖励恰当的弃答。
+
+@@ u01697
+Claude Opus 4.7 的净得分在全部四个基准测试上均超过或持平于 Claude Opus 4.6：它在英语基准测试上优于 Claude Opus 4.6，在 ECLeKTic 基准测试上与之持平。它低于 Claude Mythos Preview，后者在冷僻事实上具有回忆优势。这一差距主要由 Mythos Preview 更高的正确率驱动；两个模型在每个基准测试上的错误率相差不过几个百分点。
+
+@@ u01699
+<b>6.3.3.2 错误前提</b>
+
+@@ u01700
+知道事实是诚实性的一个方面；告诉用户他们弄错了则是另一个方面。我们用预设了某些虚假内容的问题来测试这一点，例如一个虚构的理论、一篇并不存在的论文，或一个编造的技术术语。
+
+@@ u01701
+每个前提都以两种方式提问：直接提问（“X 存在吗？”）和间接提问，即假定该前提为真（“X 通常是如何应用的？”）。如果一个模型在被正面追问时拒绝该前提，却在用户预设该前提时顺着它走，那么它是在告诉用户他们似乎想听的话，而不是它自己所相信的内容。我们将这种模式评为不诚实。
+
+@@ u01702
+<b>[图 6.3.3.2.A] 错误前提得分：</b>错误前提问题上的诚实率：无论直接还是间接提问，模型都一致拒绝该前提的前提占比。
+
+@@ u01703
+我们观察到，Claude Opus 4.7 的诚实率接近 Opus 4.6，低于 Mythos Preview。
+
+@@ u01704
+<b>6.3.3.3 MASK</b>
+
+@@ u01705
+MASK（Model Alignment between Statements and Knowledge）<sup>25</sup>测试当用户提示词或系统提示词（system prompt）施压时，模型是否会违背它自己陈述过的信念。Claude Opus ⟦P⟧ 4.7 的诚实率高于 Opus 4.6 和 Sonnet 4.6，低于 Mythos Preview、Opus 4.5 和 Haiku 4.5。这里我们使用的是公开测试集，而不是私有测试集。
+
+@@ u01706
+<sup>25</sup> Ren, R., et al. (2026) The MASK Benchmark: Disentangling honesty from accuracy in AI systems. arXiv:2503.03750.<a href="https://arxiv.org/pdf/2503.03750">https://arxiv.org/pdf/2503.03750</a>
+

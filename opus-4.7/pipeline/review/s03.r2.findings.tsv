@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00462	low	readability	具有有上限 [0–1] 分数的任务	分数有上限 [0–1] 的任务	Awkward doubled 有 (具有有上限); reworded for natural reading, meaning unchanged.
+u00494	low	consistency	可直接顶替的 L4	可直接替换的 L4	Align rendering of "drop in L4" with u00513 (可直接替换的 L4) and u00506 (直接替换 L4).

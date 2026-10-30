@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u02113	low	readability	试图这样做	试图影响环境	"attempting to do so" refers to influencing the environment; 这样做 was ambiguous (could read as closing the tab)

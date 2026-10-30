@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u02099	high	omission	因为 / 单且注释通用	因为更简 / 单，且注释通用	Split word "simp|ler" lost its first half; "simpler" meaning dropped across u02099-u02100
+u02100	high	omission	单且注释通用。	单，且注释通用。	Continuation of split word; restored with u02099 fix so "simpler and universal annotation" is readable
+u02107	low	readability	并伴随不同程度的表达出的负面情感	并在不同程度上表达出负面情感	Awkward stacked modifier

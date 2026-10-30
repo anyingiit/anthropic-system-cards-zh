@@ -1,0 +1,14 @@
+{"items":[
+{"ids":[0],"zh":"间接提示词注入鲁棒性","align":"center","bold":true},
+{"ids":[1],"zh":"越低越好","align":"center","size":20},
+{"ids":[3],"zh":"尝试次数","align":"left","size":17},
+{"ids":[79],"zh":"k 次尝试内成功的概率（%）","rot":90,"align":"center","size":24},
+{"ids":[60],"zh":"思考","align":"right","size":17},
+{"ids":[61],"zh":"思考","align":"right","size":17},
+{"ids":[62],"zh":"思考","align":"right","size":17},
+{"ids":[63],"zh":"思考","align":"right","size":17},
+{"ids":[64],"zh":"思考","align":"right","size":17},
+{"ids":[65],"zh":"思考","align":"right","size":17},
+{"ids":[66],"zh":"思考","align":"right","size":17},
+{"ids":[67],"zh":"思考","align":"right","size":17}
+]}

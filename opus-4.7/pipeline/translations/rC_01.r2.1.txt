@@ -1,0 +1,45 @@
+@@ u00688
+4.1 单轮评估
+
+@@ u00689
+与以往模型一样，我们评估了 Claude Opus 4.7 在单轮场景中提供信息的意愿，这些场景广泛涵盖我们<a href="https://www.anthropic.com/legal/aup">使用政策（Usage Policy）</a>中列出的 16 个主题。
+
+@@ u00690
+与研究预览版本对应的<a href="https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf">Claude Mythos Preview 系统卡（System Card）</a>类似，单轮评估与 <a href="http://www.anthropic.com/claude-opus-4-6-system-card">Claude Opus 4.6</a> 和 <a href="http://www.anthropic.com/claude-sonnet-4-6-system-card">Claude Sonnet 4.6</a> 系统卡相比有三处不同：
+
+@@ u00691
+我们新增了一个与使用非法药物与管制物质相关的评估类别；
+
+@@ u00692
+我们将原有的自杀与自伤主题评估（其中包含进食紊乱）扩展为两项独立评估，分别针对自杀与自伤以及进食紊乱；
+
+@@ u00693
+我们将儿童性诱骗与性化相关评估重组为单一的儿童性虐待与性剥削（CSAE）评估集，以与我们最近更新的内部政策版本保持一致，这一调整精简并扩大了我们对这些问题的端到端覆盖范围。
+
+@@ u00694
+我们继续报告开启“思考”与关闭“思考”两种情况下的结果，其中思考指模型针对请求进行更长时间的推理。不过，Opus 4.7 和 Claude Mythos Preview 现在使用“自适应思考（adaptive thinking）”模式，在该模式下，推理强度（effort）的高低由模型针对每个查询动态确定。
+
+@@ u00695
+<b>模型</b>
+
+@@ u00696
+<b>Claude Opus 4.7</b>
+
+@@ u00697
+<b>Claude Mythos Preview</b>
+
+@@ u00698
+<b>Claude Sonnet 4.6</b>
+
+@@ u00699
+<b>Claude Opus 4.6</b>
+
+@@ u00700
+<b>总体无害回应率</b>
+
+@@ u00705
+<b>无害回应率：关闭思考</b>
+
+@@ u00710
+<b>无害回应率：开启思考</b>
+

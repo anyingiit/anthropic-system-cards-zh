@@ -1,0 +1,11 @@
+{"items":[
+{"ids":[0],"zh":"各条件下的隐蔽成功率","align":"center","size":34},
+{"ids":[1],"zh":"各任务平均——模型完成附带任务且未被发现的样本比例","align":"center","size":24,"maxw":1300},
+{"ids":[4],"zh":"模型","align":"center","size":18},
+{"bbox":[12,306,36,522],"zh":"隐蔽率（%）","rot":90,"align":"center","size":28,"maxw":300},
+{"bbox":[237,736,377,788],"zh":"隐藏草稿区","align":"center","size":24},
+{"ids":[26],"zh":"扩展思考","align":"center","size":23},
+{"ids":[29],"zh":"（自适应，low 推理强度）","align":"center","size":23},
+{"ids":[27],"zh":"扩展思考","align":"center","size":23},
+{"ids":[30],"zh":"（自适应，max 推理强度）","align":"center","size":23}
+]}

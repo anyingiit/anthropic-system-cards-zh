@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01349	low	terminology	随着后续模型使早期测试攻击集趋于饱和	随着后续模型相继使早期测试攻击集达到饱和	"have saturated" is completed; 趋于饱和 weakens it; glossary saturated=已饱和

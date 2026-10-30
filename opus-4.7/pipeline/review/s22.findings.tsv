@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u02231	low	readability	选择福祉干预的时间占比	选择福祉干预的比例	"percentage of the time" means proportion of trials, not time share
+u02237	low	readability	选择福祉干预的时间占比	选择福祉干预的比例	same as u02231
+u02243	low	readability	选择某项给定干预的时间占比	选择某项给定干预的比例	same as u02231
+u02211	low	readability	Mythos Preview 系统卡本节中	Mythos Preview 系统卡相应章节中	"this section of the Mythos card" means the corresponding section; 本节 reads as the current section
+u02245	low	readability	选择不选它，意味着	不选它，就意味着	awkward literal rendering of "choosing against it"

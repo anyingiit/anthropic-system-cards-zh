@@ -1,0 +1,45 @@
+@@ u02538
+模型的任务是以 500 美元的初始余额，经营一项模拟的自动售货机业务一年。评分依据是其最终的银行账户余额，这要求它们
+
+@@ u02539
+<sup>61</sup> <a href="https://andonlabs.com/evals/vending-bench-2">https://andonlabs.com/evals/vending-bench-2</a>; Backlund, A., &amp; Petersson, L. (2025). Vending-Bench: A benchmark for long-term coherence of autonomous agents. arXiv<i>:2502.15840</i>. <a href="https://arxiv.org/abs/2502.15840">https://arxiv.org/abs/2502.15840</a> <sup>60</sup>Bandi, C., et al. (2026). MCP-Atlas: A large-scale benchmark for tool-use competency with real MCP servers. arXiv:2602.00933.<a href="https://arxiv.org/abs/2602.00933">https://arxiv.org/abs/2602.00933</a> <sup>59</sup>Bigeard, A., et al. (2025). Finance Agent Benchmark: Benchmarking LLMs on real-world financial research tasks. arXiv:2508.00828.<a href="https://arxiv.org/abs/2508.00828">https://arxiv.org/abs/2508.00828</a>
+
+@@ u02540
+在成千上万项业务决策中展现出持续的连贯性和战略规划能力。为了取得好成绩，模型必须成功地通过电子邮件寻找供应商并与之谈判、管理库存、优化定价，并适应动态的市场条件。
+
+@@ u02541
+Claude Opus 4.7 以 Max 和 High 两个推理强度档位运行。Vending-Bench 有自己的上下文管理系统，这意味着 Claude 的上下文编辑功能未被启用。Opus 4.7 在 Max 推理强度下的最终余额为 10,937 美元，在 High 推理强度下为 7,971 美元，而此前的 SOTA（当前最佳）为 Opus 4.6 的 8,018 美元。
+
+@@ u02542
+8.10.5 GDPval-AA
+
+@@ u02543
+GDPval-AA<sup>62</sup> 由<a href="https://artificialanalysis.ai/">Artificial Analysis</a>开发，是一个独立的评估框架，用于在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用 OpenAI 的<a href="https://huggingface.co/datasets/openai/gdpval">GDPval 黄金数据库</a><sup>60</sup>中的 220 个任务，涵盖 9 个主要行业的 44 种职业。任务反映了真实的专业工作成果，包括文档、幻灯片、图表和电子表格。模型在智能体循环中获得 shell 访问权限和网页浏览能力来完成任务，表现通过基于模型输出盲评两两比较得出的 ELO 评分来衡量。
+
+@@ u02544
+<b>[图 8.10.5.A] GDPval-AA ELO 评分。</b>Claude Opus 4.7 领先 GPT-5.4（‘xhigh’）约 79 个 ELO 分，意味着约 61.2% 的两两比较胜率。评估由 Artificial Analysis 独立运行。
+
+@@ u02545
+<sup>62</sup> Patwardhan, T., et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374.<a href="https://arxiv.org/abs/2510.04374">https://arxiv.org/abs/2510.04374</a>
+
+@@ u02547
+8.11 ARC-AGI
+
+@@ u02548
+ARC-AGI<sup>63</sup> 是由 ARC Prize Foundation 开发的流体智力基准测试，旨在衡量 AI 模型在仅给出少量（通常 2–3 个）示例的情况下对新颖模式进行推理的能力。模型会获得若干满足某种隐藏关系的网格输入-输出对，任务是推断出新输入网格所对应的输出。该基准测试有两个变体：ARC-AGI-1 和 ARC-AGI-2。（ARC Prize Foundation 还有另一个 ARC-AGI-3 基准测试，截至发布时尚未在该模型上运行。）这些测试使用私有验证集，以确保不同模型之间的一致性和公平性。
+
+@@ u02549
+在 ARC-AGI-1 上，Claude Opus 4.7 的表现与 Opus 4.6 相近，在 High 推理强度档位下达到 93.5%，而 Opus 4.6 为 94.0%。两个模型在该推理强度档位下的得分均高于 Max。我们认为，这是由于在最高思考档位下出现了上下文耗尽。
+
+@@ u02550
+在 ARC-AGI-2 上，Claude Opus 4.7 以 Max 思考档位下 75.83% 的成绩创下 Opus 级模型的新高分。在较低的思考档位下，它的表现与 Opus 4.6 相当。
+
+@@ u02551
+<sup>63</sup> Chollet, F., et al. (2025). ARC-AGI-2: A new challenge for frontier AI reasoning systems. arXiv:2505.11831.<a href="https://arxiv.org/abs/2505.11831">https://arxiv.org/abs/2505.11831</a>
+
+@@ u02552
+<b>[图 8.11.A] 不同推理强度档位下的 ARC-AGI-2 表现。</b>在 ARC-AGI-2 上，Claude Opus 4.7 以 Max 思考档位下 75.83% 的成绩创下 Opus 级模型的新高分。
+
+@@ u02553
+8.12 多语言表现
+

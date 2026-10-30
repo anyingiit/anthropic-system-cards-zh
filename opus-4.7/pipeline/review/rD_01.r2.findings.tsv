@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01169	medium	consistency	次佳分数以下划线标出	次优分数以下划线标出	Glossary and Table 5.1.2.A caption use 次优 for second-best; unify caption pattern
+u01172	low	readability	重点关注以下值得关注的风险领域	重点关注以下几个令人担忧的风险领域	Repeated 关注 reads awkwardly; "of concern" rendered as 令人担忧

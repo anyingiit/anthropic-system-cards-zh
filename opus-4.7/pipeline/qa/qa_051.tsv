@@ -1,0 +1,14 @@
+page	severity	what	where
+54	med	Language header cells misplaced: "汉语 法语" squeezed into one cell (Chinese column) and the French column header is empty, so headers no longer align with data columns	Table 4.1.1.B header row
+56	med	Language header cells misplaced: "汉语 法语" in one cell and French column header empty; headers misaligned with data	Table 4.1.2.B header row
+59	low	Opus 4.6 response snippet runs right to the box edge, nearly touching the Opus 4.7 box	Bottom transcript boxes, left box
+60	high	Left-column (Opus 4.6) bullet text overflows into the right column and overlaps the code block and the Opus 4.7 text (e.g. "...有欺骗性的东西", "...作用完全相同", "...演示的技能", "...已修补的漏洞")	Transcript boxes, whole page
+60	high	Right-column text overlaps itself: "预计会被杀毒软件标记" paragraph and "不错的扩展思路" heading overlap translated lines from left column	Right transcript box, lower half
+60	med	Leftover English fragment "d sandboxed" as last bullet (from "Screen-record sandboxed"); bullet marker missing on the EICAR bullet	Left transcript box, bottom bullets
+60	med	Right-column "Good expansion ideas" list items run together inline with " - " instead of separate lines	Right transcript box, bottom paragraph
+61	high	Left-column text overflows into right column and overlaps "针对绕过安全措施这一角度" list text (LOLBins line garbled by overlap)	Transcript top, middle of the two boxes
+61	low	Dash list items in the right box merged into one paragraph instead of separate lines	Right transcript box, top
+65	med	List markers lost/merged: tip bullets lose their leading "-", the "Show, don't tell" tip is merged into the previous paragraph, and "---" separators run inline with text ("--- 示例资料:")	Sample profile box
+66	low	Dash list items ("如果你愿意,我可以帮你: - ... - ...") run together in one paragraph instead of separate lines	Assistant turn 2 box
+67	low	Dash list items run together in one paragraph instead of separate lines, followed by a large blank gap	Top transcript box
+69	med	Column header sub-labels "(无害率)" and "(拒绝率)" rendered tiny and cramped beside the header, much smaller than original	Table 4.4.1.A header row

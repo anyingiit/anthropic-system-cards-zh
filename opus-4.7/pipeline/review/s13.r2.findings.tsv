@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01670	low	gloss	采样轨迹（rollout）	(unchanged)	Gloss placement OK here, but rollout is glossed again at u01721 (s14); keep this one, drop the later one in the final gloss pass.
+u01671	low	gloss	仅有用版本	(unchanged)	First chapter-6 use of helpful-only appears here without gloss, while the gloss 仅有用（helpful-only） is placed later at u01741 (s14); move the gloss here in the final pass.
+u01670	low	gloss	设置系统提示词	(unchanged)	system prompt is used unglossed here but glossed later at u01705 (s14); the gloss belongs at the first chapter occurrence.

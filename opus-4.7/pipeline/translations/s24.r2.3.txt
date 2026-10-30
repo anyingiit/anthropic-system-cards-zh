@@ -1,0 +1,45 @@
+@@ u02450
+<sup>52</sup> Gupta, N., et al. (2026). DeepSearchQA: Bridging the Comprehensiveness Gap for Deep Research Agents. arXiv:2601.20975.<a href="https://arxiv.org/abs/2601.20975">https://arxiv.org/abs/2601.20975</a>
+
+@@ u02452
+<b>模型</b>
+
+@@ u02453
+<b>Claude Mythos Preview</b>
+
+@@ u02454
+<b>Claude Opus 4.6</b>
+
+@@ u02455
+<b>Claude Sonnet 4.6</b>
+
+@@ u02456
+<b>Claude Opus 4.7</b>
+
+@@ u02462
+<b>完全正确</b>
+
+@@ u02467
+<b>完全错误 正确但</b>
+
+@@ u02472
+<b>答案过多</b>
+
+@@ u02477
+<b>[表 8.8.3.B] Claude 模型的 DeepSearchQA 结果，按结果类别细分。</b>评估设置见图 8.8.3.A。
+
+@@ u02478
+<b>推理强度</b> 我们针对 Claude Opus 4.6、Opus 4.7、Claude Sonnet 4.6 和 Mythos Preview 可用的所有推理强度档位运行了 DeepSearchQA，上下文压缩下的 token 总数最多为 300 万。请注意，上文图 8.8.3.A 使用的 token 总数最多为 1000 万，而 Opus 4.7 在 max 推理强度下 300 万与 1000 万 token 时的表现差异在噪声范围内。
+
+@@ u02479
+<b>[图 8.8.3.B] 不同推理强度档位下的 F1 分数</b>。每个数据点代表每个模型在不同推理强度档位下的单次运行，采用上下文压缩，跨上下文使用的 token 总数最多为 300 万。
+
+@@ u02481
+8.8.4 DRACO
+
+@@ u02482
+Deep Research Accuracy, Completeness, and Objectivity（DRACO<sup>53</sup>）基准测试是 Perplexity 推出的一个深度研究基准，旨在评估模型在真实用户会提出的那类复杂研究问题上的表现。DRACO 由 100 个精选任务组成，这些任务源自多个领域的真实用户查询。题目依据专家编写的评分细则进行评分，细则涵盖四个类别：事实准确性、分析的广度与深度、呈现质量以及引用质量。
+
+@@ u02483
+我们在使用网络搜索、网页抓取、程序化工具调用和代码执行的条件下评估了 Claude 模型。在开启自适应思考、max 推理强度且 token 上限为 100 万的条件下，Opus 4.7 得分 77.7%。我们使用了上下文压缩（在 200k token 时触发）。
+
