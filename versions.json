@@ -14,8 +14,8 @@
         },
         "html": {
           "path": "fable-5-mythos-5/Claude_Fable_5_与_Claude_Mythos_5_系统卡_中文.html",
-          "bytes": 9336327,
-          "sha256": "d81810f961ce0df3be83a39e00ee41e9cfb2cbeb2a4d643b856bbe54f61f35d4"
+          "bytes": 9335974,
+          "sha256": "3ba03af4dacd2dbc3675ce8f6f248b11578c10c78b03b810900a2043d7048924"
         },
         "md": {
           "path": "fable-5-mythos-5/md/Claude_Fable_5_与_Claude_Mythos_5_系统卡_中文.md",
@@ -36,8 +36,8 @@
         },
         "html": {
           "path": "fable-5.1-mythos-5.1/Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡_中文.html",
-          "bytes": 5578169,
-          "sha256": "f55c997405cd293290f451511ed0d71a74fcf16b103abb5c5387c873e74b454e"
+          "bytes": 5577816,
+          "sha256": "7978f8d9dbdde43d338576246199f2fc303ac25b6dae297c1129cfb80424f912"
         },
         "md": {
           "path": "fable-5.1-mythos-5.1/md/Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡_中文.md",
@@ -58,8 +58,8 @@
         },
         "html": {
           "path": "haiku-5.5/Claude_Haiku_5.5_系统卡_中文.html",
-          "bytes": 4690500,
-          "sha256": "8f4c9f8d1c63d529a65dbec1c42e483e633e64237322f5c07da3d3830df15fe2"
+          "bytes": 4690147,
+          "sha256": "f435bcaee44063342a38ba338633ed63625ba64d5ca2b07f6762b50807c26e7b"
         },
         "md": {
           "path": "haiku-5.5/md/Claude_Haiku_5.5_系统卡_中文.md",
@@ -80,8 +80,8 @@
         },
         "html": {
           "path": "mythos-preview/Claude_Mythos_Preview_系统卡_中文.html",
-          "bytes": 7294725,
-          "sha256": "ba3559b659f47d406fbc4be4d9342dfe2b6a07f26b07ca35a84bf205d0aadb8f"
+          "bytes": 7294372,
+          "sha256": "3c10893dc88a4b57acddc8e9d630988d29e4065fda40446cf787c9f56009923a"
         },
         "md": {
           "path": "mythos-preview/md/Claude_Mythos_Preview_系统卡_中文.md",
@@ -102,8 +102,8 @@
         },
         "html": {
           "path": "opus-4.7/Claude_Opus_4.7_系统卡_中文.html",
-          "bytes": 4401249,
-          "sha256": "88fb474c94fcdbd6769ac3e51a0b5a78af202a6de135e9cc762269ab3bcfaf4c"
+          "bytes": 4400896,
+          "sha256": "1135365d7dbdd2ed0758fec4a970218b4bd6b7d8bc20fb2cfad7d300d588e52c"
         },
         "md": {
           "path": "opus-4.7/md/Claude_Opus_4.7_系统卡_中文.md",
@@ -124,8 +124,8 @@
         },
         "html": {
           "path": "opus-4.8/Claude_Opus_4.8_系统卡_中文.html",
-          "bytes": 6469314,
-          "sha256": "90204b157391df8f9b5db0686478765248275c75f89f9ce5cbb0280c14da4ee6"
+          "bytes": 6468961,
+          "sha256": "1665e7372d69dde3221d6dd6de31fc2303307b91cd4fe94fd97694049d618546"
         },
         "md": {
           "path": "opus-4.8/md/Claude_Opus_4.8_系统卡_中文.md",
@@ -146,8 +146,8 @@
         },
         "html": {
           "path": "opus-5/Claude_Opus_5_系统卡_中文.html",
-          "bytes": 5764216,
-          "sha256": "2c98ff8ccf526c734f55086019aa0defc5b7156f214e4de27ae130d94f2eafe2"
+          "bytes": 5763863,
+          "sha256": "1949397bcc8a125cf8668a6ed55a720db602d4c8fbe08e6f6f1296f6192db256"
         },
         "md": {
           "path": "opus-5/md/Claude_Opus_5_系统卡_中文.md",
@@ -168,8 +168,8 @@
         },
         "html": {
           "path": "opus-5.5/Claude_Opus_5.5_系统卡_中文.html",
-          "bytes": 6268443,
-          "sha256": "4a45e17cc2e2a47a07bf3c4ff163e64814532c2648e763e7b77ac3985dc2ff35"
+          "bytes": 6268090,
+          "sha256": "e693b91763f0b6027e75a9b5358119b642543183cb7fb18e2cd93dc7ad428cfd"
         },
         "md": {
           "path": "opus-5.5/md/Claude_Opus_5.5_系统卡_中文.md",
@@ -190,8 +190,8 @@
         },
         "html": {
           "path": "sonnet-5/Claude_Sonnet_5_系统卡_中文.html",
-          "bytes": 3789205,
-          "sha256": "8222a53cdcd754386cf47ac5b567df9bdfa26a28aba1ed045b7514f1f6a27c8d"
+          "bytes": 3788852,
+          "sha256": "41fe8c454c2603f1b70d076611f5ffa5d72260a9c4105f8c0427a31018bdc8ba"
         },
         "md": {
           "path": "sonnet-5/md/Claude_Sonnet_5_系统卡_中文.md",
@@ -212,8 +212,8 @@
         },
         "html": {
           "path": "sonnet-5.5/Claude_Sonnet_5.5_系统卡_中文.html",
-          "bytes": 4717424,
-          "sha256": "b0e6fc166e4b785052c03be8cb6292e34d78a85c6de30238bad82d0a3cbf800d"
+          "bytes": 4717071,
+          "sha256": "5be9953fad16b83c8a5c7c8e93dd2bb286949b323fd8b8489a9185052e63b5e5"
         },
         "md": {
           "path": "sonnet-5.5/md/Claude_Sonnet_5.5_系统卡_中文.md",
