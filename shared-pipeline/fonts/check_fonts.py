@@ -106,6 +106,7 @@ def main():
         doc = pymupdf.open(glob.glob(os.path.join(ROOT, d, "*.pdf"))[0])
         fonts = {}  # xref → (PostScript 名, 流水线排入的?, TTFont, 字形轮廓, 字形顺序)
         texts_cache.clear()  # 按 id() 记的，换一份 PDF 后 id 可能被新对象重用
+        seen.clear()  # 同上；各卡、各次嵌入的字形各自核对（同名字体换过版本时轮廓可能不同）
         for pg in doc:
             here = collections.defaultdict(list)  # 这一页上：PostScript 名 → [字体信息]
             for f in pg.get_fonts():
@@ -154,9 +155,9 @@ def main():
                     bad.append(f"{where}「{text}」：这里的字体排出 {len(names)} 个字形，PDF 里是 {len(chars)} 个")
                     continue
                 for (u, g, o, b), part, name in zip(chars, parts, names):
-                    if (fn, g, name) in seen:
+                    if (id(tt), g, name) in seen:
                         continue
-                    seen.add((fn, g, name))
+                    seen.add((id(tt), g, name))
                     if outline(gs, order[g]) != outline(refs[fn].gs, name):
                         bad.append(f"{where}「{text}」里的「{part}」：字形轮廓或字宽不同")
                     else:
