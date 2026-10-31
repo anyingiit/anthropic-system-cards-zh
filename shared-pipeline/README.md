@@ -11,5 +11,6 @@
 | `scripts/pipeline/` | 汇总、终审补丁、目录、PDF 排版（render_pdf.py）、书签、HTML/MD 生成、译注、2.2 资源包、版式修复工具 |
 | `scripts/images/` | 图片 OCR、标注与重绘脚本 |
 | `workflows/` | 编排多代理的工作流脚本 |
+| `fonts/` | 排版字体（全部卡用到的字的子集）及生成、核对脚本 |
 
-字体（Noto CJK、Lora、Poppins、Roboto Mono）未收录，请自行获取后放到 `FONTDIR`。
+排版字体按全部卡用到的字取子集放在 [`fonts/`](fonts/)（见那里的 README）；排新卡时如果出现新字，按 README 重新生成，或自行获取完整字体后放到 `FONTDIR`。
