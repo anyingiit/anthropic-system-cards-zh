@@ -12,3 +12,5 @@
 
 - `make_fonts.py`：重新生成（加了新卡、出现新字时运行）。需要 `fonts-noto-cjk`。
 - `check_fonts.py`：核对。把每份 PDF 里流水线排入的每一段文字用这套字体按 PDF 的排法重排一遍，排出的字形要和 PDF 里画的一一对应、轮廓逐点相同、字宽相同；PDF 的 ToUnicode 里没写文字的字形（「——」、fi/fl 连字，按上下文换的冒号等）按 PDF 嵌入字体自己的 cmap 和 GSUB 反查出文字。2026-10-31：10 份卡全部相同。
+
+字体按 SIL Open Font License 1.1 许可：Lora、Poppins、Roboto Mono 见 `OFL.txt`，Noto CJK 见 `COPYRIGHT.noto-cjk.debian`。

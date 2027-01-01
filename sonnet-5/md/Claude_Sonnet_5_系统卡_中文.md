@@ -2,7 +2,11 @@
 
 Anthropic · 2026 年 6 月 30 日 · 简体中文译本
 
-> 本文译自 Anthropic 公开发布的 *Claude Sonnet 5 System Card*，由 Claude Opus 5.5 翻译并经多轮交叉校对。其中 2.2 节（化学与生物风险评估）的内容会触发 Claude 的安全机制，无法由 Claude 翻译，改由项目发起人另行翻译，未经 Claude 审校；另有 5 处与化学和生物风险相关的零散段落出于同样原因一并由项目发起人翻译。译文力求与原文逐页对应；模型名、基准测试名、机构名及参考文献保留英文。如与原文有出入，以英文原版为准。`<!-- p.N -->` 注释标记原版页码。
+> **关于本译本：** 本文是 Anthropic, PBC《Claude Sonnet 5 System Card》（2026 年 6 月 30 日发布，146 页）的**非官方简体中文译本**，版本 v1.0.0（2026-10-30）。译者与 Anthropic 没有关联，译本未经其审阅或授权。仅供参考，一切以[英文原版](https://www.anthropic.com/claude-sonnet-5-system-card)为准。
+>
+> 译文由 Claude Opus 5.5 翻译，经多轮 AI 交叉审校，**没有人工逐句核对**。2.2 节（化学与生物风险评估，原版第 13–24 页）和 5 个相关的零散段落（原版第 12、13 页）会触发 Claude 的安全机制，Claude 无法翻译，由项目发起人另行翻译，**未经审校**，阅读时请对照英文原版。
+>
+> 模型名、基准测试名、机构名及参考文献保留英文。原文及其中文字、图表、商标的权利归 Anthropic, PBC 所有。最新版与下载：[GitHub 仓库](https://github.com/anyingiit/anthropic-system-cards-zh)。`<!-- p.N -->` 注释标记原版页码。
 
 <!-- p.1 -->
 

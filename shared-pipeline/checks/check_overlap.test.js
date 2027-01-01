@@ -13,7 +13,10 @@ const CARDS = fs.readdirSync(ROOT).flatMap(d => {
 });
 const BROWSERS = ['chromium', 'webkit'];
 
-test('找到全部 10 份系统卡译文 HTML', () => assert.equal(CARDS.length, 10, CARDS.join('\n')));
+test('每份系统卡都有一份译文 HTML（以 versions.json 为准）', () => {
+  const { cards } = JSON.parse(fs.readFileSync(path.join(ROOT, 'versions.json'), 'utf8'));
+  assert.deepEqual(CARDS.map(f => path.relative(ROOT, f)).sort(), Object.values(cards).map(c => c.files.html.path).sort());
+});
 
 test('固定字体子集包含全部译文用到的汉字', () => {
   for (const f of CARDS) assert.deepEqual(missingChars(fs.readFileSync(f, 'utf8')), [], `${f}：运行 fonts/make_subset.sh 重新生成`);

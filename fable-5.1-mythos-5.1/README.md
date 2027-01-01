@@ -33,8 +33,8 @@
 
 | 路径 | 内容 |
 |---|---|
-| `Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡.pdf` | 中文 PDF |
-| `Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡.html` | 单文件 HTML（图片内嵌） |
+| `Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡_中文.pdf` | 中文 PDF |
+| `Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡_中文.html` | 单文件 HTML（图片内嵌） |
 | `md/` | Markdown 版本及其图片 |
 | `section-2.2/` | 保留英文部分的自译资源包 |
 | `pipeline/` | 本卡的翻译工程文件：抽取的文本单元、译文与审校记录、终审日志、图片规格、版式检查与修复文件 |

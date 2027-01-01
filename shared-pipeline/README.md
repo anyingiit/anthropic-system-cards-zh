@@ -10,6 +10,7 @@
 | `scripts/` | PDF 抽取、分批、术语分发等脚本 |
 | `scripts/pipeline/` | 汇总、终审补丁、目录、PDF 排版（render_pdf.py）、书签、HTML/MD 生成、译注、2.2 资源包、版式修复工具 |
 | `scripts/images/` | 图片 OCR、标注与重绘脚本 |
+| `scripts/release/` | 译者声明、发版检查、生成 Release 附件（见 [维护与发版](../docs/维护与发版.md)） |
 | `workflows/` | 编排多代理的工作流脚本 |
 | `fonts/` | 排版字体（全部卡用到的字的子集）及生成、核对脚本 |
 
