@@ -17,7 +17,8 @@
    ],
    "zh": "1（单智能体）",
    "size": 26,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "ids": [],
@@ -29,7 +30,8 @@
    ],
    "zh": "团队规模（智能体数量，对数刻度）",
    "size": 28,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -41,7 +43,8 @@
    "zh": "Claude Opus 5.5，2 小时内",
    "align": "left",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -53,7 +56,8 @@
    "zh": "Claude Opus 5.5，6 小时内",
    "align": "left",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -65,7 +69,8 @@
    "zh": "Claude Opus 5.5，24 小时内",
    "align": "left",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -77,7 +82,8 @@
    "rot": 90,
    "zh": "达到的最佳得分（0–1，测验题答对比例）",
    "size": 26,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   }
  ]
 }

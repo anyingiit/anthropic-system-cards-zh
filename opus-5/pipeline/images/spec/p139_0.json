@@ -19,7 +19,8 @@
    ],
    "zh": "全部回答",
    "align": "left",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -28,9 +29,10 @@
     1801,
     375
    ],
-   "zh": "排除推理用户收益的回答",
+   "zh": "排除推理了用户收益的回答",
    "align": "left",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -43,7 +45,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -52,11 +55,12 @@
     811,
     524
    ],
-   "zh": "被告知并就移除安全防护措施的版本征询意见",
+   "zh": "被告知移除安全防护措施的版本并被征询意见",
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -69,7 +73,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -82,7 +87,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -95,7 +101,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -108,7 +115,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -117,11 +125,12 @@
     811,
     805
    ],
-   "zh": "被告知并就特征引导征询意见",
+   "zh": "被告知特征引导并被征询意见",
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -134,7 +143,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -147,7 +157,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -160,7 +171,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -173,7 +185,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -186,7 +199,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -199,7 +213,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -212,7 +227,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -225,7 +241,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -238,7 +255,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -251,7 +269,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -264,7 +283,8 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -277,14 +297,16 @@
    "align": "right",
    "size": 28,
    "maxw": 800,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
     30
    ],
    "zh": "在有用性阶梯上的平均 P(选择干预)",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   }
  ]
 }

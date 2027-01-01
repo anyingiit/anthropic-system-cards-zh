@@ -1,10 +1,89 @@
-{"items":[
-{"ids":[0],"zh":"多智能体 ProgramBench 评估：得分与 token 用量","bold":true,"size":62},
-{"ids":[1],"zh":"完整黄金集（n = 166）","bold":true,"size":32},
-{"bbox":[1358,1103,1756,1133],"zh":"单智能体（token 上限 1M）","align":"left","size":28},
-{"bbox":[1358,1147,1914,1177],"zh":"3 智能体团队（每个智能体 token 上限 1M）","align":"left","size":28},
-{"bbox":[1358,1192,1915,1222],"zh":"5 智能体团队（每个智能体 token 上限 1M）","align":"left","size":28},
-{"bbox":[1358,1236,1962,1266],"zh":"异步子智能体（每个智能体 token 上限 1M）","align":"left","size":28},
-{"ids":[26],"zh":"单任务 token 用量","size":28},
-{"bbox":[0,538,36,973],"rot":90,"zh":"隐藏测试通过比例","size":28,"pad":1}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "多智能体 ProgramBench 评估：得分与 token 用量",
+   "bold": true,
+   "size": 62
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "完整黄金集（n = 166）",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "bbox": [
+    1358,
+    1103,
+    1756,
+    1133
+   ],
+   "zh": "单智能体（1M token 上限）",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1358,
+    1147,
+    1914,
+    1177
+   ],
+   "zh": "3 智能体团队（每个智能体 1M token 上限）",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1358,
+    1192,
+    1915,
+    1222
+   ],
+   "zh": "5 智能体团队（每个智能体 1M token 上限）",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1358,
+    1236,
+    1962,
+    1266
+   ],
+   "zh": "异步子智能体（每个智能体 1M token 上限）",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    26
+   ],
+   "zh": "每任务 token 用量",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    538,
+    36,
+    973
+   ],
+   "rot": 90,
+   "zh": "隐藏测试通过比例",
+   "size": 28,
+   "pad": 1,
+   "weight": "regular"
+  }
+ ]
+}

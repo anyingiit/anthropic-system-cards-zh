@@ -18,7 +18,8 @@
    "rot": 90,
    "zh": "OSWorld 2.0 得分（%）",
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -26,7 +27,8 @@
    ],
    "zh": "部分得分",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -34,7 +36,8 @@
    ],
    "zh": "部分得分",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -42,7 +45,8 @@
    ],
    "zh": "部分得分",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -50,7 +54,8 @@
    ],
    "zh": "严格通过",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -58,7 +63,8 @@
    ],
    "zh": "严格通过",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -66,7 +72,8 @@
    ],
    "zh": "严格通过",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   }
  ]
 }

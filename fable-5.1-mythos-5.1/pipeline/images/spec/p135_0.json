@@ -17,21 +17,25 @@
     416,
     342,
     450
-   ]
+   ],
+   "weight": "regular",
+   "size": 30
   },
   {
    "ids": [
     34
    ],
    "zh": "外部隐式（UUID）",
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
     36
    ],
    "zh": "提示条件",
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
@@ -40,7 +44,8 @@
    "zh": "行动频率（%）",
    "rot": 90,
    "align": "center",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   }
  ]
 }

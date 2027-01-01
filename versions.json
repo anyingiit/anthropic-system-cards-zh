@@ -32,26 +32,26 @@
       "files": {
         "pdf": {
           "path": "opus-5.6-sonnet-5.6/Claude_Opus_5.6_与_Sonnet_5.6_系统卡_中文.pdf",
-          "bytes": 39314001,
-          "sha256": "c4d8b0ceb86998369f608deadfcbf18a24562d0e06a5b12ec854fc585d763924"
+          "bytes": 39432847,
+          "sha256": "8ad6ff3352fe2a2ab6e1d7c12da53c450dc5a63056711c603da48f0c489da331"
         },
         "html": {
           "path": "opus-5.6-sonnet-5.6/Claude_Opus_5.6_与_Sonnet_5.6_系统卡_中文.html",
-          "bytes": 8236746,
-          "sha256": "e475244b63bf7b0e6f0a78c40eb380e8214f9c01c06e0d576471b9aa7cc118dd"
+          "bytes": 8270494,
+          "sha256": "77a2a8b79397207ed136bd2f8c3137c70423656793ea68cfaf67f82796cee59e"
         },
         "md": {
           "path": "opus-5.6-sonnet-5.6/md/Claude_Opus_5.6_与_Sonnet_5.6_系统卡_中文.md",
-          "bytes": 477126,
-          "sha256": "2a6608859d65a2582be1bd1c9cb820421a6b32bd2c6c2f0b02fa913fc070375d"
+          "bytes": 476842,
+          "sha256": "8ab65f33a6d7304e4c5222a316d2411cee190ef87e1b4f791ec7a64c5917f989"
         }
       }
     },
     "haiku-5.5": {
       "title": "Claude Haiku 5.5 系统卡",
-      "version": "1.0.0",
-      "tag": "haiku-5.5/v1.0.0",
-      "date": "2026-10-30",
+      "version": "1.1.0",
+      "tag": "haiku-5.5/v1.1.0",
+      "date": "2027-01-02",
       "source": {
         "title": "Claude Haiku 5.5 System Card",
         "released": "2026-10-07",
@@ -59,10 +59,10 @@
         "url": "https://www.anthropic.com/claude-haiku-5-5-system-card"
       },
       "translation": {
-        "model": "Claude Opus 5.5",
+        "model": "Claude",
         "section_2_2": {
           "pages": [11, 18],
-          "status": "separate",
+          "status": "claude",
           "tool": null
         },
         "scattered": {
@@ -74,26 +74,26 @@
       "files": {
         "pdf": {
           "path": "haiku-5.5/Claude_Haiku_5.5_系统卡_中文.pdf",
-          "bytes": 23397221,
-          "sha256": "95f1b7b8dbe6172f443686453a50d3e39d1b0ac207496bdc2c343f18cef7accf"
+          "bytes": 23140375,
+          "sha256": "4a160768547af59cdd38b09f036e1265a9730c1f6324dbd9f81f45987b8151b1"
         },
         "html": {
           "path": "haiku-5.5/Claude_Haiku_5.5_系统卡_中文.html",
-          "bytes": 4690692,
-          "sha256": "e7056af4584f9d917cead5083204f505e393316a14b2c626987ec0e9a80d2fa9"
+          "bytes": 4767278,
+          "sha256": "ce6a5307cc605b00ab4150f8660986eb5a8d2c847b1b712b57491feb33e83450"
         },
         "md": {
           "path": "haiku-5.5/md/Claude_Haiku_5.5_系统卡_中文.md",
-          "bytes": 218098,
-          "sha256": "5ce99f2470edec5b1469c69929f40612026dca98d456be199af77d0ad1d6c0ad"
+          "bytes": 217404,
+          "sha256": "af74b414f83b3b4ad8b18938ea22a4520680b5c2915075d6257459f18294a8e1"
         }
       }
     },
     "sonnet-5.5": {
       "title": "Claude Sonnet 5.5 系统卡",
-      "version": "1.0.0",
-      "tag": "sonnet-5.5/v1.0.0",
-      "date": "2026-10-30",
+      "version": "1.1.0",
+      "tag": "sonnet-5.5/v1.1.0",
+      "date": "2027-01-02",
       "source": {
         "title": "Claude Sonnet 5.5 System Card",
         "released": "2026-09-28",
@@ -101,10 +101,10 @@
         "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card"
       },
       "translation": {
-        "model": "Claude Opus 5.5",
+        "model": "Claude",
         "section_2_2": {
           "pages": [12, 19],
-          "status": "separate",
+          "status": "claude",
           "tool": null
         },
         "scattered": {
@@ -116,26 +116,26 @@
       "files": {
         "pdf": {
           "path": "sonnet-5.5/Claude_Sonnet_5.5_系统卡_中文.pdf",
-          "bytes": 24078670,
-          "sha256": "db96a0b74555caa199406aad9d2a5797423845e0ee5d1286009830181ff3863f"
+          "bytes": 23789775,
+          "sha256": "33b0260f4744446ee3af591630793a08e3391aab1e15a77d960138b8f6d7a2fc"
         },
         "html": {
           "path": "sonnet-5.5/Claude_Sonnet_5.5_系统卡_中文.html",
-          "bytes": 4717617,
-          "sha256": "60b8669a7416ad96a792dd182b6f5bb1e88950de6c3d0cbb6d6b5c4b45ea53ae"
+          "bytes": 4785940,
+          "sha256": "59af55e6a8746d172d78cf61d2037f75e37110348017754c44210e88051ee86d"
         },
         "md": {
           "path": "sonnet-5.5/md/Claude_Sonnet_5.5_系统卡_中文.md",
-          "bytes": 220591,
-          "sha256": "95302436e2e7c6fb6f33182ae0a6084f6415ab90d8e97df4fc3b3be22b3158b6"
+          "bytes": 220134,
+          "sha256": "a9dc1ee8a53850353919093770b0f7a5e26924e165cf109808315aaab36b5503"
         }
       }
     },
     "opus-5.5": {
       "title": "Claude Opus 5.5 系统卡",
-      "version": "1.0.0",
-      "tag": "opus-5.5/v1.0.0",
-      "date": "2026-10-29",
+      "version": "1.1.0",
+      "tag": "opus-5.5/v1.1.0",
+      "date": "2027-01-02",
       "source": {
         "title": "Claude Opus 5.5 System Card",
         "released": "2026-09-22",
@@ -143,41 +143,41 @@
         "url": "https://www.anthropic.com/claude-opus-5-5-system-card"
       },
       "translation": {
-        "model": "Claude Opus 5.5",
+        "model": "Claude",
         "section_2_2": {
           "pages": [16, 33],
-          "status": "separate",
-          "tool": "GPT-6 Astra"
+          "status": "claude",
+          "tool": null
         },
         "scattered": {
           "count": 0,
           "pages": []
         },
-        "unverified_numbers": 3
+        "unverified_numbers": 0
       },
       "files": {
         "pdf": {
           "path": "opus-5.5/Claude_Opus_5.5_系统卡_中文.pdf",
-          "bytes": 33300276,
-          "sha256": "4eecbf2d7967c053d18871033aa7614c987f91eea63b38069277e4e43364b1ce"
+          "bytes": 31145252,
+          "sha256": "c47eec5da5f8c83129331981327b80de111e7b840c1b430ebdc6835ffd3a8b46"
         },
         "html": {
           "path": "opus-5.5/Claude_Opus_5.5_系统卡_中文.html",
-          "bytes": 6268128,
-          "sha256": "9164567d340d2e931698b98304c8d50dc1672b2135589c75dac346aa2af29d7b"
+          "bytes": 6499368,
+          "sha256": "06632c8bc4bb8d6b0313e2bbbcab84a5714dfc25f429ef89a156538a426b88b1"
         },
         "md": {
           "path": "opus-5.5/md/Claude_Opus_5.5_系统卡_中文.md",
-          "bytes": 402993,
-          "sha256": "8a201c578ca819b19e378d54c41fa9fbba078cef9d3076a3c0aa5d0b167da188"
+          "bytes": 402123,
+          "sha256": "923a543640ce046608e84a0c4b89537ba348512832b3f14b31f7ca2f6e912c3d"
         }
       }
     },
     "fable-5.1-mythos-5.1": {
       "title": "Claude Fable 5.1 与 Claude Mythos 5.1 系统卡",
-      "version": "1.0.0",
-      "tag": "fable-5.1-mythos-5.1/v1.0.0",
-      "date": "2026-10-30",
+      "version": "1.1.0",
+      "tag": "fable-5.1-mythos-5.1/v1.1.0",
+      "date": "2027-01-02",
       "source": {
         "title": "Claude Fable 5.1 & Claude Mythos 5.1 System Card",
         "released": "2026-09-01",
@@ -185,10 +185,10 @@
         "url": "https://www.anthropic.com/claude-fable-5-1-mythos-5-1-system-card"
       },
       "translation": {
-        "model": "Claude Opus 5.5",
+        "model": "Claude",
         "section_2_2": {
           "pages": [17, 33],
-          "status": "separate",
+          "status": "claude",
           "tool": null
         },
         "scattered": {
@@ -200,26 +200,26 @@
       "files": {
         "pdf": {
           "path": "fable-5.1-mythos-5.1/Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡_中文.pdf",
-          "bytes": 28125449,
-          "sha256": "eb85b0277dad99ecc8ca129506aeee640390a0ef98f45da3ca667e9c2a92ad0e"
+          "bytes": 27974897,
+          "sha256": "44b94a3ee8327ee747f268a3ae8c61ae9d204a16e562ebbb05702407d44503b4"
         },
         "html": {
           "path": "fable-5.1-mythos-5.1/Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡_中文.html",
-          "bytes": 5578371,
-          "sha256": "c101a1280e94fa0f2f5a339fccf30f8239aed9cbd784f7bbc90d3030eaa02fe0"
+          "bytes": 5671496,
+          "sha256": "1b24ac80abe5b5eae16a3c10808c11df1220332005ae993e8ed40a70be0a183f"
         },
         "md": {
           "path": "fable-5.1-mythos-5.1/md/Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡_中文.md",
-          "bytes": 362961,
-          "sha256": "a374e1c194b14c09220337bd2d9c7ed35f7c1bbaf7b9765c154035023f8b929e"
+          "bytes": 363662,
+          "sha256": "f26c015195c762b5db897c4fcf558eab6b92c5f4886e4527056601e8ba3ca6b6"
         }
       }
     },
     "opus-5": {
       "title": "Claude Opus 5 系统卡",
-      "version": "1.0.0",
-      "tag": "opus-5/v1.0.0",
-      "date": "2026-10-30",
+      "version": "1.1.0",
+      "tag": "opus-5/v1.1.0",
+      "date": "2027-01-02",
       "source": {
         "title": "Claude Opus 5 System Card",
         "released": "2026-07-24",
@@ -227,41 +227,41 @@
         "url": "https://www.anthropic.com/claude-opus-5-system-card"
       },
       "translation": {
-        "model": "Claude Opus 5.5",
+        "model": "Claude",
         "section_2_2": {
           "pages": [16, 28],
-          "status": "separate",
+          "status": "claude",
           "tool": null
         },
         "scattered": {
-          "count": 10,
-          "pages": [3, 14, 15, 67, 106, 120]
+          "count": 0,
+          "pages": []
         },
         "unverified_numbers": 0
       },
       "files": {
         "pdf": {
           "path": "opus-5/Claude_Opus_5_系统卡_中文.pdf",
-          "bytes": 29577797,
-          "sha256": "521df99694b105d11798533b7c981498c4706c5951a860ab9f8c7f151a7fb366"
+          "bytes": 29510427,
+          "sha256": "20f54bb99a139a3736261ca10b370d42a268d227f92f953e64e457fbe768c4e5"
         },
         "html": {
           "path": "opus-5/Claude_Opus_5_系统卡_中文.html",
-          "bytes": 5764375,
-          "sha256": "4379db388c12cab862746617b64e13e84cb76b2c8d640d7f97df50b46d9ea41b"
+          "bytes": 5876883,
+          "sha256": "9f29ceefc45e97353d15c968e5defb2dd6fc6d7fad4e94809804971e2277f967"
         },
         "md": {
           "path": "opus-5/md/Claude_Opus_5_系统卡_中文.md",
-          "bytes": 320636,
-          "sha256": "d6bf5cc963fc183419e65822604115f6dd57843f99bf075125cfc5a070155355"
+          "bytes": 320720,
+          "sha256": "39b5940982b6f1b95003d076520a631f9577e5caa19f520c8e20f7d65a3882d4"
         }
       }
     },
     "sonnet-5": {
       "title": "Claude Sonnet 5 系统卡",
-      "version": "1.0.0",
-      "tag": "sonnet-5/v1.0.0",
-      "date": "2026-10-30",
+      "version": "1.1.0",
+      "tag": "sonnet-5/v1.1.0",
+      "date": "2027-01-02",
       "source": {
         "title": "Claude Sonnet 5 System Card",
         "released": "2026-06-30",
@@ -269,41 +269,41 @@
         "url": "https://www.anthropic.com/claude-sonnet-5-system-card"
       },
       "translation": {
-        "model": "Claude Opus 5.5",
+        "model": "Claude",
         "section_2_2": {
           "pages": [13, 24],
-          "status": "separate",
+          "status": "claude",
           "tool": null
         },
         "scattered": {
-          "count": 5,
-          "pages": [12, 13]
+          "count": 0,
+          "pages": []
         },
         "unverified_numbers": 0
       },
       "files": {
         "pdf": {
           "path": "sonnet-5/Claude_Sonnet_5_系统卡_中文.pdf",
-          "bytes": 19895894,
-          "sha256": "3cc251a0fccaa224ba76c35e48dc8aa3f14d8435180d68a1f858993b010d0b65"
+          "bytes": 19670364,
+          "sha256": "068f26233d96e23ef95865bcb2ed150362c93824e99a181785601427c50e790c"
         },
         "html": {
           "path": "sonnet-5/Claude_Sonnet_5_系统卡_中文.html",
-          "bytes": 3789345,
-          "sha256": "de5b0e808e1d8de958657927447c3af4b214c28488c4486531ac59b6268078db"
+          "bytes": 3863837,
+          "sha256": "67e1c78adc42c97568adf227f7b782c33b3a1f43ae1d0d651b907260128f92be"
         },
         "md": {
           "path": "sonnet-5/md/Claude_Sonnet_5_系统卡_中文.md",
-          "bytes": 230232,
-          "sha256": "50134eaef0412743528c9e569ef8f863a2a41dd7b2e7c30e94e1f8b2ae2eb3a9"
+          "bytes": 230047,
+          "sha256": "c726fd1c271b7a00e88424c5843a21a886d7cc253ef5f9cf6242e67d0a5878f3"
         }
       }
     },
     "fable-5-mythos-5": {
       "title": "Claude Fable 5 与 Claude Mythos 5 系统卡",
-      "version": "1.0.0",
-      "tag": "fable-5-mythos-5/v1.0.0",
-      "date": "2026-10-30",
+      "version": "1.1.0",
+      "tag": "fable-5-mythos-5/v1.1.0",
+      "date": "2027-01-02",
       "source": {
         "title": "Claude Fable 5 & Claude Mythos 5 System Card",
         "released": "2026-06-09",
@@ -311,41 +311,41 @@
         "url": "https://www.anthropic.com/claude-fable-5-mythos-5-system-card"
       },
       "translation": {
-        "model": "Claude Opus 5.5",
+        "model": "Claude",
         "section_2_2": {
           "pages": [19, 35],
-          "status": "separate",
+          "status": "claude",
           "tool": null
         },
         "scattered": {
-          "count": 12,
-          "pages": [3, 17, 18, 113, 192, 195]
+          "count": 0,
+          "pages": []
         },
         "unverified_numbers": 0
       },
       "files": {
         "pdf": {
           "path": "fable-5-mythos-5/Claude_Fable_5_与_Claude_Mythos_5_系统卡_中文.pdf",
-          "bytes": 45598228,
-          "sha256": "d1e11e82083c677deb0ce7f40f54457a843f6f36c3380a9a1e1e773166b55216"
+          "bytes": 46355525,
+          "sha256": "a6b2994e223c24fad3b97b6c332919d373335cf7e448b3e829acf1af0aa4cfd6"
         },
         "html": {
           "path": "fable-5-mythos-5/Claude_Fable_5_与_Claude_Mythos_5_系统卡_中文.html",
-          "bytes": 9336496,
-          "sha256": "782d17d7bd226236e917dbdc399d30aed43ad4cf4fd377ae644f0732443596c9"
+          "bytes": 9649735,
+          "sha256": "59cce045e6a12d8b8421acdf766a569cc2479364c6a5beb0afb766d53eff7098"
         },
         "md": {
           "path": "fable-5-mythos-5/md/Claude_Fable_5_与_Claude_Mythos_5_系统卡_中文.md",
-          "bytes": 536772,
-          "sha256": "32bf941a767115f047955b584ed4567e9e094897d68ef7717725609eacd96a1f"
+          "bytes": 535509,
+          "sha256": "93ae330021f4c93a5465fb6939d32f805a0bd8cbe7ba0d4c4af356720effc53f"
         }
       }
     },
     "opus-4.8": {
       "title": "Claude Opus 4.8 系统卡",
-      "version": "1.0.0",
-      "tag": "opus-4.8/v1.0.0",
-      "date": "2026-10-30",
+      "version": "1.1.0",
+      "tag": "opus-4.8/v1.1.0",
+      "date": "2027-01-02",
       "source": {
         "title": "Claude Opus 4.8 System Card",
         "released": "2026-05-28",
@@ -353,41 +353,41 @@
         "url": "https://www.anthropic.com/claude-opus-4-8-system-card"
       },
       "translation": {
-        "model": "Claude Opus 5.5",
+        "model": "Claude",
         "section_2_2": {
           "pages": [16, 30],
-          "status": "separate",
+          "status": "claude",
           "tool": null
         },
         "scattered": {
-          "count": 12,
-          "pages": [2, 3, 14, 15, 16, 55, 94]
+          "count": 0,
+          "pages": []
         },
         "unverified_numbers": 0
       },
       "files": {
         "pdf": {
           "path": "opus-4.8/Claude_Opus_4.8_系统卡_中文.pdf",
-          "bytes": 34179031,
-          "sha256": "e454d628d0b4cbe8dce5a93059a68e732a3ade1626c39a5938e3c3a5ac74de78"
+          "bytes": 34055142,
+          "sha256": "48abc8e3d46421da175bf5ca523e9397e40f6db9caff1f9ad9a5b6d58f28d717"
         },
         "html": {
           "path": "opus-4.8/Claude_Opus_4.8_系统卡_中文.html",
-          "bytes": 6469485,
-          "sha256": "421917062379cee960cf12eaf6d01bc0b42478d57dc17caaab668888e057adc0"
+          "bytes": 6561908,
+          "sha256": "82459ef8dfff55901b0815edcee6be26b4d3000ff1e192a51815523f5127be07"
         },
         "md": {
           "path": "opus-4.8/md/Claude_Opus_4.8_系统卡_中文.md",
-          "bytes": 404555,
-          "sha256": "d64e852f914ef26f61f3fe8290d8875f5b14e0b554e1eb3e91e51c2e7666627e"
+          "bytes": 403831,
+          "sha256": "44a8c837b36e7f0acc1d2e61a8face99c0191fcc0d8776b58f9591155e35e4bd"
         }
       }
     },
     "opus-4.7": {
       "title": "Claude Opus 4.7 系统卡",
-      "version": "1.0.0",
-      "tag": "opus-4.7/v1.0.0",
-      "date": "2026-10-30",
+      "version": "1.1.0",
+      "tag": "opus-4.7/v1.1.0",
+      "date": "2027-01-02",
       "source": {
         "title": "Claude Opus 4.7 System Card",
         "released": "2026-04-16",
@@ -395,10 +395,10 @@
         "url": "https://www.anthropic.com/claude-opus-4-7-system-card"
       },
       "translation": {
-        "model": "Claude Opus 5.5",
+        "model": "Claude",
         "section_2_2": {
           "pages": [15, 25],
-          "status": "separate",
+          "status": "claude",
           "tool": null
         },
         "scattered": {
@@ -410,26 +410,26 @@
       "files": {
         "pdf": {
           "path": "opus-4.7/Claude_Opus_4.7_系统卡_中文.pdf",
-          "bytes": 25024483,
-          "sha256": "722b544105ea1d28e0fead336548303f3a43f6d766180964b56456fa8a4f708d"
+          "bytes": 24651178,
+          "sha256": "ce42d4b688546a7e36194a2a33d65c0549ff9daccbd42c711e66a55d96552363"
         },
         "html": {
           "path": "opus-4.7/Claude_Opus_4.7_系统卡_中文.html",
-          "bytes": 4401440,
-          "sha256": "9fa49ce2db14f0e673c20e7bc21452ffb9a299a21e24a8dfea13371ae3faa3a4"
+          "bytes": 4432747,
+          "sha256": "58f5a24b6555a7b638a02bfee71ee2265cfb56e9867ca872aad3f744db01c256"
         },
         "md": {
           "path": "opus-4.7/md/Claude_Opus_4.7_系统卡_中文.md",
-          "bytes": 406302,
-          "sha256": "32941ad4f43b87396d0f206c0d0d886f76ed7fe8cee53fac679428791b918f81"
+          "bytes": 406673,
+          "sha256": "efc709a546853906557523d99c8948cc0b3657f76afce355f163d3006a3cefc9"
         }
       }
     },
     "mythos-preview": {
       "title": "Claude Mythos Preview 系统卡",
-      "version": "1.0.0",
-      "tag": "mythos-preview/v1.0.0",
-      "date": "2026-10-30",
+      "version": "1.1.0",
+      "tag": "mythos-preview/v1.1.0",
+      "date": "2027-01-02",
       "source": {
         "title": "Claude Mythos Preview System Card",
         "released": "2026-04-07",
@@ -437,10 +437,10 @@
         "url": "https://www.anthropic.com/claude-mythos-preview-system-card"
       },
       "translation": {
-        "model": "Claude Opus 5.5",
+        "model": "Claude",
         "section_2_2": {
           "pages": [20, 33],
-          "status": "separate",
+          "status": "claude",
           "tool": null
         },
         "scattered": {
@@ -452,18 +452,18 @@
       "files": {
         "pdf": {
           "path": "mythos-preview/Claude_Mythos_Preview_系统卡_中文.pdf",
-          "bytes": 38523511,
-          "sha256": "890b4903aba26aa09ac92e4624374233e5dc4afdb77e67fb5afeb0e796014a99"
+          "bytes": 38337484,
+          "sha256": "c0dea5a09c76cec8f4f0e73e62575dc181d54555d43d4d160c714e147132c913"
         },
         "html": {
           "path": "mythos-preview/Claude_Mythos_Preview_系统卡_中文.html",
-          "bytes": 7294921,
-          "sha256": "58a90e99ad73b0f84ffded868ef83e2161d599a23a8abb8fa243a1f3029aa067"
+          "bytes": 7378132,
+          "sha256": "b8d345718ac57691469a1019587ae436ee9164bb887a384b808b378dcd9f2da7"
         },
         "md": {
           "path": "mythos-preview/md/Claude_Mythos_Preview_系统卡_中文.md",
-          "bytes": 439628,
-          "sha256": "00126181102d5acff8e42b2474d616bedf4073e11f01773bb522893eaec1a5ca"
+          "bytes": 439846,
+          "sha256": "8a0c3021a0941b7307e6bbeda6834a506772c4cd16add5e0b4dc9f03065e248e"
         }
       }
     }

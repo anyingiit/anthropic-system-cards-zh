@@ -5,14 +5,18 @@
     0
    ],
    "zh": "事实性问题基准测试：回答细分",
-   "bold": true
+   "bold": true,
+   "color": "#b86046"
   },
   {
    "ids": [
     50
    ],
    "zh": "多语言（ECLeKTic）",
-   "bold": true
+   "bold": true,
+   "color": "#b86046",
+   "size": 27,
+   "fixed": true
   },
   {
    "ids": [

@@ -1,0 +1,394 @@
+{
+ "items": [
+  {
+   "bbox": [
+    213,
+    9,
+    1813,
+    73
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 62,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "黑盒 RNA 序列设计：上下文内迭代"
+  },
+  {
+   "bbox": [
+    43,
+    316,
+    72,
+    557
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "设计得分（最佳）"
+  },
+  {
+   "bbox": [
+    1081,
+    290,
+    1109,
+    582
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "设计得分（中位数）"
+  },
+  {
+   "bbox": [
+    0,
+    916,
+    25,
+    1186
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "预测得分（全部）"
+  },
+  {
+   "bbox": [
+    1050,
+    907,
+    1079,
+    1194
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "预测得分（头部）"
+  },
+  {
+   "bbox": [
+    15,
+    1578,
+    42,
+    1849
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "预测得分（全部）"
+  },
+  {
+   "bbox": [
+    1050,
+    1570,
+    1079,
+    1857
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "预测得分（头部）"
+  },
+  {
+   "bbox": [
+    374,
+    2010,
+    615,
+    2039
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "设计得分（最佳）"
+  },
+  {
+   "bbox": [
+    1385,
+    2010,
+    1678,
+    2039
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "设计得分（中位数）"
+  },
+  {
+   "bbox": [
+    264,
+    644,
+    362,
+    670
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    506,
+    644,
+    605,
+    670
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    750,
+    644,
+    849,
+    670
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    1300,
+    644,
+    1399,
+    670
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    1544,
+    644,
+    1642,
+    670
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    1786,
+    644,
+    1885,
+    670
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    264,
+    1260,
+    362,
+    1286
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    506,
+    1260,
+    605,
+    1286
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    750,
+    1260,
+    849,
+    1286
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    1300,
+    1260,
+    1399,
+    1286
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    1544,
+    1260,
+    1642,
+    1286
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    1786,
+    1260,
+    1885,
+    1286
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "+ 先验"
+  },
+  {
+   "bbox": [
+    621,
+    170,
+    756,
+    200
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    612,
+    170,
+    747,
+    200
+   ],
+   "rot": 0,
+   "align": "left",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "（有先验）",
+   "keep": [
+    [
+     581,
+     166,
+     618,
+     205
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    1089,
+    170,
+    1224,
+    200
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    1080,
+    170,
+    1215,
+    200
+   ],
+   "rot": 0,
+   "align": "left",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "（有先验）",
+   "keep": [
+    [
+     1049,
+     166,
+     1086,
+     205
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    1464,
+    170,
+    1599,
+    200
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    1455,
+    170,
+    1590,
+    200
+   ],
+   "rot": 0,
+   "align": "left",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "（有先验）",
+   "keep": [
+    [
+     1424,
+     166,
+     1461,
+     205
+    ]
+   ]
+  }
+ ]
+}

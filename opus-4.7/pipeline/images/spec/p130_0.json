@@ -1,5 +1,36 @@
-{"items":[
-{"bbox":[155,18,752,59],"zh":"无幻觉率（能力类）","bold":true,"align":"center"},
-{"bbox":[875,18,1581,59],"zh":"无幻觉率（缺失上下文）","bold":true,"align":"center"},
-{"ids":[31],"zh":"百分比","rot":90,"align":"center"}
-]}
+{
+ "items": [
+  {
+   "bbox": [
+    155,
+    18,
+    752,
+    59
+   ],
+   "zh": "无幻觉率（能力类）",
+   "bold": true,
+   "align": "center",
+   "color": "#b86046"
+  },
+  {
+   "bbox": [
+    875,
+    18,
+    1581,
+    59
+   ],
+   "zh": "无幻觉率（缺失上下文）",
+   "bold": true,
+   "align": "center",
+   "color": "#b86046"
+  },
+  {
+   "ids": [
+    31
+   ],
+   "zh": "百分比",
+   "rot": 90,
+   "align": "center"
+  }
+ ]
+}

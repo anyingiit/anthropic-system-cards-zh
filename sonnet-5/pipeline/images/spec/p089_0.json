@@ -15,8 +15,10 @@
    "zh": "净得分（正确 − 错误）",
    "rot": 90,
    "align": "center",
-   "size": 24,
-   "color": "#141413"
+   "size": 28,
+   "color": "#141413",
+   "weight": "regular",
+   "fixed": true
   }
  ]
 }

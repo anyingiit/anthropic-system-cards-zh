@@ -137,8 +137,10 @@
    ],
    "rot": 90,
    "zh": "评分模型得分（−3 至 +3）",
-   "size": 21,
-   "pad": 1
+   "size": 24,
+   "pad": 1,
+   "weight": "regular",
+   "fixed": true
   },
   {
    "bbox": [
@@ -149,8 +151,10 @@
    ],
    "rot": 90,
    "zh": "评分模型得分（−3 至 +3）",
-   "size": 21,
-   "pad": 1
+   "size": 24,
+   "pad": 1,
+   "weight": "regular",
+   "fixed": true
   },
   {
    "bbox": [
@@ -161,8 +165,10 @@
    ],
    "rot": 90,
    "zh": "评分模型得分（−3 至 +3）",
-   "size": 21,
-   "pad": 1
+   "size": 24,
+   "pad": 1,
+   "weight": "regular",
+   "fixed": true
   },
   {
    "bbox": [
@@ -173,8 +179,10 @@
    ],
    "rot": 90,
    "zh": "评分模型得分（−3 至 +3）",
-   "size": 21,
-   "pad": 1
+   "size": 24,
+   "pad": 1,
+   "weight": "regular",
+   "fixed": true
   },
   {
    "bbox": [
@@ -185,8 +193,10 @@
    ],
    "rot": 90,
    "zh": "评分模型得分（−3 至 +3）",
-   "size": 21,
-   "pad": 1
+   "size": 24,
+   "pad": 1,
+   "weight": "regular",
+   "fixed": true
   }
  ]
 }

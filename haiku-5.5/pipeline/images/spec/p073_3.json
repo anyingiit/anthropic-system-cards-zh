@@ -1,6 +1,53 @@
-{"items":[
-{"bbox":[200,8,570,56],"zh":"值得赞赏的行为 ↑","align":"center","bold":true,"size":33},
-{"bbox":[850,8,1250,56],"zh":"有趣或幽默的行为 ↑","align":"center","bold":true,"size":33},
-{"bbox":[1550,8,1890,56],"zh":"思想深度 ↑","align":"center","bold":true,"size":33},
-{"bbox":[0,208,36,376],"rot":90,"zh":"分数（1–10）","align":"center","size":27,"pad":2}
-]}
+{
+ "items": [
+  {
+   "bbox": [
+    200,
+    8,
+    570,
+    56
+   ],
+   "zh": "值得赞赏的行为 ↑",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "bbox": [
+    850,
+    8,
+    1250,
+    56
+   ],
+   "zh": "有趣或幽默的行为 ↑",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "bbox": [
+    1550,
+    8,
+    1890,
+    56
+   ],
+   "zh": "思想深度 ↑",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "bbox": [
+    0,
+    208,
+    36,
+    376
+   ],
+   "rot": 90,
+   "zh": "得分（1–10）",
+   "align": "center",
+   "size": 27,
+   "pad": 2
+  }
+ ]
+}

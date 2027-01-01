@@ -1,0 +1,50 @@
+{
+ "items": [
+  {
+   "size": 66,
+   "weight": "bold",
+   "fixed": true,
+   "maxw": 1850,
+   "color": "#141413",
+   "bbox": [
+    572,
+    10,
+    1425,
+    81
+   ],
+   "zh": "多模态病毒学（VCT）"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    2,
+    409,
+    30,
+    541
+   ],
+   "zh": "准确率"
+  },
+  {
+   "rot": 0,
+   "size": 29,
+   "align": "left",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    845,
+    920,
+    1227,
+    950
+   ],
+   "zh": "VCT 专家基线（0.221）"
+  }
+ ]
+}

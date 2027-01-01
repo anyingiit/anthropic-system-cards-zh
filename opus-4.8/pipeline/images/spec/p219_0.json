@@ -8,14 +8,18 @@
     185
    ],
    "zh": "无工具",
-   "align": "left"
+   "align": "left",
+   "size": 40,
+   "fixed": true
   },
   {
    "ids": [
     3
    ],
    "zh": "Python 工具",
-   "align": "left"
+   "align": "left",
+   "size": 40,
+   "fixed": true
   },
   {
    "ids": [
@@ -31,7 +35,9 @@
     5
    ],
    "zh": "人类专家基线（77.0%）",
-   "align": "left"
+   "align": "left",
+   "size": 40,
+   "fixed": true
   }
  ]
 }

@@ -21,7 +21,7 @@
    ],
    "align": "left",
    "size": 28,
-   "bold": true
+   "weight": "regular"
   },
   {
    "zh": "对立观点（%，越高越好）",
@@ -33,7 +33,7 @@
    ],
    "rot": 90,
    "size": 30,
-   "bold": true
+   "weight": "regular"
   }
  ]
 }

@@ -13,10 +13,11 @@
    "ids": [
     40
    ],
-   "zh": "隐蔽率 (%)",
+   "zh": "隐蔽率（%）",
    "rot": 90,
    "size": 29,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -27,7 +28,8 @@
    ],
    "zh": "隐藏\n草稿区",
    "size": 27,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -39,7 +41,8 @@
    "zh": "扩展思考\n（自适应，low 推理强度）",
    "size": 27,
    "maxw": 360,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -51,7 +54,8 @@
    "zh": "扩展思考\n（自适应，max 推理强度）",
    "size": 27,
    "maxw": 360,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   }
  ]
 }

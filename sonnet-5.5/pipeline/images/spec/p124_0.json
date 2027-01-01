@@ -1,8 +1,65 @@
-{"items":[
-{"ids":[0],"zh":"Multi-Agent ProgramBench：得分与 token 数","bold":true,"size":62},
-{"bbox":[612,135,1295,170],"zh":"Claude Sonnet 5.5，单智能体（20M token 上限）","align":"left","size":27},
-{"bbox":[612,187,1495,222],"zh":"Claude Sonnet 5.5，五智能体团队（每个智能体 4M token 上限）","align":"left","size":27},
-{"bbox":[612,239,1480,274],"zh":"Claude Sonnet 5.5，异步子智能体（每个智能体 1M token 上限）","align":"left","size":27},
-{"ids":[30],"zh":"每任务平均 token 数（对数刻度）","size":28},
-{"ids":[31],"zh":"隐藏测试通过比例","rot":90,"size":28}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "Multi-Agent ProgramBench：得分与 token 数",
+   "bold": true,
+   "size": 62
+  },
+  {
+   "bbox": [
+    612,
+    135,
+    1295,
+    170
+   ],
+   "zh": "Claude Sonnet 5.5，单智能体（20M token 上限）",
+   "align": "left",
+   "size": 27,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    612,
+    187,
+    1495,
+    222
+   ],
+   "zh": "Claude Sonnet 5.5，五智能体团队（每个智能体 4M token 上限）",
+   "align": "left",
+   "size": 27,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    612,
+    239,
+    1480,
+    274
+   ],
+   "zh": "Claude Sonnet 5.5，异步子智能体（每个智能体 1M token 上限）",
+   "align": "left",
+   "size": 27,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    30
+   ],
+   "zh": "每任务平均 token 数（对数刻度）",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    31
+   ],
+   "zh": "隐藏测试通过比例",
+   "rot": 90,
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

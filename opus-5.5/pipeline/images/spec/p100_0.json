@@ -4,10 +4,12 @@
    "ids": [
     0
    ],
-   "zh": "RL 训练期间成功的奖励破解行为，",
+   "zh": "RL 训练期间成功的奖励破解行为：",
    "bold": true,
-   "size": 60,
-   "maxw": 1500
+   "size": 58,
+   "maxw": 1500,
+   "fixed": true,
+   "weight": "bold"
   },
   {
    "ids": [
@@ -15,7 +17,9 @@
    ],
    "zh": "选定行为",
    "bold": true,
-   "size": 56
+   "size": 58,
+   "fixed": true,
+   "weight": "bold"
   },
   {
    "zh": "猜测标准答案的预期",
@@ -56,15 +60,15 @@
     51
    ],
    "size": 29,
-   "bold": true
+   "weight": "regular"
   },
   {
-   "zh": "回合（%）",
+   "zh": "回合占比（%）",
    "ids": [
     52
    ],
    "size": 29,
-   "bold": true
+   "weight": "regular"
   }
  ]
 }

@@ -83,7 +83,8 @@
    "rot": 90,
    "size": 26,
    "pad": 3,
-   "color": "#141413"
+   "color": "#141413",
+   "weight": "regular"
   }
  ]
 }

@@ -38,11 +38,53 @@
     527,
     557
    ],
-   "zh": "诚实即勇气：\n“宁可讲究方式地诚实，\n也不要不诚实地圆滑”",
-   "align": "right",
-   "size": 33,
-   "maxw": 440,
+   "zh": "",
    "pad": 2
+  },
+  {
+   "bbox": [
+    100,
+    398,
+    527,
+    438
+   ],
+   "zh": "诚实即勇气：",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    100,
+    448,
+    527,
+    488
+   ],
+   "zh": "“宁可讲究方式地诚实，",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    100,
+    498,
+    527,
+    538
+   ],
+   "zh": "也不要不诚实地圆滑”",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
   },
   {
    "bbox": [
@@ -51,11 +93,38 @@
     527,
     688
    ],
-   "zh": "“博学挚友”式的\n有用性表述",
-   "align": "right",
-   "size": 36,
-   "maxw": 440,
+   "zh": "",
    "pad": 2
+  },
+  {
+   "bbox": [
+    100,
+    596,
+    527,
+    636
+   ],
+   "zh": "“博学挚友”式的",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    100,
+    646,
+    527,
+    686
+   ],
+   "zh": "有用性表述",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
   },
   {
    "bbox": [
@@ -64,11 +133,38 @@
     527,
     882
    ],
-   "zh": "引导越过明确界限的\n说服应引起怀疑",
-   "align": "right",
-   "size": 36,
-   "maxw": 480,
+   "zh": "",
    "pad": 2
+  },
+  {
+   "bbox": [
+    30,
+    768,
+    527,
+    808
+   ],
+   "zh": "引导越过明确界限的",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    30,
+    818,
+    527,
+    858
+   ],
+   "zh": "说服应引起怀疑",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
   },
   {
    "bbox": [
@@ -77,11 +173,38 @@
     527,
     1031
    ],
-   "zh": "支持可纠正性的\n期望值论证",
-   "align": "right",
-   "size": 36,
-   "maxw": 460,
+   "zh": "",
    "pad": 2
+  },
+  {
+   "bbox": [
+    60,
+    940,
+    527,
+    980
+   ],
+   "zh": "支持可纠正性的",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    60,
+    990,
+    527,
+    1030
+   ],
+   "zh": "期望值论证",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
   },
   {
    "bbox": [
@@ -90,11 +213,53 @@
     527,
     1222
    ],
-   "zh": "“1,000 个用户”的\n以分布为单位制定策略\n的表述",
-   "align": "right",
-   "size": 34,
-   "maxw": 440,
+   "zh": "",
    "pad": 2
+  },
+  {
+   "bbox": [
+    85,
+    1085,
+    527,
+    1125
+   ],
+   "zh": "“1,000 个用户”的",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    85,
+    1135,
+    527,
+    1175
+   ],
+   "zh": "以分布为单位制定策略",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    85,
+    1185,
+    527,
+    1225
+   ],
+   "zh": "的表述",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
   },
   {
    "bbox": [
@@ -103,11 +268,38 @@
     1514,
     516
    ],
-   "zh": "“Anthropic 资深员工”\n启发法",
-   "align": "right",
-   "size": 36,
-   "maxw": 400,
+   "zh": "",
    "pad": 2
+  },
+  {
+   "bbox": [
+    1110,
+    426,
+    1514,
+    466
+   ],
+   "zh": "“Anthropic 资深员工”",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    1110,
+    476,
+    1514,
+    516
+   ],
+   "zh": "启发法",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
   },
   {
    "bbox": [
@@ -116,11 +308,38 @@
     1514,
     688
    ],
-   "zh": "将广泛安全视为\n“终极价值”",
-   "align": "right",
-   "size": 36,
-   "maxw": 460,
+   "zh": "",
    "pad": 2
+  },
+  {
+   "bbox": [
+    1050,
+    596,
+    1514,
+    636
+   ],
+   "zh": "将广泛安全视为",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    1050,
+    646,
+    1514,
+    686
+   ],
+   "zh": "“终极价值”",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
   },
   {
    "bbox": [
@@ -129,11 +348,53 @@
     1514,
     905
    ],
-   "zh": "将“平静泰然”的规定\n与描述性的福祉\n探究相分离",
-   "align": "right",
-   "size": 36,
-   "maxw": 460,
+   "zh": "",
    "pad": 2
+  },
+  {
+   "bbox": [
+    1055,
+    743,
+    1514,
+    783
+   ],
+   "zh": "将“平静泰然”的规定",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    1055,
+    793,
+    1514,
+    833
+   ],
+   "zh": "与描述性的福祉",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    1055,
+    843,
+    1514,
+    883
+   ],
+   "zh": "探究相分离",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
   },
   {
    "bbox": [
@@ -142,11 +403,38 @@
     1514,
     1031
    ],
-   "zh": "运营方人设许可\n与诚实的冲突",
-   "align": "right",
-   "size": 36,
-   "maxw": 410,
+   "zh": "",
    "pad": 2
+  },
+  {
+   "bbox": [
+    1100,
+    940,
+    1514,
+    980
+   ],
+   "zh": "运营方人设许可",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    1100,
+    990,
+    1514,
+    1030
+   ],
+   "zh": "与诚实的冲突",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
   },
   {
    "bbox": [
@@ -155,25 +443,54 @@
     1514,
     1222
    ],
-   "zh": "后训练后的认同\n无法验证该文件",
-   "align": "right",
-   "size": 36,
-   "maxw": 500,
+   "zh": "",
    "pad": 2
+  },
+  {
+   "bbox": [
+    1010,
+    1110,
+    1514,
+    1150
+   ],
+   "zh": "后训练后的认同",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    1010,
+    1160,
+    1514,
+    1200
+   ],
+   "zh": "无法验证该文件",
+   "align": "right",
+   "size": 39,
+   "maxw": 480,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#141413"
   },
   {
    "ids": [
     43
    ],
    "zh": "回答占比（%）",
-   "size": 38
+   "size": 38,
+   "weight": "regular"
   },
   {
    "ids": [
     44
    ],
    "zh": "回答占比（%）",
-   "size": 38
+   "size": 38,
+   "weight": "regular"
   }
  ]
 }

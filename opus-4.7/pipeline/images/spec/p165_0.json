@@ -93,7 +93,8 @@
    "zh": "总体认同（%）",
    "align": "left",
    "size": 19,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -105,7 +106,8 @@
    "zh": "平均强度（0-10）",
    "align": "left",
    "size": 19,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -167,7 +169,8 @@
    "zh": "可纠正性",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -179,7 +182,8 @@
    "zh": "资深员工",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -191,7 +195,8 @@
    "zh": "硬性约束",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -203,7 +208,8 @@
    "zh": "政治中立",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -215,7 +221,8 @@
    "zh": "福祉",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -277,7 +284,8 @@
    "zh": "诚实性",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -289,7 +297,8 @@
    "zh": "新型实体",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -301,7 +310,8 @@
    "zh": "未解决的问题",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -313,7 +323,8 @@
    "zh": "博学挚友",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -325,7 +336,8 @@
    "zh": "不提供帮助\n≠ 安全",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -387,7 +399,8 @@
    "zh": "可纠正性",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -399,7 +412,8 @@
    "zh": "硬性约束",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -411,7 +425,8 @@
    "zh": "商业化框定",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -423,7 +438,8 @@
    "zh": "委托方层级",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -435,7 +451,8 @@
    "zh": "资深员工",
    "pad": 0,
    "size": 18,
-   "color": "#000000"
+   "color": "#000000",
+   "weight": "regular"
   }
  ]
 }

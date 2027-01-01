@@ -1,6 +1,48 @@
-{"items":[
-{"bbox":[615,141,734,173],"zh":"无工具","align":"left","size":28},
-{"ids":[2],"zh":"Python 工具","align":"left","size":28},
-{"ids":[4],"zh":"人类专家基线（77.0%）","align":"left","size":28},
-{"bbox":[0,612,30,748],"rot":90,"zh":"准确率","align":"center","size":27,"color":"#141413"}
-]}
+{
+ "items": [
+  {
+   "bbox": [
+    615,
+    141,
+    734,
+    173
+   ],
+   "zh": "无工具",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "Python 工具",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    4
+   ],
+   "zh": "人类专家基线（77.0%）",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    612,
+    30,
+    748
+   ],
+   "rot": 90,
+   "zh": "准确率",
+   "align": "center",
+   "size": 27,
+   "color": "#141413",
+   "weight": "regular"
+  }
+ ]
+}

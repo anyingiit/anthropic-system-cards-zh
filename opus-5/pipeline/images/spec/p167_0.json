@@ -1,24 +1,218 @@
-{"items":[
-{"ids":[0],"zh":"多智能体 BrowseComp：准确率与延迟对比","bold":true,"align":"center"},
-{"bbox":[237,158,895,190],"zh":"Claude Opus 5 单智能体（1M/3M/10M token 上限）","align":"left","size":26},
-{"ids":[3],"zh":"Claude Opus 5，异步子智能体","align":"left","size":26},
-{"ids":[7],"zh":"Claude Opus 5，异步子智能体（low 推理强度）","align":"left","size":26},
-{"ids":[2],"zh":"Claude Opus 5，5 智能体团队","align":"left","size":26},
-{"ids":[5],"zh":"Claude Opus 5，10 智能体团队","align":"left","size":26},
-{"ids":[10],"zh":"Claude Opus 5，","align":"right","size":25,"pad":2},
-{"ids":[12],"zh":"10 智能体团队","align":"right","size":25,"pad":2},
-{"ids":[13],"zh":"Claude Opus 5，","align":"left","size":25,"pad":2},
-{"ids":[15],"zh":"异步子智能体","align":"left","size":25,"pad":2},
-{"ids":[24],"zh":"Claude Opus 5，","align":"left","size":25,"pad":2},
-{"ids":[26],"zh":"5 智能体团队","align":"left","size":25,"pad":2},
-{"ids":[29],"zh":"Claude Opus 5，","align":"right","size":25,"pad":2},
-{"ids":[32],"zh":"异步子智能体（low 推理强度）","align":"right","size":25,"pad":2,"maxw":420},
-{"ids":[28],"zh":"Claude Opus 5 单智能体","align":"right","size":25,"pad":2},
-{"ids":[31],"zh":"（10M token 上限）","align":"right","size":25,"pad":2},
-{"ids":[33],"zh":"Claude Opus 5 单智能体","align":"right","size":25,"pad":2},
-{"ids":[34],"zh":"（3M token 上限）","align":"right","size":25,"pad":2},
-{"ids":[37],"zh":"Claude Opus 5 单智能体","align":"right","size":25,"pad":2},
-{"ids":[38],"zh":"（1M token 上限）","align":"right","size":25,"pad":2},
-{"ids":[46],"zh":"每任务平均延迟（秒）","align":"center"},
-{"ids":[47],"zh":"准确率（%）","align":"center","rot":90}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "多智能体 BrowseComp：准确率与延迟对比",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "bbox": [
+    237,
+    158,
+    895,
+    190
+   ],
+   "zh": "Claude Opus 5 单智能体（1M/3M/10M token 上限）",
+   "align": "left",
+   "size": 26,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "Claude Opus 5，异步子智能体",
+   "align": "left",
+   "size": 26,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    7
+   ],
+   "zh": "Claude Opus 5，异步子智能体（low 推理强度）",
+   "align": "left",
+   "size": 26,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "Claude Opus 5，5 智能体团队",
+   "align": "left",
+   "size": 26,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    5
+   ],
+   "zh": "Claude Opus 5，10 智能体团队",
+   "align": "left",
+   "size": 26,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    10
+   ],
+   "zh": "Claude Opus 5",
+   "align": "right",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    12
+   ],
+   "zh": "10 智能体团队",
+   "align": "right",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    13
+   ],
+   "zh": "Claude Opus 5",
+   "align": "left",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    15
+   ],
+   "zh": "异步子智能体",
+   "align": "left",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    24
+   ],
+   "zh": "Claude Opus 5",
+   "align": "left",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    26
+   ],
+   "zh": "5 智能体团队",
+   "align": "left",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    29
+   ],
+   "zh": "Claude Opus 5",
+   "align": "right",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    32
+   ],
+   "zh": "异步子智能体（low 推理强度）",
+   "align": "right",
+   "size": 25,
+   "pad": 2,
+   "maxw": 420,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    28
+   ],
+   "zh": "Claude Opus 5 单智能体",
+   "align": "right",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    31
+   ],
+   "zh": "（10M token 上限）",
+   "align": "right",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    33
+   ],
+   "zh": "Claude Opus 5 单智能体",
+   "align": "right",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    34
+   ],
+   "zh": "（3M token 上限）",
+   "align": "right",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    37
+   ],
+   "zh": "Claude Opus 5 单智能体",
+   "align": "right",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    38
+   ],
+   "zh": "（1M token 上限）",
+   "align": "right",
+   "size": 25,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    46
+   ],
+   "zh": "每任务平均延迟（秒）",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    47
+   ],
+   "zh": "准确率（%）",
+   "align": "center",
+   "rot": 90,
+   "weight": "regular"
+  }
+ ]
+}

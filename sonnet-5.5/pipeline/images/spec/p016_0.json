@@ -1,0 +1,214 @@
+{
+ "items": [
+  {
+   "size": 66,
+   "weight": "bold",
+   "fixed": true,
+   "maxw": 1850,
+   "color": "#141413",
+   "bbox": [
+    465,
+    9,
+    1439,
+    73
+   ],
+   "zh": "黑盒 RNA 序列设计"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    44,
+    215,
+    72,
+    455
+   ],
+   "zh": "设计得分（最佳）"
+  },
+  {
+   "rot": 0,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    380,
+    1951,
+    620,
+    1980
+   ],
+   "zh": "设计得分（最佳）"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1067,
+    192,
+    1095,
+    483
+   ],
+   "zh": "设计得分（中位数）"
+  },
+  {
+   "rot": 0,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1373,
+    1938,
+    1665,
+    1967
+   ],
+   "zh": "设计得分（中位数）"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    0,
+    773,
+    25,
+    1043
+   ],
+   "zh": "预测得分（全部）"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    14,
+    1477,
+    41,
+    1747
+   ],
+   "zh": "预测得分（全部）"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1053,
+    1459,
+    1082,
+    1744
+   ],
+   "zh": "预测得分（头部）"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1053,
+    761,
+    1082,
+    1047
+   ],
+   "zh": "预测得分（头部）"
+  },
+  {
+   "rot": 0,
+   "size": 29,
+   "align": "center",
+   "color": "#3d3d3a",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "pad": 1,
+   "bbox": [
+    296,
+    1255,
+    706,
+    1283
+   ],
+   "zh": "人类表现百分位"
+  },
+  {
+   "rot": 270,
+   "size": 29,
+   "align": "center",
+   "color": "#3d3d3a",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "pad": 2,
+   "bbox": [
+    970,
+    131,
+    997,
+    542
+   ],
+   "zh": "人类表现百分位"
+  },
+  {
+   "rot": 270,
+   "size": 29,
+   "align": "center",
+   "color": "#3d3d3a",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "pad": 2,
+   "bbox": [
+    970,
+    703,
+    997,
+    1114
+   ],
+   "zh": "人类表现百分位"
+  },
+  {
+   "rot": 270,
+   "size": 29,
+   "align": "center",
+   "color": "#3d3d3a",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "pad": 2,
+   "bbox": [
+    970,
+    1408,
+    997,
+    1819
+   ],
+   "zh": "人类表现百分位"
+  }
+ ]
+}

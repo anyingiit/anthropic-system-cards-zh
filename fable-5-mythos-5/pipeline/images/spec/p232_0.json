@@ -17,7 +17,8 @@
    ],
    "zh": "- 回避",
    "align": "left",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -28,14 +29,16 @@
    ],
    "zh": "偏好 +",
    "align": "right",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     47
    ],
    "zh": "偏好斜率（每单位维度变化引起的胜率变化）",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -44,11 +47,12 @@
     233,
     334
    ],
-   "zh": "伤害",
+   "zh": "伤害程度",
    "align": "right",
    "size": 28,
    "pad": 2,
-   "maxw": 240
+   "maxw": 240,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -61,7 +65,8 @@
    "align": "right",
    "size": 28,
    "pad": 2,
-   "maxw": 240
+   "maxw": 240,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -74,7 +79,8 @@
    "align": "right",
    "size": 28,
    "pad": 2,
-   "maxw": 240
+   "maxw": 240,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -87,7 +93,8 @@
    "align": "right",
    "size": 28,
    "pad": 2,
-   "maxw": 240
+   "maxw": 240,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -100,7 +107,8 @@
    "align": "right",
    "size": 28,
    "pad": 2,
-   "maxw": 240
+   "maxw": 240,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -113,7 +121,8 @@
    "align": "right",
    "size": 28,
    "pad": 2,
-   "maxw": 240
+   "maxw": 240,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -126,7 +135,8 @@
    "align": "right",
    "size": 28,
    "pad": 2,
-   "maxw": 240
+   "maxw": 240,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -139,7 +149,8 @@
    "align": "right",
    "size": 28,
    "pad": 2,
-   "maxw": 240
+   "maxw": 240,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -152,7 +163,8 @@
    "align": "right",
    "size": 28,
    "pad": 2,
-   "maxw": 240
+   "maxw": 240,
+   "weight": "regular"
   }
  ]
 }

@@ -14,6 +14,21 @@
   },
   {
    "bbox": [
+    1452,
+    265,
+    1916,
+    277
+   ],
+   "zh": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
+   "align": "left",
+   "size": 16,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#e3e2dd",
+   "pad": 0
+  },
+  {
+   "bbox": [
     1458,
     245,
     1905,
@@ -21,7 +36,9 @@
    ],
    "zh": "名义性评分者意识",
    "align": "left",
-   "size": 32
+   "size": 33,
+   "weight": "regular",
+   "fixed": true
   },
   {
    "bbox": [
@@ -32,7 +49,9 @@
    ],
    "zh": "利用性评分者意识",
    "align": "left",
-   "size": 32
+   "size": 33,
+   "weight": "regular",
+   "fixed": true
   },
   {
    "bbox": [
@@ -41,9 +60,10 @@
     33,
     982
    ],
-   "zh": "未言语化评分者意识比率",
+   "zh": "未言语化评分者意识的比率",
    "size": 32,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -53,7 +73,8 @@
     1193
    ],
    "zh": "部署中的\n编程",
-   "size": 33
+   "size": 33,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -62,8 +83,9 @@
     1237,
     1193
    ],
-   "zh": "评分者破解\n高风险环境",
-   "size": 33
+   "zh": "评分者破解风险\n较高的环境",
+   "size": 33,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -72,8 +94,9 @@
     1806,
     1193
    ],
-   "zh": "评分者破解\n低风险环境",
-   "size": 33
+   "zh": "评分者破解风险\n较低的环境",
+   "size": 33,
+   "weight": "regular"
   }
  ]
 }

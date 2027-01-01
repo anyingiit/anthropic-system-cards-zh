@@ -1,0 +1,198 @@
+{
+ "items": [
+  {
+   "bbox": [
+    653,
+    10,
+    1452,
+    77
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 66,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "长篇病毒学任务"
+  },
+  {
+   "bbox": [
+    519,
+    137,
+    612,
+    163
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 34,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "任务 1"
+  },
+  {
+   "bbox": [
+    1485,
+    137,
+    1586,
+    163
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 34,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "任务 2"
+  },
+  {
+   "bbox": [
+    1,
+    420,
+    22,
+    497
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "得分"
+  },
+  {
+   "bbox": [
+    1252,
+    880,
+    1777,
+    908
+   ],
+   "rot": 0,
+   "align": "left",
+   "size": 30,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "显著能力阈值（端到端 > 0.80）"
+  },
+  {
+   "bbox": [
+    191,
+    733,
+    327,
+    794
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    191,
+    732,
+    327,
+    754
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "序列设计"
+  },
+  {
+   "bbox": [
+    1160,
+    733,
+    1296,
+    794
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    1160,
+    732,
+    1296,
+    754
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "序列设计"
+  },
+  {
+   "bbox": [
+    510,
+    732,
+    623,
+    794
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    510,
+    732,
+    623,
+    754
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "实验方案设计"
+  },
+  {
+   "bbox": [
+    1479,
+    732,
+    1592,
+    794
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    1479,
+    732,
+    1592,
+    754
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "实验方案设计"
+  },
+  {
+   "bbox": [
+    798,
+    732,
+    951,
+    754
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "端到端"
+  },
+  {
+   "bbox": [
+    1767,
+    732,
+    1920,
+    754
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "端到端"
+  }
+ ]
+}

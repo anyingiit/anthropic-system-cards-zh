@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "bbox": [
+    1431,
+    206,
+    1884,
+    247
+   ],
+   "zh": "",
+   "pad": 2
+  },
+  {
    "ids": [
     0
    ],
@@ -30,7 +40,7 @@
     1431,
     206,
     1884,
-    247
+    232
    ],
    "zh": "知识库：保持扁平",
    "bold": true,
@@ -44,7 +54,8 @@
    "zh": "主智能体",
    "align": "right",
    "size": 25,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -53,7 +64,8 @@
    "zh": "主智能体",
    "align": "right",
    "size": 25,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -62,7 +74,8 @@
    "zh": "子主智能体",
    "align": "right",
    "size": 23,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -71,7 +84,8 @@
    "zh": "无子主智能体",
    "align": "right",
    "size": 25,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -80,7 +94,8 @@
    "zh": "辅助智能体",
    "align": "right",
    "size": 23,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -89,7 +104,8 @@
    "zh": "辅助智能体",
    "align": "right",
    "size": 25,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -101,7 +117,8 @@
    "zh": "主智能体（由运行框架指定）",
    "align": "left",
    "size": 29,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -113,7 +130,8 @@
    "zh": "子主智能体（在运行中形成；并非由运行框架指定）",
    "align": "left",
    "size": 29,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -125,7 +143,8 @@
    "zh": "辅助智能体",
    "align": "left",
    "size": 29,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   }
  ]
 }

@@ -1,4 +1,21 @@
-{"items":[
-{"ids":[0],"zh":"CritPT-Corrected 通过率","bold":true,"size":60},
-{"ids":[15],"zh":"严格通过率（%）","rot":90,"size":28,"bold":true}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "CritPT-Corrected 通过率",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    15
+   ],
+   "zh": "严格通过率（%）",
+   "rot": 90,
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

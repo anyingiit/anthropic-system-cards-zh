@@ -1,11 +1,99 @@
-{"items":[
-{"ids":[0],"zh":"多智能体 ProgramBench 评估：得分与延迟","bold":true,"size":62},
-{"ids":[1],"zh":"完整黄金集（n = 166）","bold":true,"size":32},
-{"ids":[10],"zh":"达到 60% 的速度快约 3.3x","align":"right","size":31,"maxw":360},
-{"bbox":[1358,1102,1756,1132],"zh":"单智能体（token 上限 1M）","align":"left","size":28},
-{"bbox":[1358,1146,1914,1176],"zh":"3 智能体团队（每个智能体 token 上限 1M）","align":"left","size":28},
-{"bbox":[1358,1191,1915,1221],"zh":"5 智能体团队（每个智能体 token 上限 1M）","align":"left","size":28},
-{"bbox":[1358,1235,1962,1265],"zh":"异步子智能体（每个智能体 token 上限 1M）","align":"left","size":28},
-{"ids":[34],"zh":"单任务延迟（秒）","size":28},
-{"bbox":[0,538,36,973],"rot":90,"zh":"隐藏测试通过比例","size":28,"pad":1}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "多智能体 ProgramBench 评估：得分与延迟",
+   "bold": true,
+   "size": 62
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "完整黄金集（n = 166）",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "ids": [
+    10
+   ],
+   "zh": "达到 60% 的速度约为 3.3x",
+   "align": "right",
+   "size": 31,
+   "maxw": 360,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1358,
+    1102,
+    1756,
+    1132
+   ],
+   "zh": "单智能体（1M token 上限）",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1358,
+    1146,
+    1914,
+    1176
+   ],
+   "zh": "3 智能体团队（每个智能体 1M token 上限）",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1358,
+    1191,
+    1915,
+    1221
+   ],
+   "zh": "5 智能体团队（每个智能体 1M token 上限）",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1358,
+    1235,
+    1962,
+    1265
+   ],
+   "zh": "异步子智能体（每个智能体 1M token 上限）",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    34
+   ],
+   "zh": "每任务延迟（秒）",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    538,
+    36,
+    973
+   ],
+   "rot": 90,
+   "zh": "隐藏测试通过比例",
+   "size": 28,
+   "pad": 1,
+   "weight": "regular"
+  }
+ ]
+}

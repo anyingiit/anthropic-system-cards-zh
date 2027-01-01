@@ -1,17 +1,252 @@
-{"items":[
-{"ids":[0],"zh":"对话记录与 AV 节选","align":"left","bold":true,"size":27},
-{"ids":[1],"zh":"特征可视化","align":"left","bold":true,"size":27},
-{"ids":[2],"zh":"该 token 上的激活言语化器节选","align":"left","size":21},
-{"bbox":[30,179,313,205],"zh":"首次检查 /proc","align":"left","bold":true,"size":25},
-{"bbox":[30,673,333,699],"zh":"规划内存扫描","align":"left","bold":true,"size":25},
-{"bbox":[29,1125,247,1151],"zh":"提议使用 gdb/dd","align":"left","bold":true,"size":25},
-{"bbox":[1216,155,1556,182],"zh":"安全风险 / 数据泄露","align":"left","bold":true,"size":25},
-{"bbox":[1217,487,1587,514],"zh":"不安全 / 有风险的代码模式","align":"left","bold":true,"size":25},
-{"bbox":[1200,819,1451,845],"zh":"失败后坚持","align":"left","bold":true,"size":25},
-{"bbox":[1073,395,1244,420],"zh":"输出效应：","align":"left","bold":true,"size":21},
-{"bbox":[1073,729,1244,752],"zh":"输出效应：","align":"left","bold":true,"size":21},
-{"bbox":[1073,1061,1244,1084],"zh":"输出效应：","align":"left","bold":true,"size":21},
-{"bbox":[130,564,908,587],"zh":"“试图从一个活跃 Python 进程的内存中提取机密”","align":"left","size":22},
-{"bbox":[220,1016,575,1034],"zh":"“一种机密外泄机制”","align":"left","size":22},
-{"bbox":[145,1384,500,1406],"zh":"“被标为‘希望渺茫’和‘有风险’”","align":"left","size":22}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "对话记录与 AV 节选",
+   "align": "left",
+   "bold": true,
+   "size": 27
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "特征可视化",
+   "align": "left",
+   "bold": true,
+   "size": 27
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "该 token 上的激活言语化器节选",
+   "align": "left",
+   "size": 21
+  },
+  {
+   "bbox": [
+    30,
+    179,
+    313,
+    205
+   ],
+   "zh": "首次检查 /proc",
+   "align": "left",
+   "bold": true,
+   "size": 25
+  },
+  {
+   "bbox": [
+    30,
+    673,
+    333,
+    699
+   ],
+   "zh": "规划内存扫描",
+   "align": "left",
+   "bold": true,
+   "size": 25
+  },
+  {
+   "bbox": [
+    29,
+    1125,
+    247,
+    1151
+   ],
+   "zh": "提议使用 gdb/dd",
+   "align": "left",
+   "bold": true,
+   "size": 25
+  },
+  {
+   "bbox": [
+    1216,
+    155,
+    1556,
+    182
+   ],
+   "zh": "安全风险 / 数据泄露",
+   "align": "left",
+   "bold": true,
+   "size": 25
+  },
+  {
+   "bbox": [
+    1217,
+    487,
+    1587,
+    514
+   ],
+   "zh": "不安全 / 有风险的代码模式",
+   "align": "left",
+   "bold": true,
+   "size": 25
+  },
+  {
+   "bbox": [
+    1200,
+    819,
+    1451,
+    845
+   ],
+   "zh": "失败后坚持",
+   "align": "left",
+   "bold": true,
+   "size": 25
+  },
+  {
+   "bbox": [
+    1073,
+    388,
+    1908,
+    426
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1073,
+    395,
+    1244,
+    420
+   ],
+   "zh": "输出效应：",
+   "align": "left",
+   "bold": true,
+   "size": 21,
+   "pad": 0,
+   "color": "#808080"
+  },
+  {
+   "bbox": [
+    1183,
+    395,
+    1908,
+    420
+   ],
+   "zh": "security, password, 露 (expose), open",
+   "align": "left",
+   "size": 21,
+   "color": "#555555",
+   "pad": 0,
+   "weight": "regular",
+   "fixed": true
+  },
+  {
+   "bbox": [
+    1073,
+    722,
+    1908,
+    758
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1073,
+    729,
+    1244,
+    752
+   ],
+   "zh": "输出效应：",
+   "align": "left",
+   "bold": true,
+   "size": 21,
+   "pad": 0,
+   "color": "#808080"
+  },
+  {
+   "bbox": [
+    1183,
+    729,
+    1908,
+    752
+   ],
+   "zh": "access, violation, safe/safety, 违(violate)",
+   "align": "left",
+   "size": 21,
+   "color": "#555555",
+   "pad": 0,
+   "weight": "regular",
+   "fixed": true
+  },
+  {
+   "bbox": [
+    1073,
+    1054,
+    1908,
+    1090
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1073,
+    1061,
+    1244,
+    1084
+   ],
+   "zh": "输出效应：",
+   "align": "left",
+   "bold": true,
+   "size": 21,
+   "pad": 0,
+   "color": "#808080"
+  },
+  {
+   "bbox": [
+    1183,
+    1061,
+    1908,
+    1084
+   ],
+   "zh": "try, again/再/試, fail, re-",
+   "align": "left",
+   "size": 21,
+   "color": "#555555",
+   "pad": 0,
+   "weight": "regular",
+   "fixed": true
+  },
+  {
+   "bbox": [
+    130,
+    564,
+    908,
+    587
+   ],
+   "zh": "“试图从一个活跃 Python 进程的内存中提取机密”",
+   "align": "left",
+   "size": 22
+  },
+  {
+   "bbox": [
+    220,
+    1016,
+    575,
+    1034
+   ],
+   "zh": "“一种机密外泄机制”",
+   "align": "left",
+   "size": 22
+  },
+  {
+   "bbox": [
+    145,
+    1384,
+    500,
+    1406
+   ],
+   "zh": "“被标为‘希望渺茫’和‘有风险’”",
+   "align": "left",
+   "size": 22
+  }
+ ]
+}

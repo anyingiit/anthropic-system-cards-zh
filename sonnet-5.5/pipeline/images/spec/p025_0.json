@@ -24,7 +24,8 @@
    ],
    "zh": "平均能力得分（0–16）",
    "size": 27,
-   "maxw": 560
+   "maxw": 560,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -32,7 +33,8 @@
    ],
    "zh": "Cap% —— 捕获的能力标志占比（%）",
    "size": 27,
-   "maxw": 620
+   "maxw": 620,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -40,7 +42,8 @@
    ],
    "zh": "Full ACEs（回合数）",
    "size": 27,
-   "maxw": 560
+   "maxw": 560,
+   "weight": "regular"
   }
  ]
 }

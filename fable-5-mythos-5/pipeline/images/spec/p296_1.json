@@ -1,2 +1,22 @@
-{"items":[{"ids":[41],"zh":"通过率（%）","size":26,"rot":90,"align":"center"},
-{"ids":[40],"zh":"平均每任务成本（美元，合作方测量，对数刻度）","align":"center"}]}
+{
+ "items": [
+  {
+   "ids": [
+    41
+   ],
+   "zh": "通过率（%）",
+   "size": 26,
+   "rot": 90,
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    40
+   ],
+   "zh": "每任务平均成本（美元，合作方实测，对数刻度）",
+   "align": "center",
+   "weight": "regular"
+  }
+ ]
+}

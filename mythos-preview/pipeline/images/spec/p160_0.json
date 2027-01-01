@@ -196,7 +196,7 @@
    "align": "left",
    "bold": false,
    "size": 26,
-   "color": "#444444",
+   "color": "#333333",
    "pad": 0,
    "maxw": 490.046875
   },
@@ -236,7 +236,7 @@
    "align": "left",
    "bold": false,
    "size": 26,
-   "color": "#444444",
+   "color": "#333333",
    "pad": 0,
    "maxw": 503.859375
   },
@@ -267,18 +267,18 @@
   },
   {
    "bbox": [
-    202,
+    194,
     1203,
     674,
     1234
    ],
-   "zh": "top logits 均为特殊 token——无明显规律",
+   "zh": "（top logits 均为特殊 token——无明显规律）",
    "align": "left",
    "bold": false,
    "size": 26,
-   "color": "#444444",
+   "color": "#333333",
    "pad": 0,
-   "maxw": 522.25
+   "maxw": 620
   },
   {
    "bbox": [
@@ -307,18 +307,18 @@
   },
   {
    "bbox": [
-    202,
+    194,
     1632,
     674,
     1663
    ],
-   "zh": "top logits 均为特殊 token——无明显规律",
+   "zh": "（top logits 均为特殊 token——无明显规律）",
    "align": "left",
    "bold": false,
    "size": 26,
-   "color": "#444444",
+   "color": "#333333",
    "pad": 0,
-   "maxw": 522.25
+   "maxw": 620
   }
  ]
 }

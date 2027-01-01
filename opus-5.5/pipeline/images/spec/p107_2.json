@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "zh": "有害性内容",
+   "zh": "有害的性内容",
    "size": 32,
    "bold": true,
    "bbox": [
@@ -32,7 +32,8 @@
    "size": 26,
    "ids": [
     37
-   ]
+   ],
+   "weight": "regular"
   }
  ]
 }

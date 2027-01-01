@@ -14,7 +14,8 @@
    ],
    "zh": "得分（%）",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   }
  ]
 }

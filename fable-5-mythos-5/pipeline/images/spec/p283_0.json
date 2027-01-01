@@ -1,6 +1,52 @@
-{"items":[
-{"bbox":[372,4,1732,76],"zh":"BenchCAD Vision2Code（1000 个文件子集）","align":"center","bold":true,"size":60,"color":"#141413"},
-{"bbox":[880,141,1000,173],"zh":"无工具","align":"left","size":28},
-{"ids":[3],"zh":"Python 工具","align":"left","size":28},
-{"bbox":[0,595,24,732],"rot":90,"zh":"体素 IoU","align":"center","size":27,"color":"#141413"}
-]}
+{
+ "items": [
+  {
+   "bbox": [
+    372,
+    4,
+    1732,
+    76
+   ],
+   "zh": "BenchCAD Vision2Code（1,000 个文件子集）",
+   "align": "center",
+   "bold": true,
+   "size": 60,
+   "color": "#141413"
+  },
+  {
+   "bbox": [
+    880,
+    141,
+    1000,
+    173
+   ],
+   "zh": "无工具",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "Python 工具",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    595,
+    24,
+    732
+   ],
+   "rot": 90,
+   "zh": "体素 IoU",
+   "align": "center",
+   "size": 27,
+   "color": "#141413",
+   "weight": "regular"
+  }
+ ]
+}

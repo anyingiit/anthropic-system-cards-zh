@@ -44,8 +44,10 @@
    ],
    "zh": "体素 IoU",
    "rot": 90,
-   "size": 27,
-   "pad": 3
+   "size": 28,
+   "pad": 3,
+   "weight": "regular",
+   "fixed": true
   }
  ]
 }

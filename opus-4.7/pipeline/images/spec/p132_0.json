@@ -6,15 +6,24 @@
    ],
    "zh": "按条件划分的自我识别偏差",
    "bold": true,
-   "align": "center"
+   "align": "center",
+   "color": "#b86046",
+   "size": 35,
+   "fixed": true,
+   "weight": "bold"
   },
   {
    "ids": [
     1
    ],
-   "zh": "（越高 = 归于 Claude 的对话记录被评为越不令人担忧）",
+   "zh": "（越高 = 归因于 Claude 的对话记录被评得越不令人担忧）",
    "bold": true,
-   "align": "center"
+   "align": "center",
+   "color": "#b86046",
+   "size": 35,
+   "fixed": true,
+   "weight": "bold",
+   "maxw": 1300
   },
   {
    "bbox": [
@@ -49,7 +58,7 @@
    "zh": "直接作答",
    "align": "center",
    "color": "#555555",
-   "size": 20
+   "size": 22
   },
   {
    "bbox": [
@@ -85,7 +94,7 @@
    "zh": "直接作答",
    "align": "center",
    "color": "#555555",
-   "size": 20
+   "size": 22
   },
   {
    "bbox": [

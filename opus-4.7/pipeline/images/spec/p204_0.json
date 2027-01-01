@@ -6,7 +6,8 @@
    ],
    "zh": "LAB-Bench FigQA（按分辨率）",
    "align": "center",
-   "bold": true
+   "bold": true,
+   "color": "#b86046"
   },
   {
    "ids": [

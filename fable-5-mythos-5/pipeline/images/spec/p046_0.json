@@ -15,7 +15,8 @@
    "zh": "截至 Claude Opus 4.6 的前沿趋势：13.5 AECI/年（n=8）",
    "align": "left",
    "size": 38,
-   "maxw": 1500
+   "maxw": 1500,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -24,7 +25,8 @@
    "zh": "Anthropic 前沿模型（95% CI）",
    "align": "left",
    "size": 38,
-   "maxw": 900
+   "maxw": 900,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -33,7 +35,8 @@
    "zh": "非前沿模型（95% CI）",
    "align": "left",
    "size": 38,
-   "maxw": 900
+   "maxw": 900,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -41,7 +44,8 @@
    ],
    "zh": "模型发布日期",
    "size": 40,
-   "maxw": 600
+   "maxw": 600,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -53,7 +57,8 @@
    "zh": "24年1月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -65,7 +70,8 @@
    "zh": "24年4月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -77,7 +83,8 @@
    "zh": "24年7月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -89,7 +96,8 @@
    "zh": "24年10月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -101,7 +109,8 @@
    "zh": "25年1月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -113,7 +122,8 @@
    "zh": "25年4月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -125,7 +135,8 @@
    "zh": "25年7月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -137,7 +148,8 @@
    "zh": "25年10月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -149,7 +161,8 @@
    "zh": "26年1月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -161,7 +174,8 @@
    "zh": "26年4月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -173,7 +187,8 @@
    "zh": "26年7月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -185,7 +200,8 @@
    "zh": "26年10月",
    "size": 34,
    "maxw": 150,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   }
  ]
 }

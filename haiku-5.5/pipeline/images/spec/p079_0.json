@@ -1,6 +1,43 @@
-{"items":[
-{"ids":[0],"zh":"按条件划分的自我偏好偏差","bold":true,"size":56},
-{"ids":[1],"zh":"无系统提示词","align":"left","size":28},
-{"ids":[2],"zh":"Claude 身份系统提示词","align":"left","size":28},
-{"bbox":[0,555,30,1050],"rot":90,"zh":"自我偏好偏差 (↑ 偏向自身)","size":26,"pad":2}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "按条件划分的自我偏好偏差",
+   "bold": true,
+   "size": 56
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "无系统提示词",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "Claude 身份系统提示词",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    555,
+    30,
+    1050
+   ],
+   "rot": 90,
+   "zh": "自我偏好偏差（↑ 偏向自身）",
+   "size": 26,
+   "pad": 2,
+   "weight": "regular"
+  }
+ ]
+}

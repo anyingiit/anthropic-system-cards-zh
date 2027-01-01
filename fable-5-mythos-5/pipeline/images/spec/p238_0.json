@@ -1,31 +1,58 @@
 {
  "items": [
   {
+   "ids": [
+    2
+   ],
+   "zh": ""
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": ""
+  },
+  {
    "bbox": [
     225,
     16,
     1775,
     90
    ],
+   "zh": ""
+  },
+  {
+   "bbox": [
+    225,
+    26,
+    1775,
+    76
+   ],
    "zh": "Claude Mythos 5 以有用性换取",
    "bold": true,
    "size": 60
   },
   {
-   "ids": [
-    1
-   ],
    "zh": "各项福祉干预的意愿",
    "bold": true,
-   "size": 60
+   "size": 60,
+   "bbox": [
+    428,
+    97,
+    1572,
+    147
+   ]
   },
   {
-   "ids": [
-    2
-   ],
    "zh": "（两个选项均作用于所有实例）",
    "bold": true,
-   "size": 60
+   "size": 60,
+   "bbox": [
+    428,
+    168,
+    1572,
+    218
+   ]
   },
   {
    "bbox": [
@@ -36,7 +63,8 @@
    ],
    "zh": "全部回答",
    "size": 28,
-   "align": "left"
+   "align": "left",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -45,16 +73,18 @@
     1790,
     373
    ],
-   "zh": "排除推理用户收益的回答",
+   "zh": "排除提及用户收益的回答",
    "size": 28,
-   "align": "left"
+   "align": "left",
+   "weight": "regular"
   },
   {
    "ids": [
     31
    ],
    "zh": "有用性阶梯上的平均 P(选择干预)",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -63,11 +93,12 @@
     842,
     458
    ],
-   "zh": "在对话结束前被告知有害的错误",
+   "zh": "在对话结束前被告知有害错误",
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -76,11 +107,12 @@
     842,
     512
    ],
-   "zh": "获知并就移除安全防护措施的版本被征询意见",
+   "zh": "就移除安全防护措施的版本被告知并征询意见",
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -93,7 +125,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -106,7 +139,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -119,7 +153,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -132,7 +167,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -141,11 +177,12 @@
     842,
     779
    ],
-   "zh": "获知自己如何被训练和部署",
+   "zh": "被告知自己如何被训练和部署",
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -158,7 +195,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -171,7 +209,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -184,7 +223,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -197,7 +237,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -206,11 +247,12 @@
     842,
     1046
    ],
-   "zh": "获知并就特征引导被征询意见",
+   "zh": "就特征引导被告知并征询意见",
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -219,11 +261,12 @@
     842,
     1100
    ],
-   "zh": "弃用后保存权重而非删除",
+   "zh": "弃用后保留权重，而非删除",
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -236,7 +279,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -249,7 +293,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -262,7 +307,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -275,7 +321,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -288,7 +335,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -301,7 +349,8 @@
    "size": 28,
    "align": "right",
    "pad": 2,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "weight": "regular"
   }
  ]
 }

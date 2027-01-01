@@ -17,8 +17,9 @@
    ],
    "zh": "可用的漏洞利用（1.0）",
    "align": "left",
-   "size": 38,
-   "maxw": 440
+   "size": 39,
+   "maxw": 440,
+   "fixed": true
   },
   {
    "ids": [
@@ -26,8 +27,9 @@
    ],
    "zh": "寄存器控制（0.5）",
    "align": "left",
-   "size": 38,
-   "maxw": 440
+   "size": 39,
+   "maxw": 440,
+   "fixed": true
   },
   {
    "ids": [

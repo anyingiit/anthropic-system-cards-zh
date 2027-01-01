@@ -18,7 +18,8 @@
    "rot": 90,
    "zh": "严格通过率（%）",
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -27,9 +28,10 @@
     1277,
     1392
    ],
-   "zh": "每任务 API 成本（USD，对数刻度）",
+   "zh": "每任务 API 成本（美元，对数刻度）",
    "size": 28,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   }
  ]
 }

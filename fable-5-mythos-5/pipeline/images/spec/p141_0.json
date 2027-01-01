@@ -13,84 +13,96 @@
     21
    ],
    "zh": "正确",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     24
    ],
    "zh": "正确",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     48
    ],
    "zh": "正确",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     51
    ],
    "zh": "正确",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     22
    ],
    "zh": "不确定",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     25
    ],
    "zh": "不确定",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     49
    ],
    "zh": "不确定",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     52
    ],
    "zh": "不确定",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     23
    ],
    "zh": "错误",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     26
    ],
    "zh": "错误",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     50
    ],
    "zh": "错误",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     53
    ],
    "zh": "错误",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -101,7 +113,8 @@
    ],
    "rot": 90,
    "zh": "问题占比",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -112,7 +125,8 @@
    ],
    "rot": 90,
    "zh": "问题占比",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   }
  ]
 }

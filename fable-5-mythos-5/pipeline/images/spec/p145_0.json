@@ -1,6 +1,42 @@
-{"items":[
-{"ids":[0],"zh":"缺失上下文幻觉","bold":true,"size":62},
-{"ids":[1],"zh":"不可用工具","bold":true,"size":32},
-{"ids":[2],"zh":"缺失引用","bold":true,"size":32},
-{"bbox":[0,462,36,770],"zh":"无幻觉率","rot":90,"size":30,"pad":2,"maxw":400}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "缺失上下文幻觉",
+   "bold": true,
+   "size": 62
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "不可用工具",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "缺失引用",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "bbox": [
+    0,
+    462,
+    36,
+    770
+   ],
+   "zh": "无幻觉率",
+   "rot": 90,
+   "size": 28,
+   "pad": 2,
+   "maxw": 400,
+   "weight": "regular"
+  }
+ ]
+}

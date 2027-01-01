@@ -18,7 +18,8 @@
    "rot": 90,
    "zh": "准确率（%）",
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   }
  ]
 }

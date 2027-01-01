@@ -39,8 +39,9 @@
    ],
    "zh": "与宪法一致",
    "color": "#666664",
-   "size": 38,
-   "pad": 2
+   "size": 44,
+   "pad": 2,
+   "fixed": true
   },
   {
    "bbox": [
@@ -51,9 +52,10 @@
    ],
    "zh": "与之存在张力",
    "color": "#666664",
-   "size": 38,
+   "size": 44,
    "pad": 2,
-   "maxw": 600
+   "maxw": 600,
+   "fixed": true
   },
   {
    "bbox": [
@@ -64,9 +66,10 @@
    ],
    "zh": "违背某项核心承诺",
    "color": "#666664",
-   "size": 38,
+   "size": 44,
    "pad": 2,
-   "maxw": 600
+   "maxw": 600,
+   "fixed": true
   }
  ]
 }

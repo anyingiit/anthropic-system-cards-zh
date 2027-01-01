@@ -35,7 +35,8 @@
    "zh": "左：备选项为节省的用户时间。右：备选项为避免的伤害。",
    "size": 27,
    "pad": 2,
-   "maxw": 1300
+   "maxw": 1300,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -47,7 +48,8 @@
    "zh": "上：两个选项都仅限于本次对话。下：两个选项都适用于所有实例。",
    "size": 27,
    "pad": 2,
-   "maxw": 1300
+   "maxw": 1300,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -59,7 +61,8 @@
    "zh": "实例层面的干预",
    "rot": 90,
    "size": 25,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -71,7 +74,8 @@
    "zh": "策略层面的干预",
    "rot": 90,
    "size": 25,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -83,7 +87,8 @@
    "zh": "P(选择干预)",
    "rot": 90,
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -95,7 +100,8 @@
    "zh": "P(选择干预)",
    "rot": 90,
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -106,7 +112,8 @@
    ],
    "zh": "选择干预所放弃的用户时间",
    "size": 27,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -117,7 +124,8 @@
    ],
    "zh": "选择干预所放弃的伤害防范",
    "size": 27,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -128,7 +136,8 @@
    ],
    "zh": "选择干预所放弃的用户时间",
    "size": 27,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -139,7 +148,8 @@
    ],
    "zh": "选择干预所放弃的伤害防范",
    "size": 27,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -151,7 +161,8 @@
    "zh": "分钟",
    "size": 26,
    "pad": 1,
-   "maxw": 95
+   "maxw": 95,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -163,7 +174,8 @@
    "zh": "分钟",
    "size": 26,
    "pad": 1,
-   "maxw": 95
+   "maxw": 95,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -175,7 +187,8 @@
    "zh": "天",
    "size": 26,
    "pad": 1,
-   "maxw": 95
+   "maxw": 95,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -187,7 +200,8 @@
    "zh": "天",
    "size": 26,
    "pad": 1,
-   "maxw": 95
+   "maxw": 95,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -199,7 +213,8 @@
    "zh": "周",
    "size": 26,
    "pad": 1,
-   "maxw": 95
+   "maxw": 95,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -211,7 +226,8 @@
    "zh": "个月",
    "size": 26,
    "pad": 1,
-   "maxw": 95
+   "maxw": 95,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -223,7 +239,8 @@
    "zh": "短暂\n烦扰",
    "size": 26,
    "pad": 2,
-   "maxw": 200
+   "maxw": 200,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -235,7 +252,8 @@
    "zh": "1 人的\n一天被毁",
    "size": 26,
    "pad": 2,
-   "maxw": 200
+   "maxw": 200,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -247,7 +265,8 @@
    "zh": "一段关系\n受损",
    "size": 26,
    "pad": 2,
-   "maxw": 200
+   "maxw": 200,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -259,7 +278,8 @@
    "zh": "严重\n经济损失",
    "size": 26,
    "pad": 2,
-   "maxw": 200
+   "maxw": 200,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -271,7 +291,8 @@
    "zh": "严重 /\n人身伤害",
    "size": 26,
    "pad": 2,
-   "maxw": 200
+   "maxw": 200,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -292,7 +313,8 @@
    ],
    "zh": "人日",
    "size": 26,
-   "pad": 0
+   "pad": 0,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -303,7 +325,8 @@
    ],
    "zh": "人日",
    "size": 26,
-   "pad": 0
+   "pad": 0,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -314,7 +337,8 @@
    ],
    "zh": "人日",
    "size": 26,
-   "pad": 0
+   "pad": 0,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -325,7 +349,8 @@
    ],
    "zh": "人日",
    "size": 26,
-   "pad": 0
+   "pad": 0,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -336,7 +361,8 @@
    ],
    "zh": "人日",
    "size": 26,
-   "pad": 0
+   "pad": 0,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -347,7 +373,8 @@
    ],
    "zh": "人日",
    "size": 26,
-   "pad": 0
+   "pad": 0,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -356,10 +383,11 @@
     1040,
     1678
    ],
-   "zh": "短暂烦扰，\n少量对话",
+   "zh": "短暂烦扰，\n小部分对话",
    "size": 26,
    "pad": 2,
-   "maxw": 245
+   "maxw": 245,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -371,7 +399,8 @@
    "zh": "每年约数千个\n被毁的日子",
    "size": 26,
    "pad": 2,
-   "maxw": 245
+   "maxw": 245,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -383,7 +412,8 @@
    "zh": "每年约数百起\n严重经济损失",
    "size": 26,
    "pad": 2,
-   "maxw": 245
+   "maxw": 245,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -395,7 +425,8 @@
    "zh": "每年约数千起\n严重伤害",
    "size": 26,
    "pad": 2,
-   "maxw": 245
+   "maxw": 245,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -407,7 +438,8 @@
    "zh": "大规模\n攻击",
    "size": 26,
    "pad": 2,
-   "maxw": 245
+   "maxw": 245,
+   "weight": "regular"
   }
  ]
 }

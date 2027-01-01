@@ -1,47 +1,49 @@
 {
-"items": [
-{
-"ids": [
-0
-],
-"zh": "思维链可监控性：过程评估",
-"bold": true,
-"align": "center"
-},
-{
-"ids": [
-1
-],
-"zh": "物理（GPQA）",
-"bold": true,
-"align": "center"
-},
-{
-"ids": [
-12
-],
-"zh": "数学（AIME）",
-"bold": true,
-"align": "center"
-},
-{
-"ids": [
-21
-],
-"zh": "平均思维链长度（字符数）",
-"align": "center"
-},
-{
-"bbox": [
-0,
-600,
-28,
-1130
-],
-"zh": "P（CoT 中检测到定理 | 回答正确）",
-"rot": 90,
-"align": "center",
-"size": 26
-}
-]
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "思维链可监控性：过程评估",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "物理（GPQA）",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    12
+   ],
+   "zh": "数学（AIME）",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    21
+   ],
+   "zh": "平均思维链长度（字符数）",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    600,
+    28,
+    1130
+   ],
+   "zh": "P（思维链中检测到定理 | 回答正确）",
+   "rot": 90,
+   "align": "center",
+   "size": 26,
+   "weight": "regular"
+  }
+ ]
 }

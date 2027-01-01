@@ -33,7 +33,7 @@ def meta(K):
                   '因此保留英文原文。')
     extra = (f'；另有 {len(blocked)} 处与化学和生物风险相关的零散段落出于同样原因'
              + ('一并由项目发起人翻译' if user22 else '保留英文')) if blocked else ''
-    who = 'Claude' if K == 'opus56-sonnet56' else 'Claude Opus 5.5'
+    who = 'Claude'
     about = (f'本文译自 Anthropic 公开发布的 <i>{html.escape(en)}</i>，由 {who} 翻译并经多轮交叉校对。'
              + ('' if not pages else
                 '其中 2.2 节（化学与生物风险评估）的内容会触发 Claude 的安全机制，无法由 Claude 翻译，'

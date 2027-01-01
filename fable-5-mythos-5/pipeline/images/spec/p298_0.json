@@ -1,2 +1,21 @@
-{"items":[{"ids":[20],"zh":"长度校正后得分（%）","rot":90,"align":"center"},
-{"ids":[19],"zh":"*GPT-5.5：采用 OpenAI 公开报告的结果（其评分模型及公开的长度校正）。","align":"left"}]}
+{
+ "items": [
+  {
+   "ids": [
+    20
+   ],
+   "zh": "长度校正后得分（%）",
+   "rot": 90,
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    19
+   ],
+   "zh": "*GPT-5.5：采用 OpenAI 公开报告的结果（其评分模型及公开的长度校正）。",
+   "align": "left",
+   "weight": "regular"
+  }
+ ]
+}

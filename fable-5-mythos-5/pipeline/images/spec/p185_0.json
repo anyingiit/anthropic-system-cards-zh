@@ -42,7 +42,8 @@
    ],
    "zh": "假阳性率",
    "size": 29,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -50,7 +51,8 @@
    ],
    "zh": "假阳性率",
    "size": 29,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -58,7 +60,8 @@
    ],
    "zh": "假阳性率",
    "size": 29,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -66,7 +69,8 @@
    ],
    "zh": "（内部部署）",
    "size": 29,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -74,7 +78,8 @@
    ],
    "zh": "（内部部署）",
    "size": 29,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -82,7 +87,8 @@
    ],
    "zh": "（内部部署）",
    "size": 29,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -91,7 +97,8 @@
    "zh": "真阳性率",
    "rot": 90,
    "size": 29,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -103,7 +110,8 @@
    "zh": "源自真实会话",
    "align": "left",
    "size": 29,
-   "maxw": 420
+   "maxw": 420,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -115,7 +123,8 @@
    "zh": "合成场景，真实环境",
    "align": "left",
    "size": 29,
-   "maxw": 520
+   "maxw": 520,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -127,7 +136,8 @@
    "zh": "合成场景，模拟环境",
    "align": "left",
    "size": 29,
-   "maxw": 600
+   "maxw": 600,
+   "weight": "regular"
   }
  ]
 }

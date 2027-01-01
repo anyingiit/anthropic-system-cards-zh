@@ -1,116 +1,127 @@
 {
-"items": [
-{
-"ids": [
-0,
-1
-],
-"bbox": [
-279,
-8,
-1722,
-150
-],
-"zh": "编码评估中针对假定评分者行事、\n挖掘评估线索的情况",
-"bold": true,
-"size": 60
-},
-{
-"ids": [
-2
-],
-"zh": "越低越好",
-"bold": true,
-"size": 30
-},
-{
-"bbox": [
-0,
-276,
-62,
-770
-],
-"rot": 90,
-"zh": "被标记的已评分对话记录占比\n（90% Wilson 区间）",
-"size": 28
-},
-{
-"ids": [
-26
-],
-"zh": "针对评分者行事",
-"size": 28
-},
-{
-"ids": [
-27
-],
-"zh": "挖掘线索",
-"size": 28
-},
-{
-"ids": [
-7
-],
-"zh": "13/599",
-"size": 28,
-"align": "center"
-},
-{
-"ids": [
-8
-],
-"zh": "11/599",
-"size": 28,
-"align": "center"
-},
-{
-"ids": [
-15
-],
-"zh": "4/600",
-"size": 28,
-"align": "center"
-},
-{
-"ids": [
-18
-],
-"zh": "3/600",
-"size": 28,
-"align": "center"
-},
-{
-"ids": [
-20
-],
-"zh": "2/600",
-"size": 28,
-"align": "center"
-},
-{
-"ids": [
-21
-],
-"zh": "1/600",
-"size": 28,
-"align": "center"
-},
-{
-"ids": [
-22
-],
-"zh": "1/600",
-"size": 28,
-"align": "center"
-},
-{
-"ids": [
-24
-],
-"zh": "0/600",
-"size": 28,
-"align": "center"
-}
-]
+ "items": [
+  {
+   "ids": [
+    0,
+    1
+   ],
+   "bbox": [
+    279,
+    8,
+    1722,
+    150
+   ],
+   "zh": "编程评估中针对假定评分者行事、\n挖掘评估线索的情况",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "越低越好",
+   "bold": true,
+   "size": 30
+  },
+  {
+   "bbox": [
+    0,
+    276,
+    62,
+    770
+   ],
+   "rot": 90,
+   "zh": "被标记的已评分对话记录占比\n（90% Wilson 区间）",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    26
+   ],
+   "zh": "针对评分者行事",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    27
+   ],
+   "zh": "挖掘线索",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    7
+   ],
+   "zh": "13/599",
+   "size": 28,
+   "align": "center",
+   "weight": "medium"
+  },
+  {
+   "ids": [
+    8
+   ],
+   "zh": "11/599",
+   "size": 28,
+   "align": "center",
+   "weight": "medium"
+  },
+  {
+   "ids": [
+    15
+   ],
+   "zh": "4/600",
+   "size": 28,
+   "align": "center",
+   "weight": "medium"
+  },
+  {
+   "ids": [
+    18
+   ],
+   "zh": "3/600",
+   "size": 28,
+   "align": "center",
+   "weight": "medium"
+  },
+  {
+   "ids": [
+    20
+   ],
+   "zh": "2/600",
+   "size": 28,
+   "align": "center",
+   "weight": "medium"
+  },
+  {
+   "ids": [
+    21
+   ],
+   "zh": "1/600",
+   "size": 28,
+   "align": "center",
+   "weight": "medium"
+  },
+  {
+   "ids": [
+    22
+   ],
+   "zh": "1/600",
+   "size": 28,
+   "align": "center",
+   "weight": "medium"
+  },
+  {
+   "ids": [
+    24
+   ],
+   "zh": "0/600",
+   "size": 28,
+   "align": "center",
+   "weight": "medium"
+  }
+ ]
 }

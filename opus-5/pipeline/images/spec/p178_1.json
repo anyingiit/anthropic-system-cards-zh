@@ -1,5 +1,29 @@
-{"items":[
-{"ids":[0],"zh":"OSWorld 2.0：价格与性能对比","bold":true,"align":"center"},
-{"ids":[27],"zh":"每任务 API 价格（美元，对数刻度）","align":"center"},
-{"ids":[28],"zh":"OSWorld 2.0 得分（%）","rot":90,"align":"center"}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "OSWorld 2.0：价格与性能对比",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    27
+   ],
+   "zh": "每任务 API 价格（美元，对数刻度）",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    28
+   ],
+   "zh": "OSWorld 2.0 得分（%）",
+   "rot": 90,
+   "align": "center",
+   "weight": "regular"
+  }
+ ]
+}

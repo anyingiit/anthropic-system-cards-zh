@@ -32,7 +32,8 @@
    "zh": "精确匹配准确率（%）",
    "rot": 90,
    "size": 27,
-   "pad": 3
+   "pad": 3,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -41,7 +42,9 @@
    "zh": "OfficeQA 完整版",
    "align": "center",
    "size": 28,
-   "pad": 3
+   "pad": 3,
+   "fixed": true,
+   "weight": "medium"
   }
  ]
 }

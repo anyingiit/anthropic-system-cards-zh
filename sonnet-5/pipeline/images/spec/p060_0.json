@@ -1,4 +1,22 @@
-{"items":[
-{"ids":[0],"zh":"间接提示词注入鲁棒性：Gray Swan IPI 基准","bold":true,"size":60},
-{"ids":[31],"zh":"k 次尝试内成功的概率（%）","rot":90,"size":34,"pad":1}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "间接提示词注入鲁棒性：Gray Swan IPI 基准",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    31
+   ],
+   "zh": "k 次尝试内成功的概率（%）",
+   "rot": 90,
+   "size": 34,
+   "pad": 1,
+   "weight": "regular"
+  }
+ ]
+}

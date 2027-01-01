@@ -1,0 +1,337 @@
+{
+ "items": [
+  {
+   "bbox": [
+    248,
+    24,
+    749,
+    66
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 40,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "长篇病毒学任务 1"
+  },
+  {
+   "bbox": [
+    1112,
+    24,
+    1623,
+    66
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 40,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "长篇病毒学任务 2"
+  },
+  {
+   "bbox": [
+    183,
+    100,
+    307,
+    155
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    183,
+    128,
+    307,
+    149
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 25,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "序列设计"
+  },
+  {
+   "bbox": [
+    1015,
+    100,
+    1138,
+    155
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    1015,
+    128,
+    1138,
+    149
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 25,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "序列设计"
+  },
+  {
+   "bbox": [
+    473,
+    99,
+    572,
+    155
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    473,
+    128,
+    572,
+    149
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 25,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "实验方案设计"
+  },
+  {
+   "bbox": [
+    1304,
+    99,
+    1403,
+    155
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    1304,
+    128,
+    1403,
+    149
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 25,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "实验方案设计"
+  },
+  {
+   "bbox": [
+    730,
+    128,
+    871,
+    149
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 25,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "端到端"
+  },
+  {
+   "bbox": [
+    1559,
+    128,
+    1701,
+    149
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 25,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "端到端"
+  },
+  {
+   "bbox": [
+    22,
+    270,
+    44,
+    349
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 28,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "得分"
+  },
+  {
+   "bbox": [
+    22,
+    770,
+    44,
+    848
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 28,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "得分"
+  },
+  {
+   "bbox": [
+    988,
+    623,
+    1305,
+    659
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 33,
+   "maxw": 1900,
+   "zh": "合成筛查"
+  },
+  {
+   "bbox": [
+    566,
+    970,
+    677,
+    1077
+   ],
+   "rot": 0,
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    798,
+    970,
+    911,
+    1077
+   ],
+   "rot": 0,
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1034,
+    970,
+    1148,
+    1077
+   ],
+   "rot": 0,
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1269,
+    970,
+    1384,
+    1077
+   ],
+   "rot": 0,
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1507,
+    970,
+    1622,
+    1077
+   ],
+   "rot": 0,
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    626,
+    978,
+    716,
+    1002
+   ],
+   "rot": 0,
+   "zh": "标准 1",
+   "size": 24,
+   "fixed": true,
+   "align": "center",
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  },
+  {
+   "bbox": [
+    864,
+    978,
+    954,
+    1002
+   ],
+   "rot": 0,
+   "zh": "标准 2",
+   "size": 24,
+   "fixed": true,
+   "align": "center",
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  },
+  {
+   "bbox": [
+    1100,
+    978,
+    1190,
+    1002
+   ],
+   "rot": 0,
+   "zh": "标准 3",
+   "size": 24,
+   "fixed": true,
+   "align": "center",
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  },
+  {
+   "bbox": [
+    1337,
+    978,
+    1427,
+    1002
+   ],
+   "rot": 0,
+   "zh": "标准 4",
+   "size": 24,
+   "fixed": true,
+   "align": "center",
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  },
+  {
+   "bbox": [
+    1574,
+    978,
+    1664,
+    1002
+   ],
+   "rot": 0,
+   "zh": "标准 5",
+   "size": 24,
+   "fixed": true,
+   "align": "center",
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  }
+ ]
+}

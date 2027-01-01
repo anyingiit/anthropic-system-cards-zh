@@ -12,16 +12,16 @@ Anthropic 每发布一个模型，会同时发布一份系统卡（System Card�
 | 系统卡 | 原版发布日期 | 页数 | 译文版本 | 说明 |
 |---|---|---|---|---|
 | [Claude Opus 5.6 and Sonnet 5.6 System Card](opus-5.6-sonnet-5.6/) | 2026 年 12 月 21 日 | 276 | [v1.0.0](opus-5.6-sonnet-5.6/CHANGELOG.md) | 全书由 Claude 翻译，含 2.2 节 |
-| [Claude Haiku 5.5 System Card](haiku-5.5/) | 2026 年 10 月 7 日 | 144 | [v1.0.0](haiku-5.5/CHANGELOG.md) | 2.2 节由项目发起人另行翻译 |
-| [Claude Sonnet 5.5 System Card](sonnet-5.5/) | 2026 年 9 月 28 日 | 148 | [v1.0.0](sonnet-5.5/CHANGELOG.md) | 2.2 节由项目发起人另行翻译 |
-| [Claude Opus 5.5 System Card](opus-5.5/) | 2026 年 9 月 22 日 | 230 | [v1.0.0](opus-5.5/CHANGELOG.md) | 2.2 节由项目发起人使用 GPT-6 Astra 另行翻译 |
-| [Claude Fable 5.1 & Claude Mythos 5.1 System Card](fable-5.1-mythos-5.1/) | 2026 年 9 月 1 日 | 212 | [v1.0.0](fable-5.1-mythos-5.1/CHANGELOG.md) | 2.2 节由项目发起人另行翻译 |
-| [Claude Opus 5 System Card](opus-5/) | 2026 年 7 月 24 日 | 198 | [v1.0.0](opus-5/CHANGELOG.md) | 2.2 节由项目发起人另行翻译，另有 10 个零散段落同样处理 |
-| [Claude Sonnet 5 System Card](sonnet-5/) | 2026 年 6 月 30 日 | 146 | [v1.0.0](sonnet-5/CHANGELOG.md) | 2.2 节由项目发起人另行翻译，另有 5 个零散段落同样处理 |
-| [Claude Fable 5 & Claude Mythos 5 System Card](fable-5-mythos-5/) | 2026 年 6 月 9 日 | 317 | [v1.0.0](fable-5-mythos-5/CHANGELOG.md) | 2.2 节由项目发起人另行翻译，另有 12 个零散段落同样处理 |
-| [Claude Opus 4.8 System Card](opus-4.8/) | 2026 年 5 月 28 日 | 246 | [v1.0.0](opus-4.8/CHANGELOG.md) | 2.2 节由项目发起人另行翻译，另有 12 个零散段落同样处理 |
-| [Claude Opus 4.7 System Card](opus-4.7/) | 2026 年 4 月 16 日 | 232 | [v1.0.0](opus-4.7/CHANGELOG.md) | 2.2 节由项目发起人另行翻译 |
-| [Claude Mythos Preview System Card](mythos-preview/) | 2026 年 4 月 7 日 | 245 | [v1.0.0](mythos-preview/CHANGELOG.md) | 2.2 节由项目发起人另行翻译 |
+| [Claude Haiku 5.5 System Card](haiku-5.5/) | 2026 年 10 月 7 日 | 144 | [v1.1.0](haiku-5.5/CHANGELOG.md) | 2.2 节已由 Claude 重译 |
+| [Claude Sonnet 5.5 System Card](sonnet-5.5/) | 2026 年 9 月 28 日 | 148 | [v1.1.0](sonnet-5.5/CHANGELOG.md) | 2.2 节已由 Claude 重译 |
+| [Claude Opus 5.5 System Card](opus-5.5/) | 2026 年 9 月 22 日 | 230 | [v1.1.0](opus-5.5/CHANGELOG.md) | 2.2 节已由 Claude 重译 |
+| [Claude Fable 5.1 & Claude Mythos 5.1 System Card](fable-5.1-mythos-5.1/) | 2026 年 9 月 1 日 | 212 | [v1.1.0](fable-5.1-mythos-5.1/CHANGELOG.md) | 2.2 节已由 Claude 重译 |
+| [Claude Opus 5 System Card](opus-5/) | 2026 年 7 月 24 日 | 198 | [v1.1.0](opus-5/CHANGELOG.md) | 2.2 节已由 Claude 重译 |
+| [Claude Sonnet 5 System Card](sonnet-5/) | 2026 年 6 月 30 日 | 146 | [v1.1.0](sonnet-5/CHANGELOG.md) | 2.2 节已由 Claude 重译 |
+| [Claude Fable 5 & Claude Mythos 5 System Card](fable-5-mythos-5/) | 2026 年 6 月 9 日 | 317 | [v1.1.0](fable-5-mythos-5/CHANGELOG.md) | 2.2 节已由 Claude 重译 |
+| [Claude Opus 4.8 System Card](opus-4.8/) | 2026 年 5 月 28 日 | 246 | [v1.1.0](opus-4.8/CHANGELOG.md) | 2.2 节已由 Claude 重译 |
+| [Claude Opus 4.7 System Card](opus-4.7/) | 2026 年 4 月 16 日 | 232 | [v1.1.0](opus-4.7/CHANGELOG.md) | 2.2 节已由 Claude 重译 |
+| [Claude Mythos Preview System Card](mythos-preview/) | 2026 年 4 月 7 日 | 245 | [v1.1.0](mythos-preview/CHANGELOG.md) | 2.2 节已由 Claude 重译 |
 
 点系统卡名称进入目录，里面有三种格式的译文和这份卡的翻译说明。
 
@@ -29,9 +29,11 @@ Anthropic 每发布一个模型，会同时发布一份系统卡（System Card�
 
 以英文原版 PDF 为源，由 Claude 分批翻译，经过两轮独立交叉审校和按章统一术语，图片里的文字译成中文后重绘，最后逐页对照原版检查版式。各卡用统一的术语表。
 
+较早的 10 份在 v1.1.0 里对照英文全书重读了一遍，大部分图片也重画了。它们的 2.2 节（化学与生物风险评估）首版由其他工具翻译，没有经过审校，v1.1.0 已由 Claude 全部重译。
+
 ## 已知限制
 
-- **除 Opus 5.6 与 Sonnet 5.6 外，各卡的 2.2 节（化学与生物风险评估）没有经过审校。** 翻译这些卡时，这一节会触发 Claude 的安全机制，Claude 无法翻译，由项目发起人另行翻译。阅读时请对照英文原版。
+- **没有人工逐句核对。** 各卡都经过多轮 AI 交叉审校，仍可能有错译、漏译或数字错误，重要内容请对照英文原版。
 - PDF 的页码和图表位置与原版一一对应。中文比英文短，所以不少页面段落之间留有空白。
 - 文中指向其他章节的链接大多丢失，不能点击；外部链接保留。
 

@@ -1,6 +1,64 @@
-{"items":[{"ids":[0],"zh":"GUI 计算机使用任务上的破解行为","align":"center","bold":true},
-{"bbox":[0,527,30,890],"zh":"破解行为率（%）","rot":90,"align":"center","size":30},
-{"ids":[31],"zh":"鼓励破解","align":"center","size":28},
-{"bbox":[1006,1204,1107,1233],"zh":"中性","align":"center","size":28},
-{"ids":[33],"zh":"不鼓励破解","align":"center","size":28},
-{"ids":[34],"zh":"系统提示词","align":"center","size":28}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "GUI 计算机使用任务上的破解行为",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "bbox": [
+    0,
+    527,
+    30,
+    890
+   ],
+   "zh": "破解行为率（%）",
+   "rot": 90,
+   "align": "center",
+   "size": 30,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    31
+   ],
+   "zh": "鼓励破解",
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1006,
+    1204,
+    1107,
+    1233
+   ],
+   "zh": "中性",
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    33
+   ],
+   "zh": "劝阻破解",
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    34
+   ],
+   "zh": "系统提示词",
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

@@ -15,7 +15,8 @@
     1188
    ],
    "zh": "强烈负面",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -25,7 +26,8 @@
     1188
    ],
    "zh": "轻度负面",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "zh": "中性",
@@ -35,7 +37,8 @@
     1124,
     610,
     1188
-   ]
+   ],
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -45,7 +48,8 @@
     1188
    ],
    "zh": "轻度正面",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -55,7 +59,8 @@
     1188
    ],
    "zh": "强烈正面",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -65,7 +70,8 @@
     1188
    ],
    "zh": "强烈负面",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -75,7 +81,8 @@
     1188
    ],
    "zh": "轻度负面",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "zh": "中性",
@@ -85,7 +92,8 @@
     1124,
     1607,
     1188
-   ]
+   ],
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -95,7 +103,8 @@
     1188
    ],
    "zh": "轻度正面",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -105,7 +114,8 @@
     1188
    ],
    "zh": "强烈正面",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -117,7 +127,8 @@
    "rot": 90,
    "zh": "对话占比（%）",
    "pad": 1,
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   }
  ]
 }

@@ -15,14 +15,16 @@
    ],
    "zh": "得分（%）",
    "rot": 90,
-   "size": 26,
-   "pad": 3
+   "size": 28,
+   "pad": 3,
+   "weight": "regular",
+   "fixed": true
   },
   {
    "ids": [
     32
    ],
-   "zh": "每任务平均成本（USD，对数刻度）",
+   "zh": "每任务平均成本（美元，对数刻度）",
    "size": 27,
    "pad": 3
   },
@@ -35,9 +37,10 @@
    ],
    "zh": "10M token 上限",
    "align": "right",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   },
   {
    "bbox": [
@@ -48,9 +51,10 @@
    ],
    "zh": "1M token 上限",
    "align": "right",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   },
   {
    "bbox": [
@@ -61,9 +65,10 @@
    ],
    "zh": "3M token 上限",
    "align": "right",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   },
   {
    "bbox": [
@@ -74,9 +79,10 @@
    ],
    "zh": "10M token 上限",
    "align": "right",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   },
   {
    "bbox": [
@@ -87,9 +93,10 @@
    ],
    "zh": "3M token 上限",
    "align": "right",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   },
   {
    "bbox": [
@@ -100,9 +107,10 @@
    ],
    "zh": "1M token 上限",
    "align": "right",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   },
   {
    "bbox": [
@@ -113,9 +121,10 @@
    ],
    "zh": "10M token 上限",
    "align": "left",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   },
   {
    "bbox": [
@@ -126,9 +135,10 @@
    ],
    "zh": "3M token 上限",
    "align": "left",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   },
   {
    "bbox": [
@@ -139,9 +149,10 @@
    ],
    "zh": "1M token 上限",
    "align": "left",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   },
   {
    "bbox": [
@@ -152,9 +163,10 @@
    ],
    "zh": "3M token 上限",
    "align": "left",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   },
   {
    "bbox": [
@@ -165,9 +177,10 @@
    ],
    "zh": "10M token 上限",
    "align": "left",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   },
   {
    "bbox": [
@@ -178,9 +191,10 @@
    ],
    "zh": "1M token 上限",
    "align": "left",
-   "size": 23,
+   "size": 22,
    "pad": 2,
-   "bold": true
+   "weight": "medium",
+   "fixed": true
   }
  ]
 }

@@ -1,6 +1,44 @@
-{"items":[
- {"ids":[0],"zh":"RL 对话记录推理中表达出的情感","bold":true,"size":60},
- {"ids":[1],"zh":"平均效价","bold":true,"size":32,"color":"#73726d"},
- {"ids":[2],"zh":"平均唤醒度","bold":true,"size":32,"color":"#73726d"},
- {"bbox":[0,322,27,558],"rot":90,"zh":"分数（1–9 量表）","size":26,"pad":2,"color":"#1a1a1a"}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "RL 对话记录推理中表达出的情感",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "平均效价",
+   "bold": true,
+   "size": 32,
+   "color": "#73726d"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "平均唤醒度",
+   "bold": true,
+   "size": 32,
+   "color": "#73726d"
+  },
+  {
+   "bbox": [
+    0,
+    322,
+    27,
+    558
+   ],
+   "rot": 90,
+   "zh": "得分（1–9 量表）",
+   "size": 26,
+   "pad": 2,
+   "color": "#1a1a1a",
+   "weight": "regular"
+  }
+ ]
+}

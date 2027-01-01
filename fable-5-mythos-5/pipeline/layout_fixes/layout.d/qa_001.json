@@ -144,6 +144,22 @@
     593.92
    ],
    "indent": 72.0
+  },
+  "u00142": {
+   "bbox": [
+    144.0,
+    109.2,
+    515.0,
+    137.3
+   ]
+  },
+  "u00188": {
+   "bbox": [
+    126.0,
+    291.0,
+    515.0,
+    319.2
+   ]
   }
  },
  "add": [
@@ -506,6 +522,40 @@
    "color": 0,
    "align": "right",
    "after": "u00068"
+  },
+  {
+   "id": "xtoc_116",
+   "page": 8,
+   "kind": "toc",
+   "bbox": [
+    500.0,
+    109.2,
+    540.0,
+    123.3
+   ],
+   "lines": [],
+   "size": 11,
+   "font": "Lora-Regular",
+   "color": 0,
+   "align": "right",
+   "after": "u00142"
+  },
+  {
+   "id": "xtoc_198",
+   "page": 9,
+   "kind": "toc",
+   "bbox": [
+    500.0,
+    291.0,
+    540.0,
+    305.1
+   ],
+   "lines": [],
+   "size": 11,
+   "font": "Lora-Regular",
+   "color": 0,
+   "align": "right",
+   "after": "u00188"
   }
  ]
 }

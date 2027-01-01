@@ -42,6 +42,16 @@
   {
    "bbox": [
     1073,
+    390,
+    1908,
+    426
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1073,
     397,
     1244,
     420
@@ -49,7 +59,24 @@
    "zh": "输出效应：",
    "align": "left",
    "bold": true,
-   "size": 21
+   "size": 21,
+   "pad": 0,
+   "color": "#808080"
+  },
+  {
+   "bbox": [
+    1183,
+    397,
+    1908,
+    420
+   ],
+   "zh": "违/違 (violation), righ(teous), eth(ics), 做 (to do)",
+   "align": "left",
+   "size": 21,
+   "color": "#555555",
+   "pad": 0,
+   "weight": "regular",
+   "fixed": true
   }
  ]
 }

@@ -4,7 +4,7 @@
    "ids": [
     0
    ],
-   "zh": "Multi-Agent ProgramBench 评估：分数与 token 用量",
+   "zh": "Multi-Agent ProgramBench 评估：得分与 token 用量",
    "bold": true,
    "align": "center"
   },
@@ -25,13 +25,14 @@
    ],
    "zh": "Opus 4.8，单智能体（1M token 上限）",
    "align": "left",
-   "size": 35
+   "size": 33,
+   "fixed": true
   },
   {
    "bbox": [
     318,
     337,
-    1157,
+    1158,
     381
    ],
    "zh": "",
@@ -39,7 +40,7 @@
   },
   {
    "bbox": [
-    1162,
+    1161,
     337,
     1181,
     381
@@ -60,7 +61,7 @@
   {
    "zh": "Opus 4.8，三智能体团队（每个智能体 1M token 上限）",
    "align": "left",
-   "size": 35,
+   "size": 33,
    "bbox": [
     321,
     359,
@@ -69,7 +70,8 @@
    ],
    "pad": 0,
    "maxw": 2000,
-   "color": "#000000"
+   "color": "#000000",
+   "fixed": true
   },
   {
    "bbox": [
@@ -82,9 +84,19 @@
    "pad": 4
   },
   {
+   "bbox": [
+    326,
+    400,
+    761,
+    392
+   ],
+   "zh": "",
+   "pad": 4
+  },
+  {
    "zh": "Opus 4.8，异步子智能体",
    "align": "left",
-   "size": 35,
+   "size": 33,
    "bbox": [
     321,
     415,
@@ -93,13 +105,14 @@
    ],
    "pad": 0,
    "maxw": 2000,
-   "color": "#000000"
+   "color": "#000000",
+   "fixed": true
   },
   {
    "ids": [
     20
    ],
-   "zh": "每个任务使用的 token 数",
+   "zh": "每任务使用 token 数",
    "align": "center"
   },
   {

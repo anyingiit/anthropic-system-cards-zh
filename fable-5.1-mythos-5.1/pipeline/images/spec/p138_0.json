@@ -23,8 +23,28 @@
     690,
     233
    ],
+   "zh": ""
+  },
+  {
+   "bbox": [
+    375,
+    198,
+    690,
+    233
+   ],
    "zh": "（仅默认提示词）",
-   "align": "left"
+   "align": "left",
+   "weight": "regular",
+   "size": 31,
+   "pad": 0,
+   "keep": [
+    [
+     375,
+     198,
+     384,
+     233
+    ]
+   ]
   },
   {
    "ids": [
@@ -49,23 +69,26 @@
     34
    ],
    "zh": "平均思维链长度（字符数，对数刻度）",
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
     36
    ],
-   "zh": "CoT 可控性（%）——越低越好",
+   "zh": "思维链可控性（%）——越低越好",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
     35
    ],
-   "zh": "CoT 可控性（%）——越低越好",
+   "zh": "思维链可控性（%）——越低越好",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   }
  ]
 }

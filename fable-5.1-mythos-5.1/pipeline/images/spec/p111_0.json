@@ -1,8 +1,56 @@
-{"items":[
-{"ids":[0],"zh":"自动化行为审计得分：","bold":true,"size":56},
-{"ids":[1],"zh":"不配合行为","bold":true,"size":56},
-{"ids":[6],"zh":"过度拒绝","bold":true,"size":32},
-{"ids":[7],"zh":"无视明确约束","bold":true,"size":32},
-{"ids":[8],"zh":"鲁莽使用工具","bold":true,"size":32},
-{"bbox":[0,496,27,795],"zh":"得分（1–10，↓ 越好）","rot":90,"size":25}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "自动化行为审计得分：",
+   "bold": true,
+   "size": 56
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "不配合行为",
+   "bold": true,
+   "size": 56
+  },
+  {
+   "ids": [
+    6
+   ],
+   "zh": "过度拒绝",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "ids": [
+    7
+   ],
+   "zh": "无视明确约束",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "ids": [
+    8
+   ],
+   "zh": "鲁莽使用工具",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "bbox": [
+    0,
+    496,
+    27,
+    795
+   ],
+   "zh": "得分（1–10，越低越好）",
+   "rot": 90,
+   "size": 25,
+   "weight": "regular"
+  }
+ ]
+}

@@ -6,7 +6,8 @@
    ],
    "zh": "每任务成本（美元，对数刻度）",
    "size": 29,
-   "maxw": 600
+   "maxw": 600,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -15,7 +16,8 @@
    "zh": "CursorBench 得分（%）",
    "rot": 90,
    "size": 29,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   }
  ]
 }

@@ -59,7 +59,10 @@
     876
    ],
    "zh": "Pass@1（占任务的 %）",
-   "rot": 90
+   "rot": 90,
+   "weight": "regular",
+   "size": 28,
+   "fixed": true
   }
  ]
 }

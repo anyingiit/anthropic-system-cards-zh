@@ -1,1 +1,27 @@
-{"items":[{"ids":[0],"zh":"SWE-bench Pro：测试时计算扩展","bold":true},{"ids":[30],"zh":"平均每任务成本（美元，对数刻度）"},{"ids":[31],"zh":"通过率（%）","rot":90,"size":25}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "SWE-bench Pro：测试时计算扩展",
+   "bold": true
+  },
+  {
+   "ids": [
+    30
+   ],
+   "zh": "每任务平均成本（美元，对数刻度）",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    31
+   ],
+   "zh": "通过率（%）",
+   "rot": 90,
+   "size": 25,
+   "weight": "regular"
+  }
+ ]
+}

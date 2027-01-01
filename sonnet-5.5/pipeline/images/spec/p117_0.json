@@ -6,7 +6,8 @@
    ],
    "zh": "2026 年 8 月题集",
    "size": 28,
-   "maxw": 420
+   "maxw": 420,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -15,7 +16,8 @@
    "zh": "准确率（%）",
    "rot": 90,
    "size": 28,
-   "maxw": 260
+   "maxw": 260,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -31,7 +33,8 @@
     278,
     1225
    ],
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -47,7 +50,8 @@
     472,
     1225
    ],
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -63,7 +67,8 @@
     761,
     1225
    ],
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -79,7 +84,8 @@
     954,
     1225
    ],
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -95,7 +101,8 @@
     1244,
     1225
    ],
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -111,7 +118,8 @@
     1437,
     1225
    ],
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -127,7 +135,8 @@
     1727,
     1225
    ],
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -143,7 +152,8 @@
     1920,
     1225
    ],
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   }
  ]
 }

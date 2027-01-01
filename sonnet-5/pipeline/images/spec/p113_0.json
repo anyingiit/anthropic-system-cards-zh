@@ -9,8 +9,9 @@
    ],
    "zh": "自动化行为审计得分",
    "bold": true,
-   "size": 56,
-   "pad": 4
+   "size": 65,
+   "pad": 4,
+   "fixed": true
   },
   {
    "bbox": [
@@ -56,9 +57,11 @@
     552
    ],
    "rot": 90,
-   "zh": "得分 (1–10)",
-   "size": 25,
-   "pad": 2
+   "zh": "得分（1–10）",
+   "size": 28,
+   "pad": 2,
+   "weight": "regular",
+   "fixed": true
   }
  ]
 }

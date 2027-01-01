@@ -4,7 +4,7 @@
    "ids": [
     0
    ],
-   "zh": "ArXivMath（2026年4月–5月）",
+   "zh": "ArXivMath（2026 年 4–5 月）",
    "bold": true,
    "size": 62,
    "pad": 3
@@ -17,7 +17,8 @@
    "zh": "准确率（%）",
    "size": 26,
    "pad": 2,
-   "maxw": 200
+   "maxw": 200,
+   "weight": "regular"
   },
   {
    "bbox": [

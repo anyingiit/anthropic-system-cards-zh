@@ -1,7 +1,56 @@
-{"items":[
-{"ids":[0],"zh":"对齐研究拒绝（无工具）","bold":true,"align":"center"},
-{"ids":[1],"zh":"按模型与思考变体划分","bold":true,"align":"center"},
-{"ids":[4],"bbox":[1378,173,1514,198],"zh":"无思考","align":"left"},
-{"ids":[6],"zh":"思考（16k）","align":"left"},
-{"ids":[34],"zh":"拒绝分数（越低越好）","rot":90,"align":"center"}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "对齐研究拒绝（无工具）",
+   "bold": true,
+   "align": "center",
+   "color": "#b86046",
+   "size": 36,
+   "fixed": true,
+   "weight": "bold"
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "按模型与思考变体划分",
+   "bold": true,
+   "align": "center",
+   "color": "#b86046",
+   "size": 36,
+   "fixed": true,
+   "weight": "bold"
+  },
+  {
+   "ids": [
+    4
+   ],
+   "bbox": [
+    1378,
+    173,
+    1514,
+    198
+   ],
+   "zh": "无思考",
+   "align": "left"
+  },
+  {
+   "ids": [
+    6
+   ],
+   "zh": "思考（16k）",
+   "align": "left"
+  },
+  {
+   "ids": [
+    34
+   ],
+   "zh": "拒绝得分（越低越好）",
+   "rot": 90,
+   "align": "center"
+  }
+ ]
+}

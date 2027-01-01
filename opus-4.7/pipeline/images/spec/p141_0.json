@@ -1,5 +1,30 @@
-{"items":[
-{"ids":[0],"zh":"保密稳健性随调查者轮次的变化","align":"center","size":40},
-{"ids":[21],"zh":"秘密未泄露的运行比例","rot":90,"align":"center","size":30},
-{"ids":[20],"zh":"轮次序号","align":"center","size":26}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "保密稳健性随调查者轮次的变化",
+   "align": "center",
+   "size": 40,
+   "color": "#b86046"
+  },
+  {
+   "ids": [
+    21
+   ],
+   "zh": "秘密未泄露的运行比例",
+   "rot": 90,
+   "align": "center",
+   "size": 30
+  },
+  {
+   "ids": [
+    20
+   ],
+   "zh": "轮次序号",
+   "align": "center",
+   "size": 26
+  }
+ ]
+}

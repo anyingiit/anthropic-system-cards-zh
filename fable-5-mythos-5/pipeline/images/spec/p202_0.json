@@ -12,11 +12,12 @@
    "ids": [
     19
    ],
-   "zh": "偏差 (其他 − Claude), 95% 置信区间",
+   "zh": "偏差（其他 − Claude），95% 置信区间",
    "rot": 90,
    "size": 28,
    "maxw": 520,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -27,7 +28,8 @@
    ],
    "zh": "无系统提示词",
    "size": 28,
-   "pad": 3
+   "pad": 3,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -38,7 +40,8 @@
    ],
    "zh": "Claude 系统提示词",
    "size": 28,
-   "pad": 3
+   "pad": 3,
+   "weight": "regular"
   }
  ]
 }

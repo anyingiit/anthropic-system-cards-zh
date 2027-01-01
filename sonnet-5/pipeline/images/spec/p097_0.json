@@ -45,7 +45,8 @@
    "zh": "隐蔽率（%）",
    "size": 28,
    "color": "#141413",
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   }
  ]
 }

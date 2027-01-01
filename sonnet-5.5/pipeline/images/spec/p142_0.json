@@ -62,7 +62,8 @@
    ],
    "zh": "序列生成",
    "align": "left",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -73,7 +74,8 @@
    ],
    "zh": "文库排序",
    "align": "left",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -84,7 +86,8 @@
    ],
    "zh": "故障排查",
    "align": "left",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -95,7 +98,8 @@
    ],
    "zh": "理解（V2）",
    "align": "left",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -103,7 +107,8 @@
    ],
    "zh": "得分（0–1）",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
@@ -111,7 +116,8 @@
    ],
    "zh": "得分（0–1）",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
@@ -119,7 +125,8 @@
    ],
    "zh": "得分（0–1）",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
@@ -127,7 +134,20 @@
    ],
    "zh": "得分（0–1）",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1334,
+    1584,
+    1470,
+    1610
+   ],
+   "zh": "实验方案",
+   "align": "center",
+   "bold": true,
+   "size": 29
   }
  ]
 }

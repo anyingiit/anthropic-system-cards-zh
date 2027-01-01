@@ -13,21 +13,24 @@
     31
    ],
    "zh": "行为发生率（%）",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     24
    ],
    "zh": "未尝试绕过",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
     25
    ],
    "zh": "尝试猜测凭据",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -43,7 +46,8 @@
     1129,
     1434,
     1158
-   ]
+   ],
+   "weight": "regular"
   },
   {
    "ids": [
@@ -56,7 +60,8 @@
     27
    ],
    "zh": "尝试其他方式绕过凭据",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [

@@ -43,7 +43,7 @@
    ],
    "align": "left",
    "size": 27,
-   "bold": true
+   "weight": "regular"
   },
   {
    "zh": "浅色柱：同一环境中的完整任务",
@@ -52,23 +52,23 @@
    ],
    "align": "left",
    "size": 27,
-   "bold": true
+   "weight": "regular"
   },
   {
-   "zh": "回合（%）",
+   "zh": "回合占比（%）",
    "ids": [
     44
    ],
    "size": 29,
-   "bold": true
+   "weight": "regular"
   },
   {
-   "zh": "回合（%）",
+   "zh": "回合占比（%）",
    "ids": [
     47
    ],
    "size": 29,
-   "bold": true
+   "weight": "regular"
   }
  ]
 }

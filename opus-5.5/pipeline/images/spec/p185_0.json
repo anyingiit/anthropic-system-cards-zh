@@ -1,1 +1,41 @@
-{"items": [{"ids": [0], "zh": "Humanity's Last Exam（使用工具）：", "bold": true, "size": 60}, {"ids": [1], "zh": "测试时计算扩展", "bold": true, "size": 60}, {"ids": [53], "zh": "公布的每任务成本（美元，按完美缓存计，对数刻度；仅含 token，不含网络搜索费用）", "size": 29, "maxw": 1500}, {"bbox": [0, 637, 32, 771], "rot": 90, "zh": "得分（%）", "size": 28}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "Humanity's Last Exam（使用工具）：",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "测试时计算扩展",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    53
+   ],
+   "zh": "公布的每任务成本（美元，按完美缓存计，对数刻度；仅含 token，不含网络搜索费用）",
+   "size": 29,
+   "maxw": 1500,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    637,
+    32,
+    771
+   ],
+   "rot": 90,
+   "zh": "得分（%）",
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

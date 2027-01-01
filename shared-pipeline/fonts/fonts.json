@@ -30,44 +30,44 @@
  "NotoSansCJKSC.otf": {
   "source": "fonts-noto-cjk 1:20230817 NotoSansCJK-Regular.ttc（Noto Sans CJK SC）",
   "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
-  "bytes": 1001848,
-  "sha256": "6edb0f55e15b07d769d1ea5ea2f7f20c0c2f659b20c55be997161d344c39a41c",
-  "chars": 2221
+  "bytes": 1001544,
+  "sha256": "d7fd73ab7389fe72481de39a626bd4780ec1538e24f471a9abcf5cdf3edc10f9",
+  "chars": 2219
  },
  "NotoSansCJKSCBold.otf": {
   "source": "fonts-noto-cjk 1:20230817 NotoSansCJK-Bold.ttc（Noto Sans CJK SC）",
   "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
-  "bytes": 1025124,
-  "sha256": "434773fc089e41ea9857b93a0c0d6a5cc3ebcfb0b12ad85afb3431573e0e9146",
-  "chars": 2221
+  "bytes": 1024724,
+  "sha256": "7f4b2e5aaee13b632d358efbff0442fc0ac92d89df4793dd6538fea076b913ab",
+  "chars": 2219
  },
  "NotoSansCJKSCMedium.otf": {
   "source": "fonts-noto-cjk 1:20230817 NotoSansCJK-Medium.ttc（Noto Sans CJK SC）",
   "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
-  "bytes": 998356,
-  "sha256": "2c4becde0fc7d324d946d4b8a7fe86b613ed2778f6f93922a0e1b3e4e3fd7305",
-  "chars": 2221
+  "bytes": 997940,
+  "sha256": "7d2185743d1afdd32e9cb1ff824985e1810f0b093d4de47becffad6df76bd000",
+  "chars": 2219
  },
  "NotoSansMonoCJKSC.otf": {
   "source": "fonts-noto-cjk 1:20230817 NotoSansCJK-Regular.ttc（Noto Sans Mono CJK SC）",
   "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
-  "bytes": 994980,
-  "sha256": "af4317f8eec4eedcacbc5b44a5b5f35b1fffcff530e5350d9b1e365529a9ef6e",
-  "chars": 2221
+  "bytes": 994696,
+  "sha256": "654d82f34af19ef2df7e959e05f4190ddd6f107923a157e9674f34b3d587fd90",
+  "chars": 2219
  },
  "NotoSerifCJKSC.otf": {
   "source": "fonts-noto-cjk 1:20230817 NotoSerifCJK-Regular.ttc（Noto Serif CJK SC）",
   "version": "Version 2.002;hotconv 1.1.0;makeotfexe 2.6.0",
-  "bytes": 1370648,
-  "sha256": "8fe59c70867a83bd3454b21e8c42f2c92432fa5317cc6f459a7eb274b60aca07",
-  "chars": 2221
+  "bytes": 1370184,
+  "sha256": "369d07d03a4cd3b21b9c6f63fa0a5752fb5725942751f11fdf6a6a1f6379b0eb",
+  "chars": 2219
  },
  "NotoSerifCJKSCBold.otf": {
   "source": "fonts-noto-cjk 1:20230817 NotoSerifCJK-Bold.ttc（Noto Serif CJK SC）",
   "version": "Version 2.002;hotconv 1.1.0;makeotfexe 2.6.0",
-  "bytes": 1409236,
-  "sha256": "0c61edb2922f6e26876882587b2b88dc39a25384b0c1c7d0232539b95205bbb8",
-  "chars": 2221
+  "bytes": 1408652,
+  "sha256": "fed2b9b0e4daa48d9036162a42e0f940e63682b5c172ef4b88f1b81dd9550ac5",
+  "chars": 2219
  },
  "Poppins-Medium.ttf": {
   "source": "opus-5.5/pipeline/fonts/Poppins-Medium.ttf",

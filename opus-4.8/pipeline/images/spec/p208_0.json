@@ -7,17 +7,18 @@
     1276,
     67
    ],
-   "zh": "DRACO 归一化分数",
+   "zh": "DRACO 归一化得分",
    "color": "#b86046",
    "size": 42,
    "pad": 4,
-   "maxw": 700
+   "maxw": 700,
+   "weight": "regular"
   },
   {
    "ids": [
     14
    ],
-   "zh": "归一化分数",
+   "zh": "归一化得分",
    "rot": 90,
    "color": "#141413",
    "size": 36,

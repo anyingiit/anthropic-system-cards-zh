@@ -1,0 +1,342 @@
+{
+ "items": [
+  {
+   "bbox": [
+    322,
+    15,
+    983,
+    42
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 25,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "黑盒 RNA 序列设计：上下文内迭代"
+  },
+  {
+   "bbox": [
+    38,
+    154,
+    57,
+    307
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 16,
+   "maxw": 1900,
+   "zh": "设计得分（最佳）"
+  },
+  {
+   "bbox": [
+    38,
+    548,
+    57,
+    738
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 16,
+   "maxw": 1900,
+   "zh": "设计得分（中位数）"
+  },
+  {
+   "bbox": [
+    421,
+    145,
+    439,
+    316
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 16,
+   "maxw": 1900,
+   "zh": "预测得分（全部）"
+  },
+  {
+   "bbox": [
+    423,
+    553,
+    442,
+    733
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 16,
+   "maxw": 1900,
+   "zh": "预测得分（头部）"
+  },
+  {
+   "bbox": [
+    784,
+    145,
+    802,
+    316
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 16,
+   "maxw": 1900,
+   "zh": "预测得分（全部）"
+  },
+  {
+   "bbox": [
+    786,
+    553,
+    805,
+    733
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 16,
+   "maxw": 1900,
+   "zh": "预测得分（头部）"
+  },
+  {
+   "bbox": [
+    989,
+    440,
+    1142,
+    459
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 16,
+   "maxw": 1900,
+   "zh": "设计得分（最佳）"
+  },
+  {
+   "bbox": [
+    971,
+    853,
+    1161,
+    872
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 16,
+   "maxw": 1900,
+   "zh": "设计得分（中位数）"
+  },
+  {
+   "bbox": [
+    1006,
+    954,
+    1081,
+    970
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    1001,
+    954,
+    1076,
+    970
+   ],
+   "rot": 0,
+   "align": "left",
+   "size": 15,
+   "maxw": 1900,
+   "zh": "（有先验）",
+   "keep": [
+    [
+     966,
+     950,
+     1003,
+     975
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    1200,
+    953,
+    1275,
+    969
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    1195,
+    953,
+    1270,
+    969
+   ],
+   "rot": 0,
+   "align": "left",
+   "size": 15,
+   "maxw": 1900,
+   "zh": "（有先验）",
+   "keep": [
+    [
+     1160,
+     949,
+     1197,
+     974
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    10,
+    824,
+    270,
+    985
+   ],
+   "rot": 0,
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    395,
+    824,
+    640,
+    985
+   ],
+   "rot": 0,
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    109,
+    827,
+    125,
+    980
+   ],
+   "rot": 90,
+   "align": "right",
+   "zh": "Mythos Preview",
+   "size": 14,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  },
+  {
+   "bbox": [
+    151,
+    827,
+    167,
+    980
+   ],
+   "rot": 90,
+   "align": "right",
+   "zh": "Mythos Preview\n（有先验）",
+   "size": 14,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  },
+  {
+   "bbox": [
+    194,
+    827,
+    210,
+    980
+   ],
+   "rot": 90,
+   "align": "right",
+   "zh": "Opus 4.8",
+   "size": 14,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  },
+  {
+   "bbox": [
+    236,
+    827,
+    252,
+    980
+   ],
+   "rot": 90,
+   "align": "right",
+   "zh": "Opus 4.8\n（有先验）",
+   "size": 14,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  },
+  {
+   "bbox": [
+    503,
+    827,
+    519,
+    980
+   ],
+   "rot": 90,
+   "align": "right",
+   "zh": "Mythos Preview",
+   "size": 14,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  },
+  {
+   "bbox": [
+    536,
+    827,
+    552,
+    980
+   ],
+   "rot": 90,
+   "align": "right",
+   "zh": "Mythos Preview\n（有先验）",
+   "size": 14,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  },
+  {
+   "bbox": [
+    570,
+    827,
+    586,
+    980
+   ],
+   "rot": 90,
+   "align": "right",
+   "zh": "Opus 4.8",
+   "size": 14,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  },
+  {
+   "bbox": [
+    604,
+    827,
+    620,
+    980
+   ],
+   "rot": 90,
+   "align": "right",
+   "zh": "Opus 4.8\n（有先验）",
+   "size": 14,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#6b6b6b",
+   "pad": 0,
+   "maxw": 300
+  }
+ ]
+}

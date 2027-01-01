@@ -1,7 +1,7 @@
 """Copy a card's deliverables + pipeline files into the repo checkout. usage: assemble_repo.py <repo_dir> <key>... ; 'shared' copies shared-pipeline/"""
 import sys, os, shutil, glob, json
 R = sys.argv[1]
-DIRS = {'haiku55': 'haiku-5.5', 'sonnet55': 'sonnet-5.5', 'fable51-mythos51': 'fable-5.1-mythos-5.1', 'mythos-preview': 'mythos-preview',
+DIRS = {'opus55': 'opus-5.5', 'haiku55': 'haiku-5.5', 'sonnet55': 'sonnet-5.5', 'fable51-mythos51': 'fable-5.1-mythos-5.1', 'mythos-preview': 'mythos-preview',
         'opus5': 'opus-5', 'sonnet5': 'sonnet-5', 'opus48': 'opus-4.8', 'opus47': 'opus-4.7', 'fable5-mythos5': 'fable-5-mythos-5', 'opus56-sonnet56': 'opus-5.6-sonnet-5.6'}
 S = '/mnt/project-files/shared-zh'
 def cp(src, dst):
@@ -26,7 +26,7 @@ for K in sys.argv[2:]:
     cp(f'{O}/md', f'{D}/md')
     for f in glob.glob(f'{O}/*翻译资源包.zip'): cp(f, f'{D}/section-2.2/{os.path.basename(f)}')
     P = f'{D}/pipeline'
-    for f in ['units.json', 'excluded.json', 'chapter_of.json', 'notes.json', 'retoc.json']:
+    for f in ['units.json', 'excluded.json', 'chapter_of.json', 'notes.json', 'notes_extra.json', 'retoc.json']:
         if os.path.exists(f'{W}/{f}'): cp(f'{W}/{f}', f'{P}/data/{f}')
     for d, t in [('trans', 'translations'), ('review', 'review'), ('final', 'final_pass'), ('qa', 'qa'), ('images/spec', 'images/spec'),
                  ('layout.d', 'layout_fixes/layout.d'), ('render_overrides.d', 'layout_fixes/render_overrides.d'), ('redact.d', 'layout_fixes/redact.d')]:

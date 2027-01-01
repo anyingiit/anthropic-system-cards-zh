@@ -1,1 +1,41 @@
-{"items": [{"ids": [0], "zh": "ArxivMath（使用工具）：", "bold": true, "size": 60}, {"ids": [1], "zh": "测试时计算扩展", "bold": true, "size": 60}, {"ids": [47], "zh": "公布的每任务成本（美元，按完美缓存计，对数刻度；仅含 token）", "size": 29, "maxw": 1500}, {"bbox": [0, 665, 32, 799], "rot": 90, "zh": "得分（%）", "size": 28}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "ArxivMath（使用工具）：",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "测试时计算扩展",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    47
+   ],
+   "zh": "公布的每任务成本（美元，按完美缓存计，对数刻度；仅含 token）",
+   "size": 29,
+   "maxw": 1500,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    665,
+    32,
+    799
+   ],
+   "rot": 90,
+   "zh": "得分（%）",
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

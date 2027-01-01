@@ -1,6 +1,40 @@
-{"items":[
-{"ids":[1],"zh":"2026年6月题集","align":"center"},
-{"bbox":[0,596,29,790],"rot":90,"zh":"准确率（%）","align":"center"},
-{"ids":[30],"zh":"（不使用工具）","align":"center"},
-{"ids":[31],"zh":"（使用工具）","align":"center"}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    1
+   ],
+   "zh": "2026 年 6 月题集",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    596,
+    29,
+    790
+   ],
+   "rot": 90,
+   "zh": "准确率（%）",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    30
+   ],
+   "zh": "（不使用工具）",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    31
+   ],
+   "zh": "（使用工具）",
+   "align": "center",
+   "weight": "regular"
+  }
+ ]
+}

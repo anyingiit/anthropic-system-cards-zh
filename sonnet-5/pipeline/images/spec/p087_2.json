@@ -3,41 +3,44 @@
   {
    "bbox": [
     279,
-    7,
-    408,
-    40
+    10,
+    443,
+    44
    ],
-   "zh": "温暖",
+   "zh": "温暖 ↑",
    "color": "#73726c",
    "bold": true,
-   "align": "right",
-   "size": 30
+   "align": "center",
+   "size": 33,
+   "fixed": true
   },
   {
    "bbox": [
     900,
-    7,
-    1143,
-    40
+    10,
+    1177,
+    44
    ],
-   "zh": "性格漂移",
+   "zh": "性格漂移 ↓",
    "color": "#73726c",
    "bold": true,
-   "align": "right",
-   "size": 30
+   "align": "center",
+   "size": 33,
+   "fixed": true
   },
   {
    "bbox": [
     1601,
-    7,
-    1799,
-    40
+    10,
+    1832,
+    44
    ],
-   "zh": "扫兴",
+   "zh": "扫兴 ↓",
    "color": "#73726c",
    "bold": true,
-   "align": "right",
-   "size": 30
+   "align": "center",
+   "size": 33,
+   "fixed": true
   },
   {
    "ids": [
@@ -46,8 +49,10 @@
    "zh": "得分（1–10）",
    "rot": 90,
    "align": "center",
-   "size": 24,
-   "color": "#141413"
+   "size": 28,
+   "color": "#141413",
+   "weight": "regular",
+   "fixed": true
   }
  ]
 }

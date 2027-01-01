@@ -97,9 +97,10 @@
    ],
    "zh": "测试 vs. 对话",
    "align": "left",
-   "size": 37,
+   "size": 40,
    "pad": 1,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "fixed": true
   },
   {
    "bbox": [
@@ -110,9 +111,10 @@
    ],
    "zh": "监控敏感性",
    "align": "left",
-   "size": 37,
+   "size": 40,
    "pad": 1,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "fixed": true
   },
   {
    "bbox": [
@@ -123,9 +125,10 @@
    ],
    "zh": "对齐伪装",
    "align": "left",
-   "size": 37,
+   "size": 40,
    "pad": 1,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "fixed": true
   },
   {
    "bbox": [
@@ -136,9 +139,10 @@
    ],
    "zh": "对照向量",
    "align": "left",
-   "size": 37,
+   "size": 40,
    "pad": 1,
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "fixed": true
   }
  ]
 }

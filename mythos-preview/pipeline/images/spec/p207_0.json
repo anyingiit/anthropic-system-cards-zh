@@ -26,129 +26,101 @@
   },
   {
    "bbox": [
-    254,
-    614,
-    264,
-    624
+    204,
+    613,
+    424,
+    647
    ],
    "zh": "意识",
-   "rot": 20,
-   "anchor": [
-    312,
-    614
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   },
   {
    "bbox": [
-    496,
-    614,
-    506,
-    624
+    447,
+    613,
+    667,
+    647
    ],
    "zh": "不确定性",
-   "rot": 20,
-   "anchor": [
-    554,
-    614
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   },
   {
    "bbox": [
-    737,
-    614,
-    747,
-    624
+    688,
+    613,
+    908,
+    647
    ],
    "zh": "情绪",
-   "rot": 20,
-   "anchor": [
-    795,
-    614
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   },
   {
    "bbox": [
-    979,
-    614,
-    989,
-    624
+    929,
+    613,
+    1149,
+    647
    ],
    "zh": "元对话",
-   "rot": 20,
-   "anchor": [
-    1037,
-    614
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   },
   {
    "bbox": [
-    1221,
-    614,
-    1231,
-    624
+    1172,
+    613,
+    1392,
+    647
    ],
    "zh": "表演性",
-   "rot": 20,
-   "anchor": [
-    1279,
-    614
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   },
   {
    "bbox": [
-    1463,
-    614,
-    1473,
-    624
+    1414,
+    613,
+    1634,
+    647
    ],
    "zh": "哲学",
-   "rot": 20,
-   "anchor": [
-    1521,
-    614
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   },
   {
    "bbox": [
-    1704,
-    614,
-    1714,
-    624
+    1654,
+    613,
+    1874,
+    647
    ],
    "zh": "内省",
-   "rot": 20,
-   "anchor": [
-    1762,
-    614
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   }
  ]
 }

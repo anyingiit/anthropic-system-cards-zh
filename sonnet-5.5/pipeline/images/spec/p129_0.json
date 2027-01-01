@@ -1,7 +1,55 @@
-{"items":[
-{"ids":[0],"zh":"BenchCAD Vision2Code（1,000 个文件子集）","align":"center","bold":true},
-{"bbox":[366,178,512,207],"zh":"使用工具","align":"left","size":28},
-{"ids":[10],"zh":"不使用工具","align":"left","size":28},
-{"ids":[48],"zh":"每任务成本（美元，对数刻度）","align":"center","size":28},
-{"bbox":[0,718,27,862],"zh":"体素 IoU","rot":90,"align":"center","size":28}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "BenchCAD Vision2Code（1,000 个文件子集）",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "bbox": [
+    366,
+    178,
+    512,
+    207
+   ],
+   "zh": "使用工具",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    10
+   ],
+   "zh": "不使用工具",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    48
+   ],
+   "zh": "每任务成本（美元，对数刻度）",
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    718,
+    27,
+    862
+   ],
+   "zh": "体素 IoU",
+   "rot": 90,
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

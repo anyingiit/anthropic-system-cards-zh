@@ -21,7 +21,8 @@
     19
    ],
    "zh": "平均思维链长度（字符数，对数刻度）",
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
@@ -29,7 +30,8 @@
    ],
    "zh": "可控性（%）",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   }
  ]
 }

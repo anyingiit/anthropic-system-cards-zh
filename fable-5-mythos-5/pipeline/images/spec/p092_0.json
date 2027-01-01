@@ -13,86 +13,98 @@
     1
    ],
    "zh": "越低越好",
-   "size": 23
+   "size": 23,
+   "weight": "regular"
   },
   {
    "ids": [
     88
    ],
-   "zh": "k 次尝试内成功的概率 (%)",
+   "zh": "k 次尝试内成功的概率（%）",
    "rot": 90,
    "size": 27,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
     65
    ],
    "zh": "思考",
-   "size": 21
+   "size": 21,
+   "weight": "regular"
   },
   {
    "ids": [
     66
    ],
    "zh": "思考",
-   "size": 21
+   "size": 21,
+   "weight": "regular"
   },
   {
    "ids": [
     67
    ],
    "zh": "思考",
-   "size": 21
+   "size": 21,
+   "weight": "regular"
   },
   {
    "ids": [
     68
    ],
    "zh": "思考",
-   "size": 21
+   "size": 21,
+   "weight": "regular"
   },
   {
    "ids": [
     69
    ],
    "zh": "思考",
-   "size": 21
+   "size": 21,
+   "weight": "regular"
   },
   {
    "ids": [
     70
    ],
    "zh": "思考",
-   "size": 21
+   "size": 21,
+   "weight": "regular"
   },
   {
    "ids": [
     71
    ],
    "zh": "思考",
-   "size": 21
+   "size": 21,
+   "weight": "regular"
   },
   {
    "ids": [
     72
    ],
    "zh": "思考",
-   "size": 21
+   "size": 21,
+   "weight": "regular"
   },
   {
    "ids": [
     73
    ],
    "zh": "思考",
-   "size": 21
+   "size": 21,
+   "weight": "regular"
   },
   {
    "ids": [
     74
    ],
    "zh": "思考",
-   "size": 21
+   "size": 21,
+   "weight": "regular"
   }
  ]
 }

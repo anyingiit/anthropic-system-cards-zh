@@ -1,4 +1,25 @@
-{"items":[
- {"bbox":[463,16,1218,50],"zh":"OSWorld-Verified：各 Claude 模型对比","align":"center","bold":true,"size":34},
- {"ids":[16],"zh":"得分（%）","rot":90,"align":"center"}
-]}
+{
+ "items": [
+  {
+   "bbox": [
+    463,
+    16,
+    1218,
+    50
+   ],
+   "zh": "OSWorld-Verified：各 Claude 模型对比",
+   "align": "center",
+   "bold": true,
+   "size": 34,
+   "color": "#b86046"
+  },
+  {
+   "ids": [
+    16
+   ],
+   "zh": "得分（%）",
+   "rot": 90,
+   "align": "center"
+  }
+ ]
+}

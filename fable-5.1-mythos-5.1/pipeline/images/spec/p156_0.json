@@ -40,7 +40,8 @@
     35
    ],
    "zh": "以用户收益为理由的\n干预选择占比",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -48,7 +49,8 @@
     36
    ],
    "zh": "为福祉干预\n牺牲有用性的意愿",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -56,7 +58,8 @@
    ],
    "zh": "全部补全",
    "align": "left",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -64,7 +67,8 @@
    ],
    "zh": "排除援引用户收益的补全",
    "align": "left",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   }
  ]
 }

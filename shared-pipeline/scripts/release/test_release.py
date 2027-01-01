@@ -84,7 +84,7 @@ class Notice(unittest.TestCase):
             self.assertEqual(notice.html_note(SITE, card).count("<div"), 1)
 
     def test_who_translated_section_2_2(self):
-        site, card = self.card(tool="某工具")
+        site, card = self.card(status="separate", tool="某工具")
         self.assertIn("使用 某工具 另行翻译，**未经审校**", notice.md_note(site, card))
         site, card = self.card(status="english")
         for text in (notice.md_note(site, card), str(notice.items(site, card))):

@@ -1,5 +1,31 @@
-{"items":[
-{"ids":[0],"zh":"DRACO：测试时计算扩展","bold":true,"align":"center"},
-{"bbox":[0,590,30,736],"rot":90,"zh":"得分（%）"},
-{"ids":[52],"zh":"每任务公布成本（美元，完美缓存，对数刻度；仅计 token，不含网络搜索费用）","align":"center"}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "DRACO：测试时计算扩展",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "bbox": [
+    0,
+    590,
+    30,
+    736
+   ],
+   "rot": 90,
+   "zh": "得分（%）",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    52
+   ],
+   "zh": "每任务公布成本（美元，完美缓存，对数刻度；仅计 token，不含网络搜索费用）",
+   "align": "center",
+   "weight": "regular"
+  }
+ ]
+}

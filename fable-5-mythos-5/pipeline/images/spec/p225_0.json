@@ -19,7 +19,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -32,7 +33,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -45,7 +47,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -58,7 +61,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -71,7 +75,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -84,7 +89,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -97,7 +103,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -110,7 +117,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -123,7 +131,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -136,7 +145,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -149,7 +159,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -162,7 +173,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -175,7 +187,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -188,7 +201,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -201,7 +215,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -214,7 +229,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -227,7 +243,8 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -240,14 +257,16 @@
    "align": "right",
    "size": 30,
    "pad": 2,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "ids": [
     49
    ],
    "zh": "斯皮尔曼等级相关",
-   "size": 29
+   "size": 29,
+   "weight": "regular"
   }
  ]
 }

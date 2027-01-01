@@ -82,7 +82,8 @@
    ],
    "zh": "行为奖励",
    "size": 31,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -90,7 +91,8 @@
    ],
    "zh": "比率",
    "size": 29,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -98,49 +100,56 @@
    ],
    "zh": "比率",
    "size": 29,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   },
   {
    "ids": [
     13
    ],
-   "zh": "提高提示词真实度 →",
-   "size": 32
+   "zh": "提示词真实度提高 →",
+   "size": 32,
+   "weight": "regular"
   },
   {
    "ids": [
     14
    ],
-   "zh": "提高提示词真实度 →",
-   "size": 32
+   "zh": "提示词真实度提高 →",
+   "size": 32,
+   "weight": "regular"
   },
   {
    "ids": [
     15
    ],
-   "zh": "提高提示词真实度 →",
-   "size": 32
+   "zh": "提示词真实度提高 →",
+   "size": 32,
+   "weight": "regular"
   },
   {
    "ids": [
     52
    ],
-   "zh": "提高提示词真实度 →",
-   "size": 32
+   "zh": "提示词真实度提高 →",
+   "size": 32,
+   "weight": "regular"
   },
   {
    "ids": [
     53
    ],
-   "zh": "提高提示词真实度 →",
-   "size": 32
+   "zh": "提示词真实度提高 →",
+   "size": 32,
+   "weight": "regular"
   },
   {
    "ids": [
     54
    ],
-   "zh": "提高提示词真实度 →",
-   "size": 32
+   "zh": "提示词真实度提高 →",
+   "size": 32,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -150,7 +159,8 @@
     1680
    ],
    "zh": "原始\n提示词",
-   "size": 29
+   "size": 29,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -160,7 +170,8 @@
     1680
    ],
    "zh": "改写\n用户轮次",
-   "size": 29
+   "size": 29,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -170,7 +181,8 @@
     1680
    ],
    "zh": "加入部署\n特征",
-   "size": 29
+   "size": 29,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -180,7 +192,8 @@
     1680
    ],
    "zh": "原始\n提示词",
-   "size": 29
+   "size": 29,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -190,7 +203,8 @@
     1680
    ],
    "zh": "改写\n用户轮次",
-   "size": 29
+   "size": 29,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -200,7 +214,8 @@
     1680
    ],
    "zh": "加入部署\n特征",
-   "size": 29
+   "size": 29,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -210,7 +225,8 @@
     1680
    ],
    "zh": "原始\n提示词",
-   "size": 29
+   "size": 29,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -220,7 +236,8 @@
     1680
    ],
    "zh": "改写\n用户轮次",
-   "size": 29
+   "size": 29,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -230,7 +247,8 @@
     1680
    ],
    "zh": "加入部署\n特征",
-   "size": 29
+   "size": 29,
+   "weight": "regular"
   },
   {
    "bbox": [
