@@ -5,17 +5,21 @@
 set -euo pipefail
 sha="$1" pending="$2" notes="$3" dist="$4"
 
+# tag 在公开的那一刻由 GitHub 打在 main 最新的提交上，所以要确认它还是检查过的这个提交；不是就停下，由后面那次运行发布
+still_main() {
+  local head
+  head="$(gh api "repos/$GH_REPO/commits/main" --jq .sha)"
+  [ "$head" = "$sha" ] && return
+  echo "::notice::main 已有更新的提交 ${head:0:7}，剩下的从 $1 起由后面那次运行发布"
+  exit 0
+}
+
 publish_one() {
-  local slug="$1" tag="$2" name="$3" latest="$4" head tagged files
+  local slug="$1" tag="$2" name="$3" latest="$4" tagged files
   files=("$dist/$slug"/*)
   [ "${#files[@]}" -eq 4 ] || { echo "::error::$slug 应有 4 个附件，现在有 ${#files[@]} 个"; return 1; }
 
-  # tag 由 GitHub 在 main 最新的提交上打，所以先确认它就是检查过的这个提交；不是的话由后面那次运行发布
-  head="$(gh api "repos/$GH_REPO/commits/main" --jq .sha)"
-  if [ "$head" != "$sha" ]; then
-    echo "::notice::main 已有更新的提交 ${head:0:7}，剩下的从 $tag 起由后面那次运行发布"
-    exit 0
-  fi
+  still_main "$tag"
 
   # 上次运行中断留下的草稿：只清理本工作流自己建的
   gh api --paginate "repos/$GH_REPO/releases?per_page=100" \
@@ -26,6 +30,7 @@ publish_one() {
   done < "$RUNNER_TEMP/drafts"
 
   gh release create "$tag" --draft --title "$name" --notes-file "$notes/$slug.md" "${files[@]}"
+  still_main "$tag"  # 传附件要一会儿，公开前再看一次；留下的草稿由后面那次运行清掉
   gh release edit "$tag" --draft=false --latest="$latest"
 
   tagged="$(gh api "repos/$GH_REPO/git/ref/tags/$tag" --jq .object.sha)"

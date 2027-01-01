@@ -136,11 +136,12 @@ class Publish(unittest.TestCase):
     GH = """#!/usr/bin/env python3
 import os, sys
 a = sys.argv[1:]
+moved = os.environ["MOVED"] and "release create" in open(os.environ["LOG"]).read()
 open(os.environ["LOG"], "a").write(" ".join(a) + "\\n")
-if "commits/main" in " ".join(a) or "git/ref/tags" in " ".join(a): print(os.environ["HEAD"])
+if "commits/main" in " ".join(a) or "git/ref/tags" in " ".join(a): print(os.environ["MOVED"] if moved else os.environ["HEAD"])
 """
 
-    def run_it(self, head, files=4):
+    def run_it(self, head, files=4, moved=""):
         with tempfile.TemporaryDirectory() as tmp:
             def put(path, text=""):
                 os.makedirs(os.path.dirname(os.path.join(tmp, path)), exist_ok=True)
@@ -153,7 +154,7 @@ if "commits/main" in " ".join(a) or "git/ref/tags" in " ".join(a): print(os.envi
             for s in "ab":
                 for i in range(files):
                     put(f"dist/{s}/f{i}")
-            env = {**os.environ, "PATH": f"{tmp}/bin:{os.environ['PATH']}", "LOG": f"{tmp}/log", "HEAD": head, "GH_REPO": "o/r", "RUNNER_TEMP": tmp}
+            env = {**os.environ, "PATH": f"{tmp}/bin:{os.environ['PATH']}", "LOG": f"{tmp}/log", "HEAD": head, "MOVED": moved, "GH_REPO": "o/r", "RUNNER_TEMP": tmp}
             r = subprocess.run(["bash", os.path.join(HERE, "publish.sh"), A, f"{tmp}/pending.json", f"{tmp}/notes", f"{tmp}/dist"], env=env, capture_output=True, text=True)
             return r, [l for l in cards.read(tmp, "log").split("\n") if l.startswith("release")]
 
@@ -167,6 +168,8 @@ if "commits/main" in " ".join(a) or "git/ref/tags" in " ".join(a): print(os.envi
     def test_main_moved_or_files_missing(self):
         r, log = self.run_it(B)
         self.assertEqual((r.returncode, log), (0, []))
+        r, log = self.run_it(A, moved=B)  # 传附件时 main 有了新提交：只留草稿，不公开
+        self.assertEqual((r.returncode, [l.split()[1] for l in log]), (0, ["create"]))
         r, log = self.run_it(A, files=3)
         self.assertEqual((r.returncode != 0, log), (True, []))
 
