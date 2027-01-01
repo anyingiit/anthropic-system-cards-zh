@@ -145,7 +145,7 @@ for b in grouped:
         prev_h = None
     if k.startswith('h') and k[1:].isdigit():
         lines += ['', '#' * (int(k[1]) + 1) + ' ' + t.strip('*'), '']
-        if re.match(r'^2\.2 ', re.sub(r'<[^>]+>', '', t.strip('*'))):
+        if M['note22'] and re.match(r'^2\.2 ', re.sub(r'<[^>]+>', '', t.strip('*'))):
             lines += ['> **译注：**' + M['note22'], '']
     elif k == 'li':
         mk = b['u'].get('marker') or '●'

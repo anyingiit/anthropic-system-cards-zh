@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00305	low	gloss		(not changed)	LLM gloss repeats u00270
+u00309	low	readability	即使其中许多思路已有部分内容发表过	尽管其中许多思路已有部分内容发表过	"even though" states a fact; 即使 reads hypothetical
+u00309	low	readability	尽管如此，这些结果	不过，这些结果	avoids repeated 尽管

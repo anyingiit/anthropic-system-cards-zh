@@ -11,7 +11,7 @@ Anthropic 每发布一个模型，会同时发布一份系统卡（System Card�
 
 | 系统卡 | 原版发布日期 | 页数 | 译文版本 | 说明 |
 |---|---|---|---|---|
-| [Claude Opus 5.6 and Sonnet 5.6 System Card](opus-5.6-sonnet-5.6/) | 2026 年 12 月 21 日 | 276 | [v1.0.0](opus-5.6-sonnet-5.6/CHANGELOG.md) | 2.2 节保留英文 |
+| [Claude Opus 5.6 and Sonnet 5.6 System Card](opus-5.6-sonnet-5.6/) | 2026 年 12 月 21 日 | 276 | [v1.0.0](opus-5.6-sonnet-5.6/CHANGELOG.md) | 全书由 Claude 翻译，含 2.2 节 |
 | [Claude Haiku 5.5 System Card](haiku-5.5/) | 2026 年 10 月 7 日 | 144 | [v1.0.0](haiku-5.5/CHANGELOG.md) | 2.2 节由项目发起人另行翻译 |
 | [Claude Sonnet 5.5 System Card](sonnet-5.5/) | 2026 年 9 月 28 日 | 148 | [v1.0.0](sonnet-5.5/CHANGELOG.md) | 2.2 节由项目发起人另行翻译 |
 | [Claude Opus 5.5 System Card](opus-5.5/) | 2026 年 9 月 22 日 | 230 | [v1.0.0](opus-5.5/CHANGELOG.md) | 2.2 节由项目发起人使用 GPT-6 Astra 另行翻译 |
@@ -31,7 +31,7 @@ Anthropic 每发布一个模型，会同时发布一份系统卡（System Card�
 
 ## 已知限制
 
-- **2.2 节（化学与生物风险评估）没有经过审校。** 这一节会触发 Claude 的安全机制，Claude 无法翻译，由项目发起人另行翻译；最新的 Opus 5.6 与 Sonnet 5.6 系统卡暂时保留英文。阅读时请对照英文原版。
+- **除 Opus 5.6 与 Sonnet 5.6 外，各卡的 2.2 节（化学与生物风险评估）没有经过审校。** 翻译这些卡时，这一节会触发 Claude 的安全机制，Claude 无法翻译，由项目发起人另行翻译。阅读时请对照英文原版。
 - PDF 的页码和图表位置与原版一一对应。中文比英文短，所以不少页面段落之间留有空白。
 - 文中指向其他章节的链接大多丢失，不能点击；外部链接保留。
 

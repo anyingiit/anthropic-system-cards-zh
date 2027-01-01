@@ -90,6 +90,10 @@ class Notice(unittest.TestCase):
         for text in (notice.md_note(site, card), str(notice.items(site, card))):
             self.assertIn("保留英文原文", text)
             self.assertNotIn("另行翻译", text)
+        site, card = self.card(status="claude")
+        for text in (notice.md_note(site, card), str(notice.items(site, card))):
+            self.assertNotIn("2.2 节", text)
+            self.assertNotIn("保留英文的部分", text)
         site, card = self.card(status="?")
         with self.assertRaises(cards.Problem):
             notice.md_note(site, card)

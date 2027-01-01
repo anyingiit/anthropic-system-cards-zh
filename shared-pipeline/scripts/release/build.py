@@ -183,7 +183,8 @@ def cover_pages(site, slug):
     """首页（标题、版本、声明、目录）和末页（声明），返回 PDF 字节。目录先写成占位网址，拼好后改成页内跳转"""
     card = site["cards"][slug]
     src = card["source"]
-    first22 = card["translation"]["section_2_2"]["pages"][0]
+    s22 = card["translation"]["section_2_2"]
+    first22 = 0 if s22["status"] == "claude" else s22["pages"][0]  # 0：目录里不标 2.2 节
     toc = chapters(read(ROOT, card["files"]["md"]["path"]))
     doc = pymupdf.open()
     sheet = Sheet(doc)

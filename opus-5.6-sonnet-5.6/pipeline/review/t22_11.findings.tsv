@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00374	low	readability	资源充足的团队为开发……而原本需要的世界顶尖专家	资源充足的团队在开发……时原本需要的世界顶尖专家	awkward clause
+u00380	low	readability	曾使我们得出结论、认为早期前沿模型未达到 CB-2	曾使我们断定早期前沿模型未达到 CB-2	double verb
+u00380	low	readability	提供专家级的故障排查建议或能力提升	提供专家级的故障排查建议或带来能力提升	verb does not fit the second object

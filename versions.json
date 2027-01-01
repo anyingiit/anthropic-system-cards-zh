@@ -20,7 +20,7 @@
         "model": "Claude",
         "section_2_2": {
           "pages": [16, 30],
-          "status": "english",
+          "status": "claude",
           "tool": null
         },
         "scattered": {
@@ -32,18 +32,18 @@
       "files": {
         "pdf": {
           "path": "opus-5.6-sonnet-5.6/Claude_Opus_5.6_与_Sonnet_5.6_系统卡_中文.pdf",
-          "bytes": 39036310,
-          "sha256": "2f6fef4b96005f294e7586d31729fec570b907f90c09d92108da51d926073257"
+          "bytes": 39314001,
+          "sha256": "c4d8b0ceb86998369f608deadfcbf18a24562d0e06a5b12ec854fc585d763924"
         },
         "html": {
           "path": "opus-5.6-sonnet-5.6/Claude_Opus_5.6_与_Sonnet_5.6_系统卡_中文.html",
-          "bytes": 8269661,
-          "sha256": "ff7d861c36e36a1ce43832a21c30a7741558c68ba0c985f0b354a9c86e536e2a"
+          "bytes": 8236746,
+          "sha256": "e475244b63bf7b0e6f0a78c40eb380e8214f9c01c06e0d576471b9aa7cc118dd"
         },
         "md": {
           "path": "opus-5.6-sonnet-5.6/md/Claude_Opus_5.6_与_Sonnet_5.6_系统卡_中文.md",
-          "bytes": 479327,
-          "sha256": "56bfe82d4172630d40452c537564b79c4f22c69bfc1d9df3c2dfedde44c6f848"
+          "bytes": 477126,
+          "sha256": "2a6608859d65a2582be1bd1c9cb820421a6b32bd2c6c2f0b02fa913fc070375d"
         }
       }
     },
@@ -373,13 +373,13 @@
         },
         "html": {
           "path": "opus-4.8/Claude_Opus_4.8_系统卡_中文.html",
-          "bytes": 6469477,
-          "sha256": "a03be9052c36404e43249176f1442c98fd27e5fa4469039ec34018f35576f122"
+          "bytes": 6469485,
+          "sha256": "421917062379cee960cf12eaf6d01bc0b42478d57dc17caaab668888e057adc0"
         },
         "md": {
           "path": "opus-4.8/md/Claude_Opus_4.8_系统卡_中文.md",
-          "bytes": 404599,
-          "sha256": "fd249a69e879169c64c7824c144762b254c920ed6bcf11e5300cf76fe6ef4f44"
+          "bytes": 404555,
+          "sha256": "d64e852f914ef26f61f3fe8290d8875f5b14e0b554e1eb3e91e51c2e7666627e"
         }
       }
     },

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00304	medium	terminology	有益红队测试	有益红队演练	same activity as u00266/u00269; one rendering
+u00305	medium	terminology	Claude Fable 5.1 和 Claude Mythos 5.1 系统卡; Claude Fable 5.2 和 Claude Mythos 5.2 系统卡	Claude Fable 5.1 与 Claude Mythos 5.1 系统卡; Claude Fable 5.2 与 Claude Mythos 5.2 系统卡	card title form used in the rest of the card
+u00309	low	readability	尽管如此……尽管其中	尽管如此……即使其中	repeated connective

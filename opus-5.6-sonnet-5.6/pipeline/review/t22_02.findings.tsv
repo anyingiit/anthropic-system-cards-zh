@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00266	low	readability	系统卡的本节	本系统卡的这一节	"this section of the system card"; original word order was awkward
+u00267	low	readability	我们讨论我们完整评估组合	我们讨论完整评估组合	repeated pronoun
+u00270	medium	terminology	稻瘟病真菌	稻瘟病菌	same English term "rice blast fungus" rendered two ways (see u00305)
+u00270	low	readability	开发缓解	开发防治	collocation; aligned with u00305
+u00275	low	readability	开始开发用于评估……的能力的评估	开始开发相关评估，以衡量……的能力	nested modifiers, "evaluate" twice

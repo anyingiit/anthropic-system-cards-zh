@@ -1,0 +1,20 @@
+{
+ "items": [
+  {
+   "bbox": [
+    480,
+    8,
+    1521,
+    77
+   ],
+   "zh": "黑盒 RNA 序列设计",
+   "size": 62,
+   "color": "#141413",
+   "align": "center",
+   "rot": 0,
+   "bold": true,
+   "maxw": 1900,
+   "pad": 3
+  }
+ ]
+}

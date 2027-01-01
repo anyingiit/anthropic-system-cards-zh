@@ -4,4 +4,4 @@
 
 ## [1.0.0] - 2027-01-01
 
-译文首版：PDF、HTML、Markdown 三个版本，2.2 节暂时保留英文，翻译方式和已知局限见本目录的 [README](README.md)。
+译文首版：PDF、HTML、Markdown 三个版本，含 2.2 节，翻译方式和已知局限见本目录的 [README](README.md)。

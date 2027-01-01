@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00368	low	readability	对于 413 个动作中的 80%，Opus 5.6 标注的起始时间与人类标签相差在五秒以内	共有 413 个动作，Opus 5.6 对其中 80% 的动作所标注的起始时间与人类标签相差不超过五秒	hard to parse
+u00372	medium	terminology	条形表示五次运行（圆点）	条表示五次运行（点）	binding note: bars → 条; points → 点 as in the other captions

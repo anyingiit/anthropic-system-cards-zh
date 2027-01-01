@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00360	medium	terminology	值得注意的能力的基准	显著能力基准	fixed term
+u00360	low	consistency	并列分数	并列得分	score → 得分 throughout these batches
+u00361	low	readability	0.53 的斯皮尔曼相关系数	斯皮尔曼相关系数 0.53	English word order
+u00366	medium	omission	能力更强的模型	我们能力更强的模型	dropped “our”

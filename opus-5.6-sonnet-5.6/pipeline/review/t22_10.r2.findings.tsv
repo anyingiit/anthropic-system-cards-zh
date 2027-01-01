@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00372	low	readability	没有模型在不看视频的情况下找到原因	在没有视频的情况下，没有任何模型找出原因	ambiguous negation
