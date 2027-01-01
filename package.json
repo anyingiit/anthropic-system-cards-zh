@@ -1,0 +1,11 @@
+{
+  "name": "anthropic-system-cards-zh-checks",
+  "private": true,
+  "description": "译文 HTML 的浏览器检查（shared-pipeline/checks）。playwright 版本与 CI 镜像一致",
+  "scripts": {
+    "test": "node --test shared-pipeline/checks/check_overlap.test.js"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

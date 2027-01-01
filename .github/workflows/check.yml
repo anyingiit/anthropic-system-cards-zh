@@ -1,0 +1,37 @@
+# 译文 HTML 的浏览器检查：文字重叠（shared-pipeline/checks/check_overlap.js，回归测试 check_overlap.test.js）。
+# 在 Playwright 官方镜像里运行（按 digest 锁定，与博客仓库 leo-blog 的 CI 是同一个镜像）：浏览器版本固定；
+# 字体用仓库里的 shared-pipeline/checks/fonts，不用镜像或本机装的字体，所以本地和 CI 结果一致。
+name: Check
+
+on:
+  push:
+    branches: [main]
+    paths: ["*/*.html", "shared-pipeline/checks/**", "package*.json", ".github/workflows/check.yml"]
+  pull_request:
+    branches: [main]
+    paths: ["*/*.html", "shared-pipeline/checks/**", "package*.json", ".github/workflows/check.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  overlap:
+    name: Text overlap (Chromium + WebKit)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    container:
+      image: mcr.microsoft.com/playwright:v1.63.0-noble@sha256:eff16c30e6f3f4af0a03fa4b706120d5e9b0891c344a27d64559aff5900a4a27
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - run: npm ci
+
+      - name: Run overlap checks
+        run: npm test
