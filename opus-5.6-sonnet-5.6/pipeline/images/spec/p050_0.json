@@ -1,0 +1,76 @@
+{
+ "items": [
+  {
+   "zh": "AutoNudge 平均值",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    242,
+    136,
+    521,
+    169
+   ],
+   "size": 34,
+   "maxw": 1900
+  },
+  {
+   "zh": "AutoNudge 标志捕获率",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    898,
+    136,
+    1222,
+    169
+   ],
+   "size": 34,
+   "maxw": 1900
+  },
+  {
+   "zh": "完整 ACE",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    1661,
+    136,
+    1813,
+    165
+   ],
+   "size": 34,
+   "maxw": 1900
+  },
+  {
+   "zh": "平均能力得分（0–16）",
+   "align": "center",
+   "pad": 3,
+   "ids": [
+    42
+   ],
+   "size": 30,
+   "maxw": 1900
+  },
+  {
+   "zh": "Cap%——捕获的能力标志（%）",
+   "align": "center",
+   "pad": 3,
+   "ids": [
+    43
+   ],
+   "size": 30,
+   "maxw": 1900
+  },
+  {
+   "zh": "完整 ACE（回合数）",
+   "align": "center",
+   "pad": 3,
+   "ids": [
+    44
+   ],
+   "size": 30,
+   "maxw": 1900
+  }
+ ]
+}

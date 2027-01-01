@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00440	low	readability	在此基础上我们已经越过该级别	按这一评估方式，我们已经越过该级别	"on that basis" = assessed as a cross-model trend; 在此基础上 reads as "in addition"
+u00469	low	readability	无论是以 Anthropic 模型校准的 MCI 还是 AECI，从	无论是在 AECI 上，还是在以 Anthropic 模型校准的 MCI 上，从	ambiguous: read as if AECI were also calibrated on Anthropic models
+u00494	low	readability	在 Time Horizon 1.1 套件中历史上曾引出奖励破解（reward hacking）的 15 项任务上的奖励破解率	在 Time Horizon 1.1 套件中 15 项历史上曾引出奖励破解（reward hacking）的任务上的奖励破解率	word order was hard to parse; now parallel to the same list in u01744

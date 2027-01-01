@@ -1,0 +1,6 @@
+@@ u00227
+在预训练之后，每个模型都经过了大量的后训练和微调，使其成为行为符合 <a href="https://www.anthropic.com/constitution">Claude 宪法（constitution）</a>中所述价值观的助手。
+
+@@ u00245
+正如我们在 <a href="https://www.anthropic.com/dec-2026-aird-risk-update">2026 年 12 月 AI 研发风险更新（AI R&amp;D Risk Update）</a>第 3.1 节中所讨论的，我们对加快 AI 开发步伐的风险感到担忧，包括威胁行为者可能利用我们的模型来加速其自身 AI 进展的可能性。与 Fable 5.2 一样，我们调整了 Opus 5.6 和 Sonnet 5.6 的训练，以限制那些可能最直接加速 AI 开发的研究能力的提升。这些能力包括大语言模型（LLM）研究和加速器核函数优化。这些训练调整限制了模型在这些领域所掌握的知识，而没有显著影响其其他能力。
+

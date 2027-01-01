@@ -1,0 +1,11 @@
+id	severity	category	was	now	why
+u01442	medium	consistency	浅色条形	浅色条	binding: bars of a chart → 条 (浅色条/深色条)
+u01442	medium	consistency	深色条形	深色条	binding: bars of a chart → 条 (浅色条/深色条)
+u01459	medium	consistency	前代模型	以往模型	以往模型 is the majority rendering of "previous models" and the one used in s13 and 6.6; 前代模型 was used only in s12
+u01463	medium	consistency	前代模型	以往模型	以往模型 is the majority rendering of "previous models" and the one used in s13 and 6.6; 前代模型 was used only in s12
+u01465	medium	consistency	前代模型	以往模型	以往模型 is the majority rendering of "previous models" and the one used in s13 and 6.6; 前代模型 was used only in s12
+u01468	medium	consistency	前代模型	以往模型	以往模型 is the majority rendering of "previous models" and the one used in s13 and 6.6; 前代模型 was used only in s12
+u01477	medium	terminology	编码任务	编程任务	binding: coding as a capability/task → 编程, as in the 6.1 summary units
+u01479	medium	consistency	前代模型	以往模型	以往模型 is the majority rendering of "previous models" and the one used in s13 and 6.6; 前代模型 was used only in s12
+u01490	medium	terminology	一个不太可能的 token	一个低概率 token	binding: unlikely token → 低概率 token (same as 6.1 and the figure caption)
+u01490	low	gloss	自发未对齐</i>（spontaneous misalignment）	(unchanged)	English gloss already given earlier in chapter 6 (u01183); left for the final pass

@@ -1,0 +1,18 @@
+id	severity	category	was	now	why
+u01515	low	gloss	目标守护（goal-guarding）	(unchanged)	English gloss already given earlier in chapter 6 (u01185); left for the final pass
+u01547	medium	terminology	编码任务	编程任务	binding: coding as a capability/task → 编程, as in the 6.1 summary units
+u01549	medium	terminology	编码任务	编程任务	binding: coding as a capability/task → 编程, as in the 6.1 summary units
+u01549	medium	consistency	”的条形仅	”条仅	binding: bars of a chart → 条 (浅色条/深色条)
+u01551	medium	terminology	泄露答案	泄露的答案	glossary: leaked answer → 泄露的答案 (s12, 6.1 and half of s13 already use it)
+u01553	low	readability	Opus 5.6 有 27% 的情况打开了	Opus 5.6 在 27% 的情况下打开了	percentage read as the object of 有; 在 X% 的情况下 is the pattern used in s12
+u01553	medium	terminology	泄露答案	泄露的答案	glossary: leaked answer → 泄露的答案 (s12, 6.1 and half of s13 already use it)
+u01553	low	readability	仅有 4%	仅为 4%	goes with the rewording of the 27% clause
+u01557	low	readability	Sonnet 5.6 有 27% 的情况打开了	Sonnet 5.6 在 27% 的情况下打开了	percentage read as the object of 有; 在 X% 的情况下 is the pattern used in s12
+u01557	low	readability	仅有 9%	仅为 9%	goes with the rewording of the 27% clause
+u01558	medium	terminology	泄露答案	泄露的答案	glossary: leaked answer → 泄露的答案 (s12, 6.1 and half of s13 already use it)
+u01559	medium	terminology	泄露答案	泄露的答案	glossary: leaked answer → 泄露的答案 (s12, 6.1 and half of s13 already use it)
+u01561	low	gloss	“吞哨”（whistle-swallowing）	(unchanged)	English gloss already given earlier in chapter 6 (u01187); left for the final pass
+u01562	medium	terminology	编码工作	编程工作	binding: coding as a capability/task → 编程, as in the 6.1 summary units
+u01564	low	readability	其推理有 54% 的情况显示出	其推理在 54% 的情况下显示出	percentage read as the object of 有; 在 X% 的情况下 is the pattern used in s12
+u01565	low	readability	其推理有 32% 的情况显示出	其推理在 32% 的情况下显示出	percentage read as the object of 有; 在 X% 的情况下 is the pattern used in s12
+u01567	medium	consistency	较浅的条形	浅色条	binding: bars of a chart → 条 (浅色条/深色条)

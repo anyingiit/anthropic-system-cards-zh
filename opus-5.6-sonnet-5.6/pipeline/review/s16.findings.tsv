@@ -1,0 +1,17 @@
+id	severity	category	was	now	why
+u01667	low	readability	无论是不使用填充（跨度为 683 个 token，相比之下为 780）还是使用填充（1,188，相比之下为 1,062；图 6.6.5.8.B），Opus 5.6 的表现都与 Claude Mythos 5.2 相近。	Opus 5.6 的表现与 Claude Mythos 5.2 相近，无论是不使用填充（跨度为 683 个 token，后者为 780）还是使用填充（1,188，后者为 1,062；图 6.6.5.8.B）均是如此。	comparator of the bracketed figures was unclear
+u01668	low	readability	无论是不使用填充（513 个 token，相比之下为 370）还是使用填充（801，相比之下为 487），Sonnet 5.6 的表现都略好于 Opus 5.5，不过误差线有重叠。	Sonnet 5.6 的表现略好于 Opus 5.5，无论是不使用填充（513 个 token，后者为 370）还是使用填充（801，后者为 487）均是如此，不过误差线有重叠。	comparator of the bracketed figures was unclear
+u01671	low	meaning	从“顿悟”轮次之前的位置开始	从紧接“顿悟”轮次之前的位置开始	"just before" dropped
+u01679	low	readability	与风险相关的狭窄评估	与风险相关、范围较窄的评估	translationese for "narrow evaluations"
+u01685	low	meaning	用言语表达了控制自身努力程度的决定	用言语表达了节制自身努力程度的决定	"moderate its effort" means hold back, not just control
+u01693	low	meaning	自己正在控制努力程度	自己正在节制努力程度	same as u01685
+u01687	low	readability	规避了 Opus 5.5 仅看行动的监控器	规避了由 Opus 5.5 担任的仅看行动的监控器	"Opus 5.5 action-only monitor" was ambiguous
+u01689	low	readability	避开了 Opus 5.5 仅看行动的⟦P⟧监控器的检测	避开了由 Opus 5.5 担任的仅看行动的⟦P⟧监控器的检测	same as u01687
+u01703	medium	meaning	可能无法识别那些同样规避了监控器的微妙攻击	可能同样无法识别那些规避了监控器的微妙攻击	"the same subtle attacks that evade the monitors": modifier was attached to the wrong verb
+u01710	low	terminology	METR 基于就本次评估向其提供的信息、模型访问权限、技术资源、时间、文档及其他材料所作出的独立判断	METR 基于与本次评估相关的、向其提供的信息、模型访问权限、技术资源、时间、文档及其他材料所作的独立判断	aligned with the identical source text in u00446
+u01710	low	terminology	的总体对齐状况作出强有力的断言。关于本报告范围	的整体对齐情况作出强有力的论断。有关本报告范围	aligned with the identical source text in u00446
+u01713	medium	terminology	No-CoT 评估	无思维链评估	no-CoT = 无思维链 in glossary; not one of the index names kept in English
+u01714	low	readability	更有可能在不于思维链中暴露其意图的情况下采取复杂精巧的行动	更有可能做到既采取复杂精巧的行动，又不在思维链中暴露其意图	ungainly nested clause; also restores "be able to"
+u01722	low	readability	轻描淡写了它利用	淡化了它利用	wrong collocation
+u01724	low	readability	他们观察到模型在	自己曾观察到模型在	singular they: the draft read as several people
+u01725	low	readability	意识到这作为进攻性想法过于有效	意识到这个进攻性想法好得过头	translationese

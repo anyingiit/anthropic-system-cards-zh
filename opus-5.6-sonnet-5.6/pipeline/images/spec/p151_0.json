@@ -1,0 +1,6 @@
+{"items":[
+{"ids": [0], "zh": "模型回答中的新旧宪法", "bold": true, "size": 60},
+{"ids": [1], "zh": "依据了 2026 年 1 月版", "bold": true, "size": 32, "maxw": 700},
+{"ids": [2], "zh": "反映了更新版中的新内容", "bold": true, "size": 32, "maxw": 700},
+{"ids": [33], "zh": "回答占比（%）", "rot": 90, "size": 28, "pad": 2, "maxw": 700}
+]}

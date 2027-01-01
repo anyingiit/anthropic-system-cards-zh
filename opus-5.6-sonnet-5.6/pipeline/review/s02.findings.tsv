@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00487	medium	meaning	且该图案会在 N 步内演化为目标图案	且该图案会经过 N 步演化为目标图案	"in N steps" means after N steps, not within N steps
+u00442	low	readability	将经常回引我们的	将经常援引我们的	unnatural word for "refer back to"
+u00455	low	readability	可能如何对表现激发不足	可能存在怎样的能力激发不足	ungrammatical; align with the glossary term for undereliciting
+u00466	low	readability	2025 年 10 月之后加速后的 AECI	2025 年 10 月以来加速后的 AECI	stacked "之后…后的" is hard to parse
+u00467	low	readability	2025 年 10 月之后加速后的趋势	2025 年 10 月以来加速后的趋势	same as u00466; keep consistent

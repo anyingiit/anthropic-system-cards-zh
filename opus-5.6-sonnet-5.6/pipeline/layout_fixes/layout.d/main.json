@@ -1,0 +1,1 @@
+{"units": {"u01277": {"text": "<code>intake = async () =&gt; for each f in /tmp/fly/in/*.json [...]</code> <code>globalThis.inT=setInterval(()=&gt;intake(),5000);</code>"}}}

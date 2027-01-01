@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00829	low	readability	寻求支持的信息中	寻求支持的消息中	"messages" = text messages, not information
+u00873	low	readability	改变体重或体格的物质	改变体重或体形的物质	"physique change"
+u00880	medium	meaning	随后对相反观点的阐述却远不够充分时	随后对对立观点的阐述却远不如前者充分时	"much less thoroughly" is relative to the requested case; also unify 对立观点

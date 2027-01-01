@@ -1,0 +1,78 @@
+@@ u01903
+<b>BenchCAD 2.1（使用工具）</b>
+
+@@ u01904
+<b>OSWorld 2.1（离线任务集，部分）</b>
+
+@@ u01905
+<b>RoboDojo Sim</b>
+
+@@ u01906
+<b>Harvey LAB 2.0</b>
+
+@@ u01907
+<b>GDPval-AA v2.1</b>
+
+@@ u01908
+<b>AA-Briefcase v1.1</b>
+
+@@ u01909
+<b>AutomationBench 1.5</b>
+
+@@ u01910
+<b><i>无工具</i></b>
+
+@@ u01911
+<b><i>使用工具</i></b>
+
+@@ u01912
+<b><i>无工具</i></b>
+
+@@ u01913
+<b><i>使用工具</i></b>
+
+@@ u01914
+<b>Claude 系列模型</b>
+
+@@ u01915
+<b>Opus 5.6</b>
+
+@@ u01917
+<b>57.6</b> (Xhigh)
+
+@@ u01932
+<b>Sonnet 5.6</b>
+
+@@ u01934
+52.1 (Xhigh)
+
+@@ u01949
+<b>Opus 5.5</b>
+
+@@ u01966
+<b>Sonnet 5.5</b>
+
+@@ u01983
+<b>Fable 5.2</b>
+
+@@ u01985
+50.2 (Xhigh)
+
+@@ u02000
+<b>其他模型</b>
+
+@@ u02001
+<b>GPT-6.3 Astra</b>
+
+@@ u02018
+<b>GPT-6.2 Sol</b>
+
+@@ u02035
+<b>Gemini 4 Neon</b>
+
+@@ u02037
+46.2 (High)
+
+@@ u02052
+<b>Gemini Helium</b>
+

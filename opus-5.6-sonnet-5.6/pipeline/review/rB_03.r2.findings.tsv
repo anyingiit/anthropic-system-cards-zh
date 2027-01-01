@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00570	medium	consistency	较浅的柱形显示	浅色条显示	binding decision: bars → 条
+u00570	medium	consistency	较深的柱形显示	深色条显示	binding decision: bars → 条
+u00576	low	readability	系统性地选定目标、穿行移动，并适应	系统性地选定目标、在其中穿行，并适应	"navigating": 穿行移动 is redundant and stilted
+u00589	medium	consistency	y 轴在 0% 与 92% 之间有一处截断	y 轴在 0% 与 92% 之间有断裂	binding decision: y-axis break → 断裂

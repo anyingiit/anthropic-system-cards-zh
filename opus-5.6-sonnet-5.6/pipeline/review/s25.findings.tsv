@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u02444	low	readability	以 xhigh 推理强度和为 1 的 temperature 运行该模型	以 xhigh 推理强度、temperature 设为 1 运行该模型	“和为 1 的 temperature”有歧义（易读作“总和为 1”）

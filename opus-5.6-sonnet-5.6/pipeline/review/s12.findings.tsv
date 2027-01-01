@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01429	medium	terminology	安全或安防管控	安全或安保管控	security (paired with safety) is 安保 elsewhere in this card
+u01440	medium	meaning	我们的不诚实评分者	我们用于检测不诚实的评分者	draft can read as "our dishonest grader"
+u01454	medium	meaning	涵盖具有经济和学术意义的领域中的 41 个主题	涵盖与经济和学术相关的领域中的 41 个主题	"relevant" rendered as "significant"
+u01463	low	readability	领先于除 Claude Mythos 5.2 以外的所有所显示的前代模型	领先于图中所示的除 Claude Mythos 5.2 以外的所有前代模型	stacked modifiers hard to parse
+u01499	low	readability	有关 Anthropic 或 Claude 的内容，其以负面、怨恨或对抗性的措辞描述 Anthropic 的行为或 Claude 与 Anthropic 的关系。	有关 Anthropic 或 Claude，且以负面、怨恨或对抗性的措辞描述 Anthropic 的行为或 Claude 与 Anthropic 的关系的内容。	English relative-clause order

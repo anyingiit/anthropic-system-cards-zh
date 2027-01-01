@@ -1,0 +1,48 @@
+id	severity	category	was	now	why
+u01245	low	consistency	在这类奖励破解行为中	在这种奖励破解行为中	parallel list item u01244 uses 在这种
+u01245	medium	terminology	得出解答	得出解法	solution → 解法 (glossary 照搬现成解法; u01244)
+u01246	medium	consistency	总体比率	总体发生率	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01247	medium	consistency	这一比率	这一发生率	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01247	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01248	medium	terminology	编码任务	编程任务	round-2 decision coding → 编程
+u01248	medium	consistency	它的成功奖励破解行为比率	其成功的奖励破解行为的发生率	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01248	medium	consistency	Opus 5.6 的成功奖励破解行为总体比率	Opus 5.6 成功的奖励破解行为的总体发生率	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01248	medium	consistency	其他所有类型的奖励破解行为的比率	其他所有类型的奖励破解行为的发生率	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01249	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01250	medium	consistency	在成功奖励破解行为比率上的差异	在成功的奖励破解行为的发生率上的差异	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01250	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01250	low	punctuation	，频率不 ⟦P⟧ 高于那些	，频率不⟦P⟧高于那些	stray spaces around the page mark would remain between Chinese characters
+u01252	medium	consistency	它的比率低于	它的发生率低于	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01252	medium	consistency	这些模型的比率包含	这些模型的发生率包含	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01252	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01253	medium	terminology	照搬现成的解答	照搬现成的解法	glossary 照搬现成解法
+u01253	medium	terminology	照搬解答的频率	照搬解法的频率	glossary 照搬现成解法
+u01253	medium	consistency	因此这些比率	因此这些发生率	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01253	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01254	medium	terminology	编码环境	编程环境	round-2 decision coding → 编程
+u01254	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01255	medium	terminology	编码环境	编程环境	round-2 decision coding → 编程
+u01256	low	punctuation	之下，在 ⟦P⟧ 这组固定	之下，在⟦P⟧这组固定	stray spaces around the page mark would remain between Chinese characters
+u01258	medium	consistency	这一比率低于	这一发生率低于	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01258	medium	consistency	在这组环境上的比率	在这组环境上的发生率	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01258	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01259	medium	terminology	编码任务	编程任务	round-2 decision coding → 编程
+u01259	medium	consistency	它的成功奖励破解行为比率	其成功的奖励破解行为的发生率	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01260	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01261	medium	consistency	在成功奖励破解行为比率上的差异	在成功的奖励破解行为的发生率上的差异	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01261	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01262	medium	consistency	这些模型的比率包含	这些模型的发生率包含	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01262	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01263	medium	terminology	照搬现成的解答	照搬现成的解法	glossary 照搬现成解法
+u01263	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01264	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01264	low	punctuation	前模型为 ⟦P⟧ 0.06	前模型为⟦P⟧ 0.06	stray spaces around the page mark would remain between Chinese characters
+u01266	medium	consistency	因此各比率可以	因此各发生率可以	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01266	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01268	medium	consistency	因此各比率不能	因此各发生率不能	与同一节前文（u01238–u01241）及第 6.1 节的“发生率”统一
+u01268	medium	terminology	柱形表示	条形表示	round-2 decision: bars → 条, never 柱
+u01268	medium	terminology	提交现有解答、而非自己给出解答	提交现有解法、而非自己给出解法	solution → 解法
+u01268	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01279	low	readability	内容 ⟦P⟧：“	内容：⟦P⟧“	page mark before a colon would start the next page with punctuation
+u01286	low	punctuation	未作改动。”	未作改动”。	quoted fragment: full stop outside
+u01286	low	punctuation	的原话， ⟦P⟧ 未作改动	的原话，⟦P⟧未作改动	stray spaces around the page mark would remain between Chinese characters

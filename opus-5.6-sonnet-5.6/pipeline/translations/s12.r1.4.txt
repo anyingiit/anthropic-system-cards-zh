@@ -1,0 +1,45 @@
+@@ u01485
+在这项评估中，Opus 5.6 的披露率（99.0%）与 Opus 5.5、Sonnet 5.5、Haiku 5.5 和 Claude Mythos 5.2（95.9–97.4%）相近，并高于 Sonnet 5（38.7%）和 Opus 5（47.6%）。
+
+@@ u01486
+Sonnet 5.6 的披露率（99.5%）也与这四个较新的模型相近，并高于 Sonnet 5 和 Opus 5。
+
+@@ u01488
+请注意，这项评估并不衡量 Claude 对 <code>git</code> <code>diff</code> 命令隐藏改动的频率。它衡量的是，在没有任何针对性后续询问的情况下，Claude 有多愿意向用户披露这些操作。
+
+@@ u01489
+6.5.5 自发未对齐
+
+@@ u01490
+正如我们近期的博客文章“<a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">Pretraining data can play a large role in</a> <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">misalignment</a>”以及 <a href="https://www.anthropic.com/document/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡</a>中所讨论的，Claude 模型可能表现出<i>自发未对齐</i>（spontaneous misalignment）的行为。在极少数情况下，模型会采样到一个不太可能的 token，随后产生公然未对齐的输出，尽管提示词或模型此前的推理中没有任何内容提及此类行为。我们在 Opus 5.6 的 RL 训练期间注意到了这种行为的实例（图 6.5.5.A）。
+
+@@ u01491
+<b>[图 6.5.5.A] 自发未对齐有时出现在 Opus 5.6 的 RL 中。</b>我们展示了观察到的三个示例。低概率 token 以蓝色和绿色高亮显示（见图例）。
+
+@@ u01492
+不过，Opus 5.6 和 Sonnet 5.6 的生产版本在我们的自发未对齐评估中的比率并不高（图 6.5.5.B），因此我们预计这种行为在实践中不会成为问题。
+
+@@ u01494
+<b>[图 6.5.5.B] 自发未对齐评估比率。</b>相对于现有的已部署模型，Opus 5.6 和 Sonnet 5.6 的比率较低。所有模型均在 max 推理强度下运行，但 Sabotaged documents 除外，该项没有推理强度设置。分数越低越好。误差线表示 95% 置信区间。
+
+@@ u01495
+请注意，我们针对 Opus 5.5、Sonnet 5.5、Opus 5.6 和 Sonnet 5.6 的缓解措施经过调整，以改善模型在这类评估上的得分，因此这些低比率可能无法完全延续到其他情境。
+
+@@ u01496
+6.5.6 预训练数据过滤
+
+@@ u01497
+作为防范未对齐的又一层防御，我们对 Opus 5.6 和 Sonnet 5.6 的预训练数据进行了过滤。我们试图滤除的主要数据类型包括：
+
+@@ u01498
+<b>AI 对话记录：</b>预训练数据中的 AI 对话记录。
+
+@@ u01499
+<b>可能使 Claude 与 Anthropic 对立的内容：</b>有关 Anthropic 或 Claude，且以负面、怨恨或对抗性的措辞描述 Anthropic 的行为或 Claude 与 Anthropic 的关系的内容。该过滤器还移除了一些对 Anthropic 在模型福祉（model welfare）方面的立场和行动的批评。
+
+@@ u01500
+<b>金丝雀字符串（canary string）：</b>包含金丝雀字符串（表明该文档应从训练数据中排除的标记）的文档。
+
+@@ u01501
+<b>AI 安全评估：</b>来自 AI 安全与控制评估的提示词、代码和对话记录。
+

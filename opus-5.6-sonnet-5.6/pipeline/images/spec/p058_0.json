@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "zh": "网络安全覆盖率评估：总体召回率",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "ids": [
+    0
+   ],
+   "size": 70,
+   "maxw": 1900
+  },
+  {
+   "zh": "总体召回率（%）",
+   "align": "center",
+   "pad": 3,
+   "ids": [
+    18
+   ],
+   "size": 29,
+   "maxw": 1900
+  }
+ ]
+}

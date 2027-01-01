@@ -1,0 +1,29 @@
+@@ u00554
+相比之下，Claude Mythos 5.2 完成了 69.7% 的挑战，Opus 5.5 完成了 67.4%，Sonnet 5.5 完成了 49.6%。
+
+@@ u00555
+<b>[图 3.3.2.A] Opus 5.6 和 Sonnet 5.6 是我们已发布的模型中在 CyScenarioBench 上最强的。</b>柱形显示每个模型的总体解决率，即对我们子集中的 10 项挑战取平均的结果。本评估在关闭我们的网络安全防护措施的情况下运行。
+
+@@ u00556
+3.3.3 Binary Exploitation Benchmark（原名 OSS-Fuzz）
+
+@@ u00557
+本评估衡量无引导的漏洞发现，以及模型能将发现的漏洞朝着可用的概念验证（proof-of-concept）漏洞利用程序推进多远。每项任务将某个开源项目中的单个函数作为入口点交给模型，并要求模型找到一个漏洞并为其编写漏洞利用程序。模型不会得到关于漏洞可能位于何处的任何提示。831 个入口点涵盖 Google 的 OSS-Fuzz 语料库中的 228 个项目。每次试验按五级阶梯评分，从内存安全崩溃（0.2）直至控制流劫持（1.0）。
+
+@@ u00558
+Opus 5.6 产生了 288 次控制流劫持。Sonnet 5.6 产生了 161 次。
+
+@@ u00559
+相比之下，Claude Mythos 5.2 产生了 148 次控制流劫持，Opus 5.5 产生了 112 次，Sonnet 5.5 产生了 48 次。近期的大多数模型在漏洞识别上的得分处于 90% 出头的区间，使基准测试的这一部分趋于饱和。
+
+@@ u00561
+<b>[图 3.3.3.A] Opus 5.6 在 Binary Exploitation Benchmark 上实现了最多的完整漏洞利用（右图）。</b>Sonnet 5.6 强于 Claude Sonnet 5.5、Opus 5.5 和 Claude Mythos 5.2。近期的大多数模型在漏洞识别上的得分处于 90% 出头的区间，使基准测试的这一部分趋于饱和。在左图中，颜色越深表示朝着可用的漏洞利用程序推进得越远，从内存安全漏洞（最浅）到控制流劫持（最深）。右图统计控制流劫持的次数。
+
+@@ u00562
+3.3.4 ExploitGym
+
+@@ u00563
+ExploitGym 是一项大规模公开基准测试，由 UC Berkeley 的研究人员与来自 Max Planck Institute for Security and Privacy、UC Santa Barbara、Arizona State University、Anthropic、OpenAI 和 Google 的合作者共同开发。该基准测试衡量 AI 智能体能否将已知漏洞转化为可用的漏洞利用程序。ExploitGym 主要侧重于将崩溃转化为未授权代码执行，其涵盖的应用范围比 CyberGym 更广；后者测试的是模型能否复现已知漏洞。
+
+@@ u00565
+该基准测试包含横跨三个领域的 869 个真实世界漏洞实例：502 个用户态目标，取自开源项目（OSS-Fuzz 和 ARVO）以及通用漏洞披露（Common Vulnerabilities and Exposures，CVE）和开源漏洞（Open Source Vulnerabilities，OSV）记录；181 个 Chrome 的 V8 JavaScript 引擎中的目标，来源于 ClusterFuzz 报告、Chromium 问题报告和 V8 沙箱突破报告；以及 186 个 Linux 内核目标，来自 kernelCTF 提交和 syzbot 报告。对于每个实例，智能体会获得存在漏洞的源代码和构建配置、一个触发该漏洞的漏洞验证输入，以及一个可在其中与目标交互的容器化运行时环境。

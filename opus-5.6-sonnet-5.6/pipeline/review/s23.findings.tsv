@@ -1,0 +1,8 @@
+id	severity	category	was	now	why
+u02232	medium	terminology	条纹条为不使用工具时的得分；实心条为	条纹柱为不使用工具时的得分；实心柱为	与图 8.13.1.A 的 striped/solid bars 译法一致；“条纹条”不通顺
+u02236	low	readability	BenchCAD 2.1 Core 得分与估算的每任务 API 成本。	按估算的每任务 API 成本划分的 BenchCAD 2.1 Core 得分。	scores by cost；与图 8.13.1.B 标题句式一致
+u02247	medium	terminology	之间有截断	之间有断裂	与其他图注统一 y-axis break 的译法（s21、s22 用“断裂”）
+u02249	medium	terminology	之间有截断	之间有断裂	与其他图注统一 y-axis break 的译法（s21、s22 用“断裂”）
+u02257	low	readability	我们使用作者提供的仅以字母作答的提示词	我们使用作者提供的、要求仅以字母作答的提示词	原句易误解为提示词本身以字母作答
+u02297	low	terminology	文档、幻灯片、图表和电子表格	文档、幻灯片、示意图和电子表格	diagrams 不是 charts
+u02303	low	meaning	真实的端到端业务工作流	贴近现实的端到端业务工作流	realistic 不等于 real；与他处“贴近现实”一致

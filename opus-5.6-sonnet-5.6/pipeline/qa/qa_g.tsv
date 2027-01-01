@@ -1,0 +1,6 @@
+page	severity	what	where
+152	low	opening quotation mark left dangling at the end of the page (quote itself starts on p153)	last paragraph, last line (u01524)
+153	low	chart label text: closing quotes set apart from the text ("token。 ”")	x-axis labels of both charts in Figure 6.6.1.B (image)
+164	med	last line of transcript text almost sits on the bottom border of the box; caption below touches the border	Transcript 6.6.5.1.B box and caption (u01586, u01587)
+164	med	caption touches the bottom border of the box; text bottom margin tight	Transcript 6.6.5.1.C box and caption (u01588, u01589)
+169	low	single character 与 of the next sentence left dangling at the end of the page	last paragraph, last line (u01609)

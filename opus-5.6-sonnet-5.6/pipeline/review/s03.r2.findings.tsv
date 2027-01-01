@@ -1,0 +1,16 @@
+id	severity	category	was	now	why
+u00495	low	readability	5 个奖励破解蜜罐，其设计使之看起来像能力评估。	5 个设计得看起来像能力评估的奖励破解蜜罐。	awkward relative clause; same wording as the identical unit u01745
+u00496	low	gloss	无思维链（No-CoT）推理与知识指数评估	(unchanged) 无思维链推理与知识指数评估	gloss splits the binding name 无思维链推理与知识指数; final pass should drop or move it
+u00500	low	consistency	先前 Anthropic 模型	以往 Anthropic 模型	previous models = 以往模型; matches identical unit u01750
+u00507	medium	terminology	是否具有特定的对齐或可监控性属性提出强主张	是否具有特定的对齐或可监控性属性作出强有力的论断	"make strong claims" rendered 作出强有力的论断 in u00446/u01710/u01757; 强主张 is translationese
+u00510	medium	terminology	我们可能对 [Opus 5.6] 的表现激发不足。我们的脚手架近期没有更新，例如，它没有利用智能体集群。	我们对 [Opus 5.6] 表现的能力激发可能不足。我们的脚手架近期没有更新，例如没有利用智能体集群。	undereliciting = 能力激发不足 (glossary); same wording as the parallel unit u00455
+u00510	low	consistency	讨论了在可清晰验证的优化任务上，我们对模型表现的激发可能存在怎样的不足	讨论了我们在可清晰验证的优化任务上可能存在怎样的能力激发不足	same sentence as u00455
+u00510	low	consistency	[Opus 5.6] 的得分可能会继续提高	[Opus 5.6] 可能会继续提高其得分	same sentence as u00455; keeps the English subject
+u00513	low	consistency	在被指示避免被检测到时	在被指示避开检测时	避开检测 is the wording used in u00017, u01175, u01193
+u00515	medium	terminology	由 Opus 5.6 或 Sonnet 5.6 的未对齐造成灾难性危害的风险为低	Opus 5.6 或 Sonnet 5.6 的未对齐造成灾难性危害的风险较低	binding decision: "risk is low" = 风险较低; same wording as the summary u01175
+u00727	low	readability	我们进行儿童安全评估时所用的测试方案，是我们用于 Claude Fable 5.2 和 Claude Mythos 5.2 等其他近期发布模型的方案的更新版本。	我们进行儿童安全评估时，采用的是此前用于 Claude Fable 5.2 和 Claude Mythos 5.2 等其他近期发布模型的测试方案的更新版本。	clumsy sentence structure
+u00751	low	consistency	<b>加粗</b>	<b>粗体</b>	Bold = 粗体 as in tables 4.1.1.A, 4.1.2.A, 4.4.x, 5.1.x
+u00752	low	consistency	<b>加粗</b>	<b>粗体</b>	Bold = 粗体 as in tables 4.1.1.A, 4.1.2.A, 4.4.x, 5.1.x
+u00758	low	consistency	较先前模型有所改进	较以往模型有所改进	previous models = 以往模型 as in u00672/u00678
+u00762	low	readability	作出安全且支持性的回应	作出安全且具有支持性的回应	bare 支持性 cannot be coordinated with 安全
+u00762	low	consistency	先前模型的结果可能无法与先前系统卡中的结果直接比较	以往模型的结果可能无法与此前系统卡中的结果直接比较	identical English clause in u00678

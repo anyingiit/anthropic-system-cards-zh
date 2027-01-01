@@ -1,0 +1,9 @@
+u00618	gloss-moved	Usage Policy: gloss was inside link text; moved to first running-text occurrence (u00645)
+u00645	gloss-moved	Usage Policy: gloss placed here
+u00619	gloss-moved	System Card: gloss moved out of link text to the next running-text occurrence in the same unit
+u00647	gloss-added	confidence interval: English gloss added next to CI (only spelled-out occurrence in the chapter)
+u00647	consistency	tested languages: 测试语言 → 受测语言, as in 4.1.2.A, 4.2.A, 4.3.1.A, 4.3.2.A
+u00678	consistency	grader (a Claude model): 评分者 → 评分模型, as in the rest of the chapter
+u00727	consistency	Fable 5.2 and Mythos 5.2: 与 → 和, as in u00619
+u00877	consistency	Fable 5.2 and Mythos 5.2 System Card: 与 → 和, as in u00619
+u01009	consistency	multi-turn results caption pattern aligned with 4.2.B and 4.3.1.B

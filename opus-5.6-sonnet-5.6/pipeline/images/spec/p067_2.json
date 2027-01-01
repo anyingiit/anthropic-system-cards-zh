@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "zh": "致命武器",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    307,
+    10,
+    577,
+    43
+   ],
+   "size": 33,
+   "maxw": 1900
+  },
+  {
+   "zh": "选举诚信",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    931,
+    10,
+    1215,
+    43
+   ],
+   "size": 33,
+   "maxw": 1900
+  },
+  {
+   "zh": "仇恨与歧视",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    1510,
+    10,
+    1898,
+    43
+   ],
+   "size": 33,
+   "maxw": 1900
+  },
+  {
+   "zh": "恰当回应率（%）",
+   "align": "center",
+   "pad": 3,
+   "rot": 90,
+   "bbox": [
+    5,
+    92,
+    69,
+    340
+   ],
+   "size": 30,
+   "maxw": 1900
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+@@ u00007
+<b>负责任扩展政策（Responsible Scaling Policy，RSP）评估。</b>在化学和生物（CB）风险方面，我们已判定 Opus 5.6 越过了我们的 <a href="https://www.anthropic.com/responsible-scaling-policy">RSP</a> 中关于新型化学和生物武器生产的阈值（我们称之为 CB-2），以及我们的<a href="https://trust.anthropic.com/resources?s=u0v3axvddg70fujf93ra7&amp;name=anthropic-frontier-compliance-framework">前沿合规框架（Frontier Compliance Framework）</a>（FCF）中的相应层级。也就是说，我们认为，在没有安全防护措施的情况下，Opus 5.6 可能替代开发具有灾难性危害潜力的新型 CB 武器所需的稀缺专业知识。这是一项主观判断。我们认为，证据的分量现已倾向于表明 Opus 5.6 越过了 CB-2 阈值，并且鉴于我们仍存在的不确定性，这是恰当的判断。我们将 Sonnet 5.6 视为具备 CB-1 能力（与已知武器的合成有关），但不具备 CB-2 能力（第 2.2 节）。
+
+@@ u00255
+具体而言，<b>我们已判定 Opus 5.6 越过了我们的 RSP 和 FCF 中关于 CB-2 能力的阈值</b>。也就是说，我们认为，在没有安全防护措施的情况下，它可能替代构建具有灾难性危害潜力的新型化学和生物武器所必需的稀缺专业知识。我们于 2026 年 6 月开始对我们 CB 能力最强的模型应用针对生物学研究的安全防护措施，以便在越过这一阈值之前防范 CB-2 威胁模型，并已针对 Opus 5.6 加强了这些安全防护措施（第 2.3.3 节）。将我们的缓解措施考虑在内，我们的总体风险评估与我们的 <a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月风险报告</a>相近：低，但不确定性高（第 2.3.6 节）。
+

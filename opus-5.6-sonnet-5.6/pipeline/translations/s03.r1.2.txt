@@ -1,0 +1,45 @@
+@@ u00511
+2.5 对齐风险更新
+
+@@ u00512
+我们认为，相较于我们在 <a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月</a><a href="https://anthropic.com/aug-2026-risk-report">风险报告</a>和 <a href="https://www.anthropic.com/dec-2026-alignment-risk-update">2026 年 12 月对齐风险更新</a>中已传达的内容，Opus 5.6 和 Sonnet 5.6 的发布并未实质性改变我们对对齐风险的总体评估。
+
+@@ u00513
+根据我们的评估，Opus 5.6 和 Sonnet 5.6 的一般能力、无思维链能力和隐蔽能力均低于我们能力最强的内部模型。据我们所知，Opus 5.6 和 Sonnet 5.6 均不存在任何我们认为会使风险大幅增加、超出我们此前就其他模型所报告水平的未对齐形式。然而，在被指示避免被检测到时，Opus 5.6 比我们测试过的任何先前发布的模型都更有能力规避无法访问其推理过程的监控器。第 6.6.5 节对此有进一步讨论。
+
+@@ u00514
+我们的 2026 年 12 月对齐风险更新没有涵盖 2026 年 8 月风险报告中描述的两条外部使用风险路径：在其他资源雄厚的 AI 开发者内部破坏研发，以及在主要国家政府内部破坏决策。我们认为，2026 年 8 月风险报告中针对这些路径所描述的分析在很大程度上仍然适用。
+
+@@ u00515
+我们的总体评估是，由 Opus 5.6 或 Sonnet 5.6 的未对齐造成灾难性危害的风险为低。
+
+@@ u00616
+<b>4 安全防护与无害性</b>
+
+@@ u00725
+4.2 儿童安全评估
+
+@@ u00726
+我们的消费者产品 claude.ai 仅向年满 18 岁的用户开放。我们持续致力于在模型的开发、部署和维护中落实稳健的儿童安全措施。任何服务未成年人的企业客户都必须遵守我们使用政策下的<a href="https://support.claude.com/en/articles/9307344-responsible-use-of-anthropic-s-models-guidelines-for-organizations-serving-minors">额外安全防护措施</a>。
+
+@@ u00727
+我们进行儿童安全评估时所用的测试方案，是我们用于 Claude Fable 5.2 和 Claude Mythos 5.2 等其他近期发布模型的方案的更新版本。
+
+@@ u00728
+<b>模型</b>
+
+@@ u00729
+<b>Claude Opus 5.6</b>
+
+@@ u00730
+<b>Claude Sonnet 5.6</b>
+
+@@ u00731
+<b>Claude Fable 5.2</b>
+
+@@ u00732
+<b>Claude Haiku 5.5</b>
+
+@@ u00733
+<b>Claude Sonnet 5.5</b>
+

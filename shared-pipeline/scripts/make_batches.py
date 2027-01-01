@@ -38,7 +38,7 @@ def heading_ranges(pred):
 
 
 RISK = {
-    'rA': lambda t, k: bool(re.search(r'chemical and biological risks|CB (risk|conclusion)', t, re.I)),
+    'rA': lambda t, k: bool(re.search(r'chemical and biological risks|CB (risk|conclusion)|^2\.3 How ', t, re.I)),
     'rB': lambda t, k: k == 'h1' and bool(re.match(r'\d+ Cyber\b', t)),
     'rC': lambda t, k: bool(re.match(r'\d+\.\d+ (Harmful request|Single-turn|Multi-turn)', t)),
     'rD': lambda t, k: bool(re.match(r'\d+\.\d+ Malicious use of agents', t)),

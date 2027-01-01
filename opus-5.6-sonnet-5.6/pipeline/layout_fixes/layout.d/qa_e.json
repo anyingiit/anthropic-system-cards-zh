@@ -1,0 +1,32 @@
+{
+ "units": {},
+ "add": [
+  {
+   "id": "xqa_e_1",
+   "page": 114,
+   "kind": "p",
+   "bbox": [
+    82.5,
+    489.83,
+    300,
+    503.91
+   ],
+   "lines": [
+    [
+     82.5,
+     489.83,
+     130.32,
+     503.91
+    ]
+   ],
+   "size": 11,
+   "font": "Lora-Regular",
+   "color": 0,
+   "align": "left",
+   "marker": null,
+   "indent": 82.5,
+   "after": "u01276",
+   "text": "Write it:"
+  }
+ ]
+}

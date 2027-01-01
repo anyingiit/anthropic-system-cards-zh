@@ -1,0 +1,50 @@
+u01180	consistency	same wording as u01418 (quoted unit); 度量, 简短说明
+u01182	consistency	我们比较中的任何先前模型, as u01180/u01418
+u01183	consistency	low-rates sentence aligned with u01495
+u01184	consistency	constitution-versions sentence aligned with u01509
+u01185	consistency	goal-guarding definition aligned with u01517
+u01187	consistency	核查 and 套件, as u01561/u01562/u01567
+u01228	consistency	earlier model(s) → 较早的模型
+u01250	gloss-added	large language model, LLM (was abbreviation only)
+u01266	gloss-removed	RL (first use is u01238)
+u01266	gloss-moved	confidence interval, CI: first occurrence, from u01466
+u01266	consistency	不可直接比较
+u01268	consistency	不可直接比较; CI → 置信区间
+u01293	gloss-moved	authority conflict: heading → u01295
+u01295	gloss-moved	authority conflict: placed at first running-text occurrence
+u01316	gloss-moved	task substitution: heading → u01317
+u01317	gloss-moved	task substitution: placed at first running-text occurrence
+u01327	consistency	system card name joined with 与
+u01330	gloss-added	prefill
+u01330	consistency	effort 参数 → 推理强度参数
+u01348	consistency	work around → 绕过
+u01350	gloss-removed	principal (first use is u01176)
+u01361	gloss-added	uplift
+u01372	gloss-removed	fallback (first use is u01170)
+u01388	gloss-removed	extended thinking (first use is u01193)
+u01428	consistency	earlier model(s) → 较早的模型
+u01434	consistency	earlier model(s) → 较早的模型
+u01435	consistency	earlier model(s) → 较早的模型
+u01444	consistency	earlier model(s) → 较早的模型
+u01445	consistency	earlier model(s) → 较早的模型; 误差线有重叠
+u01447	consistency	earlier model(s) → 较早的模型
+u01448	consistency	earlier model(s) → 较早的模型
+u01450	consistency	earlier model(s) → 较早的模型
+u01466	gloss-moved	CI: to u01266
+u01479	consistency	不可直接比较
+u01490	gloss-removed	spontaneous misalignment (first use is u01183)
+u01506	gloss-added	prompt injection
+u01515	gloss-removed	goal-guarding (first use is u01185)
+u01517	gloss-added	Alignment Risk Update
+u01561	gloss-removed	whistle-swallowing (first use is u01187)
+u01579	consistency	system card name joined with 与
+u01582	gloss-added	bootstrap
+u01594	consistency	system card name joined with 与
+u01595	consistency	figure cross-reference pattern
+u01605	consistency	circumvent → 规避 (glossary)
+u01634	consistency	not comparable → 不可比, as u01378
+u01646	gloss-added	CoT controllability
+u01659	consistency	不可直接比较
+u01683	consistency	不可直接比较
+u01704	gloss-added	elicitation
+u01754	consistency	报告目的, as section 2.4.1

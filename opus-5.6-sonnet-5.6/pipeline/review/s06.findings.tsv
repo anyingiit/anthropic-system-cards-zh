@@ -1,0 +1,11 @@
+id	severity	category	was	now	why
+u01120	low	readability	都可能存在这种漏洞	都可能易受此类攻击	"could be vulnerable" refers to susceptibility of the agent, not to having a software flaw
+u01121	low	readability	我们通过攻击者能够让模型遵循注入的指令的频率，来衡量模型对提示词注入的鲁棒性，涵盖我们的智能体运行的四类环境：	我们以攻击者能让模型遵循注入的指令的频率来衡量模型对提示词注入的鲁棒性，涵盖我们的智能体所处的四类运行环境：	stacked modifiers; English word order
+u01131	medium	terminology	在 High 推理强度（effort）下	在 high 推理强度（effort）下	effort level names are lowercase
+u01131	medium	terminology	以 Med 推理强度	以 med 推理强度	effort level names are lowercase
+u01131	medium	terminology	在 High、Xhigh 或 Max 推理强度下	在 high、xhigh 或 max 推理强度下	effort level names are lowercase
+u01132	low	readability	（分别占尝试次数的 11.7% 和 8.3%）	（分别占两者各自尝试次数的 11.7% 和 8.3%）	makes clear the percentages are per model (Opus 5.6, Sonnet 5.6)
+u01141	medium	terminology	以 Med 推理强度	以 med 推理强度	effort level names are lowercase
+u01143	high	number	已知攻击和新攻击的成功率分别降至 0.2% 和 0.1% 以下	已知攻击的成功率降至 0.2%，新攻击的成功率降至 0.1% 以下	draft read as both rates being below the figure; source: 0.2% and below 0.1%
+u01147	medium	terminology	以 Med 推理强度	以 med 推理强度	effort level names are lowercase
+u01154	medium	terminology	以 Med 推理强度	以 med 推理强度	effort level names are lowercase

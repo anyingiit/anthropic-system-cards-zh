@@ -1,0 +1,15 @@
+id	severity	category	was	now	why
+u01159	low	gloss	系统提示词（system prompt）	(unchanged)	Chapter 5 already glosses this term at u01045; the gloss here looks redundant. Left for the final pass
+u01160	medium	terminology	颜色最浅的柱表示编程，颜色居中的柱表示工具使用，颜色最深的柱表示浏览器使用	颜色最浅的条表示编程，颜色居中的条表示工具使用，颜色最深的条表示浏览器使用	Round-2 decision: bars of a chart are 条, never 柱
+u01160	low	consistency	得分对所有攻击策略赋予相同权重	分数对所有攻击策略赋予相等权重	Same English sentence rendered this way in u01141, u01147, u01154
+u01176	low	readability	的 11 项未对齐指标中，有 10 项上 Opus 5.6 和 Sonnet 5.6 各自的表现都与我们测试过的最佳先前模型相近或更好。	的 11 项未对齐指标中，Opus 5.6 和 Sonnet 5.6 各自都有 10 项的表现与我们测试过的最佳先前模型相近或更好。	"有 10 项上" is ungrammatical; the new order also makes clear the 10 metrics are counted per model
+u01176	medium	terminology	违背 Claude 宪法（constitution）行为的更宽泛的指标	违背 Claude 宪法（constitution）行事的更宽泛的指标	Round-2 decision; matches u01334
+u01176	medium	consistency	将有关其委托方（principal）的信息或对委托方的投诉告知外部方	将有关其委托方（principal）的信息或投诉提交给外部方	English identical to the metric definition in u01353; word-for-word match
+u01194	low	consistency	监控器抓住了其 96% 的尝试	监控器识破了其中 96% 的尝试	Same finding rendered this way in u01625
+u01195	medium	consistency	有迹象表明，这至少部分是由于该模型在这项任务中试图寻找最佳策略的倾向较低	有迹象表明，这至少在一定程度上是因为该模型在这项任务中尝试寻找最佳策略的倾向较低	Quote of u01685; must match its Chinese word for word
+u01195	medium	consistency	结果因此可能低估了在其他情境中规避监控的表现	结果因此可能低估了其在其他情境中规避监控的表现	Quote of u01685
+u01195	medium	terminology	不过不一定是出于战略性原因（例如	但不一定是出于策略性原因（例如	Quote of u01685; round-2 decision: strategic = 策略性 in UK AISI sections
+u01195	medium	consistency	并且该快照“具有与 Mythos 5.2 相近的无思维链能力”	并且该快照“的无思维链能力与 Mythos 5.2 相近”	Quote of u01685
+u01197	medium	consistency	“有时试图掩盖在能力任务上的作弊”	“有时会试图掩盖在能力任务上的作弊行为”	Quote of u01716
+u01197	medium	consistency	最终报告常常对其工作的性质具有误导性	最终报告往往对其工作的性质具有误导性	Quote of u01719
+u01199	low	consistency	Claude Fable 5.2 与 Claude Mythos 5.2 系统卡	(unchanged)	Card title uses 与 in some batches and 和 in others across the document; left for the final pass

@@ -1,1 +1,12 @@
-{"haiku55":"Claude Haiku 5.5 System Card","sonnet55":"Claude Sonnet 5.5 System Card","fable51-mythos51":"Claude Fable 5.1 & Claude Mythos 5.1 System Card","mythos-preview":"Claude Mythos Preview System Card","opus5":"Claude Opus 5 System Card","sonnet5":"Claude Sonnet 5 System Card","opus48":"Claude Opus 4.8 System Card","opus47":"Claude Opus 4.7 System Card","fable5-mythos5":"Claude Fable 5 & Claude Mythos 5 System Card"}
+{
+ "haiku55": "Claude Haiku 5.5 System Card",
+ "sonnet55": "Claude Sonnet 5.5 System Card",
+ "fable51-mythos51": "Claude Fable 5.1 & Claude Mythos 5.1 System Card",
+ "mythos-preview": "Claude Mythos Preview System Card",
+ "opus5": "Claude Opus 5 System Card",
+ "sonnet5": "Claude Sonnet 5 System Card",
+ "opus48": "Claude Opus 4.8 System Card",
+ "opus47": "Claude Opus 4.7 System Card",
+ "fable5-mythos5": "Claude Fable 5 & Claude Mythos 5 System Card",
+ "opus56-sonnet56": "Claude Opus 5.6 and Sonnet 5.6 System Card"
+}

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00559	medium	terminology	趋于饱和	达到饱和	"saturating" = saturated; 趋于 adds a hedge not in the source; glossary 已饱和/饱和
+u00561	medium	terminology	趋于饱和	达到饱和	same as u00559

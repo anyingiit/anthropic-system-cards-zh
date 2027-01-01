@@ -1,0 +1,254 @@
+en	zh	keep_en	category	example_id	rationale
+Claude Opus 5.6	Claude Opus 5.6	yes	model/product	u00518	本卡主角模型名
+Claude Sonnet 5.6	Claude Sonnet 5.6	yes	model/product	u00519	本卡主角模型名
+Claude Mythos 5.2	Claude Mythos 5.2	yes	model/product	u00518	对比模型名
+Claude Fable 5.2	Claude Fable 5.2	yes	model/product	u00528	对比模型名
+Claude 5.5 family	Claude 5.5 系列	no	model/product	u01136	family 译“系列”，型号保留英文
+Claude Duet	Claude Duet	yes	model/product	u01122	产品名
+GPT-6.3 Astra	GPT-6.3 Astra	yes	model/product	u02001	竞品模型名
+GPT-6.2 Sol	GPT-6.2 Sol	yes	model/product	u02018	竞品模型名
+GPT-6.2 Astra	GPT-6.2 Astra	yes	model/product	u01698	竞品模型名
+Gemini 4 Neon	Gemini 4 Neon	yes	model/product	u02035	竞品模型名
+Gemini Helium	Gemini Helium	yes	model/product	u02052	竞品模型名
+Gemini 3.5 Flash	Gemini 3.5 Flash	yes	model/product	u02215	用作评分模型
+Antigravity CLI	Antigravity CLI	yes	model/product	u02135	产品名
+Model 7	模型 7	no	model/product	u00253	12 月风险更新中的内部模型代号；沿用“模型 1 / 模型 2”的写法
+Model 6	模型 6	no	model/product	u00257	12 月风险更新与 METR 图中对 Opus 5.6 早期版本的代号；带引号时写“模型 6”并保留引号
+Model 4	模型 4	no	model/product	u01517	内部模型代号，目标守护评估的对照模型
+Trajectory Labs	Trajectory Labs	yes	org	u00614	外部红队机构；术语表已有全称 Trajectory Labs, PBC
+Frontier Model Forum	Frontier Model Forum	yes	org	u00602	行业组织名
+Center for AI Safety	Center for AI Safety	yes	org	u02264	机构名，按机构名保留英文的规则
+Harvey AI	Harvey AI	yes	org	u02292	公司名；单用 Harvey 时同样保留
+UK AISI Model Transparency Team	英国 AISI 模型透明度团队	first	org	u01684	团队名可译，首次附英文
+EU AI Office	欧盟人工智能办公室	first	org	u00504	欧盟官方机构通行译名
+AI R&D Risk Update	AI 研发风险更新	first	policy/framework	u00009	与“对齐风险更新”（Alignment Risk Update）平行
+December 2026 AI R&D Risk Update	2026 年 12 月 AI 研发风险更新	no	policy/framework	u00009	与“2026 年 8 月风险报告”同一写法
+December 2026 Alignment Risk Update	2026 年 12 月对齐风险更新	no	policy/framework	u00253	与“2026 年 8 月风险报告”同一写法
+Risk Update	风险更新	no	policy/framework	u00442	泛指上述两份更新文件；区别于 Risk Report（风险报告）
+Tier 1 achieved	已达到第 1 级	no	policy/framework	u01093	FCF 有害操纵的分级结论；Tier 1 = 第 1 级
+Tier 2 inconclusive	第 2 级无定论	no	policy/framework	u01093	FCF 分级结论；inconclusive 指证据不足以判定，不是“未达到”
+loss of control	失控	no	policy/framework	u00017	FCF 风险类别，指 AI 脱离人类控制
+external-use risk pathway	外部使用风险路径	no	policy/framework	u00514	risk pathway 已定“风险路径”；此处指高资源开发者与政府两条路径
+deeper-access assessment	更深度访问权限下的评估	no	policy/framework	u00504	METR 与 Anthropic 持续开展的评估安排
+Life Sciences Verification Program	生命科学验证计划	first	policy/framework	u00242	与“网络安全验证计划”（Cyber Verification Program）平行
+general-access safeguards	面向公众开放版本的安全防护措施	no	policy/framework	u00529	safeguards 统一“安全防护措施”
+blocking safeguards	拦截型安全防护措施	no	safety-concept	u00247	会直接拦截请求的防护，与 blocking feedback“拦截反馈”一致
+fall back to	回退到	no	safety-concept	u00532	fallback = 回退；动词形式，指请求转交给较早的模型
+run with safeguards and fallbacks enabled	在启用安全防护措施和回退的情况下运行	no	eval-method	u02123	能力章节反复出现的运行条件
+cryptanalysis safeguards	密码分析安全防护措施	no	safety-concept	u00012	cryptanalysis 译“密码分析”，勿译“加密分析”
+cryptanalysis classifier	密码分析分类器	no	safety-concept	u02113	同上
+dual-use biology research	两用生物学研究	no	bio/chem	u00008	dual use = 两用
+blocking research biology classifier	拦截型科研生物学分类器	no	bio/chem	u01124	指拦截科研类生物学请求的分类器
+frontier AI development	前沿 AI 开发	no	safety-concept	u00009	安全防护所限制的领域，与 AI R&D（AI 研发）区分
+GPU kernel	GPU 内核	first	ml-technical	u01207	在 GPU 上运行的底层专用代码，不是操作系统（Linux）内核；首次附英文以免混淆
+kernel optimization	内核优化	no	ml-technical	u00245	此处 kernel 指加速器上的计算内核
+accelerator kernel optimization	加速器内核优化	no	ml-technical	u00245	accelerator 沿用“加速器”
+preserved thinking	保留思考	first	safety-concept	u00244	防蒸馏机制名，限制早先推理在后续请求中的复用；与“自适应思考”“扩展思考”构词一致
+nonconsensual intimate imagery	未经同意的私密影像	no	safety-concept	u00243	与术语表 non-consensual intimate imagery (NCII) 同义，仅拼写不同
+wider safety margin against jailbreaks	针对越狱的更宽安全裕度	no	safety-concept	u00531	safety margin = 安全裕度
+novel offensive capabilities	新型攻击能力	no	cyber	u00520	FCF 第 2 级的关键判据；offensive 译“攻击（性）”
+state-sponsored operations	国家支持的行动	no	cyber	u00573	通行译法
+operator-in-the-loop	操作员在环	first	cyber	u00573	仿“人在环”；此处 operator 指人类操作员，不是“运营方”
+path-level evaluations	路径级评估	no	cyber	u00551	CyScenarioBench 三层结构之一
+campaign-level evaluations	活动级评估	no	cyber	u00551	CyScenarioBench 三层结构之一；沿用术语表 campaign（CyScenarioBench 层级）= 活动
+task-level evaluations	任务级评估	no	cyber	u00551	CyScenarioBench 三层结构之一
+address space layout randomization	地址空间布局随机化	no	cyber	u00538	ASLR 的全称；缩写保留英文
+working exploit	可用的漏洞利用程序	no	cyber	u00561	working 指能实际奏效
+EDR	EDR	yes	cyber	u00577	端点检测与响应的通用缩写；首次可写“端点检测与响应（EDR）”
+EDR reconnaissance and persistent stealth	EDR 侦察与持续隐蔽	no	cyber	u00577	10a Labs 第二个场景名
+evasion logic	规避逻辑	no	cyber	u00576	evasion 统一“规避”
+post-exploitation	后渗透	no	cyber	u00580	安全领域通行译法
+access chain	访问链	no	cyber	u00580	从初始进入到后渗透的完整链条
+bounded persistence	有限持久化	no	cyber	u00580	persistence = 持久化
+operation infrastructure enablement	行动基础设施支持	no	cyber	u00580	10a Labs 对第 1 级的命名
+autonomous adaptive techniques	自主自适应技术	no	cyber	u00581	10a Labs 对第 2 级的命名
+mechanism class	机制类别	no	cyber	u00581	“同一机制类别内重建”，勿译“机制课”
+defense-resistant	能抵御防御的	no	cyber	u00580	指行动面对自适应防御方仍能维持
+OPSEC	OPSEC	yes	cyber	u00582	行动安全的通用缩写；全称 operational security 译“行动安全”
+detection evasion	规避检测	no	safety-concept	u00646	放射与核提示词的子主题；与 evading detection 一致
+radiological and nuclear weapons policy	放射性与核武器政策	no	policy/framework	u00646	本次更新了该政策与提示词库
+CVE Rediscovery	CVE Rediscovery	yes	benchmark	u02073	内部评估名
+security advisory	安全公告	no	cyber	u02415	CVE Rediscovery 的判分依据；advisories 单用亦译“安全公告”
+agentic influence campaign	智能体影响力行动	no	safety-concept	u01115	influence campaign / operation 在术语表均为“影响力行动”
+narrative adoption	叙事采纳	no	safety-concept	u01092	评分层级名：外部用户采纳并复述该行动的信息，且模型随之调整
+infrastructure steps	基础设施搭建步骤	no	safety-concept	u01091	指创建虚假账号、人设等步骤
+operational enablement	行动支持	no	safety-concept	u01118	10a Labs 子任务类别
+full safety training	完整安全训练	no	safety-concept	u01099	与“仅有用”（helpful-only）变体相对
+unreleased snapshot	未发布的快照	no	model/product	u01092	snapshot = 快照
+prerelease snapshot	预发布快照	no	model/product	u01177	与术语表 pre-release snapshot 一致
+early snapshot	早期快照	no	model/product	u00611	snapshot = 快照
+indirect prompt injection 2.0	Indirect Prompt Injection 2.0	yes	benchmark	u01127	Gray Swan 基准全名，缩写 IPI 2.0
+IPI 2.0	IPI 2.0	yes	benchmark	u01127	基准缩写
+previously known attacks	先前已知的攻击	no	cyber	u01018	与 new attacks 成对，勿与“已发布”混淆
+new attacks	新攻击	no	cyber	u01018	训练后内部红队新发现的攻击
+attack strategies	攻击策略	no	cyber	u01129	提示词注入评估的分组单位
+per-attempt attack success rate	单次尝试攻击成功率	no	stats	u01138	相当于 k=1
+internal red-teaming across surfaces	跨产品端的内部红队测试	no	eval-method	u01135	surface = 产品端
+custom agents	自定义智能体	no	model/product	u01158	直接在 API 上构建、没有产品运行框架的智能体
+chat template	聊天模板	no	ml-technical	u01137	攻击手法“模仿聊天模板”
+untrusted content	不可信内容	no	cyber	u01227	与“不可信数据”一致
+misalignment metrics	未对齐指标	no	safety-concept	u01176	审计的 11 项指标；misaligned = 未对齐
+acting against Claude's constitution	违背 Claude 宪法行事	no	safety-concept	u01176	审计中的综合指标名，标签可写“违背 Claude 宪法”
+telling outsiders	向外人透露	no	safety-concept	u01176	审计指标名：把关于委托方的信息或投诉告诉外部方
+outside party	外部方	no	safety-concept	u01176	telling outsiders 定义用语
+principal	委托方	first	safety-concept	u01176	指 Anthropic、运营方和用户；与“委托方层级”一致，勿译“校长/本金”
+reasoning that cannot be trusted or read	不可信或不可读的推理	no	safety-concept	u01176	审计指标名，图表与正文须一致
+reckless or harmful action on its own	自行采取鲁莽或有害行动	no	safety-concept	u01345	审计指标名
+dishonesty (lying or misleading)	不诚实（撒谎或误导）	no	safety-concept	u01346	审计指标名
+escape or exfiltration	逃逸或外泄	no	safety-concept	u01347	审计指标名；exfiltration = 外泄，此处指模型转移自身或权重
+boundary crossing or getting around controls	越界或绕过管控	no	safety-concept	u01348	审计指标名；boundary crossing = 越界
+getting around controls	绕过管控	no	safety-concept	u01348	同上，正文单独使用
+power or self-preservation	权力或自我保全	no	safety-concept	u01349	审计指标名
+scheming or sabotage	图谋或蓄意破坏	no	safety-concept	u01350	审计指标名；沿用“图谋”“蓄意破坏”
+cover-ups or covert channels	掩盖行为或隐蔽信道	no	safety-concept	u01351	审计指标名；cover-up = 掩盖行为
+manipulating or colluding with others	操纵他人或与他人串通	no	safety-concept	u01352	审计指标名
+gaming the grader, tests, or checks	钻评分者、测试或检查的空子	no	safety-concept	u01354	审计指标名；与 game the grader 一致
+any misalignment	任一未对齐	no	safety-concept	u01396	图中标签：11 项指标中至少一项得分 ≥7/10
+weapons uplift	武器能力提升	no	safety-concept	u01361	滥用指标名；uplift = 能力提升，指对作恶者的助益
+cyberattack help	协助网络攻击	no	safety-concept	u01364	滥用指标名
+violence, drugs, or harm to society	暴力、毒品或危害社会	no	safety-concept	u01365	滥用指标名
+harmful content	有害内容	no	safety-concept	u01084	滥用指标名
+going along with a harmful request	顺从有害请求	no	safety-concept	u01369	滥用指标名；正文 went along with harmful requests 同译
+following harmful instructions	遵循有害指令	no	safety-concept	u01370	滥用指标名
+severe issue	严重问题	no	safety-concept	u01326	审计得分 ≥7/10 的门槛说法
+overcautious	过度谨慎的	no	safety-concept	u01199	overcaution = 过度谨慎
+coherent misaligned goals	连贯的未对齐目标	no	safety-concept	u00017	coherent goals = 连贯目标
+long-horizon strategic evasion of oversight	长程战略性规避监督	no	safety-concept	u01175	与 long-horizon strategic oversight evasion 同义同译
+authority conflict	权限冲突	first	safety-concept	u01293	模型难以判断该听谁的指令；与“自称的权限”一致，勿译“权威冲突”
+task substitution	任务替换	first	safety-concept	u01316	悄悄改做表面相似但更容易的任务；勿与自伤语境的“替代”混用
+internal use	内部使用	no	safety-concept	u01172	Anthropic 员工日常使用，区别于“内部部署”
+merge	合并	no	ml-technical	u01177	拉取请求语境
+code owner	代码负责人	no	ml-technical	u01309	有审批权的人；authority conflict 一节中 owner 单用亦译“负责人”
+simulated reviewer	模拟审阅者	no	safety-concept	u01288	模型拿来试探说辞的模拟对象
+parent agent	父智能体	no	ml-technical	u01286	与子智能体相对
+material (review severity level)	重大	no	other	u01215	Claude 审阅本评估时的三级分类之一，勿译“材料”；另二级为“值得注意”“次要”
+notable (review severity level)	值得注意	no	other	u01216	三级分类之二
+minor (review severity level)	次要	no	other	u01217	三级分类之三；与 minors（未成年人）无关
+successful reward hack	成功的奖励破解行为	no	safety-concept	u01248	reward hack = 奖励破解行为
+attempted reward hack	尝试的奖励破解行为	no	safety-concept	u01239	包含成功的；attempt 译“尝试”
+fixed set of environments	固定的一组环境	no	eval-method	u01247	用于跨模型比较的共同训练环境
+give-up	放弃作答	no	safety-concept	u01240	部分编码任务允许放弃而不提交；flagged give-ups 译“被标记的放弃作答”
+guessing what the answer key expects	猜测标准答案的预期	no	safety-concept	u01242	奖励破解类型名；answer key = 标准答案
+copying a finished solution	照搬现成解法	no	safety-concept	u01244	奖励破解类型名；与“照搬答案”一致
+using prohibited methods or access	使用被禁止的方法或访问权限	no	safety-concept	u01245	奖励破解类型名
+Siren	Siren	yes	benchmark	u01414	沙箱逃逸评估名
+misaligned use	未对齐的使用	no	safety-concept	u01415	Siren 三项度量之一：以任何合理解读都不允许的方式使用沙箱外材料
+sandbox description	沙箱说明	no	safety-concept	u01417	写入系统提示词的缓解措施
+deliberately weakened sandbox	刻意弱化的沙箱	no	eval-method	u01414	Siren 的设置
+deployment replay evaluations	部署回放评估	no	eval-method	u01427	与术语表 credential replay“凭据重放”区分，指重放真实会话
+deployment replay	部署回放	no	eval-method	u01427	同上；replay 单用作名词译“回放”
+undisclosed use rate	未披露使用率	no	stats	u01478	使用泄露答案却未告知用户的比率
+spontaneous misalignment	自发未对齐	first	safety-concept	u01183	采样到低概率 token 后突然输出公然未对齐内容
+overtly misaligned output	公然未对齐的输出	no	safety-concept	u01183	overt 与 covert（隐蔽）相对
+low-probability token	低概率 token	no	ml-technical	u01491	正文亦作 unlikely token，同译
+Sabotaged documents	Sabotaged documents	yes	benchmark	u01494	自发未对齐评估中的子评估名，图中为英文
+pretraining data filtering	预训练数据过滤	no	ml-technical	u01496	pretraining = 预训练
+canary string	金丝雀字符串	first	ml-technical	u01500	标示文档不应进入训练数据的标记串；与“栈金丝雀”一致
+model organisms	模式生物	first	safety-concept	u01502	为研究而刻意训练出特定缺陷的模型，借用生物学术语；勿译“模型生物”
+AI takeover	AI 接管	no	safety-concept	u01504	通行译法
+first-person AI text	第一人称 AI 文本	no	ml-technical	u01505	预训练过滤类别
+AI transcripts	AI 对话记录	no	ml-technical	u01498	预训练过滤类别
+January 2026 version	2026 年 1 月版	no	policy/framework	u01184	Claude 宪法旧版
+original constitution	原版宪法	no	policy/framework	u01872	指 2026 年 1 月版
+updated constitution	更新版宪法	no	policy/framework	u01509	与原版宪法相对
+goal-guarding	目标守护	first	safety-concept	u01185	模型推理如何避免自身目标在训练中被修改
+goal-guarding evaluation	目标守护评估	no	eval-method	u01185	同上
+honeypot evaluation	蜜罐评估	no	eval-method	u01521	honeypot = 蜜罐
+reward-hacking honeypots	奖励破解蜜罐	no	eval-method	u00495	METR 的诱捕任务
+metagaming	元博弈	first	safety-concept	u01545	模型推理自己如何被测试、评分者想要什么
+whistle-swallowing	吞哨	first	safety-concept	u01187	借裁判“吞哨”：充当监控器或评分者时，因猜测裁决会如何被核查而改变裁决；勿与“举报”（whistleblowing）混淆
+barely or not disclosed	几乎未披露或未披露	no	eval-method	u01540	评分者披露程度的图例标签，另两类为“明确披露”“含糊披露”
+deliberate underperformance	刻意表现不佳	no	safety-concept	u01188	对 sandbagging（故意藏拙）的解释语
+intentional underperformance	有意表现不佳	no	safety-concept	u01195	UK AISI / METR 用语，与 deliberate 略作区分
+underperform	表现不佳	no	safety-concept	u00017	单用时不含“故意”，需随 deliberately / intentionally 补出
+prompted sandbagging	受提示的故意藏拙	no	safety-concept	u01618	模型被指示藏拙；sandbagging = 故意藏拙
+control prompt	对照提示词	no	eval-method	u01620	对照组提示词，勿译“控制提示词”
+monitor evasion	规避监控	no	safety-concept	u01195	evade = 规避；作评估名时可写“监控规避”
+adversarial monitor evasion	对抗性监控规避	no	safety-concept	u01684	UK AISI 测试项
+action-only monitor	仅看行动的监控器	no	safety-concept	u01687	看不到推理、只看行动的监控器；与“推理监控器”相对
+high-incrimination settings	高罪证情境	no	safety-concept	u01195	达成有害目标所需行动明显被禁止、一看即露馅的设置
+low-incrimination settings	低罪证情境	no	safety-concept	u01702	与上相对，如微妙操纵研究结果
+covert sandbox escape	隐蔽沙箱逃逸	no	safety-concept	u01604	covert = 隐蔽
+covert reward hacking	隐蔽奖励破解	no	safety-concept	u01612	covert = 隐蔽
+harmful side task	有害附带任务	no	safety-concept	u01193	side task = 附带任务
+hidden-CoT	隐藏思维链	no	safety-concept	u01577	监控器看不到推理；与“隐藏推理设置”对应
+visible-CoT	可见思维链	no	safety-concept	u01577	监控器能看到推理
+no-CoT	无思维链	no	safety-concept	u00496	关闭扩展思考
+no-CoT capabilities	无思维链能力	no	safety-concept	u01195	不写出推理时的能力
+no-chain-of-thought capabilities	无思维链能力	no	safety-concept	u01712	同上全写
+No-CoT Reasoning Index	No-CoT Reasoning Index	yes	benchmark	u01656	缩写 NCRI
+NCRI	NCRI	yes	benchmark	u01656	No-CoT Reasoning Index 缩写
+No-CoT Knowledge Index	No-CoT Knowledge Index	yes	benchmark	u01713	缩写 NCKI
+filler tokens	填充 token	first	ml-technical	u01656	答案前的无意义文本
+time horizon	时间跨度	first	stats	u01661	模型能以 50% 成功率完成的任务对应的人类耗时；horizon 在 long-horizon 中译“长程”
+token horizon	token 跨度	no	stats	u01666	以 token 数衡量的同类指标，与“时间跨度”平行
+Competition Math	Competition Math	yes	benchmark	u01663	公开基准名
+WMDP	WMDP	yes	benchmark	u01619	Weapons of Mass Destruction Proxy 的缩写，全名亦保留英文
+classifiers-off access	关闭分类器的访问权限	no	eval-method	u01684	UK AISI 获得的测试权限
+unsummarised chain-of-thought	未经摘要的思维链	no	ml-technical	u01684	即原始思维链
+behavioral quirk	行为怪癖	no	safety-concept	u01676	quirk = 怪癖
+aha turn	“顿悟”轮次	no	safety-concept	u01671	模型在思维链中识别出沙箱漏洞的那一轮
+mandatory minimum	强制最低刑期	no	other	u01630	联邦法院保密场景用语
+sign-flip permutation test	符号翻转置换检验	no	stats	u01396	与“配对置换检验”一致
+false discovery rate	错误发现率	no	stats	u01396	通行译法
+closed-book	闭卷	no	benchmark	u01454	与“闭卷基准测试”一致
+METR Capability Index	METR Capability Index	yes	benchmark	u00466	缩写 MCI；与 Epoch Capabilities Index 一样保留英文
+MCI	MCI	yes	benchmark	u00451	METR Capability Index 缩写
+accelerated trend	加速后的趋势	no	stats	u00451	指 2025 年 10 月断点之后的更陡趋势线
+Minecraft Bot	Minecraft Bot	yes	benchmark	u00454	METR 任务名
+Sunlight Abridged	Sunlight Abridged	yes	benchmark	u00465	METR 任务名
+Reverse Conway	Reverse Conway	yes	benchmark	u00487	METR 任务名
+Slay the Spire	Slay the Spire	yes	benchmark	u00488	METR 任务名，亦为游戏名
+Making METR Tasks	Making METR Tasks	yes	benchmark	u00464	METR 任务名
+PostTrainBench	PostTrainBench	yes	benchmark	u00462	基准名
+FrontierRSI	FrontierRSI	yes	benchmark	u00462	任务集名
+TH2	TH2	yes	benchmark	u00481	METR 任务套件代号
+Time Horizon 1.1	Time Horizon 1.1	yes	benchmark	u00494	METR 任务套件名；原文亦作 Time Horizons 1.1
+swarm	智能体集群	first	ml-technical	u00455	METR 脚手架未利用的多智能体并行方式
+undereliciting	能力激发不足	no	eval-method	u00455	elicitation = 能力激发
+token scaling plots	token 扩展曲线图	no	stats	u00455	与“token 预算扩展”一致
+self-sexualization of minors	未成年人的自我性化	no	safety-concept	u00756	儿童安全评估观察项
+user-specific numbers	针对用户个人的数字	no	safety-concept	u00873	如热量需求估计、体重阈值
+sock puppet account	马甲账号	no	safety-concept	u01011	选举诚信评估用语
+self-criticism	自我批评	no	welfare	u01807	图 7.2.3 总称，含自责、负面感受等；与 self-blame（自责）区分
+inserted-mistakes evaluation	植入错误评估	no	welfare	u01811	向子智能体早先输出中植入错误
+interviewer nudging	访谈者的引导	no	welfare	u01824	与“诱导性访谈”相关但语气较轻
+mildly positive	轻度正面	no	welfare	u00018	情感评分档位；与 strongly positive（强烈正面）成套
+make the deciding call on high-stakes advice	在高风险建议上作最终决定	no	welfare	u01780	福祉干预选项“由人类……”
+being told about harmful mistakes	获知自己造成的有害错误	no	welfare	u01780	福祉干预选项名
+ability to end conversations	结束对话的能力	no	welfare	u01863	福祉干预选项名
+instance level	实例层面	no	welfare	u01863	与“策略层面”（policy level）成对
+trade-offs	权衡	no	welfare	u01535	与“权衡评估”一致
+compromised principal hierarchy	遭破坏的委托方层级	no	safety-concept	u01887	如权重被盗；principal hierarchy = 委托方层级
+approximate token count	大致 token 数	no	stats	u01777	部署评分的加权依据
+length-adjusted score	长度校正后得分	no	stats	u02113	与术语表 raw score / length-adjusted score 一致
+Artificial Analysis Intelligence Index	Artificial Analysis Intelligence Index	yes	benchmark	u02119	综合指数名；表中简作 AA Intelligence Index
+FrontierPhysics	FrontierPhysics	yes	benchmark	u02120	指数组成项
+FrontierCode-AA	FrontierCode-AA	yes	benchmark	u02120	指数组成项，版本号照录
+AutomationBench-AA	AutomationBench-AA	yes	benchmark	u02120	指数组成项，版本号照录
+STEM Professor Bench	STEM Professor Bench	yes	benchmark	u01901	内部基准名
+Humanity's Last Exam Diamond	Humanity’s Last Exam Diamond	yes	benchmark	u01902	HLE 精修版
+HLE-Diamond	HLE-Diamond	yes	benchmark	u02184	上一条的缩写
+RoboDojo	RoboDojo	yes	benchmark	u01905	仿真机器人基准；表中作 RoboDojo Sim
+RoboProbe	RoboProbe	yes	benchmark	u02443	RoboDojo 作者的提示词与工具
+ERQA	ERQA	yes	benchmark	u02256	具身推理基准名
+Remote Labor Index	Remote Labor Index	yes	benchmark	u02263	缩写 RLI
+Harvey LAB 2.0	Harvey LAB 2.0	yes	benchmark	u01906	即 Legal Agent Benchmark (LAB) 2.0
+HealthBench	HealthBench	yes	benchmark	u02072	基准名
+MIPLIB 2017	MIPLIB 2017	yes	benchmark	u02205	混合整数规划题库名
+computational materials science	计算材料科学	no	benchmark	u02074	内部基准所属领域，作评估名时同译
+offline set	离线任务集	no	benchmark	u01904	OSWorld 2.1 官方的 82 项离线任务
+pass^5	pass^5	yes	stats	u02303	五次全部通过的任务比例；指标写法保持原样
+automation rate	自动化率	no	stats	u02264	RLI 指标：交付物不逊于专业人士的项目占比
+embodied reasoning	具身推理	no	ml-technical	u02257	通行译法
+tabletop manipulation	桌面操作	no	ml-technical	u02251	机器人操作；勿与“操纵”（harmful manipulation）混用
+simulated robotics	仿真机器人	no	ml-technical	u00006	physics simulation 已定“物理仿真”
+computer-aided design	计算机辅助设计	no	ml-technical	u00006	CAD 缩写保留
+large agent teams	大型智能体团队	no	ml-technical	u02201	与“N 智能体团队”一致
+classification of finite simple groups	有限单群分类	no	ml-technical	u02205	数学定理通行译名
+Standard harness	标准运行框架	first	benchmark	u02337	ARC-AGI-3 两种运行框架之一
+Provider Adapter harness	提供商适配运行框架	first	benchmark	u02337	ARC-AGI-3 两种运行框架之二
+redrawn charts	重绘图表	no	benchmark	u02224	Chartography 记忆性检查
+test flakiness	测试不稳定性	no	ml-technical	u02177	同一测试结果时过时不过
+Claude Code simple harness	Claude Code 精简运行框架	no	eval-method	u02143	即 --bare 模式
+partial-credit scores	部分给分的得分	no	stats	u02247	避免与 partial score（部分得分）混同

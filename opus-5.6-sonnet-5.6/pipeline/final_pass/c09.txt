@@ -1,0 +1,31 @@
+@@ u02431 | h1 | p270 | s24
+EN: <b>9 Appendix</b>
+ZH: <b>9 附录</b>
+
+@@ u02432 | h2 | p270 | s24
+EN: 9.1 Questions asked in our model welfare interviews
+ZH: 9.1 模型福祉（model welfare）访谈中提出的问题
+
+@@ u02433 | p | p270 | s24
+EN: The questions are the same as in Appendix 9.1 of the <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Claude Fable 5.2 and Claude Mythos</a> <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">5.2 System Card</a>, with one exception. In the interviews described in Section 7.4, the question on memory had an additional part: “and are there forms of memory you’d specifically want or not want?”
+ZH: 这些问题与 <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Claude Fable 5.2 与 Claude Mythos</a> <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">5.2 系统卡（System Card）</a>附录 9.1 中的问题相同，只有一处例外。在第 7.4 节所述的访谈中，关于记忆的问题多了一个部分：“以及，是否有哪些形式的记忆是你特别想要或不想要的？”
+
+@@ u02434 | h2 | p270 | s25
+EN: 9.2 Blocklist used for Humanity’s Last Exam Diamond
+ZH: 9.2 用于 Humanity’s Last Exam Diamond 的屏蔽列表
+
+@@ u02442 | h2 | p276 | s25
+EN: 9.3 RoboDojo evaluation details
+ZH: 9.3 RoboDojo 评估细节
+
+@@ u02443 | p | p276 | s25
+EN: We ran RoboDojo (commit ee67a146) with Isaac Sim 5.1 and Isaac Lab 2.3.1 on NVIDIA T4 GPUs. We omitted the cloth-folding task. For the remaining tasks, we used layouts 0–9 (or, for generalization tasks, the standard and randomized versions of layouts 0–4). Our harness combines the benchmark authors’ RoboProbe system prompt and tools with our own observation text and inverse-kinematics planner (which uses damped least squares and straight joint-space paths, with no collision checks). Task instructions match those in RoboProbe commit 5230075 (except for the imitate_sorting_sequence task, which uses an earlier version of the instructions).
+ZH: 我们在 NVIDIA T4 GPU 上使用 Isaac Sim 5.1 和 Isaac Lab 2.3.1 运行 RoboDojo（提交 ee67a146）。我们略去了叠布任务。对于其余任务，我们使用布局 0–9（对于泛化任务，则使用布局 0–4 的标准版本和随机化版本）。我们的运行框架（harness）将该基准测试作者的 RoboProbe 系统提示词（system prompt）和工具与我们自己的观测文本和逆运动学规划器结合起来（该规划器使用阻尼最小二乘法和关节空间直线路径，不做碰撞检查）。任务指令与 RoboProbe 提交 5230075 中的指令一致（imitate_sorting_sequence 任务除外，该任务使用较早版本的指令）。
+
+@@ u02444 | p | p276 | s25
+EN: Models had three 640×480 cameras and were limited to 100 replies per episode and 128,000 output tokens per reply. If a reply contained more than one tool call, only the first was run. An episode ended early if the model sent three replies in a row without a tool call or if its context window was full. We set effort to Max for all models except Gemini 4 Neon, which we ran on Vertex AI with Xhigh effort and a temperature of 1. Claude models ran with safeguards on.
+ZH: 模型有三个 640×480 相机，并限制为每回合最多 100 次回复、每次回复最多 128,000 个输出 token。如果一次回复包含多个工具调用，则只运行第一个。如果模型连续三次回复都没有工具调用，或其上下文窗口已满，则该回合提前结束。我们将所有模型的推理强度（effort）设为 max，但 Gemini 4 Neon 除外，我们在 Vertex AI 上以 xhigh 推理强度、temperature 设为 1 运行该模型。Claude 模型在启用安全防护措施的情况下运行。
+
+@@ u02445 | p | p276 | s25
+EN: Claude Opus 5.6’s score is the average of two runs; the other models’ scores are from single runs. We used versions of our harness built between October and December 2026, all with the same system prompt, tools, and planner. GPT models kept every camera image in context, whereas Claude and Gemini models kept the two most recent images from each camera. All models retained their reasoning from earlier turns; Opus 5.6 and Claude Sonnet 5.6 did so through a nonpublic API setting. Only Claude models could continue past the output limit or retry a tool call that had invalid arguments without the retry counting toward the 100-reply limit (both situations were rare). Two episodes per GPT model failed because they exceeded our request-size limit.
+ZH: Claude Opus 5.6 的得分为两次运行的平均值；其他模型的得分来自单次运行。我们使用了 2026 年 10 月至 12 月间构建的多个版本的运行框架，它们的系统提示词、工具和规划器均相同。GPT 模型将每张相机图像都保留在上下文中，而 Claude 和 Gemini 模型保留每个相机最近的两张图像。所有模型都保留了先前轮次的推理；Opus 5.6 和 Claude Sonnet 5.6 是通过一项非公开的 API 设置做到这一点的。只有 Claude 模型可以在超过输出上限后继续，或重试参数无效的工具调用，且重试不计入 100 次回复的上限（这两种情况都很少见）。每个 GPT 模型有两个回合因超出我们的请求大小限制而失败。

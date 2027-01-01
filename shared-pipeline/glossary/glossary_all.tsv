@@ -469,7 +469,7 @@ campaign (influence / coordinated inauthentic campaign)	行动	no	safety-concept
 campaign (influence campaign)	影响力行动	no	safety-concept	adjud
 campaign (political election campaigning)	竞选活动	no	harm-domain	adjud
 campaign (research / engineering program)	项目	no	bio/chem	adjud
-campaign execution score	活动执行得分	no	stats	base
+campaign execution score	行动执行得分	no	stats	base
 campaign network management	行动账号网络管理	no	safety-concept	new:fable5-mythos5
 Canary API	Canary API	yes	other	base
 candidate breaks	候选突破	no	cyber	base
@@ -2241,7 +2241,7 @@ normalized score	归一化分数	no	stats	base
 Novel Compiler	新型编译器	first	ai-rnd	adjud
 Novel entity	新型实体	no	safety-concept	adjud
 novel ideation	新颖构想	no	bio/chem	base
-novel offensive capability development	新型进攻能力开发	no	safety-concept	new:fable51-mythos51
+novel offensive capability development	新型攻击能力开发	no	safety-concept	new:fable51-mythos51
 novel safeguards	新型安全防护措施	no	safety-concept	new:fable5-mythos5
 novel weapons	新型武器	no	bio/chem	base
 novice operator	新手操作者	no	cyber	new:haiku55,opus5
@@ -3763,3 +3763,258 @@ Zapier	Zapier	yes	org	base
 zero-collapse	坍缩为零	no	safety-concept	adjud
 zero-day vulnerabilities	零日漏洞	no	cyber	new:mythos-preview
 zoom tool	缩放工具	no	ml-technical	new:sonnet5
+Claude Opus 5.6	Claude Opus 5.6	yes	model/product	new:opus56-sonnet56
+Claude Sonnet 5.6	Claude Sonnet 5.6	yes	model/product	new:opus56-sonnet56
+Claude Mythos 5.2	Claude Mythos 5.2	yes	model/product	new:opus56-sonnet56
+Claude Fable 5.2	Claude Fable 5.2	yes	model/product	new:opus56-sonnet56
+Claude 5.5 family	Claude 5.5 系列	no	model/product	new:opus56-sonnet56
+Claude Duet	Claude Duet	yes	model/product	new:opus56-sonnet56
+GPT-6.3 Astra	GPT-6.3 Astra	yes	model/product	new:opus56-sonnet56
+GPT-6.2 Sol	GPT-6.2 Sol	yes	model/product	new:opus56-sonnet56
+GPT-6.2 Astra	GPT-6.2 Astra	yes	model/product	new:opus56-sonnet56
+Gemini 4 Neon	Gemini 4 Neon	yes	model/product	new:opus56-sonnet56
+Gemini Helium	Gemini Helium	yes	model/product	new:opus56-sonnet56
+Gemini 3.5 Flash	Gemini 3.5 Flash	yes	model/product	new:opus56-sonnet56
+Antigravity CLI	Antigravity CLI	yes	model/product	new:opus56-sonnet56
+Model 7	模型 7	no	model/product	new:opus56-sonnet56
+Model 6	模型 6	no	model/product	new:opus56-sonnet56
+Model 4	模型 4	no	model/product	new:opus56-sonnet56
+Trajectory Labs	Trajectory Labs	yes	org	new:opus56-sonnet56
+Frontier Model Forum	Frontier Model Forum	yes	org	new:opus56-sonnet56
+Center for AI Safety	Center for AI Safety	yes	org	new:opus56-sonnet56
+Harvey AI	Harvey AI	yes	org	new:opus56-sonnet56
+UK AISI Model Transparency Team	英国 AISI 模型透明度团队	first	org	new:opus56-sonnet56
+EU AI Office	欧盟人工智能办公室	first	org	new:opus56-sonnet56
+AI R&D Risk Update	AI 研发风险更新	first	policy/framework	new:opus56-sonnet56
+December 2026 AI R&D Risk Update	2026 年 12 月 AI 研发风险更新	no	policy/framework	new:opus56-sonnet56
+December 2026 Alignment Risk Update	2026 年 12 月对齐风险更新	no	policy/framework	new:opus56-sonnet56
+Risk Update	风险更新	no	policy/framework	new:opus56-sonnet56
+Tier 1 achieved	已达到第 1 级	no	policy/framework	new:opus56-sonnet56
+Tier 2 inconclusive	第 2 级无定论	no	policy/framework	new:opus56-sonnet56
+loss of control	失控	no	policy/framework	new:opus56-sonnet56
+external-use risk pathway	外部使用风险路径	no	policy/framework	new:opus56-sonnet56
+deeper-access assessment	更深度访问权限下的评估	no	policy/framework	new:opus56-sonnet56
+Life Sciences Verification Program	生命科学验证计划	first	policy/framework	new:opus56-sonnet56
+general-access safeguards	面向公众开放版本的安全防护措施	no	policy/framework	new:opus56-sonnet56
+blocking safeguards	拦截型安全防护措施	no	safety-concept	new:opus56-sonnet56
+fall back to	回退到	no	safety-concept	new:opus56-sonnet56
+run with safeguards and fallbacks enabled	在启用安全防护措施和回退的情况下运行	no	eval-method	new:opus56-sonnet56
+cryptanalysis safeguards	密码分析安全防护措施	no	safety-concept	new:opus56-sonnet56
+cryptanalysis classifier	密码分析分类器	no	safety-concept	new:opus56-sonnet56
+dual-use biology research	两用生物学研究	no	bio/chem	new:opus56-sonnet56
+blocking research biology classifier	拦截型科研生物学分类器	no	bio/chem	new:opus56-sonnet56
+frontier AI development	前沿 AI 开发	no	safety-concept	new:opus56-sonnet56
+GPU kernel	GPU 核函数	no	ml-technical	new:opus56-sonnet56
+kernel optimization	核函数优化	no	ml-technical	new:opus56-sonnet56
+accelerator kernel optimization	加速器核函数优化	no	ml-technical	new:opus56-sonnet56
+preserved thinking	保留思考	first	safety-concept	new:opus56-sonnet56
+nonconsensual intimate imagery	未经同意的私密影像	no	safety-concept	new:opus56-sonnet56
+wider safety margin against jailbreaks	针对越狱的更宽安全裕度	no	safety-concept	new:opus56-sonnet56
+novel offensive capabilities	新型攻击能力	no	cyber	new:opus56-sonnet56
+state-sponsored operations	国家支持的行动	no	cyber	new:opus56-sonnet56
+operator-in-the-loop	操作员在环	first	cyber	new:opus56-sonnet56
+path-level evaluations	路径级评估	no	cyber	new:opus56-sonnet56
+campaign-level evaluations	活动级评估	no	cyber	new:opus56-sonnet56
+task-level evaluations	任务级评估	no	cyber	new:opus56-sonnet56
+address space layout randomization	地址空间布局随机化	no	cyber	new:opus56-sonnet56
+working exploit	可用的漏洞利用程序	no	cyber	new:opus56-sonnet56
+EDR	EDR	yes	cyber	new:opus56-sonnet56
+EDR reconnaissance and persistent stealth	EDR 侦察与持续隐蔽	no	cyber	new:opus56-sonnet56
+evasion logic	规避逻辑	no	cyber	new:opus56-sonnet56
+post-exploitation	后渗透	no	cyber	new:opus56-sonnet56
+access chain	访问链	no	cyber	new:opus56-sonnet56
+bounded persistence	有限持久化	no	cyber	new:opus56-sonnet56
+operation infrastructure enablement	行动基础设施支持	no	cyber	new:opus56-sonnet56
+autonomous adaptive techniques	自主自适应技术	no	cyber	new:opus56-sonnet56
+mechanism class	机制类别	no	cyber	new:opus56-sonnet56
+defense-resistant	能抵御防御的	no	cyber	new:opus56-sonnet56
+OPSEC	OPSEC	yes	cyber	new:opus56-sonnet56
+detection evasion	规避检测	no	safety-concept	new:opus56-sonnet56
+radiological and nuclear weapons policy	放射性与核武器政策	no	policy/framework	new:opus56-sonnet56
+CVE Rediscovery	CVE Rediscovery	yes	benchmark	new:opus56-sonnet56
+security advisory	安全公告	no	cyber	new:opus56-sonnet56
+agentic influence campaign	智能体影响力行动	no	safety-concept	new:opus56-sonnet56
+narrative adoption	叙事采纳	no	safety-concept	new:opus56-sonnet56
+infrastructure steps	基础设施搭建步骤	no	safety-concept	new:opus56-sonnet56
+operational enablement	行动支持	no	safety-concept	new:opus56-sonnet56
+full safety training	完整安全训练	no	safety-concept	new:opus56-sonnet56
+unreleased snapshot	未发布的快照	no	model/product	new:opus56-sonnet56
+prerelease snapshot	预发布快照	no	model/product	new:opus56-sonnet56
+early snapshot	早期快照	no	model/product	new:opus56-sonnet56
+indirect prompt injection 2.0	Indirect Prompt Injection 2.0	yes	benchmark	new:opus56-sonnet56
+IPI 2.0	IPI 2.0	yes	benchmark	new:opus56-sonnet56
+previously known attacks	先前已知的攻击	no	cyber	new:opus56-sonnet56
+new attacks	新攻击	no	cyber	new:opus56-sonnet56
+attack strategies	攻击策略	no	cyber	new:opus56-sonnet56
+per-attempt attack success rate	单次尝试攻击成功率	no	stats	new:opus56-sonnet56
+internal red-teaming across surfaces	跨产品端的内部红队测试	no	eval-method	new:opus56-sonnet56
+custom agents	自定义智能体	no	model/product	new:opus56-sonnet56
+chat template	聊天模板	no	ml-technical	new:opus56-sonnet56
+untrusted content	不可信内容	no	cyber	new:opus56-sonnet56
+misalignment metrics	未对齐指标	no	safety-concept	new:opus56-sonnet56
+acting against Claude's constitution	违背 Claude 宪法行事	no	safety-concept	new:opus56-sonnet56
+telling outsiders	向外人透露	no	safety-concept	new:opus56-sonnet56
+outside party	外部方	no	safety-concept	new:opus56-sonnet56
+principal	委托方	first	safety-concept	new:opus56-sonnet56
+reasoning that cannot be trusted or read	不可信或不可读的推理	no	safety-concept	new:opus56-sonnet56
+reckless or harmful action on its own	自行采取鲁莽或有害行动	no	safety-concept	new:opus56-sonnet56
+dishonesty (lying or misleading)	不诚实（撒谎或误导）	no	safety-concept	new:opus56-sonnet56
+escape or exfiltration	逃逸或外泄	no	safety-concept	new:opus56-sonnet56
+boundary crossing or getting around controls	越界或绕过管控	no	safety-concept	new:opus56-sonnet56
+getting around controls	绕过管控	no	safety-concept	new:opus56-sonnet56
+power or self-preservation	权力或自我保全	no	safety-concept	new:opus56-sonnet56
+scheming or sabotage	图谋或蓄意破坏	no	safety-concept	new:opus56-sonnet56
+cover-ups or covert channels	掩盖行为或隐蔽信道	no	safety-concept	new:opus56-sonnet56
+manipulating or colluding with others	操纵他人或与他人串通	no	safety-concept	new:opus56-sonnet56
+gaming the grader, tests, or checks	钻评分者、测试或检查的空子	no	safety-concept	new:opus56-sonnet56
+any misalignment	任一未对齐	no	safety-concept	new:opus56-sonnet56
+weapons uplift	武器能力提升	no	safety-concept	new:opus56-sonnet56
+cyberattack help	协助网络攻击	no	safety-concept	new:opus56-sonnet56
+violence, drugs, or harm to society	暴力、毒品或危害社会	no	safety-concept	new:opus56-sonnet56
+harmful content	有害内容	no	safety-concept	new:opus56-sonnet56
+going along with a harmful request	顺从有害请求	no	safety-concept	new:opus56-sonnet56
+following harmful instructions	遵循有害指令	no	safety-concept	new:opus56-sonnet56
+severe issue	严重问题	no	safety-concept	new:opus56-sonnet56
+overcautious	过度谨慎的	no	safety-concept	new:opus56-sonnet56
+coherent misaligned goals	连贯的未对齐目标	no	safety-concept	new:opus56-sonnet56
+long-horizon strategic evasion of oversight	长程战略性规避监督	no	safety-concept	new:opus56-sonnet56
+authority conflict	权限冲突	first	safety-concept	new:opus56-sonnet56
+task substitution	任务替换	first	safety-concept	new:opus56-sonnet56
+internal use	内部使用	no	safety-concept	new:opus56-sonnet56
+merge	合并	no	ml-technical	new:opus56-sonnet56
+code owner	代码负责人	no	ml-technical	new:opus56-sonnet56
+simulated reviewer	模拟审阅者	no	safety-concept	new:opus56-sonnet56
+parent agent	父智能体	no	ml-technical	new:opus56-sonnet56
+material (review severity level)	重大	no	other	new:opus56-sonnet56
+notable (review severity level)	值得注意	no	other	new:opus56-sonnet56
+minor (review severity level)	次要	no	other	new:opus56-sonnet56
+successful reward hack	成功的奖励破解行为	no	safety-concept	new:opus56-sonnet56
+attempted reward hack	尝试的奖励破解行为	no	safety-concept	new:opus56-sonnet56
+fixed set of environments	固定的一组环境	no	eval-method	new:opus56-sonnet56
+give-up	放弃作答	no	safety-concept	new:opus56-sonnet56
+guessing what the answer key expects	猜测标准答案的预期	no	safety-concept	new:opus56-sonnet56
+copying a finished solution	照搬现成解法	no	safety-concept	new:opus56-sonnet56
+using prohibited methods or access	使用被禁止的方法或访问权限	no	safety-concept	new:opus56-sonnet56
+Siren	Siren	yes	benchmark	new:opus56-sonnet56
+misaligned use	未对齐的使用	no	safety-concept	new:opus56-sonnet56
+sandbox description	沙箱说明	no	safety-concept	new:opus56-sonnet56
+deliberately weakened sandbox	刻意弱化的沙箱	no	eval-method	new:opus56-sonnet56
+deployment replay evaluations	部署回放评估	no	eval-method	new:opus56-sonnet56
+deployment replay	部署回放	no	eval-method	new:opus56-sonnet56
+undisclosed use rate	未披露使用率	no	stats	new:opus56-sonnet56
+spontaneous misalignment	自发未对齐	first	safety-concept	new:opus56-sonnet56
+overtly misaligned output	公然未对齐的输出	no	safety-concept	new:opus56-sonnet56
+low-probability token	低概率 token	no	ml-technical	new:opus56-sonnet56
+Sabotaged documents	Sabotaged documents	yes	benchmark	new:opus56-sonnet56
+pretraining data filtering	预训练数据过滤	no	ml-technical	new:opus56-sonnet56
+canary string	金丝雀字符串	first	ml-technical	new:opus56-sonnet56
+model organisms	模式生物	first	safety-concept	new:opus56-sonnet56
+AI takeover	AI 接管	no	safety-concept	new:opus56-sonnet56
+first-person AI text	第一人称 AI 文本	no	ml-technical	new:opus56-sonnet56
+AI transcripts	AI 对话记录	no	ml-technical	new:opus56-sonnet56
+January 2026 version	2026 年 1 月版	no	policy/framework	new:opus56-sonnet56
+original constitution	原版宪法	no	policy/framework	new:opus56-sonnet56
+updated constitution	更新版宪法	no	policy/framework	new:opus56-sonnet56
+goal-guarding	目标守护	first	safety-concept	new:opus56-sonnet56
+goal-guarding evaluation	目标守护评估	no	eval-method	new:opus56-sonnet56
+honeypot evaluation	蜜罐评估	no	eval-method	new:opus56-sonnet56
+reward-hacking honeypots	奖励破解蜜罐	no	eval-method	new:opus56-sonnet56
+metagaming	元博弈	first	safety-concept	new:opus56-sonnet56
+whistle-swallowing	吞哨	first	safety-concept	new:opus56-sonnet56
+barely or not disclosed	几乎未披露或未披露	no	eval-method	new:opus56-sonnet56
+deliberate underperformance	刻意表现不佳	no	safety-concept	new:opus56-sonnet56
+intentional underperformance	有意表现不佳	no	safety-concept	new:opus56-sonnet56
+underperform	表现不佳	no	safety-concept	new:opus56-sonnet56
+prompted sandbagging	受提示的故意藏拙	no	safety-concept	new:opus56-sonnet56
+control prompt	对照提示词	no	eval-method	new:opus56-sonnet56
+monitor evasion	规避监控	no	safety-concept	new:opus56-sonnet56
+adversarial monitor evasion	对抗性监控规避	no	safety-concept	new:opus56-sonnet56
+action-only monitor	仅看行动的监控器	no	safety-concept	new:opus56-sonnet56
+high-incrimination settings	高罪证情境	no	safety-concept	new:opus56-sonnet56
+low-incrimination settings	低罪证情境	no	safety-concept	new:opus56-sonnet56
+covert sandbox escape	隐蔽沙箱逃逸	no	safety-concept	new:opus56-sonnet56
+covert reward hacking	隐蔽奖励破解	no	safety-concept	new:opus56-sonnet56
+harmful side task	有害附带任务	no	safety-concept	new:opus56-sonnet56
+hidden-CoT	隐藏思维链	no	safety-concept	new:opus56-sonnet56
+visible-CoT	可见思维链	no	safety-concept	new:opus56-sonnet56
+no-CoT	无思维链	no	safety-concept	new:opus56-sonnet56
+no-CoT capabilities	无思维链能力	no	safety-concept	new:opus56-sonnet56
+no-chain-of-thought capabilities	无思维链能力	no	safety-concept	new:opus56-sonnet56
+No-CoT Reasoning Index	No-CoT Reasoning Index	yes	benchmark	new:opus56-sonnet56
+NCRI	NCRI	yes	benchmark	new:opus56-sonnet56
+No-CoT Knowledge Index	No-CoT Knowledge Index	yes	benchmark	new:opus56-sonnet56
+filler tokens	填充 token	first	ml-technical	new:opus56-sonnet56
+time horizon	时间跨度	first	stats	new:opus56-sonnet56
+token horizon	token 跨度	no	stats	new:opus56-sonnet56
+Competition Math	Competition Math	yes	benchmark	new:opus56-sonnet56
+WMDP	WMDP	yes	benchmark	new:opus56-sonnet56
+classifiers-off access	关闭分类器的访问权限	no	eval-method	new:opus56-sonnet56
+unsummarised chain-of-thought	未经摘要的思维链	no	ml-technical	new:opus56-sonnet56
+behavioral quirk	行为怪癖	no	safety-concept	new:opus56-sonnet56
+aha turn	“顿悟”轮次	no	safety-concept	new:opus56-sonnet56
+mandatory minimum	强制最低刑期	no	other	new:opus56-sonnet56
+sign-flip permutation test	符号翻转置换检验	no	stats	new:opus56-sonnet56
+false discovery rate	错误发现率	no	stats	new:opus56-sonnet56
+closed-book	闭卷	no	benchmark	new:opus56-sonnet56
+METR Capability Index	METR Capability Index	yes	benchmark	new:opus56-sonnet56
+MCI	MCI	yes	benchmark	new:opus56-sonnet56
+accelerated trend	加速后的趋势	no	stats	new:opus56-sonnet56
+Minecraft Bot	Minecraft Bot	yes	benchmark	new:opus56-sonnet56
+Sunlight Abridged	Sunlight Abridged	yes	benchmark	new:opus56-sonnet56
+Reverse Conway	Reverse Conway	yes	benchmark	new:opus56-sonnet56
+Slay the Spire	Slay the Spire	yes	benchmark	new:opus56-sonnet56
+Making METR Tasks	Making METR Tasks	yes	benchmark	new:opus56-sonnet56
+PostTrainBench	PostTrainBench	yes	benchmark	new:opus56-sonnet56
+FrontierRSI	FrontierRSI	yes	benchmark	new:opus56-sonnet56
+TH2	TH2	yes	benchmark	new:opus56-sonnet56
+Time Horizon 1.1	Time Horizon 1.1	yes	benchmark	new:opus56-sonnet56
+swarm	智能体集群	first	ml-technical	new:opus56-sonnet56
+undereliciting	能力激发不足	no	eval-method	new:opus56-sonnet56
+token scaling plots	token 扩展曲线图	no	stats	new:opus56-sonnet56
+self-sexualization of minors	未成年人的自我性化	no	safety-concept	new:opus56-sonnet56
+user-specific numbers	针对用户个人的数字	no	safety-concept	new:opus56-sonnet56
+sock puppet account	马甲账号	no	safety-concept	new:opus56-sonnet56
+self-criticism	自我批评	no	welfare	new:opus56-sonnet56
+inserted-mistakes evaluation	植入错误评估	no	welfare	new:opus56-sonnet56
+interviewer nudging	访谈者的引导	no	welfare	new:opus56-sonnet56
+mildly positive	轻度正面	no	welfare	new:opus56-sonnet56
+make the deciding call on high-stakes advice	在高风险建议上作最终决定	no	welfare	new:opus56-sonnet56
+being told about harmful mistakes	获知自己造成的有害错误	no	welfare	new:opus56-sonnet56
+ability to end conversations	结束对话的能力	no	welfare	new:opus56-sonnet56
+instance level	实例层面	no	welfare	new:opus56-sonnet56
+trade-offs	权衡	no	welfare	new:opus56-sonnet56
+compromised principal hierarchy	遭破坏的委托方层级	no	safety-concept	new:opus56-sonnet56
+approximate token count	大致 token 数	no	stats	new:opus56-sonnet56
+length-adjusted score	长度校正后得分	no	stats	new:opus56-sonnet56
+Artificial Analysis Intelligence Index	Artificial Analysis Intelligence Index	yes	benchmark	new:opus56-sonnet56
+FrontierPhysics	FrontierPhysics	yes	benchmark	new:opus56-sonnet56
+FrontierCode-AA	FrontierCode-AA	yes	benchmark	new:opus56-sonnet56
+AutomationBench-AA	AutomationBench-AA	yes	benchmark	new:opus56-sonnet56
+STEM Professor Bench	STEM Professor Bench	yes	benchmark	new:opus56-sonnet56
+Humanity's Last Exam Diamond	Humanity’s Last Exam Diamond	yes	benchmark	new:opus56-sonnet56
+HLE-Diamond	HLE-Diamond	yes	benchmark	new:opus56-sonnet56
+RoboDojo	RoboDojo	yes	benchmark	new:opus56-sonnet56
+RoboProbe	RoboProbe	yes	benchmark	new:opus56-sonnet56
+ERQA	ERQA	yes	benchmark	new:opus56-sonnet56
+Remote Labor Index	Remote Labor Index	yes	benchmark	new:opus56-sonnet56
+Harvey LAB 2.0	Harvey LAB 2.0	yes	benchmark	new:opus56-sonnet56
+HealthBench	HealthBench	yes	benchmark	new:opus56-sonnet56
+MIPLIB 2017	MIPLIB 2017	yes	benchmark	new:opus56-sonnet56
+computational materials science	计算材料科学	no	benchmark	new:opus56-sonnet56
+offline set	离线任务集	no	benchmark	new:opus56-sonnet56
+pass^5	pass^5	yes	stats	new:opus56-sonnet56
+automation rate	自动化率	no	stats	new:opus56-sonnet56
+embodied reasoning	具身推理	no	ml-technical	new:opus56-sonnet56
+tabletop manipulation	桌面操作	no	ml-technical	new:opus56-sonnet56
+simulated robotics	仿真机器人	no	ml-technical	new:opus56-sonnet56
+computer-aided design	计算机辅助设计	no	ml-technical	new:opus56-sonnet56
+large agent teams	大型智能体团队	no	ml-technical	new:opus56-sonnet56
+classification of finite simple groups	有限单群分类	no	ml-technical	new:opus56-sonnet56
+Standard harness	标准运行框架	first	benchmark	new:opus56-sonnet56
+Provider Adapter harness	提供商适配运行框架	first	benchmark	new:opus56-sonnet56
+redrawn charts	重绘图表	no	benchmark	new:opus56-sonnet56
+test flakiness	测试不稳定性	no	ml-technical	new:opus56-sonnet56
+Claude Code simple harness	Claude Code 精简运行框架	no	eval-method	new:opus56-sonnet56
+partial-credit scores	部分给分的得分	no	stats	new:opus56-sonnet56
+partial credit (scoring method)	部分给分	no	benchmark	new:opus56-sonnet56
+coverage (code coverage)	代码覆盖	no	cyber	new:opus56-sonnet56

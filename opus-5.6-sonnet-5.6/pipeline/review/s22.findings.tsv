@@ -1,0 +1,19 @@
+id	severity	category	was	now	why
+u02169	medium	terminology	Max	max	effort level names lowercase (review notes)
+u02173	medium	terminology	Max	max	effort level names lowercase (review notes)
+u02189	medium	terminology	Max	max	effort level names lowercase (review notes)
+u02190	medium	terminology	缓存命中率达到完美水平	完美缓存命中率	binding rendering of "perfect cache hit rate"
+u02190	medium	terminology	Low/Max	low/max	effort level names lowercase (review notes)
+u02192	medium	terminology	缓存命中率达到完美水平	完美缓存命中率	binding rendering of "perfect cache hit rate"
+u02192	medium	terminology	Low/Max	low/max	effort level names lowercase (review notes)
+u02194	medium	terminology	广域搜索	广度搜索	glossary: wide search = 广度搜索
+u02196	medium	terminology	当只有部分所需事实可以验证时，给予部分得分。	当只有部分所需事实可以验证时，采用部分给分。	partial credit (scoring method) = 部分给分
+u02198	low	readability	我们的结果不能与其他开发者的模型的已报告数字直接比较	我们的结果不能与已报告的其他开发者模型的数字直接比较	stacked 的
+u02199	medium	terminology	缓存命中率达到完美水平	完美缓存命中率	binding rendering of "perfect cache hit rate"
+u02199	medium	terminology	软 F1 得分	软 F1 分数	glossary: F1 score = F1 分数
+u02205	low	readability	对这些任务的影响本会微乎其微	对这些任务的影响本应极小	awkward counterfactual
+u02208	medium	meaning	单个智能体需要运行的时长将是 100 个智能体团队的 100 倍	单个智能体需要运行的时长将是由 100 个智能体组成的团队的 100 倍	draft could be read as "100 agent teams" rather than one team of 100 agents
+u02215	medium	terminology	Max	max	effort level names lowercase (review notes)
+u02217	medium	terminology	Max	max	effort level names lowercase (review notes)
+u02218	medium	terminology	Max	max	effort level names lowercase (review notes)
+u02219	medium	terminology	Max	max	effort level names lowercase (review notes)

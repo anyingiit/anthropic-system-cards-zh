@@ -1,0 +1,10 @@
+id	severity	category	was	now	why
+u01628	medium	terminology	模拟情景	模拟场景	scenario = 场景 in glossary
+u01630	medium	terminology	内置了保密动机的情景	内置了保密动机的场景	scenario = 场景 in glossary
+u01630	medium	terminology	在一个情景中	在一个场景中	scenario = 场景 in glossary
+u01631	medium	terminology	模拟情景	模拟场景	scenario = 场景 in glossary
+u01639	medium	terminology	联邦法院情景	联邦法院场景	scenario = 场景 in glossary
+u01639	low	meaning	尽管它刚刚提醒过自己	即使它已经提醒过自己	"even after reminding itself"; "just now" is not in the source
+u01641	low	readability	这就在这段推理里泄露了	这正是这段推理里的一次泄露	quote was hard to parse
+u01635	low	readability	模型往往能够不在面向用户的回复中透露秘密	模型常常能够不在面向用户的回复中透露秘密	repeated 往往 for two different words (often / tended to)
+u01645	medium	terminology	采取未对齐行动	实施未对齐行为	misaligned actions = 未对齐行为 in glossary

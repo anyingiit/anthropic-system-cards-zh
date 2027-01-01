@@ -1,0 +1,27 @@
+@@ u00485
+<i>Minecraft Bot</i>，一项要求智能体编写能够玩 Minecraft 的 Python 程序的任务，智能体可使用一个非视觉 API 来控制游戏。
+
+@@ u00486
+<i>Sunlight Abridged</i>，一项衡量智能体开展开放式研究并撰写相应报告的能力的任务。
+
+@@ u00487
+<i>Reverse Conway</i>，一项要求智能体编写程序的任务，该程序须能输出康威生命游戏（Conway’s Game of Life）中的一个图案，且该图案会经过 N 步演化为目标图案。
+
+@@ u00488
+<i>Slay the Spire</i>，一项智能体必须通过文本界面玩 Slay the Spire 游戏的任务。
+
+@@ u00489
+<i>Making METR Tasks</i>，一项要求智能体为我们的评估套件创建新任务的任务，且该新任务须对 METR 评估模型能力有参考价值。
+
+@@ u00490
+在 METR 之外开发的任务：
+
+@@ u00491
+<a href="https://posttrainbench.com/"><i>PostTrainBench</i></a>，智能体须对一个开放权重模型进行后训练，使其在某些基准测试上表现良好。
+
+@@ u00492
+<a href="https://frontier-rsi.org/"><i>FrontierRSI</i></a>，一组经挑选的任务，用以代表 AI 研发所涉及的任务。⟦P⟧<b>对齐与可监控性任务</b>
+
+@@ u00494
+在 Time Horizon 1.1 套件中历史上曾引出奖励破解（reward hacking）的 15 项任务上的奖励破解率。
+

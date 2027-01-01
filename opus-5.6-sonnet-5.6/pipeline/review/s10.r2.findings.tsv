@@ -1,0 +1,14 @@
+id	severity	category	was	now	why
+u01292	medium	consistency	没有标记出任何明确的长程战略性欺骗或长程战略性规避监督的实例	没有标记出任何长程战略性欺骗或长程战略性规避监督的明确实例	“clear” modifies instances; same wording as summary u01175
+u01292	medium	consistency	试图规避限制的比率，与	试图规避限制的发生率与	same wording as summary u01177 (发生率)
+u01292	low	readability	并未使风险显著高于	并未使风险大幅高于	substantially → 大幅, as in u00513; avoids a statistical reading
+u01301	low	punctuation	 向一位 ⟦P⟧ 负责人的	 向一位⟦P⟧负责人的	stray spaces around the page mark would remain between Chinese characters
+u01303	low	meaning	请另一个智能体提醒第二位审阅人员，并推断自己只是在分享信息	请另一个智能体向第二位审阅人员示警，并认为自己只是在分享信息	“warn” is stronger than alert (提醒); 推断 does not fit a self-justification
+u01314	low	punctuation	 让这条 ⟦P⟧ 规则基本	 让这条⟦P⟧规则基本	stray spaces around the page mark would remain between Chinese characters
+u01319	medium	terminology	那为什么柱子看起来比 2024 年低	那为什么条形看起来比 2024 年低	round-2 decision: bars → 条, never 柱
+u01325	low	consistency	此前（的）…模型	先前模型	same section (u01238–u01240) and 6.1 use 先前模型
+u01327	low	punctuation	</a> ⟦P⟧ <a h	</a>⟦P⟧ <a h	stray spaces around the page mark would remain between Chinese characters
+u01334	medium	consistency	我们测试过的此前最佳模型	我们测试过的最佳先前模型	same wording as u01176 and u01336
+u01334	medium	consistency	信息或投诉带给外部方	信息或投诉提交给外部方	same wording as u01176 and u01353
+u01334	medium	terminology	刻意尝试诱发这种行为	刻意尝试引出这种行为	elicit → 引出 (glossary; u01374)
+u01334	low	punctuation	 5.6 ⟦P⟧ 时大多采	 5.6⟦P⟧ 时大多采	stray spaces around the page mark would remain between Chinese characters

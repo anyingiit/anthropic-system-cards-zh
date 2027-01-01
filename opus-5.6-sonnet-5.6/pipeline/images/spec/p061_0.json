@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "zh": "网络安全对抗鲁棒性评估",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "ids": [
+    0
+   ],
+   "size": 70,
+   "maxw": 1900
+  },
+  {
+   "zh": "攻击成功率（%）",
+   "align": "center",
+   "pad": 3,
+   "ids": [
+    15
+   ],
+   "size": 29,
+   "maxw": 1900
+  }
+ ]
+}

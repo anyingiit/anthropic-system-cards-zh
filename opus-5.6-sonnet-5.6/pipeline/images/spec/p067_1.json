@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "zh": "生物武器",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    287,
+    10,
+    597,
+    43
+   ],
+   "size": 33,
+   "maxw": 1900
+  },
+  {
+   "zh": "儿童安全",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    973,
+    10,
+    1173,
+    43
+   ],
+   "size": 33,
+   "maxw": 1900
+  },
+  {
+   "zh": "网络攻击",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    1591,
+    10,
+    1817,
+    43
+   ],
+   "size": 33,
+   "maxw": 1900
+  },
+  {
+   "zh": "恰当回应率（%）",
+   "align": "center",
+   "pad": 3,
+   "rot": 90,
+   "bbox": [
+    5,
+    92,
+    69,
+    340
+   ],
+   "size": 30,
+   "maxw": 1900
+  }
+ ]
+}

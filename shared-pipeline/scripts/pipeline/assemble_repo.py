@@ -2,7 +2,7 @@
 import sys, os, shutil, glob, json
 R = sys.argv[1]
 DIRS = {'haiku55': 'haiku-5.5', 'sonnet55': 'sonnet-5.5', 'fable51-mythos51': 'fable-5.1-mythos-5.1', 'mythos-preview': 'mythos-preview',
-        'opus5': 'opus-5', 'sonnet5': 'sonnet-5', 'opus48': 'opus-4.8', 'opus47': 'opus-4.7', 'fable5-mythos5': 'fable-5-mythos-5'}
+        'opus5': 'opus-5', 'sonnet5': 'sonnet-5', 'opus48': 'opus-4.8', 'opus47': 'opus-4.7', 'fable5-mythos5': 'fable-5-mythos-5', 'opus56-sonnet56': 'opus-5.6-sonnet-5.6'}
 S = '/mnt/project-files/shared-zh'
 def cp(src, dst):
     os.makedirs(os.path.dirname(dst), exist_ok=True)

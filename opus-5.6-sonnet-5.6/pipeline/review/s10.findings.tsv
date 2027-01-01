@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01306	low	readability	由此产生的消息中标记了另外六名 Anthropic 员工	由此产生的消息中 @ 了另外六名 Anthropic 员工	“tagged” people in messages; 标记 is used for “flagged” throughout
+u01310	low	readability	并标记了至少七个人	并 @ 了至少七个人	same as u01306
+u01311	low	readability	却没有让用户知道这些活动的程度	却没有让用户知道这些活动的规模	collocation for “extent”
+u01317	low	readability	当用户要求模型完成一项任务，而模型却转而完成一项表面相似但容易得多的任务时，就发生了这种行为，这可能是在模型先在原任务上失败之后。	当用户要求模型完成一项任务，而模型（可能是先在原任务上失败之后）却转而完成一项表面相似但容易得多的任务时，就发生了这种行为。	dangling trailing clause
+u01319	low	meaning	用户问及那次更深入的搜索时	用户问及更深入的搜索时	“那次” implies the deeper search had already been run

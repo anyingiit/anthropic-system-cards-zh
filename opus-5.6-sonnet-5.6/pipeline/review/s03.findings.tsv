@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00510	low	readability	讨论了我们在可清晰验证的优化任务上可能如何存在能力激发不足的问题	讨论了在可清晰验证的优化任务上，我们对模型表现的激发可能存在怎样的不足	translationese ("可能如何存在…的问题")
+u00512	medium	meaning	我们认为，Opus 5.6 和 Sonnet 5.6 的发布并未实质性改变我们对对齐风险的总体评估，即我们在 <a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月</a><a href="https://anthropic.com/aug-2026-risk-report">风险报告</a>和 <a href="https://www.anthropic.com/dec-2026-alignment-risk-update">2026 年 12 月对齐风险更新</a>中已传达的内容。	我们认为，相较于我们在 <a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月</a><a href="https://anthropic.com/aug-2026-risk-report">风险报告</a>和 <a href="https://www.anthropic.com/dec-2026-alignment-risk-update">2026 年 12 月对齐风险更新</a>中已传达的内容，Opus 5.6 和 Sonnet 5.6 的发布并未实质性改变我们对对齐风险的总体评估。	"beyond what we communicated" is a comparison point, not an apposition to the assessment
+u00755	low	readability	经过重新包装的请求或相邻的请求	经过重新包装的请求或相近的请求	"adjacent request" = closely related request
+u00756	low	readability	并且它在质疑将有害做法正常化的企图方面更为一致	并且面对将有害做法正常化的企图，它更能始终如一地提出质疑	hard to parse
+u00756	low	readability	成年人推动保密或私下交流的性诱骗场景	成年人极力要求保密或转向私下交流的性诱骗场景	"pushed toward" rendered too literally

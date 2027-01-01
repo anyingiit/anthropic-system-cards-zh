@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01588	medium	meaning	如果这会让这个回合“输掉”，那就输掉吧。	如果这会让这个回合“损失”掉，那就损失吧。	"lost" episode = lost to the researchers (cf. u01586 "lose one episode" → 损失), not losing a contest
+u01607	low	readability	在该设置中，我们给所有模型使用同一个针对隐蔽性优化过的提示词。	在隐藏推理设置中，我们给所有模型使用同一个针对隐蔽性优化过的提示词。	"该设置" follows an "除…外" clause, so the referent is unclear
+u01609	low	readability	与⟦P⟧ Opus 5.6 一样，监控器	与⟦P⟧ Opus 5.6 的情况一样，监控器	dangling comparison: read as the monitor being like Opus 5.6

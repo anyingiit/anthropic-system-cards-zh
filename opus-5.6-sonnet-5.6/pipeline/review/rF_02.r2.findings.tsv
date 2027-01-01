@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02410	medium	consistency	较浅和较深的条形分别表示这两个部分	浅色条和深色条分别表示这两个部分	第二轮决定：浅色条/深色条，与 8.13、8.15、8.16 图注一致
+u02411	medium	consistency	较浅的条形表示结果与机理任务，较深的条形表示箭头推演任务	浅色条表示结果与机理任务，深色条表示箭头推演任务	同上

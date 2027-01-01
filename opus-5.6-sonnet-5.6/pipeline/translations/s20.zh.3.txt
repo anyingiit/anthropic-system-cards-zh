@@ -1,0 +1,57 @@
+@@ u02069
+<b>8 能力</b>
+
+@@ u02070
+8.1 评估总览
+
+@@ u02071
+<b>评估</b>
+
+@@ u02072
+<b>HealthBench Professional</b>
+
+@@ u02073
+<b>CVE Rediscovery‡</b>
+
+@@ u02074
+<b>计算材料科学</b>
+
+@@ u02075
+<b>Claude 系列模型</b>
+
+@@ u02076
+<b>Opus 5.6</b>
+
+@@ u02080
+<b>Sonnet 5.6</b>
+
+@@ u02084
+<b>Opus 5.5</b>
+
+@@ u02088
+<b>Sonnet 5.5</b>
+
+@@ u02092
+<b>Fable 5.2</b>
+
+@@ u02094
+91.0 (Claude Mythos 5.2)
+
+@@ u02096
+<b>其他模型</b>
+
+@@ u02097
+<b>GPT-6.3 Astra</b>
+
+@@ u02101
+<b>GPT-6.2 Sol</b>
+
+@@ u02105
+<b>Gemini 4 Neon</b>
+
+@@ u02109
+<b>Gemini Helium</b>
+
+@@ u02113
+<b>[表 8.1.A] 能力评估总览。</b>除非另有说明，得分均为各模型在其最高推理强度（effort）设置下的得分（如有报告）。每行的最佳得分以粗体标出，短横线表示我们未在此表中报告得分。Harvey LAB、GDPval-AA 和 AA-Briefcase 的得分为 Elo 评分。除非另有标注，我们对 Claude Opus 5.6 和 Sonnet 5.6 的运行均启用了安全防护措施，不过有些运行并未包含每一项生产环境安全防护措施，例如针对 AI 研发（R&amp;D）和蒸馏的安全防护措施。其他开发者模型的得分为该开发者或该基准测试的运营方所报告的得分（除非另有标注），评估设置可能有所不同。HealthBench Professional 对所有模型均由 Artificial Analysis 运行；我们报告原始得分，括号内为长度校正后得分。Fable 5.2 一列中的 CVE Rediscovery 得分是 Claude Mythos 5.2 的得分。较早的 Claude 模型的部分得分在这些模型的系统卡（system card）发布之后已有更新。由于基准污染和记忆问题，我们已停用 SWE-bench 和 DeepSWE。有关方法的更多细节以及此处未列出的评估，见第 8.2–8.20 节。有关较早的 Claude 模型如何评估的详情，见以往的<a href="https://www.anthropic.com/system-cards">系统卡</a>。* 我们自行对其他开发者模型进行的运行。† Artificial Analysis 的运行，与我们的内部运行不可直接比较。‡ 关闭网络安全和生物安全防护措施的运行。§ 关闭所有安全防护分类器的运行，因此得分可能高于在生产环境中的得分。¶ 未使用发布时所部署的密码分析分类器的运行。使用该分类器时，Opus 5.6 得分为 65.2，Sonnet 5.6 得分为 59.8。
+

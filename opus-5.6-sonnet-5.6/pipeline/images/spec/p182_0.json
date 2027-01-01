@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "无思维链数学与科学 50% token 跨度",
+   "bold": true,
+   "size": 64,
+   "color": "#141413",
+   "maxw": 1960,
+   "bbox": [
+    284,
+    6,
+    1717,
+    76
+   ],
+   "pad": 3
+  },
+  {
+   "bbox": [
+    752,
+    135,
+    937,
+    164
+   ],
+   "zh": "最佳措辞",
+   "bold": true,
+   "size": 30,
+   "maxw": 900,
+   "color": "#141413",
+   "align": "left"
+  },
+  {
+   "bbox": [
+    1077,
+    135,
+    1330,
+    164
+   ],
+   "zh": "措辞加填充",
+   "bold": true,
+   "size": 30,
+   "maxw": 900,
+   "color": "#141413",
+   "align": "left"
+  },
+  {
+   "ids": [
+    41
+   ],
+   "zh": "50% token 跨度（Claude Sonnet 5.5 推理 token 数）",
+   "bold": true,
+   "size": 28,
+   "maxw": 900,
+   "color": "#141413",
+   "pad": 2
+  }
+ ]
+}

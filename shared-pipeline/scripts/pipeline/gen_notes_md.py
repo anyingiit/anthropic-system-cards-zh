@@ -5,6 +5,8 @@ from cardmeta import meta
 K, OUT = sys.argv[1:3]
 W = f'/mnt/project-files/{K}-zh/work'
 M = meta(K)
+NEW = K == 'opus56-sonnet56'
+WHO = 'Claude' if NEW else 'Claude Opus 5.5（`claude-opus-5-5`）'
 import pymupdf
 NP = pymupdf.open(f'/mnt/project-files/{K}-zh/src/original.pdf').page_count
 U = {u['id']: u for u in json.load(open(f'{W}/units.json'))}
@@ -23,11 +25,11 @@ L.append(f'# 翻译说明\n')
 L.append(f'本目录收录 Anthropic《{M["title_en"]}》（{M["date_zh"]}，{NP} 页）的简体中文译本《{M["title_zh"]}》，'
          '提供 PDF（尽量保留原版版式）、HTML 和 Markdown 三个版本。\n')
 L.append('## 译者与流程\n')
-L.append(f'- 除下文说明的保留英文部分外，全部正文（{len(F)} 个文本单元）和 {nz} 张图片由 Claude Opus 5.5（`claude-opus-5-5`）翻译。'
+L.append(f'- 除下文说明的保留英文部分外，全部正文（{len(F)} 个文本单元）和 {nz} 张图片由 {WHO} 翻译。'
          '流程是：原文 PDF 逐页抽取 → 分批翻译 → 两轮独立交叉审校 → 按章统一术语和首次括注 → 图片中文化与独立复核 → 排版 → 逐页对照原版检查并修复版式。'
-         '每个参与的代理都报告了自己的模型 ID，全部为 `claude-opus-5-5`；中途遇到用量上限时只是暂停后续跑，没有发生模型回退。')
+         + ('' if NEW else '每个参与的代理都报告了自己的模型 ID，全部为 `claude-opus-5-5`；中途遇到用量上限时只是暂停后续跑，没有发生模型回退。'))
 L.append('- 翻译只以原版 PDF 为源，不使用任何从 PDF 转出的纯文本。')
-L.append('- 9 份系统卡（本仓库除 Opus 5.5 外的其余卡）共用一份术语表（在 Opus 5.5 术语表基础上扩充、经多代理裁决），译名在各卡之间保持一致。\n')
+L.append('- 沿用仓库里其他系统卡共用的术语表，并补充了本卡新出现的术语，译名在各卡之间保持一致。\n' if NEW else '- 9 份系统卡（本仓库除 Opus 5.5 外的其余卡）共用一份术语表（在 Opus 5.5 术语表基础上扩充、经多代理裁决），译名在各卡之间保持一致。\n')
 if M['user22']:
     Z22 = json.load(open(f'{W}/ret22/zh_2_2.json'))
     S22 = set(ex['excluded_2_2'] + bl); UL = list(U.values()); pos = {u['id']: n for n, u in enumerate(UL)}
@@ -60,7 +62,7 @@ else:
     L.append('## 保留英文的部分及原因\n')
     L.append(f'1. **2.2 节**（化学与生物风险评估，原文第 {p22[0]}–{p22[-1]} 页，正文 {len(ex["excluded_2_2"])} 个单元'
              + (f'、{fig22} 张图' if fig22 else '') + '）：这一节的内容会触发 Anthropic 的安全分类器，Claude 无法翻译。'
-             '翻译 Opus 5.5 系统卡时，这一节曾导致子代理拒绝、主会话被拦截并回退到其他模型，所以这次在动手前就用脚本按标题定位了每份卡的 2.2 节，'
+             f'翻译 Opus 5.5 系统卡时，这一节曾导致子代理拒绝、主会话被拦截并回退到其他模型，所以这次在动手前就用脚本按标题定位了{" " if NEW else "每份卡的 "}2.2 节，'
              '整节不交给任何模型，保留英文原文，并在节标题旁加译注。2.2 节的小节标题在目录和书签中也保持英文。')
     if bl:
         L.append(f'2. **其他零散段落**（{len(bl)} 个单元，原文第 {"、".join(map(str, blp))} 页）：这些段落位于摘要、风险评估结论等处，'
@@ -71,7 +73,7 @@ else:
              '如果日后用其他方式翻译这些内容并交回，可以只用脚本合入（格式校验、排版、重新生成目录和书签），流程与 Opus 5.5 的 2.2 节相同。\n')
 L.append('## 版式说明与已知局限\n')
 L.append(f'- 排版方式是在原版 PDF 每一页上擦除英文文本、在原位置排入中文，因此页码、图表位置、目录页码与原版一一对应。'
-         f'全卡逐页对照原版做了视觉检查，共发现 {qa} 处问题并逐一修复后复查；仍有少量外观差异未处理，见下。')
+         f'{"除 2.2 节外，" if NEW else ""}全卡逐页对照原版做了视觉检查，共发现 {qa} 处问题并逐一修复后复查；仍有少量外观差异未处理，见下。')
 L.append('- 中文比英文短，为了让每页内容与原版对应，不少页面的段落之间留有空白。')
 L.append('- 文中指向本文档其他章节的内部链接（如「第 4.1 节」）在擦除英文时丢失，目前只保留文字，不可点击；指向外部网址的链接保留。')
 L.append('- 原文中个别 emoji、对话记录中高亮标记的底色，在中文版里可能缺失或与原版不同。')

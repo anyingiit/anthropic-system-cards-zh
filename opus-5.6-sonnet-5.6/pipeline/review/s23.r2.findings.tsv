@@ -1,0 +1,15 @@
+id	severity	category	was	now	why
+u02224	low	consistency	在全部 100 道任务上	在全部 100 项任务上	与 u02214、u02222 的量词一致
+u02226	low	consistency	模型在 max 推理强度下以自适应思考接受评估。	各模型均在 max 推理强度下使用自适应思考进行评估。	与 u02218 相同英文句的译法一致
+u02226	low	consistency	Claude Fable 5.2 与 Claude Mythos 5.2</a>	Claude Fable 5.2 和 Claude Mythos 5.2</a>	系统卡名称与 u02168 及全文多数译法一致
+u02232	medium	terminology	条纹柱为不使用工具时的得分；实心柱为使用工具时的得分。	带条纹的条表示不使用工具的得分；实心条表示使用工具的得分。	第二轮决定：bar 译“条”；与 u02218 相同英文句一致
+u02232	low	consistency	模型在 max 推理强度下以自适应思考接受评估。	各模型均在 max 推理强度下使用自适应思考进行评估。	与 u02218 相同英文句的译法一致
+u02236	low	consistency	模型在不同推理强度档位下以自适应思考接受评估。虚线为不使用工具时的得分；实线为使用工具时的得分。	各模型均在不同推理强度档位下使用自适应思考进行评估。虚线表示不使用工具的得分；实线表示使用工具的得分。	与 u02221 相同英文句的译法一致
+u02238	low	readability	每个任务在各检查点上所得分数的平均值	各任务在其检查点上所得分数的平均值	原句像是指单个任务内的平均，指标是跨任务的均值
+u02247	medium	terminology	部分给分的得分为	部分得分为	第二轮决定：OSWorld 的 partial-credit score 译“部分得分”
+u02247	low	consistency	0% 与 60%	0% 和 60%	y 轴断裂句式与 s21、s22 一致
+u02249	low	consistency	0% 与 25%	0% 和 25%	y 轴断裂句式与 s21、s22 一致
+u02290	medium	terminology	安全防护措施没有阻止任何请求	安全防护措施没有拦截任何请求	block（安全防护措施）全文译“拦截”
+u02295	medium	terminology	各阻止了一个	各拦截了一个	block（安全防护措施）全文译“拦截”
+u02297	low	readability	并以 DeepSeek-V4.1-Flash（max）为 1600 作为锚点	并以 DeepSeek-V4.1-Flash（max）为锚点，将其定为 1600	原句不通顺
+u02238	low	gloss	计算机使用	（未改动）	第 8 章中 computer use 似在此首次出现，未附英文；由最终统稿处理

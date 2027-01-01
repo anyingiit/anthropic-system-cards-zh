@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u02117	low	readability	始于 2025 年 10 月的能力加速增长趋势	自 2025 年 10 月开始的能力更快增长的趋势	source says faster growth since Oct 2025 (a steeper constant slope), not growth that keeps accelerating
+u02127	medium	meaning	以及该代码仓库的测试、lint 检查和代码风格指南。	以及该代码仓库关于测试、lint 检查和代码风格的指南。	was readable as the agent being given the tests themselves; source: testing, linting, and style guidelines (the unit tests are held out)
+u02142	low	readability	我们尚未测量这一影响对任一模型的大小。	对于这两个模型，我们都尚未测量这一影响的大小。	awkward word order
+u02143	low	gloss	精简运行框架（harness）（--bare 模式）	(unchanged)	two brackets in a row; final pass may move the harness gloss

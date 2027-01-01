@@ -1,0 +1,5 @@
+page	severity	what	where
+185	med	nested sub-list flattened into its parent bullet: two "o" items lost their own marker, second-level indent and hanging indent	bullet "[Opus 5.6] 在中位样本中的推理用了 7.6k 个 token", 2 sub-items
+186	med	nested sub-list flattened into its parent bullet: two "o" items lost their own marker, second-level indent and hanging indent	first bullet (NCRI), 2 sub-items
+188	med	heading (e) is centred in the column instead of left-aligned with the quoted text	"(e) [Opus 5.6] 有时会试图掩盖…" under the METR figure
+187	low	section heading 6.7 heavier than the original (bold vs regular Poppins) and about 4 pt higher	heading "6.7 METR 的对齐发现"

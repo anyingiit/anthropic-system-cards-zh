@@ -5,6 +5,48 @@
   "online": "https://douseful.eu.org/translations/system-cards/",
   "contact": "leoycwan@gmail.com",
   "cards": {
+    "opus-5.6-sonnet-5.6": {
+      "title": "Claude Opus 5.6 与 Sonnet 5.6 系统卡",
+      "version": "1.0.0",
+      "tag": "opus-5.6-sonnet-5.6/v1.0.0",
+      "date": "2027-01-01",
+      "source": {
+        "title": "Claude Opus 5.6 and Sonnet 5.6 System Card",
+        "released": "2026-12-21",
+        "pages": 276,
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      },
+      "translation": {
+        "model": "Claude",
+        "section_2_2": {
+          "pages": [16, 30],
+          "status": "english",
+          "tool": null
+        },
+        "scattered": {
+          "count": 0,
+          "pages": []
+        },
+        "unverified_numbers": 0
+      },
+      "files": {
+        "pdf": {
+          "path": "opus-5.6-sonnet-5.6/Claude_Opus_5.6_与_Sonnet_5.6_系统卡_中文.pdf",
+          "bytes": 39036310,
+          "sha256": "2f6fef4b96005f294e7586d31729fec570b907f90c09d92108da51d926073257"
+        },
+        "html": {
+          "path": "opus-5.6-sonnet-5.6/Claude_Opus_5.6_与_Sonnet_5.6_系统卡_中文.html",
+          "bytes": 8269661,
+          "sha256": "ff7d861c36e36a1ce43832a21c30a7741558c68ba0c985f0b354a9c86e536e2a"
+        },
+        "md": {
+          "path": "opus-5.6-sonnet-5.6/md/Claude_Opus_5.6_与_Sonnet_5.6_系统卡_中文.md",
+          "bytes": 479327,
+          "sha256": "56bfe82d4172630d40452c537564b79c4f22c69bfc1d9df3c2dfedde44c6f848"
+        }
+      }
+    },
     "haiku-5.5": {
       "title": "Claude Haiku 5.5 系统卡",
       "version": "1.0.0",

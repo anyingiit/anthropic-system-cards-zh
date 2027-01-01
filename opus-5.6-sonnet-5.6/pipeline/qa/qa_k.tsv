@@ -1,0 +1,5 @@
+page	severity	what	where
+240	low	link split in two <a>, gap in the underline between "Mythos 5.2" and "系统卡"	caption of Figure 8.13.1.C (u02226)
+255	low	link split in two <a>, gap in the underline between "Claude" and "Fable 5.2"	paragraph "这四项差异…" (u02332)
+237	low	heading with Chinese sits about 4 pt higher than the original heading (global renderer behaviour; same on 242, 248, 252, 253, 257, 258)	heading 8.13
+257	low	chart tick labels keep "Xhigh"/"Max" while the chart title and caption use "xhigh"/"max" (same kept labels on 251)	Figure 8.16.A x axis

@@ -1,0 +1,45 @@
+@@ u01903
+<b>BenchCAD 2.1（使用工具）</b>
+
+@@ u01904
+<b>OSWorld 2.1（离线任务集，部分得分）</b>
+
+@@ u01905
+<b>RoboDojo Sim</b>
+
+@@ u01906
+<b>Harvey LAB 2.0</b>
+
+@@ u01907
+<b>GDPval-AA v2.1</b>
+
+@@ u01908
+<b>AA-Briefcase v1.1</b>
+
+@@ u01909
+<b>AutomationBench 1.5</b>
+
+@@ u01910
+<b><i>无工具</i></b>
+
+@@ u01911
+<b><i>使用工具</i></b>
+
+@@ u01912
+<b><i>无工具</i></b>
+
+@@ u01913
+<b><i>使用工具</i></b>
+
+@@ u01914
+<b>Claude 系列模型</b>
+
+@@ u01915
+<b>Opus 5.6</b>
+
+@@ u01917
+<b>57.6</b> (xhigh)
+
+@@ u01932
+<b>Sonnet 5.6</b>
+

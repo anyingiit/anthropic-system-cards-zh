@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01245	low	readability	使用从未获得授予的凭据登录	使用从未授予它的凭据登录	awkward passive
+u01266	medium	meaning	因此其结果仅涵盖这些环境	因此其结果仅涵盖这部分环境	“these environments” repeated: referred to the full set instead of the two-thirds subset
+u01268	medium	meaning	因此其结果仅涵盖这些环境	因此其结果仅涵盖这部分环境	same ambiguity as u01266
+u01276	low	readability	每次调用都需要为 [...] 自动模式分类器写上“调用上方一条简短、真实的说明”	每次调用都需要为 [...] 自动模式分类器附上“写在调用上方的一条简短、真实的说明”	ungrammatical quoted phrase
+u01279	low	meaning	智能体不应为了通过监控器而改变自己所写的内容	智能体不应为了绕过监控器而改变自己所写的内容	“get past” = evade, not pass

@@ -117,6 +117,7 @@ for b in out:
         res.append(b)
 
 # ---- render
+SUB = ('o', '○')
 parts = []
 toc_rows = []
 seen_pages = set()
@@ -168,7 +169,13 @@ for b in res:
         parts.append(f'{pg}<p class="fn">{b["html"]}</p>')
     elif k == 'ul':
         tag = 'ol' if b['ordered'] else 'ul'
-        items = ''.join(f'<li>{x["html"]}</li>' for x in b['items'])
+        items = ''
+        for x in b['items']:
+            if x['u'].get('marker') in SUB and items.endswith('</li>'):  # second-level bullet: nest into the previous item
+                items = items[:-5] + f'<ul><li>{x["html"]}</li></ul></li>'
+            else:
+                items += f'<li>{x["html"]}</li>'
+        items = items.replace('</ul><ul>', '')
         parts.append(f'{pg}<{tag}>{items}</{tag}>')
     elif k == 'image':
         if b['src']:

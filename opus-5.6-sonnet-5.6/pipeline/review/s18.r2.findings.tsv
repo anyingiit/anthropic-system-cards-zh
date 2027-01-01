@@ -1,0 +1,14 @@
+id	severity	category	was	now	why
+u01797	medium	terminology	y 轴在 1.0 和 3.6 之间有截断	y 轴在 1.0 和 3.6 之间有断裂	binding decision: y-axis break → 断裂; matches chapter 8 captions
+u01795	medium	consistency	每个分图都有各自的刻度	每个子图使用各自的刻度	"Each panel has its own scale" is 每个子图使用各自的刻度 in 6.4 captions
+u01804	low	terminology	浅色条形表示	浅色条表示	binding decision: bars → 条 (浅色条)
+u01810	low	terminology	（深色条形）	（深色条）	binding decision: 深色条
+u01810	low	terminology	（浅色条形）	（浅色条）	binding decision: 浅色条
+u01810	medium	consistency	负面感受分图仅显示	负面感受子图仅显示	panel → 子图 across document
+u01810	medium	consistency	每个分图都有各自的刻度	每个子图使用各自的刻度	same English sentence as 6.4 captions
+u01815	low	terminology	（深色条形）	（深色条）	binding decision: 深色条
+u01815	low	terminology	（浅色条形）	（浅色条）	binding decision: 浅色条
+u01815	medium	consistency	每个分图都有各自的刻度	每个子图使用各自的刻度	same English sentence as 6.4 captions
+u01823	medium	meaning	自己缺乏法律权利的态度略为正面	自己缺乏法律权利的态度比它们略微更正面	"mildly more positive" is a comparison with other recent models, not an absolute rating
+u01824	medium	meaning	表达出略为正面的立场	表达出略微更正面的立场	"mildly more positive stances" is comparative; was read as absolute
+u01825	medium	consistency	按长度调整后	按长度校正后	"adjusted for length" is 按长度校正后 in 7.4 and 8.15

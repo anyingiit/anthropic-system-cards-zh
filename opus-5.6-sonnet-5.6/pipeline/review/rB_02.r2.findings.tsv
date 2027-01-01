@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u00555	medium	terminology	柱形显示每个模型	条形显示每个模型	round-2 decision: bars of a bar chart → 条, never 柱

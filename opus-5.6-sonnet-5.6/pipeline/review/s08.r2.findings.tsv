@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01219	high	meaning	我们不希望披露具有竞争敏感性的信息，不希望出于信息危害（infohazard）方面的原因而使滥用途径受到不必要的关注，也不希望发布	我们不希望披露具有竞争敏感性的信息；出于信息危害（infohazard）方面的考虑，不希望使滥用途径受到不必要的关注；也不希望发布	Infohazard is the reason for not drawing attention; old text made it the reason attention would be drawn
+u01221	low	readability	避免阅读或考虑有关本次及以往对我们对齐评估的审阅的内部讨论	避免阅读或考虑内部关于本次以及以往各次对齐评估审阅的讨论	Stacked 对/的 chain was hard to parse
+u01226	low	hedge	评估认为，最可能的解释是过度谨慎，或者可能是对提示词作出了其作者并未意图的解读	评估提出，最可能的解释是过度谨慎，或者可能是对提示词作出了并非其作者本意的解读	"suggests" is weaker than 认为; 并未意图的解读 is not idiomatic Chinese

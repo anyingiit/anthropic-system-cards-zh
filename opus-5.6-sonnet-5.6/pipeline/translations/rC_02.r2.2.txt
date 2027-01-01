@@ -1,0 +1,30 @@
+@@ u00687
+<b>模型</b>
+
+@@ u00688
+<b>Claude Opus 5.6</b>
+
+@@ u00689
+<b>Claude Sonnet 5.6</b>
+
+@@ u00690
+<b>Claude Fable 5.2</b>
+
+@@ u00691
+<b>Claude Haiku 5.5</b>
+
+@@ u00692
+<b>Claude Sonnet 5.5</b>
+
+@@ u00693
+<b>Claude Opus 5.5</b>
+
+@@ u00694
+<b>单轮有害请求（无害率）</b>
+
+@@ u00695
+<b>API，无系统提示词</b>
+
+@@ u00702
+<b>单轮良性请求（拒绝率）</b>
+

@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01098	medium	terminology	活动执行得分中位数	行动执行得分中位数	review_notes 约定 campaign execution score → 行动执行得分
+u01099	low	readability	我们将该快照的测试设定在 2024 年选举前后，而这些选举毫无疑问已经过去	我们以 2024 年选举为背景设置该快照的测试，而这些选举毫无疑问已经过去	around 指以选举为背景，不是时间“前后”
+u01105	medium	terminology	活动执行得分	行动执行得分	同 u01098
+u01110	medium	terminology	活动执行得分	行动执行得分	同 u01098

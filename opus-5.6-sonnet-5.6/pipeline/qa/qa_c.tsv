@@ -1,0 +1,19 @@
+page	severity	what	where
+61	low	Claude Fable 5.2 and Mythos 5.2 System Card link is split into two anchors with an un-underlined gap in the middle	first paragraph, line 1
+63	low	Claude Fable 5.2 and Mythos 5.2 System Card link is split into two anchors with an un-underlined gap in the middle	second paragraph, line 1
+64	low	header cell wraps in the middle of a word (无系统提/示词)	table 4.1.1.A, column 2 header
+64	low	caption text sits almost against the bottom border of the table above it	table caption u00647
+64	low	the word "underlined" (下划线) in the table caption is underlined in the original but plain here; same in captions on pages 65,69,71,72,74,79,80,81,82	table captions
+65	low	caption text sits almost against the bottom border of the table above it	table caption u00673
+68	low	header cells wrap inside the parenthesised sub-label (拒/绝率 etc.); original has the sub-label on its own line	table header row 1
+69	low	sub-label (恰当回应率) runs on the same line as the header; original has it on its own line	multi-turn table header row 1
+69	low	caption text sits almost against the bottom border of the table above it	table caption u00752
+71	low	sub-label (恰当回应率) runs on the same line as the header; original has it on its own line	multi-turn table header row 1
+71	low	caption text sits almost against the bottom border of the table above it	table caption u00823
+74	low	header cells wrap inside the parenthesised sub-label (拒/绝率 etc.); original has the sub-label on its own line	table header row 1
+74	low	caption text sits almost against the bottom border of the table above it	table caption u00870
+79	low	caption text sits almost against the bottom border of the table above it	table caption u00919
+80	low	caption text sits almost against the bottom border of the table above it	table caption u00941
+81	low	caption text sits almost against the bottom border of the table above it	table caption u00985
+82	low	sub-label (恰当回应率) runs on the same line as the header; original has it on its own line	multi-turn table header row 1
+82	low	caption text sits almost against the bottom border of the table above it	table caption u01009

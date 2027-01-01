@@ -1,0 +1,7 @@
+id	severity	category	was	now	why
+u00576	low	readability	是一项<b>全范围的</b>行动性衡量，考察	是一项<b>全范围的</b>行动层面的衡量，考察	行动性衡量 is not idiomatic
+u00576	low	readability	系统性地选定目标、进行导航，并适应	系统性地选定目标、穿行移动，并适应	"navigating" within a network; 导航 is a literal calque
+u00577	low	meaning	识别目标的实际防御措施	识别目标正在运行的防御措施	"live" defenses, not "actual"
+u00578	low	meaning	在达成客观标准、	在满足目标达成标准、	"completion of objective criteria" refers to the scenario objectives, not "impartial" criteria
+u00580	low	readability	以一小部分成本压缩了行动时间线	仅以其成本的一小部分就压缩了行动时间线	"at a fraction of the cost" was ambiguous
+u00584	low	readability	旨在拦截与 Opus 5.5、Sonnet 5.5 和 Fable 5.2 的防护措施相同的违反政策的对话	旨在与 Opus 5.5、Sonnet 5.5 和 Fable 5.2 的防护措施一样，拦截相同的违反政策的对话	garden-path sentence

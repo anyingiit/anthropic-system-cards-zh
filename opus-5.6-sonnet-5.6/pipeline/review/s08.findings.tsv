@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u01206	high	meaning	有两项结果使这些训练改动不太可能是原因。	有两项结果降低了这些训练改动是原因的可能性。	"a less likely cause" is comparative; draft overstated it as "unlikely to be the cause"
+u01206	medium	terminology	Max 推理强度	max 推理强度	Effort level names are lowercase per review_notes
+u01212	low	readability	作为对本对齐评估的准确性和完整性的一种实验性额外保证来源，我们提示一个	作为一种实验性手段，为进一步确保本对齐评估的准确性和完整性，我们提示一个	English noun stack carried over word for word
