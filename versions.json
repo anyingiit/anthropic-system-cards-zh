@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "versioning": "每份系统卡单独编版本号（语义化版本），tag 为 <目录>/vX.Y.Z",
+  "cards": {
+    "fable-5-mythos-5": {
+      "version": "1.0.0",
+      "tag": "fable-5-mythos-5/v1.0.0",
+      "date": "2026-10-30",
+      "files": {
+        "pdf": {
+          "path": "fable-5-mythos-5/Claude_Fable_5_与_Claude_Mythos_5_系统卡_中文.pdf",
+          "bytes": 45598228,
+          "sha256": "d1e11e82083c677deb0ce7f40f54457a843f6f36c3380a9a1e1e773166b55216"
+        },
+        "html": {
+          "path": "fable-5-mythos-5/Claude_Fable_5_与_Claude_Mythos_5_系统卡_中文.html",
+          "bytes": 9335974,
+          "sha256": "3ba03af4dacd2dbc3675ce8f6f248b11578c10c78b03b810900a2043d7048924"
+        },
+        "md": {
+          "path": "fable-5-mythos-5/md/Claude_Fable_5_与_Claude_Mythos_5_系统卡_中文.md",
+          "bytes": 536335,
+          "sha256": "2235719f9ca3c6809183963978fe23e21f166a5938d5283775682f85ee69c80b"
+        }
+      }
+    },
+    "fable-5.1-mythos-5.1": {
+      "version": "1.0.0",
+      "tag": "fable-5.1-mythos-5.1/v1.0.0",
+      "date": "2026-10-30",
+      "files": {
+        "pdf": {
+          "path": "fable-5.1-mythos-5.1/Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡_中文.pdf",
+          "bytes": 28125449,
+          "sha256": "eb85b0277dad99ecc8ca129506aeee640390a0ef98f45da3ca667e9c2a92ad0e"
+        },
+        "html": {
+          "path": "fable-5.1-mythos-5.1/Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡_中文.html",
+          "bytes": 5577816,
+          "sha256": "7978f8d9dbdde43d338576246199f2fc303ac25b6dae297c1129cfb80424f912"
+        },
+        "md": {
+          "path": "fable-5.1-mythos-5.1/md/Claude_Fable_5.1_与_Claude_Mythos_5.1_系统卡_中文.md",
+          "bytes": 362491,
+          "sha256": "d2f79b04fdd8b81aac37a46d7dfddbd2afd53b611334e696dcd45facedbc6965"
+        }
+      }
+    },
+    "haiku-5.5": {
+      "version": "1.0.0",
+      "tag": "haiku-5.5/v1.0.0",
+      "date": "2026-10-30",
+      "files": {
+        "pdf": {
+          "path": "haiku-5.5/Claude_Haiku_5.5_系统卡_中文.pdf",
+          "bytes": 23397221,
+          "sha256": "95f1b7b8dbe6172f443686453a50d3e39d1b0ac207496bdc2c343f18cef7accf"
+        },
+        "html": {
+          "path": "haiku-5.5/Claude_Haiku_5.5_系统卡_中文.html",
+          "bytes": 4690147,
+          "sha256": "f435bcaee44063342a38ba338633ed63625ba64d5ca2b07f6762b50807c26e7b"
+        },
+        "md": {
+          "path": "haiku-5.5/md/Claude_Haiku_5.5_系统卡_中文.md",
+          "bytes": 217638,
+          "sha256": "5b7ee457ca945876ee809c985d81126dc80edd886bc3426291c27fd5c123f9fe"
+        }
+      }
+    },
+    "mythos-preview": {
+      "version": "1.0.0",
+      "tag": "mythos-preview/v1.0.0",
+      "date": "2026-10-30",
+      "files": {
+        "pdf": {
+          "path": "mythos-preview/Claude_Mythos_Preview_系统卡_中文.pdf",
+          "bytes": 38523511,
+          "sha256": "890b4903aba26aa09ac92e4624374233e5dc4afdb77e67fb5afeb0e796014a99"
+        },
+        "html": {
+          "path": "mythos-preview/Claude_Mythos_Preview_系统卡_中文.html",
+          "bytes": 7294372,
+          "sha256": "3c10893dc88a4b57acddc8e9d630988d29e4065fda40446cf787c9f56009923a"
+        },
+        "md": {
+          "path": "mythos-preview/md/Claude_Mythos_Preview_系统卡_中文.md",
+          "bytes": 439164,
+          "sha256": "b53963c3f915e7bf18ba761f582dd059d7ce97462165abe5311ed340190cc06a"
+        }
+      }
+    },
+    "opus-4.7": {
+      "version": "1.0.0",
+      "tag": "opus-4.7/v1.0.0",
+      "date": "2026-10-30",
+      "files": {
+        "pdf": {
+          "path": "opus-4.7/Claude_Opus_4.7_系统卡_中文.pdf",
+          "bytes": 25024483,
+          "sha256": "722b544105ea1d28e0fead336548303f3a43f6d766180964b56456fa8a4f708d"
+        },
+        "html": {
+          "path": "opus-4.7/Claude_Opus_4.7_系统卡_中文.html",
+          "bytes": 4400896,
+          "sha256": "1135365d7dbdd2ed0758fec4a970218b4bd6b7d8bc20fb2cfad7d300d588e52c"
+        },
+        "md": {
+          "path": "opus-4.7/md/Claude_Opus_4.7_系统卡_中文.md",
+          "bytes": 405843,
+          "sha256": "3d79dd3f03daddd1efdab5ca74acf09fa27cd715f0ab5190ccd89a10f21480e8"
+        }
+      }
+    },
+    "opus-4.8": {
+      "version": "1.0.0",
+      "tag": "opus-4.8/v1.0.0",
+      "date": "2026-10-30",
+      "files": {
+        "pdf": {
+          "path": "opus-4.8/Claude_Opus_4.8_系统卡_中文.pdf",
+          "bytes": 34179031,
+          "sha256": "e454d628d0b4cbe8dce5a93059a68e732a3ade1626c39a5938e3c3a5ac74de78"
+        },
+        "html": {
+          "path": "opus-4.8/Claude_Opus_4.8_系统卡_中文.html",
+          "bytes": 6468961,
+          "sha256": "1665e7372d69dde3221d6dd6de31fc2303307b91cd4fe94fd97694049d618546"
+        },
+        "md": {
+          "path": "opus-4.8/md/Claude_Opus_4.8_系统卡_中文.md",
+          "bytes": 404168,
+          "sha256": "8db2c06acc55cafc01865fd1d646806269ae8c555fe95c799a37584386ae0f06"
+        }
+      }
+    },
+    "opus-5": {
+      "version": "1.0.0",
+      "tag": "opus-5/v1.0.0",
+      "date": "2026-10-30",
+      "files": {
+        "pdf": {
+          "path": "opus-5/Claude_Opus_5_系统卡_中文.pdf",
+          "bytes": 29577797,
+          "sha256": "521df99694b105d11798533b7c981498c4706c5951a860ab9f8c7f151a7fb366"
+        },
+        "html": {
+          "path": "opus-5/Claude_Opus_5_系统卡_中文.html",
+          "bytes": 5763863,
+          "sha256": "1949397bcc8a125cf8668a6ed55a720db602d4c8fbe08e6f6f1296f6192db256"
+        },
+        "md": {
+          "path": "opus-5/md/Claude_Opus_5_系统卡_中文.md",
+          "bytes": 320209,
+          "sha256": "aa010b8df53dafd99b6bfc46a3400bfa76fbc5cf4659c912b1b405066b65ef98"
+        }
+      }
+    },
+    "opus-5.5": {
+      "version": "1.0.0",
+      "tag": "opus-5.5/v1.0.0",
+      "date": "2026-10-29",
+      "files": {
+        "pdf": {
+          "path": "opus-5.5/Claude_Opus_5.5_系统卡_中文.pdf",
+          "bytes": 33300276,
+          "sha256": "4eecbf2d7967c053d18871033aa7614c987f91eea63b38069277e4e43364b1ce"
+        },
+        "html": {
+          "path": "opus-5.5/Claude_Opus_5.5_系统卡_中文.html",
+          "bytes": 6268090,
+          "sha256": "e693b91763f0b6027e75a9b5358119b642543183cb7fb18e2cd93dc7ad428cfd"
+        },
+        "md": {
+          "path": "opus-5.5/md/Claude_Opus_5.5_系统卡_中文.md",
+          "bytes": 403004,
+          "sha256": "acae45359f0acaa2fced1ea32b7b571e7f12fb26bb482a56e3de95f3d0266387"
+        }
+      }
+    },
+    "sonnet-5": {
+      "version": "1.0.0",
+      "tag": "sonnet-5/v1.0.0",
+      "date": "2026-10-30",
+      "files": {
+        "pdf": {
+          "path": "sonnet-5/Claude_Sonnet_5_系统卡_中文.pdf",
+          "bytes": 19895894,
+          "sha256": "3cc251a0fccaa224ba76c35e48dc8aa3f14d8435180d68a1f858993b010d0b65"
+        },
+        "html": {
+          "path": "sonnet-5/Claude_Sonnet_5_系统卡_中文.html",
+          "bytes": 3788852,
+          "sha256": "41fe8c454c2603f1b70d076611f5ffa5d72260a9c4105f8c0427a31018bdc8ba"
+        },
+        "md": {
+          "path": "sonnet-5/md/Claude_Sonnet_5_系统卡_中文.md",
+          "bytes": 229824,
+          "sha256": "b4afdb4bb01e2e96d48d64a53cf54576d704235ea4c4eabb7bab644aaf3361c7"
+        }
+      }
+    },
+    "sonnet-5.5": {
+      "version": "1.0.0",
+      "tag": "sonnet-5.5/v1.0.0",
+      "date": "2026-10-30",
+      "files": {
+        "pdf": {
+          "path": "sonnet-5.5/Claude_Sonnet_5.5_系统卡_中文.pdf",
+          "bytes": 24078670,
+          "sha256": "db96a0b74555caa199406aad9d2a5797423845e0ee5d1286009830181ff3863f"
+        },
+        "html": {
+          "path": "sonnet-5.5/Claude_Sonnet_5.5_系统卡_中文.html",
+          "bytes": 4717071,
+          "sha256": "5be9953fad16b83c8a5c7c8e93dd2bb286949b323fd8b8489a9185052e63b5e5"
+        },
+        "md": {
+          "path": "sonnet-5.5/md/Claude_Sonnet_5.5_系统卡_中文.md",
+          "bytes": 220130,
+          "sha256": "56c89b21a8de9e76fdea04e9f1942b7841ba5665a3cd498ba3b39767cb5316e9"
+        }
+      }
+    }
+  }
+}
