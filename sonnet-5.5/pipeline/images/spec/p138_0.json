@@ -1,73 +1,89 @@
 {
-"items": [
-{
-"ids": [
-0
-],
-"zh": "医疗健康评估得分与响应时间",
-"align": "center",
-"bold": true
-},
-{
-"bbox": [
-1163,
-137,
-1693,
-169
-],
-"zh": "GPT-6 Astra (OpenAI)：high 与 max",
-"align": "left"
-},
-{
-"bbox": [
-136,
-607,
-270,
-640
-],
-"zh": "low 至 high",
-"align": "center",
-"pad": 2,
-"size": 24
-},
-{
-"ids": [
-81
-],
-"zh": "每个回答的响应时间中位数（秒）",
-"align": "center"
-},
-{
-"ids": [
-82
-],
-"zh": "每个回答的响应时间中位数（秒）",
-"align": "center"
-},
-{
-"ids": [
-83
-],
-"zh": "每个回答的响应时间中位数（秒）",
-"align": "center"
-},
-{
-"bbox": [
-793,
-916,
-1327,
-946
-],
-"zh": "长度校正前的原始得分",
-"align": "left"
-},
-{
-"ids": [
-85
-],
-"zh": "得分（%，越高越好）",
-"rot": 90,
-"align": "center"
-}
-]
+ "items": [
+  {
+   "bbox": [
+    1163,
+    137,
+    1693,
+    169
+   ],
+   "zh": ""
+  },
+  {
+   "ids": [
+    0
+   ],
+   "zh": "医疗健康评估得分与响应时间",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "bbox": [
+    1170,
+    137,
+    1693,
+    169
+   ],
+   "zh": "GPT-6 Astra (OpenAI)：high 与 max",
+   "align": "left",
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    136,
+    607,
+    270,
+    640
+   ],
+   "zh": "low 至 high",
+   "align": "center",
+   "pad": 2,
+   "size": 24,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    81
+   ],
+   "zh": "每个回答的响应时间中位数（秒）",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    82
+   ],
+   "zh": "每个回答的响应时间中位数（秒）",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    83
+   ],
+   "zh": "每个回答的响应时间中位数（秒）",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    793,
+    916,
+    1327,
+    946
+   ],
+   "zh": "长度校正前的原始得分",
+   "align": "left",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    85
+   ],
+   "zh": "得分（%，越高越好）",
+   "rot": 90,
+   "align": "center",
+   "weight": "regular"
+  }
+ ]
 }

@@ -18,7 +18,8 @@
    "rot": 90,
    "zh": "AutomationBench 得分（%）",
    "size": 28,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -27,9 +28,10 @@
     1195,
     1274
    ],
-   "zh": "每任务成本（USD）",
+   "zh": "每任务成本（美元）",
    "size": 28,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   }
  ]
 }

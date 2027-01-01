@@ -1,0 +1,45 @@
+@@ u02308
+8.15 医疗健康
+
+@@ u02309
+我们报告 Opus 5.6 和 Sonnet 5.6 在 HealthBench、HealthBench Professional 和 PhysicianBench 上的结果。<a href="https://artificialanalysis.ai/articles/healthbench-professional-health-conversations">Artificial Analysis</a> 应我们的要求独立运行了两项 HealthBench 评估。PhysicianBench 由我们自行运行。除非另有说明，所有得分均为 max 推理强度下的得分（Gemini 4 Neon 为 xhigh）。
+
+@@ u02310
+Artificial Analysis 使用 GPT-4.1 为 HealthBench 评分，并使用 low 推理强度下的 GPT-5.4 为 HealthBench Professional 评分。我们使用 Opus 5 为 PhysicianBench 评分。
+
+@@ u02311
+所有 Claude 模型均在启用回退的情况下运行：如果安全分类器阻止了某个请求或中止了某个回答，回退模型可以作答（仍然失败的尝试计为零分）。对于每个新模型，由回退模型作答的尝试在 HealthBench 上约占 0.1%，在 HealthBench Professional 上约占 1%，在 PhysicianBench 上最多占 1.2%。
+
+@@ u02312
+对于两项 HealthBench 评估，我们报告原始得分，并在括号中给出长度校正后得分。校正后得分使用 OpenAI 的一个公式，以抵消较长回答在基于检查清单的评分中往往具有的优势。这些得分与 Claude Opus 5.5 和 Sonnet 5.5 <a href="https://www.anthropic.com/system-cards">系统卡</a>中的得分不可比，后者使用了不同的评分者。
+
+@@ u02313
+其他开发商模型的得分来自 Artificial Analysis。其给出的 Fable 5.2、Opus 5.5、Sonnet 5.5 和 GPT-6.1 Sol 的得分为 2026 年 10 月的数据。我们没有 Artificial Analysis 得分的置信区间，因此无法判断模型之间的微小差异是否在统计学上显著。
+
+@@ u02314
+这三项基准测试都是公开的，因此模型可能在训练中见过其中的部分内容。
+
+@@ u02315
+8.15.1 HealthBench（Artificial Analysis）
+
+@@ u02316
+<a href="https://arxiv.org/abs/2505.08775">HealthBench</a> 是一项开源评估，用于评估模型在贴近现实的医疗健康情境中的安全性、准确性和沟通能力。该基准测试使用超过 48,000 个由专家撰写的评分细则条目，对 5,000 段单轮和多轮的患者及临床医生对话进行评分。
+
+@@ u02317
+<b>[图 8.15.1.A] 由 Artificial Analysis 测得的 HealthBench 得分。</b>深色条为原始得分；浅色条为长度校正后得分。每道题运行一次。
+
+@@ u02318
+Opus 5.6 得分为 64.0%（校正后 64.1%），在图中所示的九个模型中排名第三，低于 Sonnet 5.5 和 Opus 5.5。按长度校正后得分，它排名第一。
+
+@@ u02319
+Sonnet 5.6 得分为 61.5%（校正后 62.7%），排名第五，低于 Sonnet 5.5、Opus 5.5、Opus 5.6 和 Gemini 4 Neon。按长度校正后得分，它排名第二。
+
+@@ u02320
+8.15.2 HealthBench Professional（Artificial Analysis）
+
+@@ u02321
+<a href="https://arxiv.org/abs/2604.27470">HealthBench Professional</a> 是一项临床任务基准测试，由 525 段医生撰写的对话组成，涵盖临床会诊、文书记录和研究任务。每段对话均由 LLM 评判模型根据评分细则标准评分。
+
+@@ u02323
+<b>[图 8.15.2.A] 由 Artificial Analysis 测得的 HealthBench Professional 得分。</b>深色条为原始得分；浅色条为长度校正后得分。每道题运行四次。
+

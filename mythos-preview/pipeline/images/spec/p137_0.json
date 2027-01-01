@@ -7,7 +7,7 @@
    "zh": "对话记录与 AV 节选",
    "align": "left",
    "bold": true,
-   "size": 36,
+   "size": 38,
    "color": "#000000"
   },
   {
@@ -23,7 +23,7 @@
    "ids": [
     2
    ],
-   "zh": "Human 轮次：内省请求",
+   "zh": "用户轮次：内省请求",
    "align": "left",
    "bold": true,
    "size": 34,
@@ -33,7 +33,7 @@
    "ids": [
     26
    ],
-   "zh": "Assistant 轮次",
+   "zh": "助手轮次",
    "align": "left",
    "bold": true,
    "size": 34,

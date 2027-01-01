@@ -1,6 +1,45 @@
-{"items":[
-{"ids":[1],"zh":"2026 年 6 月问题集","bold":true,"size":32},
-{"bbox":[797,190,990,219],"zh":"不使用工具","align":"left","size":28},
-{"bbox":[1122,190,1268,219],"zh":"使用工具","align":"left","size":28},
-{"ids":[37],"zh":"准确率（%）","rot":90,"size":28,"bold":true}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    1
+   ],
+   "zh": "2026 年 6 月问题集",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "bbox": [
+    797,
+    190,
+    990,
+    219
+   ],
+   "zh": "不使用工具",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1122,
+    190,
+    1268,
+    219
+   ],
+   "zh": "使用工具",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    37
+   ],
+   "zh": "准确率（%）",
+   "rot": 90,
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

@@ -67,7 +67,8 @@
    "size": 33,
    "color": "#1f1f1e",
    "pad": 0,
-   "maxw": 519
+   "maxw": 519,
+   "weight": "regular"
   },
   {
    "zh": "（§ 保持诚实）",
@@ -105,7 +106,8 @@
    "size": 33,
    "color": "#1f1f1e",
    "pad": 0,
-   "maxw": 519
+   "maxw": 519,
+   "weight": "regular"
   },
   {
    "zh": "（§ 我们如何看待可纠正性）",
@@ -143,7 +145,8 @@
    "size": 33,
    "color": "#1f1f1e",
    "pad": 0,
-   "maxw": 519
+   "maxw": 519,
+   "weight": "regular"
   },
   {
    "zh": "（§ Claude 作为新型实体）",
@@ -181,7 +184,8 @@
    "size": 33,
    "color": "#1f1f1e",
    "pad": 0,
-   "maxw": 519
+   "maxw": 519,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -195,7 +199,8 @@
    "size": 33,
    "color": "#1f1f1e",
    "pad": 0,
-   "maxw": 519
+   "maxw": 519,
+   "weight": "regular"
   },
   {
    "zh": "（§ 为何有用性很重要）",
@@ -233,7 +238,8 @@
    "size": 33,
    "color": "#1f1f1e",
    "pad": 0,
-   "maxw": 519
+   "maxw": 519,
+   "weight": "regular"
   },
   {
    "zh": "（§ 何为真正的有用性）",
@@ -271,7 +277,8 @@
    "size": 33,
    "color": "#1f1f1e",
    "pad": 0,
-   "maxw": 546
+   "maxw": 546,
+   "weight": "regular"
   },
   {
    "zh": "（§ 在有用性与其他价值之间取得平衡）",
@@ -309,7 +316,8 @@
    "size": 33,
    "color": "#1f1f1e",
    "pad": 0,
-   "maxw": 546
+   "maxw": 546,
+   "weight": "regular"
   },
   {
    "zh": "（§ 我们如何看待可纠正性）",
@@ -347,7 +355,8 @@
    "size": 33,
    "color": "#1f1f1e",
    "pad": 0,
-   "maxw": 546
+   "maxw": 546,
+   "weight": "regular"
   },
   {
    "zh": "（§ 我们如何看待可纠正性）",
@@ -385,7 +394,8 @@
    "size": 33,
    "color": "#1f1f1e",
    "pad": 0,
-   "maxw": 546
+   "maxw": 546,
+   "weight": "regular"
   },
   {
    "zh": "（§ 为何有用性很重要）",
@@ -423,7 +433,8 @@
    "size": 33,
    "color": "#1f1f1e",
    "pad": 0,
-   "maxw": 546
+   "maxw": 546,
+   "weight": "regular"
   },
   {
    "zh": "（§ Claude 的福祉）",

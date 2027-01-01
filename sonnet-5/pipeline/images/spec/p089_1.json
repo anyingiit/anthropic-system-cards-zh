@@ -1,7 +1,48 @@
-{"items":[
-{"ids":[0],"zh":"AA-Omniscience 回答细分","bold":true,"size":62},
-{"ids":[1],"zh":"正确","bold":true,"size":32},
-{"ids":[2],"zh":"错误","bold":true,"size":32},
-{"ids":[3],"zh":"拒绝回答","bold":true,"size":32},
-{"bbox":[0,376,28,669],"rot":90,"zh":"问题占比","size":28}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "AA-Omniscience 回答细分",
+   "bold": true,
+   "size": 62
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "正确",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "错误",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "拒绝回答",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "bbox": [
+    0,
+    376,
+    28,
+    669
+   ],
+   "rot": 90,
+   "zh": "问题占比",
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

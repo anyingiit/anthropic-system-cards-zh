@@ -1,6 +1,43 @@
-{"items":[
-{"ids":[0],"zh":"BenchCAD Vision2Code（1,000 个文件子集）","bold":true,"size":58,"maxw":1500},
-{"ids":[1],"zh":"不使用工具","align":"left","size":28},
-{"ids":[2],"zh":"使用工具","align":"left","size":28},
-{"bbox":[0,660,24,797],"zh":"体素 IoU","rot":90,"size":27}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "BenchCAD Vision2Code（1,000 个文件子集）",
+   "bold": true,
+   "size": 58,
+   "maxw": 1500
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "不使用工具",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "使用工具",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    660,
+    24,
+    797
+   ],
+   "zh": "体素 IoU",
+   "rot": 90,
+   "size": 27,
+   "weight": "regular"
+  }
+ ]
+}

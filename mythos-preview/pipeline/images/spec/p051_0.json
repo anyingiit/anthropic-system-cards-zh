@@ -1,4 +1,34 @@
-{"items":[{"ids":[0],"zh":"Firefox 147 JS shell 漏洞利用","bold":true,"align":"center"},
-{"ids":[3],"zh":"完全 (1.0)","align":"left"},
-{"ids":[4],"zh":"部分 (0.5)","align":"left"},
-{"ids":[18],"zh":"成功率 (%)","rot":90,"align":"center"}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "Firefox 147 JS shell 漏洞利用",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "完全（1.0）",
+   "align": "left"
+  },
+  {
+   "ids": [
+    4
+   ],
+   "zh": "部分（0.5）",
+   "align": "left"
+  },
+  {
+   "ids": [
+    18
+   ],
+   "zh": "成功率（%）",
+   "rot": 90,
+   "align": "center"
+  }
+ ]
+}

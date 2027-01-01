@@ -1,0 +1,12 @@
+u00252	gloss-moved	RSP gloss out of link text, merged with abbreviation
+u00252	gloss-moved	FCF gloss out of link text, merged with abbreviation
+u00253	gloss-added	AI R&D Risk Update first occurrence
+u00253	gloss-moved	Alignment Risk Update gloss out of link text
+u00386	gloss-moved	System Card gloss out of link text
+u00386	gloss-removed	Risk Report already glossed in u00256
+u00414	gloss-added	reinforcement learning first occurrence
+u00445	gloss-added	alignment first standalone occurrence
+u00446	consistency	Subsection 4 title matches heading u00501
+u00470	gloss-removed	repeat; already in u00257, chart label is Chinese
+u00472	gloss-removed	repeat; already in u00257, chart label is Chinese
+u00496	gloss-removed	no-CoT is not a first-gloss term; matches binding decision and c06 u01746

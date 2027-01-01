@@ -1,15 +1,247 @@
-{"items":[
-{"ids":[0],"zh":"言语化评分者意识比率：","bold":true,"size":62},
-{"ids":[1],"zh":"按输入与工具调用输出披露评分的明确程度划分","bold":true,"size":62},
-{"bbox":[1,206,29,753],"rot":90,"zh":"各柱抽样对话记录中","size":25},
-{"bbox":[34,280,55,679],"rot":90,"zh":"自动评分器判定存在","size":25},
-{"bbox":[68,280,96,679],"rot":90,"zh":"言语化评分者意识的比例","size":25},
-{"bbox":[100,354,127,605],"rot":90,"zh":"（90% Wilson 区间）","size":25},
-{"ids":[32],"zh":"明确披露","size":28},
-{"ids":[35],"zh":"（评分 8 至 10）","size":28},
-{"ids":[33],"zh":"模糊披露","size":28},
-{"ids":[36],"zh":"（评分 4 至 7）","size":28},
-{"ids":[34],"zh":"几乎未披露或未披露","size":28},
-{"ids":[37],"zh":"（评分 3 及以下）","size":28},
-{"ids":[38],"zh":"自动评分器自身给出的 0 至 10 分评分：输入与工具调用输出披露评分的明确程度","size":28}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "言语化评分者意识比率：",
+   "bold": true,
+   "size": 62
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "按输入与工具调用输出披露评分的明确程度划分",
+   "bold": true,
+   "size": 62
+  },
+  {
+   "bbox": [
+    1,
+    206,
+    29,
+    753
+   ],
+   "rot": 90,
+   "zh": "各柱抽样对话记录中",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    34,
+    280,
+    55,
+    679
+   ],
+   "rot": 90,
+   "zh": "自动评分器判定存在",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    68,
+    280,
+    96,
+    679
+   ],
+   "rot": 90,
+   "zh": "言语化评分者意识的比例",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    100,
+    354,
+    127,
+    605
+   ],
+   "rot": 90,
+   "zh": "（90% Wilson 区间）",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    32
+   ],
+   "zh": "明确披露",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    35
+   ],
+   "zh": "（评分 8 至 10）",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    33
+   ],
+   "zh": "模糊披露",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    36
+   ],
+   "zh": "（评分 4 至 7）",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    34
+   ],
+   "zh": "几乎未披露或未披露",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    37
+   ],
+   "zh": "（评分 3 及以下）",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    38
+   ],
+   "zh": "自动评分器自身给出的 0 至 10 分评分：输入与工具调用输出披露评分的明确程度",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "231/275",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  },
+  {
+   "ids": [
+    5
+   ],
+   "zh": "203/254",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  },
+  {
+   "ids": [
+    6
+   ],
+   "zh": "218/270",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  },
+  {
+   "ids": [
+    8
+   ],
+   "zh": "364/461",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  },
+  {
+   "ids": [
+    10
+   ],
+   "zh": "333/460",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  },
+  {
+   "ids": [
+    12
+   ],
+   "zh": "335/475",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  },
+  {
+   "ids": [
+    16
+   ],
+   "zh": "281/456",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  },
+  {
+   "ids": [
+    27
+   ],
+   "zh": "19/163",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  },
+  {
+   "ids": [
+    28
+   ],
+   "zh": "10/182",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  },
+  {
+   "ids": [
+    29
+   ],
+   "zh": "8/154",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  },
+  {
+   "ids": [
+    30
+   ],
+   "zh": "7/155",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  },
+  {
+   "bbox": [
+    409,
+    334,
+    519,
+    352
+   ],
+   "zh": "198/290",
+   "size": 24,
+   "weight": "medium",
+   "fixed": true,
+   "pad": 1
+  }
+ ]
+}

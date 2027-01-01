@@ -1,5 +1,34 @@
-{"items":[
- {"ids":[0],"zh":"ProgramBench：通过率与上下文预算","bold":true,"color":"#b86046","size":44,"pad":4,"maxw":1100},
- {"ids":[15],"zh":"上下文预算（token）","color":"#1a1a1a","size":30,"pad":3},
- {"ids":[16],"zh":"隐藏测试通过比例（%）","rot":90,"color":"#1b1b1b","size":26,"pad":3}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "ProgramBench：通过率与上下文预算",
+   "bold": true,
+   "color": "#b86046",
+   "size": 44,
+   "pad": 4,
+   "maxw": 1100
+  },
+  {
+   "ids": [
+    15
+   ],
+   "zh": "上下文预算（token）",
+   "color": "#1a1a1a",
+   "size": 30,
+   "pad": 3
+  },
+  {
+   "ids": [
+    16
+   ],
+   "zh": "隐藏测试通过率（%）",
+   "rot": 90,
+   "color": "#1b1b1b",
+   "size": 26,
+   "pad": 3
+  }
+ ]
+}

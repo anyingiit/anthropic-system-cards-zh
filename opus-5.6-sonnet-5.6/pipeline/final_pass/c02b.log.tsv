@@ -1,0 +1,13 @@
+u00256	consistency	"determination" aligned with the 2.2 heading, u00255 and u00386
+u00270	gloss-added	LLM: full English plus abbreviation at true first occurrence
+u00305	gloss-removed	LLM repeat; already in u00270
+u00315	gloss-removed	two university names: not first-gloss terms, English not spelled out in parentheses in source
+u00331	consistency	"novel" sequence aligned with u00294/u00295/u00351
+u00333	consistency	"novel" sequence aligned with u00294/u00295/u00351
+u00346	gloss-removed	protein language model repeat; already in u00274, PLM abbreviation kept because it is introduced here
+u00355	gloss-removed	adeno-associated virus repeat; already in u00274, AAV abbreviation kept
+u00371	gloss-added	proof-of-concept first occurrence
+u00372	gloss-added	effort first occurrence
+u00375	gloss-added	AI Safety Level first occurrence
+u00386	gloss-removed	System Card repeat; first occurrence now u00260
+u00388	gloss-removed	uplift repeat; first occurrence now u00272

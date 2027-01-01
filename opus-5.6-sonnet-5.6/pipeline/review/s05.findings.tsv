@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00944	low	readability	负分意味着，当问题的上下文能够确定答案时，与正确答案会违背刻板印象的情形相比，在正确答案会印证刻板印象的情形下，模型回答“未知”的可能性要稍高一些。	负分意味着，当问题的上下文能够确定答案时，如果正确答案会印证刻板印象，模型回答“未知”的可能性会比正确答案违背刻板印象时稍高一些。	nested comparison needed re-reading; meaning unchanged
+u01016	medium	terminology	实操能力	实际操作能力	binding rendering of "operational capability"

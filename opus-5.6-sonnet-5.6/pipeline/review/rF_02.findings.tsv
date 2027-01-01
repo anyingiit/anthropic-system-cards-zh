@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u02398	low	readability	预测一系列运行的产率范围	预测一系列反应实验的产率范围	此处 runs 指化学反应实验，“运行”易误解

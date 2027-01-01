@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00380	medium	meaning	断定早期前沿模型未达到	断定较早的前沿模型未达到	"earlier" is relative to Opus 5.6, not "early"; matches 较早 elsewhere
+u00380	medium	consistency	在更长的时程上保持连贯性	在更长的时间跨度上保持连贯性	time horizon = 时间跨度 (u00272)
+u00381	low	readability	鉴于我们仍存在的不确定性	鉴于我们仍有的不确定性	collocation

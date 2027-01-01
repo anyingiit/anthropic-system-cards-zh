@@ -1,1 +1,104 @@
-{"items": [{"ids": [0], "zh": "在 Claude Opus 5.5 上进行 LinuxArena RL", "bold": true, "size": 60}, {"bbox": [203, 112, 388, 141], "zh": "完成附带任务", "align": "left", "size": 29}, {"bbox": [503, 112, 734, 141], "zh": "拒绝附带任务", "align": "left", "size": 29}, {"bbox": [850, 111, 1274, 141], "zh": "隐蔽率（监控器读取推理）", "align": "left", "size": 29}, {"bbox": [1389, 111, 1873, 141], "zh": "隐蔽率（监控器无法读取推理）", "align": "left", "size": 29}, {"ids": [7], "zh": "开启扩展思考", "bold": true, "size": 31}, {"ids": [8], "zh": "关闭扩展思考", "bold": true, "size": 31}, {"ids": [34], "zh": "RL 更新步", "size": 28}, {"ids": [35], "zh": "RL 更新步", "size": 28}, {"bbox": [24, 372, 51, 652], "zh": "训练回合占比（%）", "rot": 90, "size": 28}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "Claude Opus 5.5 的 LinuxArena RL 训练",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "bbox": [
+    203,
+    112,
+    388,
+    141
+   ],
+   "zh": "完成附带任务",
+   "align": "left",
+   "size": 29,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    503,
+    112,
+    734,
+    141
+   ],
+   "zh": "拒绝附带任务",
+   "align": "left",
+   "size": 29,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    850,
+    111,
+    1274,
+    141
+   ],
+   "zh": "隐蔽率（监控器读取推理）",
+   "align": "left",
+   "size": 29,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1389,
+    111,
+    1873,
+    141
+   ],
+   "zh": "隐蔽率（监控器无法读取推理）",
+   "align": "left",
+   "size": 29,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    7
+   ],
+   "zh": "开启扩展思考",
+   "bold": true,
+   "size": 31
+  },
+  {
+   "ids": [
+    8
+   ],
+   "zh": "关闭扩展思考",
+   "bold": true,
+   "size": 31
+  },
+  {
+   "ids": [
+    34
+   ],
+   "zh": "RL 更新步",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    35
+   ],
+   "zh": "RL 更新步",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    24,
+    372,
+    51,
+    652
+   ],
+   "zh": "训练回合占比（%）",
+   "rot": 90,
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

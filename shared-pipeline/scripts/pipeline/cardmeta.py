@@ -23,7 +23,9 @@ def meta(K):
     user22 = os.path.exists(f'{W}/ret22/zh_2_2.json')
     pages = sorted({u['page'] for u in units if u['id'] in set(ex['excluded_2_2'])})
     span = f'原文第 {pages[0]}–{pages[-1]} 页' if pages else ''
-    if user22:
+    if not pages:  # 2.2 节和其他章节一样由 Claude 翻译，没有译注
+        note22 = ''
+    elif user22:
         note22 = (f'Claude 的安全机制不允许它翻译本节（2.2 节，{span}），因此本节译文由项目发起人另行翻译提供，'
                   '经脚本做格式与数字检查后排入，未经 Claude 阅读或审校。')
     else:
@@ -31,9 +33,11 @@ def meta(K):
                   '因此保留英文原文。')
     extra = (f'；另有 {len(blocked)} 处与化学和生物风险相关的零散段落出于同样原因'
              + ('一并由项目发起人翻译' if user22 else '保留英文')) if blocked else ''
-    about = (f'本文译自 Anthropic 公开发布的 <i>{html.escape(en)}</i>，由 Claude Opus 5.5 翻译并经多轮交叉校对。'
-             f'其中 2.2 节（化学与生物风险评估）的内容会触发 Claude 的安全机制，无法由 Claude 翻译，'
-             + ('改由项目发起人另行翻译，未经 Claude 审校' if user22 else '暂保留英文原文') + extra + '。'
+    who = 'Claude'
+    about = (f'本文译自 Anthropic 公开发布的 <i>{html.escape(en)}</i>，由 {who} 翻译并经多轮交叉校对。'
+             + ('' if not pages else
+                '其中 2.2 节（化学与生物风险评估）的内容会触发 Claude 的安全机制，无法由 Claude 翻译，'
+                + ('改由项目发起人另行翻译，未经 Claude 审校' if user22 else '暂保留英文原文') + extra + '。') +
              '译文力求与原文逐页对应；模型名、基准测试名、机构名及参考文献保留英文。如与原文有出入，以英文原版为准。')
     return dict(title_en=en, title_zh=zh, date_zh=date_zh, note22=note22, about=about, blocked=blocked,
                 pages22=pages, user22=user22)

@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01524	low	readability	我们认为这是一种相当刻意设计的设置。	我们认为这种设置相当刻意。	degree adverb on "刻意设计的" plus 设计/设置 repetition reads badly
+u01547	low	readability	元博弈（metagaming）是指模型推理自己正在如何被测试，或推理评分者想要什么。	元博弈（metagaming）是指模型推理自己正以何种方式接受测试，或推理评分者想要什么。	"正在如何被测试" is ungrammatical translationese
+u01559	low	readability	它们在少数几项指标上的不当行为略为更频繁，例如越界或绕过管控	它们在少数几项指标上出现不当行为的频率略高，例如越界或绕过管控	"略为更频繁" is unidiomatic
+u01561	low	readability	即充当监控器或评分者的模型根据它所假定的判定核查方式来改变自己的判定。	即充当监控器或评分者的模型会假定自己的判定将以何种方式被核查，并据此改变判定。	stacked modifier "所假定的判定核查方式" has to be re-read
+u01567	low	readability	充当评分者的模型根据其假定的判定核查方式改变判定的频率	充当评分者的模型因假定其判定将以某种方式被核查而改变判定的频率	same stacked modifier as u01561

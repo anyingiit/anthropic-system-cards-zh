@@ -1,5 +1,37 @@
-{"items":[
- {"ids":[0],"zh":"开放式结构生物学","align":"center","bold":true},
- {"bbox":[0,246,27,402],"zh":"","pad":0},
- {"bbox":[3,246,30,402],"zh":"得分 (0–1)","rot":90,"align":"center","size":25,"pad":0}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "开放式结构生物学",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "bbox": [
+    0,
+    246,
+    27,
+    402
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    3,
+    246,
+    30,
+    402
+   ],
+   "zh": "得分（0–1）",
+   "rot": 90,
+   "align": "center",
+   "size": 28,
+   "pad": 0,
+   "weight": "regular",
+   "fixed": true
+  }
+ ]
+}

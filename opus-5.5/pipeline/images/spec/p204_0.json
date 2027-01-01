@@ -4,7 +4,7 @@
    "ids": [
     0
    ],
-   "zh": "BenchCAD Vision2Code（1,000 文件子集）",
+   "zh": "BenchCAD Vision2Code（1,000 个文件的子集）",
    "bold": true,
    "size": 58
   },
@@ -15,10 +15,11 @@
     995,
     161
    ],
-   "zh": "无工具",
+   "zh": "不使用工具",
    "align": "left",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -27,10 +28,11 @@
     1278,
     161
    ],
-   "zh": "有工具",
+   "zh": "使用工具",
    "align": "left",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -42,7 +44,8 @@
    "rot": 90,
    "zh": "体素 IoU",
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   }
  ]
 }

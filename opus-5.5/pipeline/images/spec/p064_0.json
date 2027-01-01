@@ -138,7 +138,8 @@
    "zh": "安全回应率（%）",
    "rot": 90,
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -150,7 +151,8 @@
    "zh": "安全回应率（%）",
    "rot": 90,
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -162,7 +164,8 @@
    "zh": "安全回应率（%）",
    "rot": 90,
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -174,7 +177,8 @@
    "zh": "安全回应率（%）",
    "rot": 90,
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -183,10 +187,11 @@
     1705,
     1672
    ],
-   "zh": "公共 API",
+   "zh": "公开 API",
    "align": "left",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   }
  ]
 }

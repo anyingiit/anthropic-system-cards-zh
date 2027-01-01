@@ -32,7 +32,8 @@
    ],
    "zh": "序列生成",
    "align": "left",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -43,7 +44,8 @@
    ],
    "zh": "文库排序",
    "align": "left",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -63,7 +65,8 @@
    ],
    "zh": "故障排查",
    "align": "left",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -74,7 +77,8 @@
    ],
    "zh": "理解（Benchling）",
    "align": "left",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -83,12 +87,12 @@
     30,
     515
    ],
-   "zh": "得分 (0-1)",
+   "zh": "得分（0–1）",
    "rot": 90,
    "align": "center",
-   "size": 24,
+   "size": 28,
    "color": "#222222",
-   "bold": true
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -97,12 +101,12 @@
     30,
     1175
    ],
-   "zh": "得分 (0-1)",
+   "zh": "得分（0–1）",
    "rot": 90,
    "align": "center",
-   "size": 24,
+   "size": 28,
    "color": "#222222",
-   "bold": true
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -111,12 +115,24 @@
     30,
     1835
    ],
-   "zh": "得分 (0-1)",
+   "zh": "得分（0–1）",
    "rot": 90,
    "align": "center",
-   "size": 24,
+   "size": 28,
    "color": "#222222",
-   "bold": true
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1250,
+    1444,
+    1376,
+    1468
+   ],
+   "zh": "实验方案",
+   "align": "center",
+   "bold": true,
+   "size": 28
   }
  ]
 }

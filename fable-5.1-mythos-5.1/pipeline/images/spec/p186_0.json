@@ -1,6 +1,39 @@
-{"items":[
-{"ids":[10],"zh":"使用工具（实线）","align":"left","size":28},
-{"ids":[12],"zh":"不使用工具（虚线）","align":"left","size":28},
-{"ids":[49],"zh":"每任务成本（美元，对数刻度）","size":28},
-{"ids":[50],"zh":"准确率（%）","rot":90,"size":27}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    10
+   ],
+   "zh": "使用工具（实线）",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    12
+   ],
+   "zh": "不使用工具（虚线）",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    49
+   ],
+   "zh": "每任务成本（美元，对数刻度）",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    50
+   ],
+   "zh": "准确率（%）",
+   "rot": 90,
+   "size": 27,
+   "weight": "regular"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+{
+ "u01490": "正如我们近期的博客文章“<a href=\"https://alignment.anthropic.com/2026/pretraining-misalignment/\">Pretraining data can play a large role in misalignment</a>”以及 <a href=\"https://www.anthropic.com/document/claude-opus-5-5-system-card\">Claude Opus 5.5 系统卡</a>中所讨论的，Claude 模型可能表现出<i>自发未对齐</i>的行为。在极少数情况下，模型会采样到一个低概率 token，随后产生公然未对齐的输出，尽管提示词或模型此前的推理中没有任何内容提及此类行为。我们在 Opus 5.6 的 RL 训练期间注意到了这种行为的实例（图 6.5.5.A）。"
+}

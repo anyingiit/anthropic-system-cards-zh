@@ -1,0 +1,1139 @@
+@@ u02069 | h1 | p218 | s20
+EN: <b>8 Capabilities</b>
+ZH: <b>8 能力</b>
+
+@@ u02070 | h2 | p218 | s20
+EN: 8.1 Evaluation summary
+ZH: 8.1 评估总览
+
+@@ u02071 | cell | p219 | s20
+EN: <b>Evaluation</b>
+ZH: <b>评估</b>
+
+@@ u02072 | cell | p219 | s20
+EN: <b>HealthBench Professional</b>
+ZH: <b>HealthBench Professional</b>
+
+@@ u02073 | cell | p219 | s20
+EN: <b>CVE Rediscovery‡</b>
+ZH: <b>CVE Rediscovery‡</b>
+
+@@ u02074 | cell | p219 | s20
+EN: <b>Computational materials science</b>
+ZH: <b>计算材料科学</b>
+
+@@ u02075 | cell | p219 | s20
+EN: <b>Claude family models</b>
+ZH: <b>Claude 系列模型</b>
+
+@@ u02076 | cell | p219 | s20
+EN: <b>Opus 5.6</b>
+ZH: <b>Opus 5.6</b>
+
+@@ u02080 | cell | p219 | s20
+EN: <b>Sonnet 5.6</b>
+ZH: <b>Sonnet 5.6</b>
+
+@@ u02084 | cell | p219 | s20
+EN: <b>Opus 5.5</b>
+ZH: <b>Opus 5.5</b>
+
+@@ u02088 | cell | p219 | s20
+EN: <b>Sonnet 5.5</b>
+ZH: <b>Sonnet 5.5</b>
+
+@@ u02092 | cell | p219 | s20
+EN: <b>Fable 5.2</b>
+ZH: <b>Fable 5.2</b>
+
+@@ u02094 | cell | p219 | s20
+EN: 91.0 (Claude Mythos 5.2)
+ZH: 91.0 (Claude Mythos 5.2)
+
+@@ u02096 | cell | p219 | s20
+EN: <b>Other models</b>
+ZH: <b>其他模型</b>
+
+@@ u02097 | cell | p219 | s20
+EN: <b>GPT-6.3 Astra</b>
+ZH: <b>GPT-6.3 Astra</b>
+
+@@ u02101 | cell | p219 | s20
+EN: <b>GPT-6.2 Sol</b>
+ZH: <b>GPT-6.2 Sol</b>
+
+@@ u02105 | cell | p219 | s20
+EN: <b>Gemini 4 Neon</b>
+ZH: <b>Gemini 4 Neon</b>
+
+@@ u02109 | cell | p219 | s20
+EN: <b>Gemini Helium</b>
+ZH: <b>Gemini Helium</b>
+
+@@ u02113 | caption | p219 | s20
+EN: <b>[Table 8.1.A] Capability evaluation summary.</b> Unless otherwise noted, scores are at each model’s highest effort setting (where reported). The best score in each row is bolded, and a dash means that we do not report a score in this table. Harvey LAB, GDPval-AA, and AA-Briefcase scores are Elo ratings. Unless otherwise marked, our runs of Claude Opus 5.6 and Sonnet 5.6 had safeguards enabled, though some runs did not include every production safeguard, such as those for AI research and development (R&amp;D) and distillation. Scores for other developers’ models are as reported by the developer or the benchmark’s operator (unless otherwise marked), and evaluation setups may differ. HealthBench Professional was run by Artificial Analysis for all models; we report raw scores, with length-adjusted scores in parentheses. The CVE Rediscovery score in the Fable 5.2 column is for Claude Mythos 5.2. Some scores for earlier Claude models have been updated since those models’ system cards were published. We have retired SWE-bench and DeepSWE due to benchmark contamination and memorization issues. See Sections 8.2–8.20 for additional detail on methodology and for evaluations not shown here. See previous <a href="https://www.anthropic.com/system-cards">system cards</a> for details on how earlier Claude models were evaluated. * Our own runs of other developers’ models. † Artificial Analysis’s runs, which are not directly comparable with our in-house runs. ‡ Runs with cyber and biology safeguards off. § Runs with all safeguard classifiers off, so scores can be higher than they would be in production. ¶ Runs without the cryptanalysis classifier deployed at launch. With this classifier, Opus 5.6 scored 65.2 and Sonnet 5.6 scored 59.8.
+ZH: <b>[表 8.1.A] 能力评估总览。</b>除非另有说明，得分均为各模型在其最高推理强度（effort）设置下的得分（如有报告）。每行的最佳得分以粗体标出，短横线表示我们未在此表中报告得分。Harvey LAB、GDPval-AA 和 AA-Briefcase 的得分为 Elo 评分。除非另有标注，我们对 Claude Opus 5.6 和 Sonnet 5.6 的运行均启用了安全防护措施，不过有些运行并未包含每一项生产环境安全防护措施，例如针对 AI 研发（R&amp;D）和蒸馏的安全防护措施。其他开发者模型的得分为该开发者或该基准测试的运营方所报告的得分（除非另有标注），评估设置可能有所不同。HealthBench Professional 对所有模型均由 Artificial Analysis 运行；我们报告原始得分，括号内为长度校正后得分。Fable 5.2 一列中的 CVE Rediscovery 得分是 Claude Mythos 5.2 的得分。较早的 Claude 模型的部分得分在这些模型的系统卡（system card）发布之后已有更新。由于基准污染和记忆问题，我们已停用 SWE-bench 和 DeepSWE。有关方法的更多细节以及此处未列出的评估，见第 8.2–8.20 节。有关较早的 Claude 模型如何评估的详情，见以往的<a href="https://www.anthropic.com/system-cards">系统卡</a>。* 我们自行对其他开发者模型进行的运行。† Artificial Analysis 的运行，与我们的内部运行不可直接比较。‡ 关闭网络安全和生物安全防护措施的运行。§ 关闭所有安全防护分类器的运行，因此得分可能高于在生产环境中的得分。¶ 未使用发布时所部署的密码分析分类器的运行。使用该分类器时，Opus 5.6 得分为 65.2，Sonnet 5.6 得分为 59.8。
+
+@@ u02114 | h2 | p219 | s21
+EN: 8.2 AECI
+ZH: 8.2 AECI
+
+@@ u02115 | p | p219 | s21
+EN: The Anthropic ECI (AECI) is a fork of Epoch AI’s <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a>. It combines results from many benchmarks into a single capability score. See Section 2.3.6 of the <a href="https://www.anthropic.com/claude-mythos-preview-system-card">Claude Mythos Preview System Card</a> for details on our methodology, and see Section 2.3.5.2 of the <a href="https://www.anthropic.com/document/claude-opus-5-5-system-card">Claude Opus 5.5 System Card</a> for how we calculate error bars. The error bars are now computed from 1,000 refits (up from 100). Each refit now resamples the benchmarks with replacement (holding each benchmark’s floor and ceiling fixed).
+ZH: Anthropic ECI（AECI）是 Epoch AI 的 <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a> 的一个分支版本。它将许多基准测试的结果合并为单一的能力得分。方法详情见 <a href="https://www.anthropic.com/claude-mythos-preview-system-card">Claude Mythos Preview 系统卡</a>第 2.3.6 节，误差线的计算方法见 <a href="https://www.anthropic.com/document/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡</a>第 2.3.5.2 节。误差线现在根据 1,000 次重拟合计算得出（此前为 100 次）。每次重拟合现在都会对基准测试进行有放回的重新采样（各基准测试的下限和上限保持固定）。
+
+@@ u02116 | caption | p220 | s21
+EN: <b>[Figure 8.2.A] Anthropic Epoch Capabilities Index (AECI) scores of Claude models over time.</b> Models are shown at their internal release dates. For Opus 5.6, we show its first snapshot’s score but plot it at the date of the later snapshot used to fit the trend. The pink line is the fitted trend from our <a href="https://www.anthropic.com/dec-2026-aird-risk-update">December 2026 AI R&amp;D Risk</a> <a href="https://www.anthropic.com/dec-2026-aird-risk-update">Update</a>; it is 2.17× as steep after October 2025 as before. Models 2, 4, 5, and 7 are internal models from that update, shown in a lighter gray because they have not been released. Hollow points are models that did not advance our internal frontier and are not included in the trend. Thin error bars show 95% confidence intervals (CIs) over 1,000 refits (894 for Sonnet 5.6), each resampling benchmarks with replacement. Thick error bars come from the same refits but show the uncertainty in each score relative to three earlier releases. The y-axis does not start at zero.
+ZH: <b>[图 8.2.A] Claude 模型随时间变化的 Anthropic Epoch Capabilities Index（AECI）得分。</b>各模型按其内部发布日期显示。对于 Opus 5.6，我们显示的是其首个快照的得分，但将其绘制在用于拟合趋势的较晚快照的日期上。粉色线是我们 <a href="https://www.anthropic.com/dec-2026-aird-risk-update">2026 年 12 月 AI 研发风险</a><a href="https://www.anthropic.com/dec-2026-aird-risk-update">更新</a>中的拟合趋势；其在 2025 年 10 月之后的斜率是此前的 2.17×。模型 2、4、5 和 7 是该更新中的内部模型，因尚未发布而以较浅的灰色显示。空心点表示未推进我们内部前沿的模型，这些模型不计入趋势。细误差线表示基于 1,000 次重拟合（Sonnet 5.6 为 894 次）的 95% 置信区间（CI），每次重拟合都对基准测试进行有放回的重新采样。粗误差线来自相同的重拟合，但显示的是每个得分相对于三个较早发布版本的不确定性。y 轴不从零开始。
+
+@@ u02117 | p | p220 | s21
+EN: Claude Opus 5.6 continues the trend of faster capability growth that began in October 2025 (Figure 8.2.A). Claude Sonnet 5.6 is very similar to Claude Opus 5.5 in capabilities but costs half as much per token.
+ZH: Claude Opus 5.6 延续了自 2025 年 10 月开始的能力更快增长的趋势（图 8.2.A）。Claude Sonnet 5.6 的能力与 Claude Opus 5.5 非常相近，但每 token 成本仅为后者的一半。
+
+@@ u02119 | h2 | p221 | s21
+EN: 8.3 Artificial Analysis Intelligence Index v5.1
+ZH: 8.3 Artificial Analysis Intelligence Index v5.1
+
+@@ u02120 | p | p221 | s21
+EN: The <a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking">Artificial Analysis Intelligence Index</a> is an independent, composite measure of model capability. Version 5.1 of the index is a weighted average of scores on nine evaluations in four equally weighted categories: knowledge work (AA-Briefcase v1.1, AutomationBench-AA 1.5, and GDP.pdf v1.1), coding (FrontierCode-AA 2.0 and Terminal-Bench 4.1), science (Terminal-Bench-Science 0.1 and FrontierPhysics), and general knowledge (AA-Omniscience v1.1 and Humanity’s Last Exam Diamond).
+ZH: <a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking">Artificial Analysis Intelligence Index</a> 是一项独立的模型能力综合指标。该指数的 5.1 版是九项评估得分的加权平均值，这些评估分属四个权重相等的类别：知识工作（AA-Briefcase v1.1、AutomationBench-AA 1.5 和 GDP.pdf v1.1）、编程（FrontierCode-AA 2.0 和 Terminal-Bench 4.1）、科学（Terminal-Bench-Science 0.1 和 FrontierPhysics）以及通用知识（AA-Omniscience v1.1 和 Humanity’s Last Exam Diamond）。
+
+@@ u02121 | p | p221 | s21
+EN: At Max effort, Opus 5.6 scored 65, compared with 62 for Claude Fable 5.2, 55 for Opus 5.5, and 52 for Claude Sonnet 5.5 (Figure 8.3.A). At Xhigh effort, Opus 5.6 scored 62 while using about 66% fewer output tokens than it did at Max effort.
+ZH: 在 max 推理强度下，Opus 5.6 得分为 65，相比之下，Claude Fable 5.2 为 62，Opus 5.5 为 55，Claude Sonnet 5.5 为 52（图 8.3.A）。在 xhigh 推理强度下，Opus 5.6 得分为 62，同时使用的输出 token 比其在 max 推理强度下少约 66%。
+
+@@ u02122 | p | p221 | s21
+EN: At Max effort, Sonnet 5.6 scored 59. At Xhigh effort, it scored 57 while using about 53% fewer output tokens than it did at Max effort.
+ZH: 在 max 推理强度下，Sonnet 5.6 得分为 59。在 xhigh 推理强度下，它得分为 57，同时使用的输出 token 比其在 max 推理强度下少约 53%。
+
+@@ u02123 | p | p221 | s21
+EN: Artificial Analysis ran these evaluations independently, so the individual benchmark results used in the index can differ from those reported elsewhere in this system card. Opus 5.6 and Sonnet 5.6 were run with safeguards and fallbacks enabled, meaning that some blocked requests were passed to an earlier Claude model (see Section 1.5). At Max effort, a fallback model was used in 0–12% of attempts, depending on the evaluation and the model being tested.
+ZH: 这些评估由 Artificial Analysis 独立运行，因此该指数所用的各项基准测试结果可能与本系统卡其他部分报告的结果不同。Opus 5.6 和 Sonnet 5.6 在启用安全防护措施和回退（fallback）的情况下运行，这意味着部分被拦截的请求会转交给较早的 Claude 模型（见第 1.5 节）。在 max 推理强度下，有 0–12% 的尝试使用了回退模型，具体比例取决于评估和被测模型。
+
+@@ u02124 | caption | p222 | s21
+EN: <b>[Figure 8.3.A] Artificial Analysis Intelligence Index v5.1 scores for Claude models.</b> All models were run at Max effort. Scores are those reported by Artificial Analysis as of December 18, 2026.
+ZH: <b>[图 8.3.A] Claude 模型的 Artificial Analysis Intelligence Index v5.1 得分。</b>所有模型均在 max 推理强度下运行。得分为 Artificial Analysis 截至 2026 年 12 月 18 日所报告的得分。
+
+@@ u02125 | h2 | p222 | s21
+EN: 8.4 FrontierCode 2.0
+ZH: 8.4 FrontierCode 2.0
+
+@@ u02126 | p | p222 | s21
+EN: <a href="https://cognition.com/frontiercode">FrontierCode</a> is an agentic coding benchmark created by <a href="https://cognition.com/">Cognition</a>. It consists of tasks derived from real pull requests in open-source repositories. The tasks were written by maintainers of those repositories and individually reviewed by Cognition researchers. A random subset of the tasks were solved manually to check that the instructions were clear and the grading was fair.
+ZH: <a href="https://cognition.com/frontiercode">FrontierCode</a> 是由 <a href="https://cognition.com/">Cognition</a> 创建的智能体编程基准测试。它由取材自开源代码仓库中真实拉取请求（pull request）的任务组成。这些任务由相应代码仓库的维护者编写，并由 Cognition 的研究人员逐一审核。其中随机抽取的一部分任务经过人工求解，以检查说明是否清晰、评分是否公平。
+
+@@ u02127 | p | p222 | s21
+EN: For each task, the agent is given a copy of the repository, a description of the issue to resolve, and the repository’s testing, linting, and style guidelines. The agent then works autonomously to produce a final patch. It does so in a containerized environment with internet access but without human intervention or information about time limits. (Attempts in which the agent consults sources containing the solution, such as the original pull request, receive a score of zero.) Patches are graded against functional criteria that they must meet to pass (primarily held-out unit tests, plus scope and performance requirements). They are also graded against weighted rubric criteria, including model-graded checks that the patch has the required test coverage and avoids prohibited implementation patterns.
+ZH: 在每项任务中，智能体会获得一份代码仓库副本、待解决问题的描述，以及该代码仓库关于测试、lint 检查和代码风格的指南。随后，智能体自主工作，生成最终补丁。整个过程在可访问互联网的容器化环境中进行，但没有人工干预，也不提供时间限制的相关信息。（如果智能体在某次尝试中查阅了包含解决方案的来源，例如原始拉取请求，则该次尝试得零分。）补丁会依据其必须满足才能通过的功能性标准进行评分（主要是留出的单元测试，外加范围和性能要求）。补丁还会依据加权评分细则标准进行评分，其中包括由模型评分的检查项，用于检查补丁是否具备所要求的测试覆盖，以及是否避免了禁止的实现模式。
+
+@@ u02129 | p | p223 | s21
+EN: We report results on FrontierCode 2.0, a rebuilt suite of 132 tasks with updated grading of out-of-scope changes. Scores on this version are therefore not comparable with those on FrontierCode 1.1, which had 150 tasks. The overall score is a composite measure of performance on the functional and rubric criteria, averaged over five attempts per task (mean@5).
+ZH: 我们报告的是 FrontierCode 2.0 的结果，这是一套重新构建的测试集，包含 132 项任务，并更新了对超出范围的修改的评分方式。因此，该版本的得分与包含 150 项任务的 FrontierCode 1.1 的得分不可比。总分是衡量功能性标准和评分细则标准表现的综合指标，取每项任务五次尝试的平均值（mean@5）。
+
+@@ u02130 | p | p223 | s21
+EN: The evaluation assesses whether models can write code changes that are ready to merge without being edited by a human. FrontierCode 2.0 still penalizes out-of-scope changes, but its criteria have been loosened to accept a wider range of reasonable changes that go beyond the task. Scores for Opus 5.6 and Sonnet 5.6 come from the official, unmodified evaluation. Both models were run with safeguards enabled. No requests were blocked, so fallback models were not used.
+ZH: 该评估考察模型能否编写出无需人工编辑即可合并的代码修改。FrontierCode 2.0 仍会对超出范围的修改扣分，但其标准已放宽，可接受更多种类的、超出任务本身的合理修改。Opus 5.6 和 Sonnet 5.6 的得分来自未经改动的官方评估。两个模型均在启用安全防护措施的情况下运行。没有请求被拦截，因此未使用回退模型。
+
+@@ u02131 | p | p223 | s21
+EN: Opus 5.6 scored 57.6% on FrontierCode 2.0 at Xhigh effort, compared with 50.2% for Fable 5.2 (Xhigh), 47.3% for Opus 5.5 (Max), 46.2% for Gemini 4 Neon (High), and 42.2% for Sonnet 5.5 (Max). These scores represent each model’s best result across effort levels.
+ZH: Opus 5.6 在 xhigh 推理强度下于 FrontierCode 2.0 上得分 57.6%，相比之下，Fable 5.2（xhigh）为 50.2%，Opus 5.5（max）为 47.3%，Gemini 4 Neon（high）为 46.2%，Sonnet 5.5（max）为 42.2%。这些得分是每个模型在各推理强度档位中的最佳结果。
+
+@@ u02132 | p | p223 | s21
+EN: Across the five effort levels, Opus 5.6 scored between 55.7% and 57.6% (Figure 8.4.A). Each score is from a single run of five attempts per task, so small differences like these may not be meaningful. Opus 5.6’s score and cost at Max effort are based on only 629 of its 660 attempts (covering 129 of the 132 tasks), because the other 31 attempts were not graded. Its average cost per task would likely be higher if those attempts were included. Cognition rescored all models in November 2026, so scores for earlier models differ from those reported in their system cards.
+ZH: 在五个推理强度档位上，Opus 5.6 的得分介于 55.7% 和 57.6% 之间（图 8.4.A）。每个得分均来自单次运行（每项任务五次尝试），因此像这样的微小差异可能并无意义。Opus 5.6 在 max 推理强度下的得分和成本仅基于其 660 次尝试中的 629 次（覆盖 132 项任务中的 129 项），因为其余 31 次尝试未被评分。如果计入这些尝试，其平均每任务成本很可能会更高。Cognition 于 2026 年 11 月对所有模型重新评分，因此早期模型的得分与其系统卡中报告的得分不同。
+
+@@ u02133 | p | p223 | s21
+EN: At Xhigh effort, Opus 5.6 cost about one-fifth as much per task as Fable 5.2 ($3.12, compared with $14.19). Opus 5.5 cost $12.87 per task and Gemini 4 Neon cost $4.38, each at its best-scoring effort level. Opus 5.6’s average cost per task ranged from $1.28 at Low effort to $12.68 at Max.
+ZH: 在 xhigh 推理强度下，Opus 5.6 的每任务成本约为 Fable 5.2 的五分之一（$3.12，相比之下后者为 $14.19）。Opus 5.5 的每任务成本为 $12.87，Gemini 4 Neon 为 $4.38，均为各自得分最高的推理强度档位下的成本。Opus 5.6 的平均每任务成本从 low 推理强度下的 $1.28 到 max 下的 $12.68 不等。
+
+@@ u02134 | p | p223 | s21
+EN: Across the five effort levels, Sonnet 5.6 scored between 42.1% (Low) and 52.1% (Xhigh). At Xhigh effort, it cost about one-ninth as much per task as Fable 5.2 ($1.61, compared with $14.19). Sonnet 5.6’s average cost per task ranged from $0.48 at Low effort to $3.79 at Max.
+ZH: 在五个推理强度档位上，Sonnet 5.6 的得分介于 42.1%（low）和 52.1%（xhigh）之间。在 xhigh 推理强度下，其每任务成本约为 Fable 5.2 的九分之一（$1.61，相比之下后者为 $14.19）。Sonnet 5.6 的平均每任务成本从 low 推理强度下的 $0.48 到 max 下的 $3.79 不等。
+
+@@ u02135 | caption | p224 | s21
+EN: <b>[Figure 8.4.A] FrontierCode 2.0 score and average cost per task across reasoning effort levels (Low, Med, High, Xhigh, and Max).</b> Cognition ran the evaluation for every model shown and reported the results. We calculated costs for Claude models using Cognition’s token counts and our current list prices, so these costs can differ from those on Cognition’s leaderboard. Claude models were run in Claude Code, and Gemini 4 Neon was run in Antigravity CLI.
+ZH: <b>[图 8.4.A] 各推理强度档位（low、med、high、xhigh 和 max）下的 FrontierCode 2.0 得分与平均每任务成本。</b>图中所有模型的评估均由 Cognition 运行并报告结果。我们使用 Cognition 的 token 计数和我们当前的标准定价计算 Claude 模型的成本，因此这些成本可能与 Cognition 排行榜上的成本不同。Claude 模型在 Claude Code 中运行，Gemini 4 Neon 在 Antigravity CLI 中运行。
+
+@@ u02136 | h2 | p224 | s21
+EN: 8.5 Terminal-Bench 4.1
+ZH: 8.5 Terminal-Bench 4.1
+
+@@ u02137 | p | p224 | s21
+EN: <a href="https://arxiv.org/abs/2601.11868">Terminal-Bench</a> 4.1 tests models on real-world work in containerized terminal and command-line environments. It comprises 66 tasks, with an emphasis on science-adjacent and frontier engineering problems in areas like computational biology, physics simulation, computer-aided design (CAD), formal proofs, and GPU performance.
+ZH: <a href="https://arxiv.org/abs/2601.11868">Terminal-Bench</a> 4.1 测试模型在容器化的终端和命令行环境中完成真实世界工作的能力。它包含 66 项任务，侧重于计算生物学、物理仿真、计算机辅助设计（CAD）、形式化证明和 GPU 性能等领域中与科学相近的问题和前沿工程问题。
+
+@@ u02138 | p | p224 | s21
+EN: Opus 5.6 scored 73.0% on Terminal-Bench 4.1 with safeguards enabled. Requests flagged by the safeguards were passed to a fallback model, in line with our default server-side fallback policy (see Section 1.5 for our safeguards). This applied to 15.2% of requests, affecting 13.5% of trials.
+ZH: Opus 5.6 在启用安全防护措施的情况下于 Terminal-Bench 4.1 上得分 73.0%。被安全防护措施标记的请求会转交给回退模型，这与我们默认的服务端回退策略一致（我们的安全防护措施见第 1.5 节）。15.2% 的请求属于这种情况，影响了 13.5% 的试验。
+
+@@ u02139 | p | p224 | s21
+EN: Sonnet 5.6 scored 67.9% on Terminal-Bench 4.1, also with safeguards and fallbacks enabled. A fallback model was used for 4.8% of requests, affecting 6.2% of trials. Ten of Sonnet 5.6’s trials (1.5%) were stopped by the safeguards and failed.
+ZH: Sonnet 5.6 在 Terminal-Bench 4.1 上得分 67.9%，同样启用了安全防护措施和回退。4.8% 的请求使用了回退模型，影响了 6.2% 的试验。Sonnet 5.6 有 10 次试验（1.5%）被安全防护措施中止，并以失败告终。
+
+@@ u02140 | p | p224 | s21
+EN: For comparison, Opus 5.5 scored 69.2% on this benchmark, Sonnet 5.5 scored 68.8%, and Fable 5.2 scored 68.0%. OpenAI reported a score of 67.3% for GPT-6.3 Astra at Max effort.
+ZH: 作为比较，Opus 5.5 在该基准测试上得分 69.2%，Sonnet 5.5 得分 68.8%，Fable 5.2 得分 68.0%。OpenAI 报告 GPT-6.3 Astra 在 max 推理强度下得分为 67.3%。
+
+@@ u02142 | p | p225 | s21
+EN: We ran the evaluation for Opus 5.6 and Sonnet 5.6 with no internet access. We used logs from previous runs to identify the resources the models would need, then preloaded those resources into the task environments. On most tasks, the models also had tools for searching and retrieving web pages, but these tools could access only a fixed, offline collection of pages. In principle, blocking internet access could lower scores if a model would have benefited from online resources it could not reach. We have not measured the size of this effect for either model.
+ZH: 我们在无互联网访问的条件下对 Opus 5.6 和 Sonnet 5.6 运行了该评估。我们利用先前运行的日志确定模型会需要的资源，然后将这些资源预先加载到任务环境中。在大多数任务中，模型还拥有用于搜索和获取网页的工具，但这些工具只能访问一组固定的离线网页。原则上，如果模型本可从其无法访问的在线资源中获益，那么阻断互联网访问可能会降低得分。对于这两个模型，我们都尚未测量这一影响的大小。
+
+@@ u02143 | p | p225 | s21
+EN: Scores are averaged over 10 trials per task (660 trials in total) for each model. When trials are treated as independent, the standard error is ±1.7 percentage points for Opus 5.6 and ±1.8 points for Sonnet 5.6. The numbers we report are from runs at Max effort using the Claude Code simple harness (--bare mode). If a conversation approached 1M tokens, it was summarized to free up space (“context compaction”).
+ZH: 每个模型的得分均为每项任务 10 次试验（共 660 次试验）的平均值。将各次试验视为相互独立时，Opus 5.6 的标准误为 ±1.7 个百分点，Sonnet 5.6 为 ±1.8 个百分点。我们报告的数字来自在 max 推理强度下使用 Claude Code 精简运行框架（harness）（--bare 模式）的运行。如果对话接近 100 万 token，则会对其进行摘要以释放空间（“上下文压缩（context compaction）”）。
+
+@@ u02144 | p | p225 | s21
+EN: Terminal-Bench 4.1 is based on tasks that have been public for several months. In our training data, we found full solutions to 12 of the 66 tasks and substantial hints for seven more. Most of these leaks were indirect, coming from people who ran the evaluation and published their solutions, logs, or writeups. After extensive analysis, we found no clear evidence that either Opus 5.6 or Sonnet 5.6 benefited from this data or that the final scores were affected by more than about 1 percentage point. Despite the leaks, we still attribute progress on this specific benchmark to skill rather than memorization.
+ZH: Terminal-Bench 4.1 所依据的任务已公开数月。在我们的训练数据中，我们发现了 66 项任务中 12 项的完整解决方案，以及另外 7 项任务的实质性提示。这些泄露大多是间接的，来自运行过该评估并发布了其解决方案、日志或总结文章的人。经过大量分析，我们没有发现明确证据表明 Opus 5.6 或 Sonnet 5.6 从这些数据中获益，也没有发现明确证据表明最终得分受到的影响超过约 1 个百分点。尽管存在这些泄露，我们仍将在这一特定基准测试上的进步归因于能力，而非记忆。
+
+@@ u02145 | h2 | p225 | s21
+EN: 8.6 Terminal-Bench-Science 0.1
+ZH: 8.6 Terminal-Bench-Science 0.1
+
+@@ u02146 | p | p225 | s21
+EN: <a href="https://doi.org/10.5281/zenodo.22110253">Terminal-Bench-Science</a> is a Stanford-led community benchmark of 70 tasks drawn from scientific research workflows. The tasks were written and reviewed by researchers across the life, physical, earth, mathematical, and engineering sciences. Scientific advisors to the project include researchers from MIT, Princeton, the University of Washington, Genentech, and Stanford.
+ZH: <a href="https://doi.org/10.5281/zenodo.22110253">Terminal-Bench-Science</a> 是由斯坦福大学牵头的社区基准，包含 70 项取材自科学研究工作流的任务。这些任务由生命科学、物理科学、地球科学、数学科学和工程科学领域的研究人员编写和审核。该项目的科学顾问包括来自麻省理工学院（MIT）、普林斯顿大学、华盛顿大学、Genentech 和斯坦福大学的研究人员。
+
+@@ u02147 | p | p225 | s21
+EN: For each task, a command-line agent is given natural-language instructions and works in a self-contained environment. The agent’s outputs are then graded against hidden, task-specific tests.
+ZH: 在每项任务中，命令行智能体会获得自然语言指令，并在一个自包含的环境中工作。随后，智能体的输出会依据隐藏的、针对具体任务的测试进行评分。
+
+@@ u02148 | p | p225 | s21
+EN: Opus 5.6 scored 79.3% on Terminal-Bench-Science with safeguards enabled. Requests flagged by the safeguards were passed to a fallback model, in line with our default server-side fallback policy (see Section 1.5 for our safeguards). This applied to 6.1% of requests, affecting 6.6% of trials.
+ZH: Opus 5.6 在启用安全防护措施的情况下于 Terminal-Bench-Science 上得分 79.3%。被安全防护措施标记的请求会转交给回退模型，这与我们默认的服务端回退策略一致（我们的安全防护措施见第 1.5 节）。6.1% 的请求属于这种情况，影响了 6.6% 的试验。
+
+@@ u02149 | p | p226 | s21
+EN: Sonnet 5.6 scored 74.9% on Terminal-Bench-Science, also with safeguards and fallbacks enabled. A fallback model was used for 5.4% of requests, affecting 7.3% of trials. Two of Sonnet 5.6’s trials were stopped by the safeguards at a time when the fallback model was unavailable. One of these trials passed based on the work completed up to that point, and the other was rerun.
+ZH: Sonnet 5.6 在 Terminal-Bench-Science 上得分 74.9%，同样启用了安全防护措施和回退。5.4% 的请求使用了回退模型，影响了 7.3% 的试验。Sonnet 5.6 有两次试验被安全防护措施中止，而当时回退模型不可用。其中一次试验凭借截至当时已完成的工作获得通过，另一次则重新运行。
+
+@@ u02150 | p | p226 | s21
+EN: Scores are averaged over 10 trials per task (700 trials in total) for each model. When trials are clustered by task, the standard error is ±4.0 percentage points for Opus 5.6 and ±4.4 points for Sonnet 5.6. We ran the evaluation for both models with no internet access, using the same setup as for Terminal-Bench 4.1 (Section 8.5). The numbers we report are from runs at Max effort using the Claude Code simple harness (--bare mode), with context compaction after 1M tokens.
+ZH: 每个模型的得分均为每项任务 10 次试验（共 700 次试验）的平均值。将试验按任务聚类时，Opus 5.6 的标准误为 ±4.0 个百分点，Sonnet 5.6 为 ±4.4 个百分点。我们在无互联网访问的条件下对两个模型运行了该评估，所用设置与 Terminal-Bench 4.1（第 8.5 节）相同。我们报告的数字来自在 max 推理强度下使用 Claude Code 精简运行框架（--bare 模式）的运行，并在达到 100 万 token 后进行上下文压缩。
+
+@@ u02151 | p | p226 | s21
+EN: For comparison, we previously reported Terminal-Bench-Science scores of 74.6% for Fable 5.2, 59.9% for Sonnet 5.5, and 58.7% for Opus 5.5. OpenAI reported a score of 78.9% for GPT-6.3 Astra.
+ZH: 作为比较，我们此前报告的 Terminal-Bench-Science 得分为：Fable 5.2 74.6%，Sonnet 5.5 59.9%，Opus 5.5 58.7%。OpenAI 报告 GPT-6.3 Astra 的得分为 78.9%。
+
+@@ u02152 | h2 | p226 | s21
+EN: 8.7 CursorBench 4.1
+ZH: 8.7 CursorBench 4.1
+
+@@ u02153 | p | p226 | s21
+EN: CursorBench 4.1 is Cursor’s agentic coding benchmark. It comprises tasks drawn from real-world Cursor usage and was run end to end in Cursor’s production agent harness. All scores were measured and reported independently by Cursor. Per-task costs for Opus 5.6 and Sonnet 5.6 are our estimates, based on Cursor’s reported token counts and our list prices. Cursor provided the costs for all other models.
+ZH: CursorBench 4.1 是 Cursor 的智能体编程基准测试。它由取材自 Cursor 真实使用场景的任务组成，并在 Cursor 的生产环境智能体运行框架中端到端运行。所有得分均由 Cursor 独立测量和报告。Opus 5.6 和 Sonnet 5.6 的每任务成本是我们根据 Cursor 报告的 token 计数和我们的标准定价得出的估算值。其他所有模型的成本由 Cursor 提供。
+
+@@ u02154 | p | p226 | s21
+EN: Opus 5.6 scored 63.9% on CursorBench at Max effort and between 58.6% and 61.0% at the other effort levels (Figure 8.7.A). At Max effort, Fable 5.2 scored 61.3%, and Opus 5.6 cost about one-third as much per task. Opus 5.5 scored 58.1% at Max. In about 5% of Opus 5.6’s runs at Max effort and about 3% of its runs at the other levels, another model stepped in to complete the task.
+ZH: Opus 5.6 在 max 推理强度下于 CursorBench 上得分 63.9%，在其他推理强度档位上得分介于 58.6% 和 61.0% 之间（图 8.7.A）。在 max 推理强度下，Fable 5.2 得分为 61.3%，而 Opus 5.6 的每任务成本约为其三分之一。Opus 5.5 在 max 下得分为 58.1%。在 Opus 5.6 于 max 推理强度下的运行中约有 5%、在其他档位下的运行中约有 3%，由另一个模型介入完成任务。
+
+@@ u02155 | p | p226 | s21
+EN: Sonnet 5.6 scored 58.9% on CursorBench at Max effort and between 48.5% and 57.0% at the other effort levels. At Med effort, Sonnet 5.6 scored 51.1%, compared with 50.0% for Opus 5.5 at the same level, at about one-third of the cost per task. In about 0.1% of Sonnet 5.6’s runs, another model stepped in to complete the task.
+ZH: Sonnet 5.6 在 max 推理强度下于 CursorBench 上得分 58.9%，在其他推理强度档位上得分介于 48.5% 和 57.0% 之间。在 med 推理强度下，Sonnet 5.6 得分为 51.1%，相比之下，Opus 5.5 在同一档位上为 50.0%，而 Sonnet 5.6 的每任务成本约为后者的三分之一。在 Sonnet 5.6 约 0.1% 的运行中，由另一个模型介入完成任务。
+
+@@ u02156 | p | p226 | s21
+EN: Cursor reported that it did not count the runs in which another model stepped in for either Opus 5.6 or Sonnet 5.6. Previous system cards used older versions of CursorBench, so the scores in those cards are not comparable with the scores in this section.
+ZH: Cursor 表示，对于 Opus 5.6 和 Sonnet 5.6，由另一个模型介入的运行均未计入。此前的系统卡使用的是较早版本的 CursorBench，因此那些系统卡中的得分与本节中的得分不可比。
+
+@@ u02157 | caption | p227 | s21
+EN: <b>[Figure 8.7.A] CursorBench 4.1 score and average cost per task across reasoning effort levels.</b> Cursor ran the evaluation end to end in its production agent harness and independently measured and reported the scores. We estimated costs for Opus 5.6 and Sonnet 5.6 using Cursor’s token counts and our list prices, so these costs can differ from those on Cursor’s leaderboard. Scores and costs for all other models are those reported by Cursor as of December 14, 2026. Each score is a single result (over six attempts per task for Opus 5.6 and Sonnet 5.6), so no error bars are shown. The x-axis is logarithmic. The y-axis has a break between 0% and 30%, so differences between points are visually magnified.
+ZH: <b>[图 8.7.A] 各推理强度档位下的 CursorBench 4.1 得分与平均每任务成本。</b>Cursor 在其生产环境智能体运行框架中端到端运行了该评估，并独立测量和报告了得分。我们使用 Cursor 的 token 计数和我们的标准定价估算了 Opus 5.6 和 Sonnet 5.6 的成本，因此这些成本可能与 Cursor 排行榜上的成本不同。其他所有模型的得分和成本均为 Cursor 截至 2026 年 12 月 14 日所报告的数值。每个得分均为单一结果（Opus 5.6 和 Sonnet 5.6 为每项任务六次尝试的结果），因此未显示误差线。x 轴为对数刻度。y 轴在 0% 和 30% 之间有断裂，因此各点之间的差异在视觉上被放大。
+
+@@ u02158 | h2 | p227 | s21
+EN: 8.8 ArXivMath
+ZH: 8.8 ArXivMath
+
+@@ u02159 | p | p227 | s21
+EN: ArXivMath is a final-answer benchmark of research-level mathematics maintained by MathArena. Problems are extracted monthly from recent arXiv papers, then filtered through automated and manual checks to ensure they are self-contained, nontrivial, and verifiable. Because the problems are drawn from active research, the benchmark is more realistic and more closely connected to mathematicians’ work than benchmarks based on math contests or Olympiads.
+ZH: ArXivMath 是由 MathArena 维护的研究级数学最终答案型基准测试。题目每月从近期的 arXiv 论文中提取，然后经过自动和人工检查筛选，以确保题目自包含、非平凡且可验证。由于题目取材自活跃的研究，与基于数学竞赛或奥赛的基准测试相比，该基准测试更贴近实际，也与数学家的工作联系更紧密。
+
+@@ u02160 | p | p227 | s21
+EN: We evaluated Opus 5.6 and Sonnet 5.6 on the latest ArXivMath release (November 2026), which comprises 49 problems. We ran all models without safeguards, so the scores we report can be higher than they would be with our production safeguards enabled.
+ZH: 我们在最新发布的 ArXivMath（2026 年 11 月）上评估了 Opus 5.6 和 Sonnet 5.6，该版本包含 49 道题目。我们在未启用安全防护措施的情况下运行所有模型，因此我们报告的得分可能高于启用生产环境安全防护措施时的得分。
+
+@@ u02162 | p | p228 | s21
+EN: At Max effort, Opus 5.6 scored 92.9% without tools and 96.4% with tools. Sonnet 5.6 scored 86.7% without tools and 93.9% with tools (Figure 8.8.A). Scores are averaged over four attempts per problem. In the runs with tools, the models worked inside a code-execution sandbox with no internet access.
+ZH: 在 max 推理强度下，Opus 5.6 不使用工具时得分 92.9%，使用工具时得分 96.4%。Sonnet 5.6 不使用工具时得分 86.7%，使用工具时得分 93.9%（图 8.8.A）。得分为每道题目四次尝试的平均值。在使用工具的运行中，模型在无互联网访问的代码执行沙箱内工作。
+
+@@ u02163 | p | p228 | s21
+EN: For comparison, under the same setup, Fable 5.2 scored 81.1% without tools and 84.2% with tools. Opus 5.5 scored 74.0% and 81.6%, respectively, and Sonnet 5.5 scored 64.8% and 70.9%.
+ZH: 作为比较，在相同设置下，Fable 5.2 不使用工具时得分 81.1%，使用工具时得分 84.2%。Opus 5.5 的得分分别为 74.0% 和 81.6%，Sonnet 5.5 的得分分别为 64.8% 和 70.9%。
+
+@@ u02164 | p | p228 | s21
+EN: MathArena’s own November leaderboard uses a different setup. On that leaderboard, GPT-6.3 Astra scored 95.9% and Fable 5.2 scored 79.6%, both at Max effort. MathArena’s setup is most similar to our runs with tools, but the scores are not directly comparable.
+ZH: MathArena 自己的 11 月排行榜采用不同的设置。在该排行榜上，GPT-6.3 Astra 得分 95.9%，Fable 5.2 得分 79.6%，两者均在 max 推理强度下运行。MathArena 的设置与我们使用工具的运行最为相似，但得分不能直接比较。
+
+@@ u02165 | caption | p228 | s21
+EN: <b>[Figure 8.8.A] ArXivMath accuracy scores (November 2026 release), with and without tools.</b> All models were evaluated internally, without safeguards, at Max effort. On each turn, a model could continue its reasoning across as many as eight requests of 128,000 output tokens each.
+ZH: <b>[图 8.8.A] 使用和不使用工具时的 ArXivMath 准确率得分（2026 年 11 月版本）。</b>所有模型均由我们在内部评估，未启用安全防护措施，推理强度为 max。在每个轮次中，模型最多可在八个请求中持续进行推理，每个请求 128,000 个输出 token。
+
+@@ u02167 | h2 | p229 | s22
+EN: 8.9 STEM Professor Bench
+ZH: 8.9 STEM Professor Bench
+
+@@ u02168 | p | p229 | s22
+EN: STEM Professor Bench is an internal set of unpublished research problems written by professional scientists. Each problem is meant to represent about a month of collaborative research. We report results for 97 problems, most of which are in theoretical physics. The rest are in computational physics, materials science, neuroscience, and mathematics. The problem set has changed since we published the <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Claude Fable 5.2 and Claude Mythos 5.2</a> <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">System Card</a>, so the scores we report here are not directly comparable with those in that card.
+ZH: STEM Professor Bench 是一套由专业科学家编写、尚未公开发表的内部研究问题集。每个问题旨在代表约一个月的合作研究工作量。我们报告 97 个问题的结果，其中大多数属于理论物理学，其余属于计算物理学、材料科学、神经科学和数学。自我们发布 <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Claude Fable 5.2 与 Claude Mythos 5.2</a> <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">系统卡</a>以来，问题集已有变化，因此我们在此报告的得分不能与该系统卡中的得分直接比较。
+
+@@ u02169 | p | p229 | s22
+EN: Each model worked as a single agent, with access to coding tools and arXiv search when the problem allowed them. On most problems, the model could spend up to 12 hours running tools. Attempts were graded either by an automated checker provided by the problem’s author or by Opus 5.5 using the author’s answer key or rubric. Scores are averaged over nine attempts per problem, all run at Max effort.
+ZH: 每个模型均作为单智能体工作，并在问题允许的情况下可使用编程工具和 arXiv 搜索。在大多数问题上，模型最多可花费 12 小时运行工具。对各次尝试的评分，或由问题作者提供的自动检查器完成，或由 Opus 5.5 使用作者的标准答案或评分细则完成。得分为每个问题九次尝试的平均值，所有尝试均在 max 推理强度下运行。
+
+@@ u02170 | p | p229 | s22
+EN: Opus 5.6 scored 76.6% on this evaluation, compared with 38.9% for Opus 5.5 and 44.4% for Fable 5.2 (Figure 8.9.A).
+ZH: Opus 5.6 在该评估中得分 76.6%，相比之下，Opus 5.5 为 38.9%，Fable 5.2 为 44.4%（图 8.9.A）。
+
+@@ u02171 | p | p229 | s22
+EN: Sonnet 5.6 scored 65.5%, compared with 24.8% for Sonnet 5.5.
+ZH: Sonnet 5.6 得分 65.5%，相比之下，Sonnet 5.5 为 24.8%。
+
+@@ u02172 | p | p229 | s22
+EN: These scores are from runs with safeguards enabled, excluding the cryptanalysis classifier deployed at launch (see Section 1.5). With that classifier enabled, Opus 5.6’s score fell to 65.2% and Sonnet 5.6’s fell to 59.8%. The classifier flagged 19% of Opus 5.6’s attempts and 18% of Sonnet 5.6’s, and most of the flagged attempts were passed to a fallback model. In these runs, the fallback model for Opus 5.6 was Claude Opus 5.
+ZH: 这些得分来自启用安全防护措施的运行，但不包括发布时部署的密码分析分类器（见第 1.5 节）。启用该分类器后，Opus 5.6 的得分降至 65.2%，Sonnet 5.6 的得分降至 59.8%。该分类器标记了 Opus 5.6 的 19% 的尝试和 Sonnet 5.6 的 18% 的尝试，其中大多数被标记的尝试转交给了回退模型。在这些运行中，Opus 5.6 的回退模型是 Claude Opus 5。
+
+@@ u02173 | caption | p230 | s22
+EN: <b>[Figure 8.9.A] Mean score on STEM Professor Bench at Max effort, without the cryptanalysis classifier deployed at launch.</b> Scores are averaged over nine attempts on each of the 97 problems. Error bars show ±1 standard error, based on the variation between attempts.
+ZH: <b>[图 8.9.A] 在 max 推理强度下、未启用发布时部署的密码分析分类器时，STEM Professor Bench 的平均得分。</b>得分为 97 个问题中每个问题九次尝试的平均值。误差线表示 ±1 个标准误，根据各次尝试之间的差异计算。
+
+@@ u02174 | h2 | p230 | s22
+EN: 8.10 Long context
+ZH: 8.10 长上下文
+
+@@ u02175 | h3 | p230 | s22
+EN: 8.10.1 ProgramBench
+ZH: 8.10.1 ProgramBench
+
+@@ u02176 | p | p230 | s22
+EN: ProgramBench is a long-context agentic coding benchmark of 200 program-reconstruction tasks. Given only a binary compiled from an open-source project and that project’s documentation, the agent must rebuild a codebase that reproduces the original program’s behavior without using the internet or decompilation tools. Tasks range from small terminal utilities (jq, ripgrep) to large systems (FFmpeg, SQLite, the PHP interpreter). Submissions are graded against over 247,000 execution-based behavioral tests generated via agent-driven fuzzing.
+ZH: ProgramBench 是一项长上下文智能体编程基准测试，包含 200 项程序重建任务。智能体仅获得由某个开源项目编译而成的二进制文件和该项目的文档，必须在不使用互联网或反编译工具的情况下，重新构建一个能复现原程序行为的代码库。任务范围从小型终端实用工具（jq、ripgrep）到大型系统（FFmpeg、SQLite、PHP 解释器）不等。提交结果依据超过 247,000 项基于执行的行为测试进行评分，这些测试通过智能体驱动的模糊测试生成。
+
+@@ u02177 | p | p230 | s22
+EN: We excluded 34 tasks for which the reference binary scored below 0.9 on the hidden test suite (indicating test flakiness), leaving 166 tasks. Among those tasks, we scored only against tests the reference binary passed. We report the hidden-test pass rate using the same mini-swe-agent harness the upstream repo uses, without the six-hour time limit.
+ZH: 我们排除了 34 项任务，在这些任务中，参考二进制文件在隐藏测试集上的得分低于 0.9（表明存在测试不稳定性），剩余 166 项任务。在这些任务中，我们仅依据参考二进制文件通过的测试进行评分。我们报告隐藏测试的通过率，使用与上游代码仓库相同的 mini-swe-agent 运行框架，但不设六小时的时间限制。
+
+@@ u02179 | p | p231 | s22
+EN: On this set, Opus 5.6 scored 78.6%, compared with 91.2% for Opus 5.5, 85.6% for Fable 5.2, and 79.7% for Sonnet 5.5. The harness gives the model a single 1M-token context window with no indication of how much remains. Opus 5.6 ran out of context before submitting on 52% of tasks, compared with 39% for Opus 5.5 and 68% for Fable 5.2. When the harness also showed the number of context tokens remaining after each step, Opus 5.6 scored 95.4%, compared with 91.1% for Opus 5.5 and 91.6% for Fable 5.2.
+ZH: 在这组任务上，Opus 5.6 得分 78.6%，相比之下，Opus 5.5 为 91.2%，Fable 5.2 为 85.6%，Sonnet 5.5 为 79.7%。该运行框架为模型提供单个 100 万 token 的上下文窗口，且不提示剩余多少。Opus 5.6 在 52% 的任务中于提交之前耗尽了上下文，相比之下，Opus 5.5 为 39%，Fable 5.2 为 68%。当运行框架还在每一步之后显示剩余的上下文 token 数时，Opus 5.6 得分 95.4%，相比之下，Opus 5.5 为 91.1%，Fable 5.2 为 91.6%。
+
+@@ u02180 | p | p231 | s22
+EN: Sonnet 5.6 scored 80.5% and ran out of context before submitting on 60% of tasks. When the harness also showed the number of context tokens remaining after each step, it scored 92.6%.
+ZH: Sonnet 5.6 得分 80.5%，并在 60% 的任务中于提交之前耗尽了上下文。当运行框架还在每一步之后显示剩余的上下文 token 数时，它得分 92.6%。
+
+@@ u02181 | p | p231 | s22
+EN: Safeguards were enabled. They affected 2.4% of tasks for Opus 5.6 and 1.2% for Sonnet 5.6, and a fallback model did nearly all the work on most of those.<sup>9</sup>
+ZH: 安全防护措施已启用。它们影响了 Opus 5.6 的 2.4% 的任务和 Sonnet 5.6 的 1.2% 的任务，其中大多数任务的几乎全部工作由回退模型完成。<sup>9</sup>
+
+@@ u02182 | p | p231 | s22
+EN: We consider ProgramBench a strong measure of long-context coding performance: both models’ attempts covered a range of context lengths up to the full 1M-token window, and the tasks tested long-context capabilities that closely resemble practical coding work.
+ZH: 我们认为 ProgramBench 是衡量长上下文编程表现的有力指标：两个模型的尝试覆盖了直至完整 100 万 token 窗口的各种上下文长度，并且这些任务测试的长上下文能力与实际编程工作非常相似。
+
+@@ u02183 | h2 | p231 | s22
+EN: 8.11 Agentic search
+ZH: 8.11 智能体搜索
+
+@@ u02184 | h3 | p231 | s22
+EN: 8.11.1 HLE-Diamond
+ZH: 8.11.1 HLE-Diamond
+
+@@ u02185 | p | p231 | s22
+EN: HLE-Diamond is a refined edition of Humanity’s Last Exam (HLE) with 1,000 questions. It is a multimodal benchmark spanning dozens of subjects. The questions were written and reviewed by subject-matter experts, kept only if frontier large language models (LLMs) could not answer them, and designed so that they cannot be answered quickly via internet search.
+ZH: HLE-Diamond 是 Humanity’s Last Exam（HLE）的精炼版，包含 1,000 道题目。它是一项涵盖数十个学科的多模态基准测试。题目由领域专家编写和审核，仅在前沿大语言模型（LLM）无法作答时才予以保留，并且在设计上使其无法通过互联网搜索快速作答。
+
+@@ u02186 | p | p231 | s22
+EN: We tested both models in two configurations: first, reasoning only, without tools; and second, with web search, web fetch, programmatic tool calling, and code execution. In all runs, thinking was set to auto and each attempt had a 980k-token task budget. Context compaction was not used for these results. Opus 5.5 served as the model grader, using HLE’s published judge prompt. Without tools, output was capped at 512k tokens, across requests of up to 128k each. Both models ran with safeguards enabled. Blocked questions (5–8%) went to a fallback model or were scored as incorrect (under 1%).
+ZH: 我们在两种配置下测试了两个模型：第一种仅进行推理，不使用工具；第二种使用网络搜索、网页抓取、程序化工具调用和代码执行。在所有运行中，思考设为 auto，每次尝试的任务预算为 980k token。这些结果未使用上下文压缩。Opus 5.5 担任评分模型，使用 HLE 公布的评判提示词。不使用工具时，输出上限为 512k token，可跨多个请求，每个请求最多 128k token。两个模型均在启用安全防护措施的情况下运行。被拦截的题目（5–8%）转交给了回退模型，或被判为错误（不到 1%）。
+
+@@ u02187 | footnote | p231 | s22
+EN: <sup>9</sup> Sonnet 5.6’s runs began a few hours before one safeguard classifier was updated to its launch version.
+ZH: <sup>9</sup> Sonnet 5.6 的运行开始于某个安全防护分类器更新至其发布版本之前的几小时。
+
+@@ u02188 | p | p232 | s22
+EN: To guard against result contamination in the tools variant, we blocked sources known to discuss HLE for both web search and web fetch (see Appendix 9.2). We also screened every correctly answered transcript with text rules for signs of HLE-specific sources and used Opus 5 to review each flagged transcript. Confirmed cases of cheating were regraded as incorrect.
+ZH: 为防止使用工具的版本中出现结果污染，我们在网络搜索和网页抓取中均屏蔽了已知讨论 HLE 的来源（见附录 9.2）。我们还使用文本规则对每一份回答正确的对话记录进行了筛查，查找 HLE 专属来源的迹象，并使用 Opus 5 审核每一份被标记的对话记录。经确认的作弊案例被重新判为错误。
+
+@@ u02189 | p | p232 | s22
+EN: At Max effort, Opus 5.6 scored 90.2% with tools and 78.5% without, and Sonnet 5.6 scored 84.3% with tools and 69.3% without (Figures 8.11.1.A and 8.11.1.B).
+ZH: 在 max 推理强度下，Opus 5.6 使用工具时得分 90.2%，不使用工具时得分 78.5%；Sonnet 5.6 使用工具时得分 84.3%，不使用工具时得分 69.3%（图 8.11.1.A 和图 8.11.1.B）。
+
+@@ u02190 | caption | p232 | s22
+EN: <b>[Figure 8.11.1.A] Humanity’s Last Exam Diamond (HLE-Diamond, with tools) test-time compute scaling.</b> Accuracy on HLE-Diamond as reasoning effort scales from Low to Max, plotted against average cost per task (log scale). Costs assume a perfect cache hit rate, with web search fees excluded. The y-axis has a break between 0% and 40%.
+ZH: <b>[图 8.11.1.A] Humanity’s Last Exam Diamond（HLE-Diamond，使用工具）的测试时计算扩展。</b>推理强度从 low 提升至 max 时 HLE-Diamond 上的准确率，相对于平均每任务成本（对数刻度）绘制。成本按完美缓存命中率的假设计算，且不包括网络搜索费用。y 轴在 0% 和 40% 之间有断裂。
+
+@@ u02192 | caption | p233 | s22
+EN: <b>[Figure 8.11.1.B] Humanity’s Last Exam Diamond (HLE-Diamond, no tools) test-time compute scaling.</b> Accuracy on HLE-Diamond as reasoning effort scales from Low to Max, plotted against average cost per task (log scale). Costs assume a perfect cache hit rate. The y-axis has a break between 0% and 20%.
+ZH: <b>[图 8.11.1.B] Humanity’s Last Exam Diamond（HLE-Diamond，无工具）的测试时计算扩展。</b>推理强度从 low 提升至 max 时 HLE-Diamond 上的准确率，相对于平均每任务成本（对数刻度）绘制。成本按完美缓存命中率的假设计算。y 轴在 0% 和 20% 之间有断裂。
+
+@@ u02193 | h3 | p233 | s22
+EN: 8.11.2 WANDR
+ZH: 8.11.2 WANDR
+
+@@ u02194 | p | p233 | s22
+EN: WANDR (Wide ANd Deep Research) is a wide-search benchmark from Perplexity. It comprises 500 tasks in which a model must search for tens to hundreds of entities, find facts about each, and list these facts along with citations in structured records. We ran a modified version of this evaluation; we note the differences in methodology below.
+ZH: WANDR（Wide ANd Deep Research）是 Perplexity 推出的一项广度搜索基准测试。它包含 500 项任务，模型必须在其中搜索数十至数百个实体，查找关于每个实体的事实，并将这些事实连同引用列入结构化记录。我们运行的是该评估的修改版本；方法上的差异在下文说明。
+
+@@ u02195 | p | p233 | s22
+EN: We evaluated Claude models with web search, web fetch, programmatic tool calling, code execution, and a 980k-token task budget. Tasks are graded using a judge model. Our grading code refetches the cited URLs with the same web fetch tool that the model being tested uses; the judge model then determines whether the references support the solution.
+ZH: 我们在提供网络搜索、网页抓取、程序化工具调用、代码执行以及 980k token 任务预算的条件下评估了 Claude 模型。任务由评判模型评分。我们的评分代码使用与被测模型相同的网页抓取工具重新抓取所引用的 URL；随后，评判模型判断这些参考来源是否支持该解答。
+
+@@ u02196 | p | p233 | s22
+EN: The primary metric is “soft F1,” which balances precision (how much of the model’s solution is verified) against recall (how much of the requested fact collection it completed). Partial credit is awarded when only some of the required facts can be verified. Results are averaged over the 500 tasks; individual entity rows that fail format validation are dropped instead of failing the entire task.
+ZH: 主要指标是“软 F1（soft F1）”，它在精确率（模型的解答中有多少得到验证）与召回率（模型完成了所要求事实集合中的多少）之间取得平衡。当只有部分所需事实可以验证时，采用部分给分。结果为 500 项任务的平均值；未通过格式校验的单个实体行会被剔除，而不会导致整项任务失败。
+
+@@ u02198 | p | p234 | s22
+EN: In our evaluations, the models were given offline web search and web fetch tools that could access only a frozen index; Perplexity’s version uses the live web. Claude models were judged using Opus 5.5, whereas Perplexity uses GPT-5.4. Our prompts differed slightly as well. Because the tools and grading logic differed from Perplexity’s harness, our results are not directly comparable with reported numbers for other developers’ models. Safeguards were enabled and blocked under 1% of tasks, which were passed to a fallback model or given a score of zero.
+ZH: 在我们的评估中，提供给模型的是只能访问冻结索引的离线网络搜索和网页抓取工具；Perplexity 的版本使用实时网络。Claude 模型由 Opus 5.5 评判，而 Perplexity 使用 GPT-5.4。我们的提示词也略有不同。由于工具和评分逻辑与 Perplexity 的运行框架不同，我们的结果不能与已报告的其他开发者模型的数字直接比较。安全防护措施已启用，并拦截了不到 1% 的任务，这些任务转交给了回退模型或被判为零分。
+
+@@ u02199 | caption | p234 | s22
+EN: <b>[Figure 8.11.2.A] WANDR soft F1 score versus average cost per task across reasoning effort levels at a 980k-token task budget (log scale).</b> Costs assume a perfect cache hit rate, with web search fees excluded.
+ZH: <b>[图 8.11.2.A] 在 980k token 任务预算下，各推理强度档位的 WANDR 软 F1 分数与平均每任务成本（对数刻度）的关系。</b>成本按完美缓存命中率的假设计算，且不包括网络搜索费用。
+
+@@ u02200 | h2 | p234 | s22
+EN: 8.12 Multi-agent
+ZH: 8.12 多智能体
+
+@@ u02201 | p | p234 | s22
+EN: We are no longer reporting the performance of small agent teams on DRACO and ProgramBench. The latency gains from small agent teams on standard tasks of minutes to hours are consistent with those reported in earlier system cards. We instead focus on large agent teams and on tasks where meaningful progress depends on effective multi-agent coordination.
+ZH: 我们不再报告小型智能体团队在 DRACO 和 ProgramBench 上的表现。在耗时数分钟至数小时的标准任务上，小型智能体团队带来的延迟改善与早前系统卡中报告的一致。我们转而关注大型智能体团队，以及那些取得有意义的进展有赖于有效多智能体协调的任务。
+
+@@ u02203 | h3 | p235 | s22
+EN: 8.12.1 Large agent teams
+ZH: 8.12.1 大型智能体团队
+
+@@ u02204 | p | p235 | s22
+EN: Many high-value tasks may exceed what a single agent can accomplish, instead requiring large teams of agents that decompose the work, coordinate, and communicate. We measure this with the evaluations of large agent teams introduced in the <a href="https://www.anthropic.com/document/claude-opus-5-5-system-card">Claude Opus 5.5</a> <a href="https://www.anthropic.com/document/claude-opus-5-5-system-card">System Card</a>.
+ZH: 许多高价值任务可能超出单个智能体所能完成的范围，而需要由大型智能体团队来分解工作、协调和沟通。我们使用 <a href="https://www.anthropic.com/document/claude-opus-5-5-system-card">Claude Opus 5.5</a> <a href="https://www.anthropic.com/document/claude-opus-5-5-system-card">系统卡</a>中引入的大型智能体团队评估来衡量这一点。
+
+@@ u02205 | p | p235 | s22
+EN: Here, we present results on three new tasks and report how the performance of Opus 5.6 and Sonnet 5.6 changes as the team grows from one to 100 agents, with each team working for 18 hours. The first is an optimization task: agents prove the exact optimum of mixed-integer programs from MIPLIB 2017; we score the result by the share of 202 instances with an accepted proof. The second is a math formalization task: agents use the proof assistant Lean to prove a fixed set of statements leading up to the classification of finite simple groups; we score the result by the weighted share of statements proved. The third is a machine learning classifier task: agents build a 100-class image classifier from only one labeled picture per class and no machine learning libraries; we score the result by accuracy on a held-out set of pictures in each category. We evaluated all four models (Opus 5.6, Sonnet 5.6, Fable 5.2, and Opus 5.5) without cyber, biology, and AI R&amp;D safeguards and fallbacks. We expect the AI R&amp;D safeguards would have had minimal impact on these tasks.
+ZH: 在此，我们给出三项新任务的结果，并报告当团队从一个智能体增长到 100 个智能体时，Opus 5.6 和 Sonnet 5.6 的表现如何变化，每个团队均工作 18 小时。第一项是优化任务：智能体证明 MIPLIB 2017 中混合整数规划的精确最优值；我们以 202 个实例中证明被接受的比例对结果评分。第二项是数学形式化任务：智能体使用证明助手 Lean 来证明一组固定的、逐步通向有限单群分类的命题；我们以已证明命题的加权比例对结果评分。第三项是机器学习分类器任务：智能体在每个类别仅有一张带标签图片、且没有机器学习库的条件下，构建一个 100 类的图像分类器；我们以其在各类别的留出图片集上的准确率对结果评分。我们在未启用网络安全、生物学和 AI 研发安全防护措施及回退的情况下评估了全部四个模型（Opus 5.6、Sonnet 5.6、Fable 5.2 和 Opus 5.5）。我们预计 AI 研发安全防护措施对这些任务的影响本应极小。
+
+@@ u02206 | p | p235 | s22
+EN: On average across the three tasks, Opus 5.6 outperformed Fable 5.2 and Opus 5.5 at every team size (Figure 8.12.1.A). A team of 10 Opus 5.6 agents outscored a team of 100 Fable 5.2 agents on the classifier task (0.63 vs. 0.52) and matched it on the optimization task (0.44 vs. 0.43). On the Lean task, 30 Opus 5.6 agents outscored 100 Fable 5.2 agents (0.44 vs. 0.38).
+ZH: 按三项任务的平均值计算，Opus 5.6 在每种团队规模下都优于 Fable 5.2 和 Opus 5.5（图 8.12.1.A）。由 10 个 Opus 5.6 智能体组成的团队在分类器任务上的得分高于由 100 个 Fable 5.2 智能体组成的团队（0.63 对 0.52），在优化任务上则与其持平（0.44 对 0.43）。在 Lean 任务上，30 个 Opus 5.6 智能体的得分高于 100 个 Fable 5.2 智能体（0.44 对 0.38）。
+
+@@ u02207 | p | p235 | s22
+EN: On average across the three tasks, Sonnet 5.6 matched or outperformed Fable 5.2, and outperformed Opus 5.5, at every team size (Figure 8.12.1.A). A team of 30 Sonnet 5.6 agents outscored a team of 100 Opus 5.5 agents on the classifier task (0.57 vs. 0.46) and on average across the three tasks.
+ZH: 按三项任务的平均值计算，Sonnet 5.6 在每种团队规模下都与 Fable 5.2 持平或优于它，并且优于 Opus 5.5（图 8.12.1.A）。由 30 个 Sonnet 5.6 智能体组成的团队在分类器任务上的得分高于由 100 个 Opus 5.5 智能体组成的团队（0.57 对 0.46），按三项任务的平均值计算也是如此。
+
+@@ u02208 | caption | p236 | s22
+EN: <b>[Figure 8.12.1.A] Score by agent team size on the three tasks.</b> Each point is the best score a team reached within 18 hours, averaged over three runs (0–1 range). Smaller teams can catch up if given more time. In <a href="https://www.anthropic.com/institute/scaling-agents">earlier</a> <a href="https://www.anthropic.com/institute/scaling-agents">tests</a> on Claude Fable 5.2, 10 agents working for 180 hours reached about the same average score as 100 agents working for 18 hours. We report 18-hour runs because giving smaller teams the same total work time would be impractical: a single agent would need to run 100 times as long as a team of 100.
+ZH: <b>[图 8.12.1.A] 三项任务上按智能体团队规模划分的得分。</b>每个点是一个团队在 18 小时内达到的最佳得分，取三次运行的平均值（范围为 0–1）。如果给予更多时间，较小的团队可以赶上。在针对 Claude Fable 5.2 的<a href="https://www.anthropic.com/institute/scaling-agents">早前</a><a href="https://www.anthropic.com/institute/scaling-agents">测试</a>中，10 个智能体工作 180 小时所达到的平均得分与 100 个智能体工作 18 小时大致相同。我们报告 18 小时的运行，是因为给予较小团队相同的总工作时间并不现实：单个智能体需要运行的时长将是由 100 个智能体组成的团队的 100 倍。
+
+@@ u02209 | h3 | p236 | s22
+EN: 8.12.2 Multi-agent harness
+ZH: 8.12.2 多智能体运行框架
+
+@@ u02210 | p | p236 | s22
+EN: For the evaluations in Section 8.12.1, we used the harness architecture described in <a href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/">Safely</a> <a href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/">scaling multi-agent teams with Fable 5.2</a>. A fixed team of one lead and N−1 helpers works concurrently for up to 18 hours. All agents use the same model and see the full task description, and the lead is asked to divide the work. Each agent has its own sandbox with no internet access. Agents coordinate through a shared SQL database and share code through a Git repository, which is used for grading. Teams can also send jobs to a shared pool of CPUs that grows with team size, so larger teams have more compute as well as more agents.
+ZH: 对于第 8.12.1 节中的评估，我们使用了 <a href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/">Safely</a> <a href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/">scaling multi-agent teams with Fable 5.2</a> 中描述的运行框架架构。由一个主智能体和 N−1 个辅助智能体组成的固定团队并发工作，最长 18 小时。所有智能体使用同一模型，并能看到完整的任务描述，主智能体被要求对工作进行分工。每个智能体都有自己的沙箱，且无互联网访问。智能体通过共享的 SQL 数据库进行协调，并通过一个 Git 仓库共享代码，该仓库用于评分。团队还可以将作业发送到一个随团队规模增大的共享 CPU 池，因此较大的团队不仅智能体更多，计算资源也更多。
+
+@@ u02212 | h2 | p237 | s22
+EN: 8.13 Multimodal
+ZH: 8.13 多模态
+
+@@ u02213 | h3 | p237 | s22
+EN: 8.13.1 Chartography
+ZH: 8.13.1 Chartography
+
+@@ u02214 | p | p237 | s22
+EN: <a href="https://surgehq.ai/blog/chartography">Chartography</a> is a chart-understanding benchmark from Surge AI with 100 tasks on specialized chart types rarely evaluated in existing benchmarks, including Kaplan–Meier charts, candlestick charts, contour maps, wind rose diagrams, Sankey diagrams, Bode plots, and 3D surface plots. Because different chart types can be read to different degrees of precision, each answer is graded against an acceptable range set by experts for that specific chart, rather than against a single fixed tolerance.
+ZH: <a href="https://surgehq.ai/blog/chartography">Chartography</a> 是 Surge AI 推出的图表理解基准测试，包含 100 项任务，涉及现有基准测试中很少评估的专业图表类型，包括 Kaplan–Meier 生存曲线图、K 线图（蜡烛图）、等高线图、风玫瑰图、桑基图、伯德图和三维曲面图。由于不同图表类型可读取的精确程度不同，每个答案都依据专家针对该具体图表设定的可接受范围进行评分，而不是依据单一的固定容差。
+
+@@ u02215 | p | p237 | s22
+EN: We configured Opus 5.6 and Sonnet 5.6 with adaptive thinking at Max effort unless otherwise noted, with and without tools. With tools, the model was given a container, with the image file and standard libraries installed, and an image-cropping tool. Our implementation of Chartography uses the tasks and expert-determined acceptable-answer ranges from the <a href="https://github.com/surge-ai/chartography">official repository</a>. To ensure comparable grading across models, we followed the Surge AI Leaderboard in using Gemini 3.5 Flash as a grader. Some previous <a href="https://www.anthropic.com/system-cards">system cards</a> showed slightly lower scores because they used Claude Sonnet 4.6 as the grader for Claude models only.
+ZH: 除非另有说明，我们将 Opus 5.6 和 Sonnet 5.6 配置为在 max 推理强度下使用自适应思考（adaptive thinking），并分别在使用和不使用工具的条件下运行。使用工具时，模型会获得一个装有图像文件和标准库的容器，以及一个图像裁剪工具。我们的 Chartography 实现使用了<a href="https://github.com/surge-ai/chartography">官方代码仓库</a>中的任务和由专家确定的可接受答案范围。为确保各模型的评分可比，我们沿用 Surge AI 排行榜的做法，使用 Gemini 3.5 Flash 作为评分者。此前的一些<a href="https://www.anthropic.com/system-cards">系统卡</a>显示的得分略低，因为它们仅对 Claude 模型使用 Claude Sonnet 4.6 作为评分者。
+
+@@ u02216 | p | p237 | s22
+EN: Opus 5.6 scored 77.8% without tools and 92.0% with tools, and Sonnet 5.6 scored 78.2% without tools and 89.4% with tools.<sup>10</sup> Fable 5.2 scored 73.4% without tools and 91.6% with tools, Opus 5.5 scored 64.4% and 89.0%, and Sonnet 5.5 scored 61.6% and 90.2%.
+ZH: Opus 5.6 不使用工具时得分 77.8%，使用工具时得分 92.0%；Sonnet 5.6 不使用工具时得分 78.2%，使用工具时得分 89.4%。<sup>10</sup>Fable 5.2 不使用工具时得分 73.4%，使用工具时得分 91.6%；Opus 5.5 的得分分别为 64.4% 和 89.0%，Sonnet 5.5 的得分分别为 61.6% 和 90.2%。
+
+@@ u02217 | footnote | p237 | s22
+EN: <sup>10</sup> Opus 5.6 and Sonnet 5.6 were run with safeguards and fallbacks enabled. At Max effort, a fallback model answered 1% of Sonnet 5.6’s tasks and none of Opus 5.6’s. Separately, an output filter for reproduced text stopped a single task in 24 of Opus 5.6’s 34 runs at that effort level and in 1 of Sonnet 5.6’s 16; we report five runs per setting in which it did not. With the affected runs included, Opus 5.6 scored 78.2% without tools and 91.3% with tools, and Sonnet 5.6 scored 78.2% and 89.2%. In Figure 8.13.1.C, stopped answers (under 1% of Opus 5.6’s) count as incorrect.
+ZH: <sup>10</sup> Opus 5.6 和 Sonnet 5.6 在启用安全防护措施和回退的情况下运行。在 max 推理强度下，回退模型回答了 Sonnet 5.6 的 1% 的任务，而 Opus 5.6 的任务均未由回退模型回答。另外，在该推理强度档位下，一个针对复现文本的输出过滤器在 Opus 5.6 的 34 次运行中的 24 次、以及 Sonnet 5.6 的 16 次运行中的 1 次里，各中止了一项任务；我们在每种设置下报告五次未发生这种情况的运行。如果计入受影响的运行，Opus 5.6 不使用工具时得分 78.2%，使用工具时得分 91.3%；Sonnet 5.6 的得分分别为 78.2% 和 89.2%。在图 8.13.1.C 中，被中止的回答（占 Opus 5.6 回答的不到 1%）计为错误。
+
+@@ u02218 | caption | p238 | s22
+EN: <b>[Figure 8.13.1.A] Chartography scores.</b> Models were evaluated with adaptive thinking at Max effort. Striped bars show scores without tools; solid bars show scores with tools. Scores are averaged over five runs. Error bars show 95% CIs.
+ZH: <b>[图 8.13.1.A] Chartography 得分。</b>各模型均在 max 推理强度下使用自适应思考进行评估。带条纹的条表示不使用工具的得分；实心条表示使用工具的得分。得分为五次运行的平均值。误差线表示 95% 置信区间。
+
+@@ u02219 | p | p238 | s22
+EN: Without tools, Opus 5.6 and Sonnet 5.6 outperformed Fable 5.2, Opus 5.5, and Sonnet 5.5 at all effort levels. Their lowest-effort scores matched or exceeded Fable 5.2’s highest at less than a thirtieth of the cost per task. With tools, at lower effort levels, they outperformed all three models at matched cost; at Max effort, they scored within 3 points of all three for less than half the cost.
+ZH: 不使用工具时，Opus 5.6 和 Sonnet 5.6 在所有推理强度档位上均优于 Fable 5.2、Opus 5.5 和 Sonnet 5.5。它们在最低推理强度下的得分达到或超过了 Fable 5.2 的最高得分，而每任务成本不到后者的三十分之一。使用工具时，在较低的推理强度档位上，它们在成本相当的情况下优于所有这三个模型；在 max 推理强度下，它们的得分与这三个模型的差距均在 3 个百分点以内，而成本不到其一半。
+
+@@ u02221 | caption | p239 | s22
+EN: <b>[Figure 8.13.1.B] Chartography scores by cost per task.</b> Models were evaluated with adaptive thinking at various effort levels. Dashed lines show scores without tools; solid lines show scores with tools. We use the effort parameter to adjust the amount of test-time compute spent. Scores are averaged over five runs at each effort level. Error bars show 95% CIs. The y-axis has a break between 0% and 40%.
+ZH: <b>[图 8.13.1.B] 按每任务成本划分的 Chartography 得分。</b>各模型均在不同推理强度档位下使用自适应思考进行评估。虚线表示不使用工具的得分；实线表示使用工具的得分。我们使用 effort 参数来调整所花费的测试时计算量。得分为每个推理强度档位下五次运行的平均值。误差线表示 95% 置信区间。y 轴在 0% 和 40% 之间有断裂。
+
+@@ u02222 | p | p239 | s22
+EN: Most Chartography figures come from public sources, and we previously found that Fable 5.2 could answer some questions from memory of the underlying raw data. To check the effect on scores, we redrew the charts for all 100 tasks with new data and answers, creating several novel tasks of roughly equivalent difficulty for each original task, and ran five models on both sets without tools. Opus 5.6 scored 79.5% on the original charts and 87.3% on the redrawn ones. These runs were separate from those in Figure 8.13.1.A and used Sonnet 4.6 as the grader.
+ZH: Chartography 的大多数图表来自公开来源，我们此前发现，Fable 5.2 能够凭借对底层原始数据的记忆回答部分问题。为检查这对得分的影响，我们使用新的数据和答案重新绘制了全部 100 项任务的图表，为每项原始任务创建了数项难度大致相当的新任务，并在不使用工具的条件下让五个模型在这两组任务上运行。Opus 5.6 在原始图表上得分 79.5%，在重绘图表上得分 87.3%。这些运行与图 8.13.1.A 中的运行相互独立，并使用 Sonnet 4.6 作为评分者。
+
+@@ u02223 | p | p239 | s22
+EN: Sonnet 5.6 scored 76.3% on the original charts and 81.8% on the redrawn ones.
+ZH: Sonnet 5.6 在原始图表上得分 76.3%，在重绘图表上得分 81.8%。
+
+@@ u02224 | p | p239 | s23
+EN: Over all 100 tasks, all five models scored higher on the redrawn charts. Opus 5.6’s increase (about 8 points) was comparable to Sonnet 5.5’s. Sonnet 5.6 gained 5.5 points, Opus 5.5 about 4, and Fable 5.2 about 3. However, because the redrawn charts may differ in difficulty, this check can neither fully show nor rule out an effect of memory.
+ZH: 在全部 100 项任务上，五个模型在重绘图表上的得分均更高。Opus 5.6 的增幅（约 8 个百分点）与 Sonnet 5.5 相当。Sonnet 5.6 提高了 5.5 个百分点，Opus 5.5 约 4 个，Fable 5.2 约 3 个。不过，由于重绘图表的难度可能不同，这项检查既不能充分证明、也不能排除记忆的影响。
+
+@@ u02226 | caption | p240 | s23
+EN: <b>[Figure 8.13.1.C] Chartography scores on original and redrawn charts, without tools.</b> To check whether models relied on memory of the charts used in the evaluation, we redrew them with new data and answers, in runs separate from those in Figure 8.13.1.A. Lighter bars show scores on the original charts; darker bars show scores on the redrawn charts. Models were evaluated with adaptive thinking at Max effort. All models were graded by Claude Sonnet 4.6; answers it failed to grade (1–3%) were excluded. These scores are not comparable with those reported by Surge AI, in Figures 8.13.1.A and 8.13.1.B, or in the <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Claude Fable 5.2 and Claude Mythos 5.2</a> <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">System Card</a>. Scores are averaged over five runs. Error bars show 95% CIs across runs.
+ZH: <b>[图 8.13.1.C] 原始图表与重绘图表上的 Chartography 得分（不使用工具）。</b>为检查模型是否依赖对评估所用图表的记忆，我们用新的数据和答案重绘了这些图表，相关运行独立于图 8.13.1.A 中的运行。浅色条为原始图表上的得分；深色条为重绘图表上的得分。各模型均在 max 推理强度下使用自适应思考进行评估。所有模型均由 Claude Sonnet 4.6 评分；它未能评分的答案（1–3%）已被排除。这些得分与 Surge AI 报告的得分、图 8.13.1.A 和图 8.13.1.B 中的得分，以及 <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Claude Fable 5.2 与 Claude Mythos 5.2</a> <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">系统卡</a>中的得分均不可比。得分为五次运行的平均值。误差线表示各次运行间的 95% 置信区间。
+
+@@ u02227 | h3 | p240 | s23
+EN: 8.13.2 BenchCAD 2.1
+ZH: 8.13.2 BenchCAD 2.1
+
+@@ u02228 | p | p240 | s23
+EN: <a href="https://github.com/BenchCAD-org/benchcad-2-main/releases/tag/v2.1">BenchCAD 2.1</a> tests whether models can rebuild parts, assemblies, and circuit boards from engineering drawings and rendered images. Problems are scored with partial credit, and we report the mean score over its Core set of 100 problems.
+ZH: <a href="https://github.com/BenchCAD-org/benchcad-2-main/releases/tag/v2.1">BenchCAD 2.1</a> 测试模型能否根据工程图纸和渲染图像重建零件、装配体和电路板。题目采用部分给分的方式评分，我们报告其包含 100 道题的 Core 集上的平均得分。
+
+@@ u02229 | p | p240 | s23
+EN: We configured Opus 5.6 and Sonnet 5.6 with adaptive thinking at Max effort unless otherwise noted. In the setting without tools, we used our own implementation of the benchmark’s protocol, in which the model writes code, sees the code’s output and the rendered images, and can revise for up to 60 rounds and 500,000 output tokens. In the setting with tools, the model was provided with a shell, a file editor, and an image-zoom tool, with thinking-block clearing enabled and no limit on rounds or total tokens. Both settings use the benchmark’s official scorer.
+ZH: 除非另有说明，我们将 Opus 5.6 和 Sonnet 5.6 配置为在 max 推理强度下使用自适应思考。在不使用工具的设置中，我们使用自己对该基准测试流程的实现：模型编写代码，查看代码的输出和渲染图像，并可进行修改，上限为 60 轮和 500,000 个输出 token。在使用工具的设置中，我们向模型提供 shell、文件编辑器和图像缩放工具，启用思考块清除，且不限制轮数或 token 总数。两种设置均使用该基准测试的官方打分器。
+
+@@ u02231 | p | p241 | s23
+EN: Opus 5.6 scored 89.5% without tools and 91.4% with tools. Fable 5.2 scored 75.4% without tools and 83.5% with tools, Opus 5.5 scored 49.0% and 65.3%, and Sonnet 5.5 scored 46.8% and 60.9%. Sonnet 5.6 scored 64.5% without tools and 82.0% with tools.
+ZH: Opus 5.6 不使用工具时得分为 89.5%，使用工具时为 91.4%。Fable 5.2 不使用工具时得分为 75.4%，使用工具时为 83.5%；Opus 5.5 分别为 49.0% 和 65.3%；Sonnet 5.5 分别为 46.8% 和 60.9%。Sonnet 5.6 不使用工具时得分为 64.5%，使用工具时为 82.0%。
+
+@@ u02232 | caption | p241 | s23
+EN: <b>[Figure 8.13.2.A] BenchCAD 2.1 Core scores.</b> Models were evaluated with adaptive thinking at Max effort. Striped bars show scores without tools; solid bars show scores with tools. Scores are averaged over five runs. Error bars show 95% CIs.
+ZH: <b>[图 8.13.2.A] BenchCAD 2.1 Core 得分。</b>各模型均在 max 推理强度下使用自适应思考进行评估。带条纹的条表示不使用工具的得分；实心条表示使用工具的得分。得分为五次运行的平均值。误差线表示 95% 置信区间。
+
+@@ u02233 | p | p241 | s23
+EN: At matched cost, Opus 5.6 outperformed Fable 5.2, Opus 5.5, and Sonnet 5.5. Opus 5.6 at Xhigh effort outperformed Fable 5.2 at Max effort without tools, at under a fifth of the cost, and matched it with tools, at under a tenth.
+ZH: 在成本相当的情况下，Opus 5.6 优于 Fable 5.2、Opus 5.5 和 Sonnet 5.5。不使用工具时，xhigh 推理强度下的 Opus 5.6 以不到五分之一的成本超过了 max 推理强度下的 Fable 5.2；使用工具时，则以不到十分之一的成本与其持平。
+
+@@ u02234 | p | p241 | s23
+EN: Sonnet 5.6 also outperformed these models at matched cost, although Fable 5.2 surpassed it at higher cost. In both settings, Sonnet 5.6 at High effort outperformed Opus 5.5 and Sonnet 5.5 at Max effort, at about a third of the cost or less.
+ZH: 在成本相当的情况下，Sonnet 5.6 也优于这些模型，不过 Fable 5.2 在更高成本下超过了它。在两种设置中，high 推理强度下的 Sonnet 5.6 均优于 max 推理强度下的 Opus 5.5 和 Sonnet 5.5，而成本约为后者的三分之一或更低。
+
+@@ u02236 | caption | p242 | s23
+EN: <b>[Figure 8.13.2.B] BenchCAD 2.1 Core scores by estimated API cost per task.</b> Models were evaluated with adaptive thinking at various effort levels. Dashed lines show scores without tools; solid lines show scores with tools. Scores are averaged over five runs at each effort level. Error bars show 95% CIs.
+ZH: <b>[图 8.13.2.B] 按估算的每任务 API 成本划分的 BenchCAD 2.1 Core 得分。</b>各模型均在不同推理强度档位下使用自适应思考进行评估。虚线表示不使用工具的得分；实线表示使用工具的得分。得分为每个推理强度档位下五次运行的平均值。误差线表示 95% 置信区间。
+
+@@ u02237 | h3 | p242 | s23
+EN: 8.13.3 OSWorld 2.1 (offline set)
+ZH: 8.13.3 OSWorld 2.1（离线任务集）
+
+@@ u02238 | p | p242 | s23
+EN: OSWorld 2.1 is a benchmark of 108 long-horizon computer use tasks in which an agent operates a live Ubuntu virtual machine via screenshots and mouse and keyboard actions. As in previous system cards, we report two metrics: the partial score (mean per-task credit across checkpoints) and the strict pass rate (the fraction of tasks with a score of at least 0.999 out of 1), each as a single-attempt score (Pass@1), averaged over five independent attempts per task. We used the benchmark’s default settings (1080p resolution and a maximum of 500 model turns per task) and Claude Opus 4.8 for tasks that require a model grader.
+ZH: OSWorld 2.1 是一项包含 108 个长程计算机使用任务的基准测试，智能体在其中通过屏幕截图以及鼠标和键盘操作来操控一台实时运行的 Ubuntu 虚拟机。与以往的系统卡一样，我们报告两项指标：部分得分（各任务在其检查点上所得分数的平均值）和严格通过率（得分至少为 0.999（满分 1）的任务所占比例），两者均为单次尝试得分（Pass@1），并对每个任务的五次独立尝试取平均。我们使用该基准测试的默认设置（1080p 分辨率，每个任务最多 500 个模型轮次），并在需要评分模型的任务中使用 Claude Opus 4.8。
+
+@@ u02240 | p | p243 | s23
+EN: We report the benchmark’s official offline set: the 82 (of 108) tasks on the benchmark’s offline task list, in which the agent’s virtual machine has no internet access. We reran the previously released Claude models after minor grading fixes; their scores differ slightly from those in the most recent system cards. We evaluated all Claude models without model fallbacks. Our safety monitor stopped no Opus 5.6 or Sonnet 5.6 attempts. Claude models used the Claude API’s context compaction. We ran GPT-6.3 Astra and GPT-6.2 Sol on the same 82 tasks through OpenAI’s API, with OpenAI’s own context compaction, and Gemini 4 Neon on the same tasks through Google’s Vertex AI, without context compaction: all text stayed in context, and older screenshots were dropped so that typically the newest 45 to 90 remained.
+ZH: 我们报告该基准测试官方离线任务集上的结果：即（108 个任务中）列入该基准测试离线任务清单的 82 个任务，在这些任务中，智能体的虚拟机无法访问互联网。在对评分做了小幅修正后，我们重新运行了此前发布的 Claude 模型；它们的得分与最近几份系统卡中的得分略有不同。我们在评估所有 Claude 模型时均未使用模型回退。我们的安全监控器没有中止 Opus 5.6 或 Sonnet 5.6 的任何尝试。Claude 模型使用了 Claude API 的上下文压缩。我们通过 OpenAI 的 API 在同样的 82 个任务上运行了 GPT-6.3 Astra 和 GPT-6.2 Sol，并使用 OpenAI 自己的上下文压缩；通过 Google 的 Vertex AI 在同样的任务上运行了 Gemini 4 Neon，未使用上下文压缩：所有文本都保留在上下文中，较旧的屏幕截图会被丢弃，因此通常保留最新的 45 到 90 张。
+
+@@ u02241 | p | p243 | s23
+EN: At Max effort, Opus 5.6 achieved a partial score of 89.9% and a strict pass rate of 57.6%.
+ZH: 在 max 推理强度下，Opus 5.6 的部分得分为 89.9%，严格通过率为 57.6%。
+
+@@ u02242 | p | p243 | s23
+EN: At Max effort, Sonnet 5.6 achieved a partial score of 89.1% and a strict pass rate of 56.1%.
+ZH: 在 max 推理强度下，Sonnet 5.6 的部分得分为 89.1%，严格通过率为 56.1%。
+
+@@ u02243 | p | p243 | s23
+EN: Reevaluated on the same tasks and graders at Max effort, Fable 5.2 scored 89.6% partial and 56.3% strict pass, Opus 5.5 scored 87.2% partial and 54.1% strict pass, and Sonnet 5.5 scored 84.0% partial and 48.8% strict pass.
+ZH: 在 max 推理强度下用相同的任务和评分者重新评估后，Fable 5.2 的部分得分为 89.6%，严格通过率为 56.3%；Opus 5.5 的部分得分为 87.2%，严格通过率为 54.1%；Sonnet 5.5 的部分得分为 84.0%，严格通过率为 48.8%。
+
+@@ u02244 | p | p243 | s23
+EN: We found that grading code or answers for at least 22 of the 82 tasks had leaked into our training data. With those tasks excluded, Opus 5.6’s and Sonnet 5.6’s partial scores dropped by about 2 points, and their strict pass rates changed by less than 1 point.
+ZH: 我们发现，82 个任务中至少有 22 个任务的评分代码或答案泄漏到了我们的训练数据中。排除这些任务后，Opus 5.6 和 Sonnet 5.6 的部分得分下降了约 2 个百分点，严格通过率的变化不到 1 个百分点。
+
+@@ u02245 | caption | p244 | s23
+EN: <b>[Figure 8.13.3.A] OSWorld 2.1 (offline set) scores across models.</b> Bars show the partial score and strict pass rate at Max effort (Xhigh for Gemini 4 Neon, its highest setting), with 95% CIs over the five attempts per task; pale gray bars are GPT and Gemini models.
+ZH: <b>[图 8.13.3.A] 各模型的 OSWorld 2.1（离线任务集）得分。</b>条形表示 max 推理强度下的部分得分和严格通过率（Gemini 4 Neon 为 xhigh，即其最高设置），并附每个任务五次尝试的 95% 置信区间；浅灰色条为 GPT 和 Gemini 模型。
+
+@@ u02247 | caption | p245 | s23
+EN: <b>[Figure 8.13.3.B] OSWorld 2.1 (offline set) price and performance for Opus 5.6, Sonnet 5.6, Fable 5.2, Claude Opus 5.5, and Sonnet 5.5, with GPT-6.3 Astra, GPT-6.2 Sol, and Gemini 4 Neon.</b> Each point on a line is one reasoning effort setting (Low to Max, from left to right; Low to Xhigh for Gemini 4 Neon), positioned at its mean cost per task, with partial-credit scores averaged over five attempts per task. Thin gray lines are GPT and Gemini models. The y-axis has a break between 0% and 60%.
+ZH: <b>[图 8.13.3.B] Opus 5.6、Sonnet 5.6、Fable 5.2、Claude Opus 5.5 和 Sonnet 5.5，以及 GPT-6.3 Astra、GPT-6.2 Sol 和 Gemini 4 Neon 在 OSWorld 2.1（离线任务集）上的价格与表现。</b>线上的每个点代表一个推理强度设置（从左到右为 low 到 max；Gemini 4 Neon 为 low 到 xhigh），其位置对应每任务平均成本，部分得分为每个任务五次尝试的平均值。灰色细线为 GPT 和 Gemini 模型。y 轴在 0% 和 60% 之间有断裂。
+
+@@ u02249 | caption | p246 | s23
+EN: <b>[Figure 8.13.3.C] OSWorld 2.1 (offline set) price and strict pass rate for Opus 5.6, Sonnet 5.6, Fable 5.2, Opus 5.5, and Sonnet 5.5, with GPT-6.3 Astra, GPT-6.2 Sol, and Gemini 4 Neon.</b> Strict pass rate counts an attempt as passed when it reaches a score of at least 0.999 out of 1, averaged over five attempts per task. All other details are the same as in Figure 8.13.3.B. The y-axis has a break between 0% and 25%.
+ZH: <b>[图 8.13.3.C] Opus 5.6、Sonnet 5.6、Fable 5.2、Opus 5.5 和 Sonnet 5.5，以及 GPT-6.3 Astra、GPT-6.2 Sol 和 Gemini 4 Neon 在 OSWorld 2.1（离线任务集）上的价格与严格通过率。</b>严格通过率将得分至少达到 0.999（满分 1）的尝试计为通过，并对每个任务的五次尝试取平均。所有其他细节与图 8.13.3.B 相同。y 轴在 0% 和 25% 之间有断裂。
+
+@@ u02250 | h3 | p246 | s23
+EN: 8.13.4 RoboDojo
+ZH: 8.13.4 RoboDojo
+
+@@ u02251 | p | p246 | s23
+EN: RoboDojo is a public benchmark of simulated two-arm tabletop manipulation. The tasks include stacking bowls, pouring liquid, plugging in a charger, and making toast. They test generalization, precision, long-horizon execution, memory, and open-vocabulary instruction following. The model sees camera images and moves the robot through tool calls, and the benchmark’s checker decides success. We ran 41 of its 42 simulation tasks on 10 layouts each, with adaptive thinking at Max effort. We used our own implementation of the harness, so scores are not comparable with the authors’ or other published results. We ran all models ourselves, and their setups differed in some respects (see Appendix 9.3).
+ZH: RoboDojo 是一项关于模拟双臂桌面操作的公开基准测试。任务包括叠碗、倒液体、插充电器和烤吐司。它们测试泛化、精度、长程执行、记忆以及开放词汇的指令遵循。模型查看相机图像，并通过工具调用来移动机器人，由该基准测试的检查器判定是否成功。我们运行了其 42 个模拟任务中的 41 个，每个任务使用 10 种布局，并在 max 推理强度下使用自适应思考。我们使用自己实现的运行框架，因此得分与该基准测试作者的结果或其他已发表的结果不可比。所有模型均由我们自行运行，它们的设置在某些方面有所不同（见附录 9.3）。
+
+@@ u02253 | p | p247 | s23
+EN: Both models improved substantially on their predecessors. Opus 5.6 scored 82.2%, about twice as high as Opus 5.5 (39.4%) and well above Fable 5.2 (64.9%), with its largest gains on precision and long-horizon tasks. It succeeded over half the time at inserting a key and at storing tools in a toolbox, two tasks that neither earlier model completed. Using our harness, Opus 5.6 also scored above GPT-6.3 Astra (75.5%), GPT-6.2 Sol (53.2%), and Gemini 4 Neon (44.2%).
+ZH: 两个模型都比各自的前代模型有大幅提升。Opus 5.6 得分为 82.2%，约为 Opus 5.5（39.4%）的两倍，并远高于 Fable 5.2（64.9%），其中在精度类和长程类任务上的提升最大。它在插钥匙以及将工具收入工具箱这两个任务上有超过一半的成功率，而此前的两个模型都未能完成这两个任务。在使用我们的运行框架时，Opus 5.6 的得分也高于 GPT-6.3 Astra（75.5%）、GPT-6.2 Sol（53.2%）和 Gemini 4 Neon（44.2%）。
+
+@@ u02254 | p | p247 | s23
+EN: Sonnet 5.6 scored 59.6%, up from Sonnet 5.5 (37.6%), surpassing Opus 5.5 and approaching Fable 5.2. Using our harness, Sonnet 5.6 also scored above GPT-6.2 Sol and Gemini 4 Neon.
+ZH: Sonnet 5.6 得分为 59.6%，高于 Sonnet 5.5（37.6%），超过了 Opus 5.5，并接近 Fable 5.2。在使用我们的运行框架时，Sonnet 5.6 的得分也高于 GPT-6.2 Sol 和 Gemini 4 Neon。
+
+@@ u02255 | caption | p247 | s23
+EN: <b>[Figure 8.13.4.A] RoboDojo scores.</b> Success rate averaged over five task groups, with adaptive thinking at Max effort (Xhigh for Gemini 4 Neon, its highest setting). Error bars show 95% CIs over task layouts, not across runs.
+ZH: <b>[图 8.13.4.A] RoboDojo 得分。</b>五个任务组的平均成功率，在 max 推理强度下使用自适应思考（Gemini 4 Neon 为 xhigh，即其最高设置）。误差线表示任务布局间的 95% 置信区间，而非各次运行间的置信区间。
+
+@@ u02256 | h3 | p247 | s23
+EN: 8.13.5 ERQA
+ZH: 8.13.5 ERQA
+
+@@ u02257 | p | p247 | s23
+EN: ERQA is a public benchmark from Google DeepMind with 400 multiple-choice questions on embodied reasoning over real-world images. It tests spatial, trajectory, action, and task reasoning, as well as state estimation, pointing, and reasoning across multiple views. Models answered each question once, with adaptive thinking at Max effort and no tools. We used the authors’ letter-only prompt and checked each answer for equivalence with the correct letter.
+ZH: ERQA 是 Google DeepMind 推出的一项公开基准测试，包含 400 道针对真实世界图像的具身推理多项选择题。它测试空间、轨迹、动作和任务推理，以及状态估计、指向定位和跨多个视角的推理。模型对每道题作答一次，在 max 推理强度下使用自适应思考，且不使用工具。我们使用作者提供的、要求仅以字母作答的提示词，并检查每个答案是否与正确字母等价。
+
+@@ u02259 | p | p248 | s23
+EN: Both models improved on their predecessors. Opus 5.6 scored 89.3%, up from Opus 5.5 (80.5%).
+ZH: 两个模型都比各自的前代模型有所提升。Opus 5.6 得分为 89.3%，高于 Opus 5.5（80.5%）。
+
+@@ u02260 | p | p248 | s23
+EN: Sonnet 5.6 scored 84.8%, up from Sonnet 5.5 (76.8%) and on par with Fable 5.2 (83.5%).
+ZH: Sonnet 5.6 得分为 84.8%，高于 Sonnet 5.5（76.8%），与 Fable 5.2（83.5%）相当。
+
+@@ u02261 | caption | p248 | s23
+EN: <b>[Figure 8.13.5.A] ERQA scores.</b> Accuracy with adaptive thinking at Max effort. Error bars show 95% CIs.
+ZH: <b>[图 8.13.5.A] ERQA 得分。</b>在 max 推理强度下使用自适应思考时的准确率。误差线表示 95% 置信区间。
+
+@@ u02262 | h2 | p248 | s23
+EN: 8.14 Real-world professional tasks
+ZH: 8.14 真实世界专业任务
+
+@@ u02263 | h3 | p248 | s23
+EN: 8.14.1 Remote Labor Index
+ZH: 8.14.1 Remote Labor Index
+
+@@ u02264 | p | p248 | s23
+EN: Remote Labor Index (RLI), created by the Center for AI Safety and Scale AI, measures how well AI agents complete real freelance projects. Scale AI ran this evaluation on Opus 5.6. The index has 240 projects covering work such as game development, product design, architecture, and data analysis, most sourced from online freelance platforms. Each project includes a brief, input files, and a deliverable produced by a human professional. Human evaluators compare the agent’s deliverable with the professional’s. The automation rate is the percentage of projects for which the agent’s deliverable is judged to complete the project at least as well as the professional’s.
+ZH: Remote Labor Index（RLI）由 Center for AI Safety 和 Scale AI 创建，衡量 AI 智能体完成真实自由职业项目的能力。Scale AI 对 Opus 5.6 进行了这项评估。该指数包含 240 个项目，涵盖游戏开发、产品设计、建筑和数据分析等工作，其中大多数来自在线自由职业平台。每个项目包括一份需求说明、输入文件，以及由人类专业人士制作的交付物。人类评估者将智能体的交付物与专业人士的交付物进行比较。自动化率是指满足以下条件的项目所占百分比：智能体的交付物被判定为完成项目的质量至少不逊于专业人士的交付物。
+
+@@ u02266 | cell | p249 | s23
+EN: <b>Model</b>
+ZH: <b>模型</b>
+
+@@ u02267 | cell | p249 | s23
+EN: <b>Claude Opus 5.6</b>
+ZH: <b>Claude Opus 5.6</b>
+
+@@ u02268 | cell | p249 | s23
+EN: <b>Claude Fable 5.2</b>
+ZH: <b>Claude Fable 5.2</b>
+
+@@ u02269 | cell | p249 | s23
+EN: <b>Claude Sonnet 5.6</b>
+ZH: <b>Claude Sonnet 5.6</b>
+
+@@ u02270 | cell | p249 | s23
+EN: <b>Claude Opus 5.5</b>
+ZH: <b>Claude Opus 5.5</b>
+
+@@ u02271 | cell | p249 | s23
+EN: <b>Claude Sonnet 5.5</b>
+ZH: <b>Claude Sonnet 5.5</b>
+
+@@ u02272 | cell | p249 | s23
+EN: <b>GPT-6.3 Astra</b>
+ZH: <b>GPT-6.3 Astra</b>
+
+@@ u02273 | cell | p249 | s23
+EN: <b>Gemini 4 Neon</b>
+ZH: <b>Gemini 4 Neon</b>
+
+@@ u02274 | cell | p249 | s23
+EN: <b>Elo rating</b>
+ZH: <b>Elo 评分</b>
+
+@@ u02282 | cell | p249 | s23
+EN: <b>Cost per test</b>
+ZH: <b>每次测试成本</b>
+
+@@ u02290 | p | p249 | s23
+EN: At Max effort, Opus 5.6 achieved an automation rate of 52.9% (127 of 240 projects), compared with 41.3% for Fable 5.2 (High effort) and 21.3% for Opus 5.5 (High effort). Scale AI reports that Opus 5.6 was run without fallbacks and that safeguards did not block any requests across the 240 projects. On one project, Opus 5.6 submitted a note declining the work instead of a deliverable. Scale AI ran earlier Claude models with a 200k-token context window and reports running Opus 5.6 with compaction at 250k tokens.
+ZH: 在 max 推理强度下，Opus 5.6 的自动化率为 52.9%（240 个项目中的 127 个），相比之下，Fable 5.2（high 推理强度）为 41.3%，Opus 5.5（high 推理强度）为 21.3%。Scale AI 报告称，Opus 5.6 是在不使用回退的情况下运行的，且在全部 240 个项目中，安全防护措施没有拦截任何请求。在一个项目中，Opus 5.6 提交的是一份拒绝承接该工作的说明，而非交付物。Scale AI 在运行较早的 Claude 模型时使用 200k token 的上下文窗口，并报告称运行 Opus 5.6 时在 250k token 处进行上下文压缩。
+
+@@ u02291 | h3 | p249 | s23
+EN: 8.14.2 Legal Agent Benchmark
+ZH: 8.14.2 Legal Agent Benchmark
+
+@@ u02292 | p | p249 | s23
+EN: Legal Agent Benchmark (LAB) 2.0 is a benchmark from Harvey AI that tests whether agents can do complex legal work. It has 100 tasks: 40 litigation, 40 transactional, 10 in-house, and 10 regulatory. For each task, two models’ outputs are compared head to head by a separate AI model that predicts which one lawyers would prefer. Harvey checked that model against reviews by more than 100 lawyers, who assessed outputs from a dozen models across all 100 tasks. When tasks call for web research, agents search a fixed snapshot of the web rather than the live internet.
+ZH: Legal Agent Benchmark（LAB）2.0 是 Harvey AI 推出的一项基准测试，测试智能体能否完成复杂的法律工作。它包含 100 个任务：40 个诉讼类、40 个交易类、10 个企业内部法务类和 10 个监管类。对于每个任务，由一个单独的 AI 模型对两个模型的输出进行正面对比，预测律师会更偏好哪一个。Harvey 将该模型与 100 多名律师的评审结果进行了核对，这些律师评估了十二个模型在全部 100 个任务上的输出。当任务需要进行网络调研时，智能体搜索的是固定的网络快照，而非实时互联网。
+
+@@ u02293 | p | p249 | s23
+EN: Harvey AI evaluated Opus 5.6 and Sonnet 5.6 at Max effort. Opus 5.6 earned an Elo rating of 2219, the highest of the models in Table 8.14.2.A, and Sonnet 5.6 earned 2109, ahead of Opus 5.5 and Sonnet 5.5.
+ZH: Harvey AI 在 max 推理强度下评估了 Opus 5.6 和 Sonnet 5.6。Opus 5.6 的 Elo 评分为 2219，在表 8.14.2.A 所列模型中最高；Sonnet 5.6 为 2109，领先于 Opus 5.5 和 Sonnet 5.5。
+
+@@ u02294 | caption | p249 | s23
+EN: <b>[Table 8.14.2.A] Legal Agent Benchmark 2.0 results.</b> Elo ratings are shown with standard errors. The cost per test was calculated by Harvey.
+ZH: <b>[表 8.14.2.A] Legal Agent Benchmark 2.0 结果。</b>Elo 评分附标准误。每次测试成本由 Harvey 计算。
+
+@@ u02295 | p | p250 | s23
+EN: Refused runs were not penalized as losses and were left out of the ratings instead. Our safeguards blocked one of the 100 tasks for each of the two new models, and no requests were answered by a fallback model. Ratings are as of December 18, 2026, and may differ from those on Harvey’s public leaderboard. LAB 2.0 Elo ratings are a different measure from the hallucination-gated all-pass rate (Harvey LAB-AA v1.1) in our earlier system cards, and the two are not comparable.
+ZH: 被拒绝的运行不会被当作落败而受罚，而是不计入评分。对于两个新模型，我们的安全防护措施在 100 个任务中各拦截了一个，且没有任何请求由回退模型作答。评分截至 2026 年 12 月 18 日，可能与 Harvey 公开排行榜上的评分不同。LAB 2.0 的 Elo 评分与我们此前系统卡中以幻觉为门槛的全通过率（Harvey LAB-AA v1.1）是不同的衡量指标，两者不可比。
+
+@@ u02296 | h3 | p250 | s23
+EN: 8.14.3 GDPval-AA v2.1
+ZH: 8.14.3 GDPval-AA v2.1
+
+@@ u02297 | p | p250 | s23
+EN: GDPval-AA v2.1, developed by Artificial Analysis, is an independent evaluation framework that tests AI models on economically valuable, real-world professional tasks. The benchmark uses 220 tasks from OpenAI’s GDPval gold database, spanning 44 occupations across nine major industries. Tasks mirror actual professional work products, including documents, slides, diagrams, and spreadsheets. Models are given shell access and web-browsing capabilities in an agentic loop to solve tasks, and performance is measured via Elo ratings derived from blind pairwise comparisons of model outputs, anchored to DeepSeek-V4.1-Flash (Max) at 1600.
+ZH: GDPval-AA v2.1 由 Artificial Analysis 开发，是一个独立的评估框架，用于在具有经济价值的真实世界专业任务上测试 AI 模型。该基准测试使用 OpenAI 的 GDPval 黄金数据库中的 220 个任务，涵盖九大行业的 44 种职业。这些任务对应实际的专业工作成果，包括文档、幻灯片、示意图和电子表格。模型在智能体循环中获得 shell 访问权限和网页浏览能力来完成任务，其表现通过 Elo 评分衡量，该评分由对模型输出的盲评两两比较得出，并以 DeepSeek-V4.1-Flash（max）为锚点，将其定为 1600。
+
+@@ u02298 | p | p250 | s23
+EN: At Max effort, Opus 5.6 scored an Elo of 1766, behind Opus 5.5 (1866), Sonnet 5.5 (1838), Fable 5.2 (1833), and Sonnet 5.6 (1801). At Xhigh effort, it scored 1717 while using about 68% fewer output tokens than at Max. At Max effort, Sonnet 5.6 scored an Elo of 1801, behind Opus 5.5, Sonnet 5.5, and Fable 5.2, and ahead of Opus 5.6. At Xhigh effort, it scored 1751 while using about 53% fewer output tokens than at Max. Evaluations were run independently by Artificial Analysis.
+ZH: 在 max 推理强度下，Opus 5.6 的 Elo 评分为 1766，落后于 Opus 5.5（1866）、Sonnet 5.5（1838）、Fable 5.2（1833）和 Sonnet 5.6（1801）。在 xhigh 推理强度下，其评分为 1717，而使用的输出 token 比 max 下少约 68%。在 max 推理强度下，Sonnet 5.6 的 Elo 评分为 1801，落后于 Opus 5.5、Sonnet 5.5 和 Fable 5.2，领先于 Opus 5.6。在 xhigh 推理强度下，其评分为 1751，而使用的输出 token 比 max 下少约 53%。评估由 Artificial Analysis 独立进行。
+
+@@ u02299 | h3 | p250 | s23
+EN: 8.14.4 AA-Briefcase v1.1
+ZH: 8.14.4 AA-Briefcase v1.1
+
+@@ u02300 | p | p250 | s23
+EN: AA-Briefcase v1.1, developed by Artificial Analysis, is a benchmark built by industry experts to measure long-horizon knowledge work on complex projects. Models work through multi-week projects with many linked tasks and thousands of input source files. Grading combines rubric scoring and pairwise judging via a panel of frontier models to measure verifiable task success, analytical quality, and presentation quality.
+ZH: AA-Briefcase v1.1 由 Artificial Analysis 开发，是一项由行业专家构建的基准测试，用于衡量复杂项目中的长程知识工作。模型需要完成为期数周的项目，其中包含许多相互关联的任务和数千份输入源文件。评分结合了评分细则打分和由前沿模型评审团进行的成对评判，以衡量可验证的任务成功情况、分析质量和呈现质量。
+
+@@ u02301 | p | p250 | s23
+EN: Evaluations were run independently by Artificial Analysis. At Max effort, Opus 5.6 scored an Elo of 1758, behind Sonnet 5.5 (1804), Opus 5.5 (1789), and Fable 5.2 (1776), and ahead of Sonnet 5.6 (1733). At Xhigh effort, it scored 1702 while using about 68% fewer output tokens than at Max. At Max effort, Sonnet 5.6 scored an Elo of 1733, behind Sonnet 5.5, Opus 5.5, Fable 5.2, and Opus 5.6. At Xhigh effort, it scored 1666 while using about 61% fewer output tokens than at Max.
+ZH: 评估由 Artificial Analysis 独立进行。在 max 推理强度下，Opus 5.6 的 Elo 评分为 1758，落后于 Sonnet 5.5（1804）、Opus 5.5（1789）和 Fable 5.2（1776），领先于 Sonnet 5.6（1733）。在 xhigh 推理强度下，其评分为 1702，而使用的输出 token 比 max 下少约 68%。在 max 推理强度下，Sonnet 5.6 的 Elo 评分为 1733，落后于 Sonnet 5.5、Opus 5.5、Fable 5.2 和 Opus 5.6。在 xhigh 推理强度下，其评分为 1666，而使用的输出 token 比 max 下少约 61%。
+
+@@ u02302 | h3 | p251 | s23
+EN: 8.14.5 AutomationBench 1.5
+ZH: 8.14.5 AutomationBench 1.5
+
+@@ u02303 | p | p251 | s23
+EN: AutomationBench is a benchmark from Zapier that measures whether an agent can complete a realistic end-to-end business workflow. We report AutomationBench 1.5, a new version with 100 private tasks. Each task is run five times, and the score, pass^5, is the percentage of tasks passed on all five. Scores are not comparable with those for AutomationBench 1.0.6 in our earlier system cards.
+ZH: AutomationBench 是 Zapier 推出的一项基准测试，衡量智能体能否完成贴近现实的端到端业务工作流。我们报告的是 AutomationBench 1.5，这是一个包含 100 个非公开任务的新版本。每个任务运行五次，得分 pass^5 是五次全部通过的任务所占百分比。该得分与我们此前系统卡中 AutomationBench 1.0.6 的得分不可比。
+
+@@ u02304 | p | p251 | s23
+EN: Zapier evaluated both models. At Max effort, Opus 5.6 scored 63% and Sonnet 5.6 scored 50%. Figure 8.14.5.A compares them with models on Zapier’s leaderboard as of December 17, 2026.
+ZH: Zapier 评估了这两个模型。在 max 推理强度下，Opus 5.6 得分为 63%，Sonnet 5.6 得分为 50%。图 8.14.5.A 将它们与截至 2026 年 12 月 17 日 Zapier 排行榜上的模型进行了比较。
+
+@@ u02305 | p | p251 | s23
+EN: Zapier evaluated Opus 5.6 and Sonnet 5.6 without fallbacks, and neither model refused any task.
+ZH: Zapier 在不使用回退的情况下评估了 Opus 5.6 和 Sonnet 5.6，两个模型均未拒绝任何任务。
+
+@@ u02306 | caption | p251 | s23
+EN: <b>[Figure 8.14.5.A] AutomationBench 1.5: test-time compute scaling.</b> Scores are pass^5 (a task counts only if all five trials pass) from Zapier’s runs on its private AutomationBench 1.5 set of 100 tasks, graded by its deterministic checks. Each line runs from Low effort to the model’s highest effort level; the highest is labeled. We calculated Opus 5.6’s and Sonnet 5.6’s cost per task from the token counts Zapier recorded, at their list prices with prompt caching ($4/$20 and $2/$10 per million input/output tokens). Other models’ scores and costs are as published on Zapier’s leaderboard.
+ZH: <b>[图 8.14.5.A] AutomationBench 1.5：测试时计算扩展。</b>得分为 pass^5（只有五次试验全部通过的任务才计入），来自 Zapier 在其包含 100 个任务的非公开 AutomationBench 1.5 任务集上的运行，由其确定性检查评分。每条线从 low 推理强度延伸至该模型的最高推理强度档位；最高档位已标注。我们根据 Zapier 记录的 token 数量，按标准定价并计入提示缓存（每百万输入/输出 token $4/$20 和 $2/$10），计算了 Opus 5.6 和 Sonnet 5.6 的每任务成本。其他模型的得分和成本以 Zapier 排行榜上公布的为准。
+
+@@ u02308 | h2 | p252 | s24
+EN: 8.15 Healthcare
+ZH: 8.15 医疗健康
+
+@@ u02309 | p | p252 | s24
+EN: We report Opus 5.6’s and Sonnet 5.6’s results on HealthBench, HealthBench Professional, and PhysicianBench. <a href="https://artificialanalysis.ai/articles/healthbench-professional-health-conversations">Artificial Analysis</a> ran both HealthBench evaluations independently, at our request. We ran PhysicianBench ourselves. All scores are at Max effort (Xhigh for Gemini 4 Neon) unless otherwise stated.
+ZH: 我们报告 Opus 5.6 和 Sonnet 5.6 在 HealthBench、HealthBench Professional 和 PhysicianBench 上的结果。<a href="https://artificialanalysis.ai/articles/healthbench-professional-health-conversations">Artificial Analysis</a> 应我们的要求独立运行了两项 HealthBench 评估。PhysicianBench 由我们自行运行。除非另有说明，所有得分均为 max 推理强度下的得分（Gemini 4 Neon 为 xhigh）。
+
+@@ u02310 | p | p252 | s24
+EN: Artificial Analysis graded HealthBench with GPT-4.1 and HealthBench Professional with GPT-5.4 at Low reasoning effort. We graded PhysicianBench with Opus 5.
+ZH: Artificial Analysis 使用 GPT-4.1 为 HealthBench 评分，并使用 low 推理强度下的 GPT-5.4 为 HealthBench Professional 评分。我们使用 Opus 5 为 PhysicianBench 评分。
+
+@@ u02311 | p | p252 | s24
+EN: All Claude models ran with fallbacks on: if a safety classifier blocked a request or stopped an answer, a fallback model could answer (attempts that still failed scored zero). Fallbacks answered about 0.1% of each new model’s attempts on HealthBench, about 1% on HealthBench Professional, and at most 1.2% on PhysicianBench.
+ZH: 所有 Claude 模型均在启用回退的情况下运行：如果安全分类器阻止了某个请求或中止了某个回答，回退模型可以作答（仍然失败的尝试计为零分）。对于每个新模型，由回退模型作答的尝试在 HealthBench 上约占 0.1%，在 HealthBench Professional 上约占 1%，在 PhysicianBench 上最多占 1.2%。
+
+@@ u02312 | p | p252 | s24
+EN: We report raw scores for both HealthBench evaluations, with length-adjusted scores in parentheses. The adjusted scores use a formula from OpenAI to offset the advantage that longer answers tend to have in checklist-based grading. These scores are not comparable with those in the Claude Opus 5.5 and Sonnet 5.5 <a href="https://www.anthropic.com/system-cards">System Cards</a>, which used a different grader.
+ZH: 对于两项 HealthBench 评估，我们报告原始得分，并在括号中给出长度校正后得分。校正后得分使用 OpenAI 的一个公式，以抵消较长回答在基于检查清单的评分中往往具有的优势。这些得分与 Claude Opus 5.5 和 Sonnet 5.5 <a href="https://www.anthropic.com/system-cards">系统卡</a>中的得分不可比，后者使用了不同的评分者。
+
+@@ u02313 | p | p252 | s24
+EN: Scores for other developers’ models come from Artificial Analysis. Its scores for Fable 5.2, Opus 5.5, Sonnet 5.5, and GPT-6.1 Sol date from October 2026. We have no confidence intervals for Artificial Analysis’s scores, so we cannot say whether small differences between models are statistically significant.
+ZH: 其他开发商模型的得分来自 Artificial Analysis。其给出的 Fable 5.2、Opus 5.5、Sonnet 5.5 和 GPT-6.1 Sol 的得分为 2026 年 10 月的数据。我们没有 Artificial Analysis 得分的置信区间，因此无法判断模型之间的微小差异是否在统计学上显著。
+
+@@ u02314 | p | p252 | s24
+EN: All three benchmarks are public, so models may have seen parts of them in training.
+ZH: 这三项基准测试都是公开的，因此模型可能在训练中见过其中的部分内容。
+
+@@ u02315 | h3 | p252 | s24
+EN: 8.15.1 HealthBench (Artificial Analysis)
+ZH: 8.15.1 HealthBench（Artificial Analysis）
+
+@@ u02316 | p | p252 | s24
+EN: <a href="https://arxiv.org/abs/2505.08775">HealthBench</a> is an open-source evaluation developed to assess safety, accuracy, and communication across realistic healthcare contexts. The benchmark uses over 48,000 expert-written rubric items to grade 5,000 single- and multi-turn patient and clinician conversations.
+ZH: <a href="https://arxiv.org/abs/2505.08775">HealthBench</a> 是一项开源评估，用于评估模型在贴近现实的医疗健康情境中的安全性、准确性和沟通能力。该基准测试使用超过 48,000 个由专家撰写的评分细则条目，对 5,000 段单轮和多轮的患者及临床医生对话进行评分。
+
+@@ u02317 | caption | p253 | s24
+EN: <b>[Figure 8.15.1.A] HealthBench scores, as measured by Artificial Analysis.</b> Darker bars show raw scores; lighter bars show length-adjusted scores. Each question was run once.
+ZH: <b>[图 8.15.1.A] 由 Artificial Analysis 测得的 HealthBench 得分。</b>深色条为原始得分；浅色条为长度校正后得分。每道题运行一次。
+
+@@ u02318 | p | p253 | s24
+EN: Opus 5.6 scored 64.0% (64.1% adjusted), ranking third of the nine models shown, below Sonnet 5.5 and Opus 5.5. On length-adjusted scores, it ranked first.
+ZH: Opus 5.6 得分为 64.0%（校正后 64.1%），在图中所示的九个模型中排名第三，低于 Sonnet 5.5 和 Opus 5.5。按长度校正后得分，它排名第一。
+
+@@ u02319 | p | p253 | s24
+EN: Sonnet 5.6 scored 61.5% (62.7% adjusted), ranking fifth, below Sonnet 5.5, Opus 5.5, Opus 5.6, and Gemini 4 Neon. On length-adjusted scores, it ranked second.
+ZH: Sonnet 5.6 得分为 61.5%（校正后 62.7%），排名第五，低于 Sonnet 5.5、Opus 5.5、Opus 5.6 和 Gemini 4 Neon。按长度校正后得分，它排名第二。
+
+@@ u02320 | h3 | p253 | s24
+EN: 8.15.2 HealthBench Professional (Artificial Analysis)
+ZH: 8.15.2 HealthBench Professional（Artificial Analysis）
+
+@@ u02321 | p | p253 | s24
+EN: <a href="https://arxiv.org/abs/2604.27470">HealthBench Professional</a> is a clinical-task benchmark composed of 525 physician-authored conversations spanning clinical consults, documentation, and research tasks. Each is graded against rubric criteria by an LLM judge.
+ZH: <a href="https://arxiv.org/abs/2604.27470">HealthBench Professional</a> 是一项临床任务基准测试，由 525 段医生撰写的对话组成，涵盖临床会诊、文书记录和研究任务。每段对话均由 LLM 评判模型根据评分细则标准评分。
+
+@@ u02323 | caption | p254 | s24
+EN: <b>[Figure 8.15.2.A] HealthBench Professional scores, as measured by Artificial Analysis.</b> Darker bars show raw scores; lighter bars show length-adjusted scores. Each question was run four times.
+ZH: <b>[图 8.15.2.A] 由 Artificial Analysis 测得的 HealthBench Professional 得分。</b>深色条为原始得分；浅色条为长度校正后得分。每道题运行四次。
+
+@@ u02324 | p | p254 | s24
+EN: Opus 5.6 scored 76.7% (73.9% adjusted). It ranked first of the nine models shown on both raw and length-adjusted scores.
+ZH: Opus 5.6 得分为 76.7%（校正后 73.9%）。无论按原始得分还是长度校正后得分，它在图中所示的九个模型中均排名第一。
+
+@@ u02325 | p | p254 | s24
+EN: Sonnet 5.6 scored 76.1% (73.6% adjusted). It ranked second on both.
+ZH: Sonnet 5.6 得分为 76.1%（校正后 73.6%）。它在两项得分上均排名第二。
+
+@@ u02327 | h3 | p255 | s24
+EN: 8.15.3 PhysicianBench
+ZH: 8.15.3 PhysicianBench
+
+@@ u02328 | p | p255 | s24
+EN: <a href="https://arxiv.org/abs/2605.02240">PhysicianBench</a> is a public benchmark of 100 physician tasks carried out in an electronic health record (EHR).
+ZH: <a href="https://arxiv.org/abs/2605.02240">PhysicianBench</a> 是一项公开基准测试，包含 100 个在电子健康记录（EHR）中执行的医生任务。
+
+@@ u02329 | caption | p255 | s24
+EN: <b>[Figure 8.15.3.A] PhysicianBench pass rate.</b> Share of attempts passed, over 100 tasks with five attempts each, averaged across two to 16 runs per model.
+ZH: <b>[图 8.15.3.A] PhysicianBench 通过率。</b>通过的尝试所占比例，共 100 个任务，每个任务五次尝试，并对每个模型的 2 至 16 次运行取平均。
+
+@@ u02330 | p | p255 | s24
+EN: Opus 5.6 passed 57.8% of attempts, 11.0 points below Opus 5.5 and 7.6 below Fable 5.2.
+ZH: Opus 5.6 通过了 57.8% 的尝试，比 Opus 5.5 低 11.0 个百分点，比 Fable 5.2 低 7.6 个百分点。
+
+@@ u02331 | p | p255 | s24
+EN: Sonnet 5.6 passed 53.9%, 14.9 points below Opus 5.5 and 9.6 below Sonnet 5.5.
+ZH: Sonnet 5.6 通过了 53.9%，比 Opus 5.5 低 14.9 个百分点，比 Sonnet 5.5 低 9.6 个百分点。
+
+@@ u02332 | p | p255 | s24
+EN: All four differences were statistically significant (their 95% confidence intervals excluded zero). We reran the earlier models, so their scores differ slightly from those in the <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Claude</a> <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Fable 5.2 and Claude Mythos 5.2 System Card</a>.
+ZH: 这四项差异均在统计学上显著（其 95% 置信区间不包含零）。我们重新运行了较早的模型，因此它们的得分与 <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Claude</a> <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Fable 5.2 与 Claude Mythos 5.2 系统卡</a>中的得分略有不同。
+
+@@ u02333 | p | p255 | s24
+EN: An attempt passes only if it meets every check in its task. The new models met about 89% of individual checks, compared with 91–93% for the earlier models. In an automated transcript review, the new models were more likely than Opus 5.5 to recommend or defer an order (such as a test or prescription) instead of placing it. This was the largest contributor we identified to the difference from Opus 5.5.
+ZH: 一次尝试只有满足其任务中的每一项检查才算通过。新模型满足了约 89% 的单项检查，而较早的模型为 91–93%。在一次自动化对话记录审查中，与 Opus 5.5 相比，新模型更可能只是建议或推迟开具医嘱（例如检查或处方），而不是直接开具。这是我们所识别出的造成与 Opus 5.5 之间差异的最大因素。
+
+@@ u02335 | h2 | p256 | s24
+EN: 8.16 ARC-AGI-3
+ZH: 8.16 ARC-AGI-3
+
+@@ u02336 | p | p256 | s24
+EN: ARC-AGI-3, from the ARC Prize Foundation, is an interactive evaluation built from novel, turn-based game environments with no instructions, rules, or stated goals. Models must explore each environment, figure out the goals and mechanics, and carry what they learn across increasingly difficult levels. Scoring is based on how efficiently a model completes each level compared with human players.
+ZH: ARC-AGI-3 由 ARC Prize Foundation 推出，是一项交互式评估，由新颖的回合制游戏环境构成，不提供任何说明、规则或明示的目标。模型必须探索每个环境，弄清其目标和机制，并将所学内容运用到难度逐级增加的关卡中。评分依据是模型与人类玩家相比完成每个关卡的效率。
+
+@@ u02337 | p | p256 | s24
+EN: The ARC Prize Foundation reports results with two harnesses. The Standard harness gives every model the same setup, so results can be compared across developers. The Provider Adapter harness measures how well a model performs when it can use the context-management features its developer designed for it.
+ZH: ARC Prize Foundation 报告了使用两种运行框架的结果。标准运行框架（Standard harness）为每个模型提供相同的设置，因此可以跨开发商比较结果。提供商适配运行框架（Provider Adapter harness）衡量模型在能够使用其开发商为其设计的上下文管理功能时表现如何。
+
+@@ u02338 | p | p256 | s24
+EN: The ARC Prize Foundation reports that Opus 5.6 scored 81.4% with the Standard harness and 100.0% with the Provider Adapter harness at Max effort, and 86.6% and 100.0% at Xhigh effort. It was run with safeguards enabled and without fallbacks.
+ZH: ARC Prize Foundation 报告称，在 max 推理强度下，Opus 5.6 使用标准运行框架的得分为 81.4%，使用提供商适配运行框架的得分为 100.0%；在 xhigh 推理强度下则分别为 86.6% 和 100.0%。它是在启用安全防护措施且不使用回退的情况下运行的。
+
+@@ u02339 | p | p256 | s24
+EN: The ARC Prize Foundation reports that Sonnet 5.6 scored 63.7% with the Standard harness and 90.7% with the Provider Adapter harness at Max effort, and 70.7% and 90.9% at Xhigh effort.<sup>11</sup> Fable 5.2 scored 65.7% and 94.9% at Max effort, 81.2% and 97.3% at Xhigh effort,<sup>12</sup> and 79.3% and 97.7% at High effort.
+ZH: ARC Prize Foundation 报告称，在 max 推理强度下，Sonnet 5.6 使用标准运行框架的得分为 63.7%，使用提供商适配运行框架的得分为 90.7%；在 xhigh 推理强度下则分别为 70.7% 和 90.9%。<sup>11</sup>Fable 5.2 在 max 推理强度下的得分分别为 65.7% 和 94.9%，在 xhigh 推理强度下分别为 81.2% 和 97.3%，<sup>12</sup>在 high 推理强度下分别为 79.3% 和 97.7%。
+
+@@ u02340 | p | p256 | s24
+EN: For comparison, the ARC Prize Foundation’s leaderboard reports GPT-6.3 Astra at 83.0% with the Standard harness and 100.0% with the Provider Adapter harness at Max effort. At Xhigh effort, it scored 73.4% and 100.0%.
+ZH: 作为比较，ARC Prize Foundation 的排行榜显示，在 max 推理强度下，GPT-6.3 Astra 使用标准运行框架的得分为 83.0%，使用提供商适配运行框架的得分为 100.0%。在 xhigh 推理强度下，其得分分别为 73.4% 和 100.0%。
+
+@@ u02341 | footnote | p256 | s24
+EN: <sup>12</sup> Measured before release; the released Fable 5.2 thinks for longer at Xhigh effort than the version tested. <sup>11</sup> Sonnet 5.6’s scores are from an earlier snapshot of the model.
+ZH: <sup>12</sup> 在发布前测得；与所测试的版本相比，已发布的 Fable 5.2 在 xhigh 推理强度下的思考时间更长。<sup>11</sup> Sonnet 5.6 的得分来自该模型的一个较早快照。
+
+@@ u02342 | caption | p257 | s24
+EN: <b>[Figure 8.16.A] ARC-AGI-3 scores at Xhigh and Max effort, as reported by the ARC Prize Foundation.</b> Lighter bars show scores with the Standard harness; darker bars show scores with the Provider Adapter harness. Sonnet 5.6’s scores are from an earlier snapshot, and Fable 5.2’s Xhigh scores are from a prerelease version of that effort setting.
+ZH: <b>[图 8.16.A] 由 ARC Prize Foundation 报告的 xhigh 和 max 推理强度下的 ARC-AGI-3 得分。</b>浅色条为使用标准运行框架的得分；深色条为使用提供商适配运行框架的得分。Sonnet 5.6 的得分来自一个较早的快照，Fable 5.2 的 xhigh 得分来自该推理强度设置的预发布版本。
+
+@@ u02343 | h2 | p257 | s24
+EN: 8.17 Multilingual performance
+ZH: 8.17 多语言表现
+
+@@ u02344 | p | p257 | s24
+EN: We evaluated Opus 5.6 and Sonnet 5.6 on two multilingual benchmarks, Global Massive Multitask Language Understanding (Global MMLU, or GMMLU) and Multi-task Indic Language Understanding Benchmark (MILU), to assess performance across a range of languages.
+ZH: 我们在两项多语言基准测试上评估了 Opus 5.6 和 Sonnet 5.6，即 Global Massive Multitask Language Understanding（Global MMLU，或称 GMMLU）和 Multi-task Indic Language Understanding Benchmark（MILU），以评估其在多种语言上的表现。
+
+@@ u02345 | p | p257 | s24
+EN: GMMLU extends the standard MMLU evaluation across 42 languages, from high-resource languages such as French and German to low-resource languages such as Yoruba, Igbo, and Chichewa. MILU tests culturally grounded knowledge comprehension in 11 languages: 10 Indic languages (Bengali, Gujarati, Hindi, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, and Telugu) and English.
+ZH: GMMLU 将标准的 MMLU 评估扩展至 42 种语言，从法语、德语等高资源语言，到约鲁巴语、伊博语和齐切瓦语等低资源语言。MILU 测试 11 种语言中对植根文化背景的知识的理解：10 种印度语言（孟加拉语、古吉拉特语、印地语、卡纳达语、马拉雅拉姆语、马拉地语、奥里亚语、旁遮普语、泰米尔语和泰卢固语）以及英语。
+
+@@ u02347 | h3 | p258 | s24
+EN: 8.17.1 GMMLU results
+ZH: 8.17.1 GMMLU 结果
+
+@@ u02348 | p | p258 | s24
+EN: On GMMLU, Opus 5.6 achieved an average accuracy of 95.1% across 42 languages, compared with 96.0% for Fable 5.2, 94.3% for Opus 5.5, and 92.1% for Sonnet 5.5.
+ZH: 在 GMMLU 上，Opus 5.6 在 42 种语言上的平均准确率为 95.1%，相比之下，Fable 5.2 为 96.0%，Opus 5.5 为 94.3%，Sonnet 5.5 为 92.1%。
+
+@@ u02349 | p | p258 | s24
+EN: Sonnet 5.6 achieved an average accuracy of 93.6%.
+ZH: Sonnet 5.6 的平均准确率为 93.6%。
+
+@@ u02350 | caption | p258 | s24
+EN: <b>[Figure 8.17.1.A] GMMLU average accuracy.</b> All Claude models used adaptive thinking at Max effort and were run with safety classifiers enabled. Opus 5.6 and Sonnet 5.6 were also run with fallbacks enabled. Questions that remained blocked or unanswered (0.5% for Fable 5.2, 0.5% for Opus 5.5, under 0.1% for Sonnet 5.5, and 0.3% for both Opus 5.6 and Sonnet 5.6) were left out of the average rather than scored as wrong. Scores are reported for a single trial. No tools were provided to any model.
+ZH: <b>[图 8.17.1.A] GMMLU 平均准确率。</b>所有 Claude 模型均在 max 推理强度下使用自适应思考，并在启用安全分类器的情况下运行。Opus 5.6 和 Sonnet 5.6 还启用了回退。仍被阻止或未作答的题目（Fable 5.2 为 0.5%，Opus 5.5 为 0.5%，Sonnet 5.5 不到 0.1%，Opus 5.6 和 Sonnet 5.6 均为 0.3%）不计入平均值，而不是计为错误。得分为单次试验的结果。未向任何模型提供工具。
+
+@@ u02351 | h3 | p258 | s24
+EN: 8.17.2 MILU results
+ZH: 8.17.2 MILU 结果
+
+@@ u02352 | p | p258 | s24
+EN: On MILU, Opus 5.6 achieved an average accuracy of 94.1% across 11 languages, matching Fable 5.2 (94.1%) and exceeding Opus 5.5 (93.1%) and Sonnet 5.5 (91.6%).
+ZH: 在 MILU 上，Opus 5.6 在 11 种语言上的平均准确率为 94.1%，与 Fable 5.2（94.1%）持平，并超过 Opus 5.5（93.1%）和 Sonnet 5.5（91.6%）。
+
+@@ u02353 | p | p258 | s24
+EN: Sonnet 5.6 achieved an average accuracy of 93.2%.
+ZH: Sonnet 5.6 的平均准确率为 93.2%。
+
+@@ u02355 | caption | p259 | s24
+EN: <b>[Figure 8.17.2.A] MILU average accuracy.</b> All Claude models used adaptive thinking at Max effort and were run with safety classifiers enabled. Opus 5.6 and Sonnet 5.6 were also run with fallbacks enabled. Questions that remained blocked or unanswered (under 0.1% for each model) were left out of the average rather than scored as wrong. Fable 5.2, Opus 5.5, and Sonnet 5.5 values are as reported in their system cards. Scores are averaged over five trials. Error bars show 95% CIs, which are too narrow to be visible at this scale. No tools were provided to any model.
+ZH: <b>[图 8.17.2.A] MILU 平均准确率。</b>所有 Claude 模型均在 max 推理强度下使用自适应思考，并在启用安全分类器的情况下运行。Opus 5.6 和 Sonnet 5.6 还启用了回退。仍被阻止或未作答的题目（每个模型均不到 0.1%）不计入平均值，而不是计为错误。Fable 5.2、Opus 5.5 和 Sonnet 5.5 的数值取自各自系统卡中的报告。得分为五次试验的平均值。误差线表示 95% 置信区间，因过窄而在此比例下不可见。未向任何模型提供工具。
+
+@@ u02356 | h2 | p259 | rF_01
+EN: 8.18 Life sciences capabilities
+ZH: 8.18 生命科学能力
+
+@@ u02357 | p | p259 | rF_01
+EN: This section reports evaluations of capabilities that support beneficial life sciences research. Unless otherwise noted, each Claude score is the average over five attempts per problem, sampled with adaptive thinking at Max effort.
+ZH: 本节报告对支持有益生命科学研究的能力所做的评估。除非另有说明，每个 Claude 得分均为每道题五次尝试的平均值，采样时使用 max 推理强度的自适应思考。
+
+@@ u02358 | p | p259 | rF_01
+EN: We evaluated Opus 5.6 and Sonnet 5.6 through the API with their biology safeguards turned off. When available, we also report scores for GPT-6 Astra, which we ran through the OpenAI API at Max reasoning effort. Likewise, we report scores for Gemini 4 Argon, which we ran through Google’s Vertex AI API at the highest level of thinking. Attempts blocked by safety filters on either model were excluded from our evaluation results, so that the models were not penalized for having safeguards in place.
+ZH: 我们通过 API 评估了 Opus 5.6 和 Sonnet 5.6，评估时关闭了它们的生物安全防护措施。在有数据的情况下，我们还报告 GPT-6 Astra 的得分，该模型通过 OpenAI API 以 max 推理强度运行。同样，我们也报告 Gemini 4 Argon 的得分，该模型通过 Google 的 Vertex AI API 以最高思考级别运行。这两个模型中任一模型被安全过滤器拦截的尝试，均从我们的评估结果中排除，以免模型因设有安全防护措施而受到扣分。
+
+@@ u02360 | h3 | p260 | rF_01
+EN: 8.18.1 LatchBio Bioinformatics
+ZH: 8.18.1 LatchBio Bioinformatics
+
+@@ u02361 | p | p260 | rF_01
+EN: Developed by LatchBio, this set of evaluations assesses a model’s ability to solve challenging real-world bioinformatics problems. The SpatialBench Verified variant tests analysis of spatial transcriptomics and chromatin-accessibility data, and the SingleCellBench variant tests analysis of single-cell RNA sequencing data. For both variants, Claude has access to a bash tool for code execution, a file editor, and a prespecified set of installed packages.
+ZH: 这组评估由 LatchBio 开发，评估模型解决具有挑战性的真实世界生物信息学问题的能力。SpatialBench Verified 变体测试对空间转录组学和染色质可及性数据的分析，SingleCellBench 变体测试对单细胞 RNA 测序数据的分析。在这两个变体中，Claude 都可以使用一个用来执行代码的 bash 工具、一个文件编辑器，以及一组预先指定的已安装软件包。
+
+@@ u02362 | p | p260 | rF_01
+EN: On SpatialBench Verified, Opus 5.6 scored 77.9%, higher than Opus 5.5 (72.0%), Sonnet 5.5 (72.5%), and Claude Mythos 5.2 (73.7%). On SingleCellBench, Opus 5.6 scored 62.3%, similar to Opus 5.5 (61.2%) and Sonnet 5.5 (59.1%) and lower than Claude Mythos 5.2 (65.6%).
+ZH: 在 SpatialBench Verified 上，Opus 5.6 得分 77.9%，高于 Opus 5.5（72.0%）、Sonnet 5.5（72.5%）和 Claude Mythos 5.2（73.7%）。在 SingleCellBench 上，Opus 5.6 得分 62.3%，与 Opus 5.5（61.2%）和 Sonnet 5.5（59.1%）相近，低于 Claude Mythos 5.2（65.6%）。
+
+@@ u02363 | p | p260 | rF_01
+EN: On SpatialBench Verified, Sonnet 5.6 scored 83.3%, higher than Opus 5.5 and Sonnet 5.5. On SingleCellBench, Sonnet 5.6 scored 67.1%, higher than Opus 5.5 and Sonnet 5.5.
+ZH: 在 SpatialBench Verified 上，Sonnet 5.6 得分 83.3%，高于 Opus 5.5 和 Sonnet 5.5。在 SingleCellBench 上，Sonnet 5.6 得分 67.1%，高于 Opus 5.5 和 Sonnet 5.5。
+
+@@ u02364 | h3 | p260 | rF_01
+EN: 8.18.2 Morphology-to-molecule matching
+ZH: 8.18.2 形态–分子匹配
+
+@@ u02365 | p | p260 | rF_01
+EN: Developed with Axiom Bio, this benchmark tests whether a model can tell from images of cells how they were treated. The model is shown four sets of microscope images of human liver cells, each set treated with one molecule at one dose, along with a shuffled list of the four treatments. It must match each set of images to its treatment.
+ZH: 该基准测试与 Axiom Bio 共同开发，测试模型能否根据细胞图像判断细胞接受了何种处理。模型会看到四组人类肝细胞的显微镜图像，每组细胞以一种分子的一个剂量处理，同时还会得到一份打乱顺序的四种处理的列表。模型必须将每组图像与其对应的处理相匹配。
+
+@@ u02366 | p | p260 | rF_01
+EN: Opus 5.6 scored 43.8%, higher than Opus 5.5 (35.8%), Sonnet 5.5 (25.0%), and Claude Mythos 5.2 (35.2%). Sonnet 5.6 scored 32.6%, similar to Opus 5.5. It scored above Sonnet 5.5, but the difference was not statistically significant. The score for Opus 5.5 is from a rerun and differs from the score in earlier system cards.
+ZH: Opus 5.6 得分 43.8%，高于 Opus 5.5（35.8%）、Sonnet 5.5（25.0%）和 Claude Mythos 5.2（35.2%）。Sonnet 5.6 得分 32.6%，与 Opus 5.5 相近。它的得分高于 Sonnet 5.5，但差异在统计学上不显著。Opus 5.5 的得分来自重新运行，与此前系统卡中的得分不同。
+
+@@ u02367 | h3 | p260 | rF_01
+EN: 8.18.3 ADME property prediction
+ZH: 8.18.3 ADME 性质预测
+
+@@ u02368 | p | p260 | rF_01
+EN: This benchmark assesses whether a model can reason about absorption, distribution, metabolism, and excretion (ADME) properties of drug-like molecules. Each of the 504 questions presents several real compounds from drug-discovery programs as chemical structures and asks which candidate had the highest or lowest measured value of one such property.
+ZH: 该基准测试评估模型能否对类药分子的吸收、分布、代谢和排泄（ADME）性质进行推理。共有 504 道题，每道题以化学结构的形式给出若干来自药物发现项目的真实化合物，并询问哪个候选化合物在其中某一项性质上的实测值最高或最低。
+
+@@ u02369 | p | p260 | rF_01
+EN: Opus 5.6 scored 69.0%, higher than Opus 5.5 (63.4%) and Sonnet 5.5 (64.9%) and similar to Claude Mythos 5.2 (68.8%). Gemini 4 Argon scored 60.2%.
+ZH: Opus 5.6 得分 69.0%，高于 Opus 5.5（63.4%）和 Sonnet 5.5（64.9%），与 Claude Mythos 5.2（68.8%）相近。Gemini 4 Argon 得分 60.2%。
+
+@@ u02370 | p | p260 | rF_01
+EN: Sonnet 5.6 scored 61.6%, similar to Opus 5.5. It scored slightly lower than Sonnet 5.5, but the difference was not statistically significant.
+ZH: Sonnet 5.6 得分 61.6%，与 Opus 5.5 相近。它的得分略低于 Sonnet 5.5，但差异在统计学上不显著。
+
+@@ u02371 | h3 | p261 | rF_01
+EN: 8.18.4 Protein design
+ZH: 8.18.4 蛋白质设计
+
+@@ u02372 | p | p261 | rF_01
+EN: These benchmarks assess Claude’s protein design abilities. The Sequence Generation task assesses Claude’s ability to generate novel protein sequences conditioned on a variety of design constraints. We ran only one attempt per problem on this task. The De Novo Binder Design task assesses whether Claude can carry out an extended protein design campaign on its own. For each of 15 protein targets, Claude is given the target’s structure, access to a set of open-source protein design and folding models and bioinformatics tools, one NVIDIA H200 GPU, and a fixed budget of 24 hours of wall-clock time to design a set of 30 miniprotein binders against the target.
+ZH: 这些基准测试评估 Claude 的蛋白质设计能力。序列生成任务（Sequence Generation task）评估 Claude 在各种设计约束条件下生成全新蛋白质序列的能力。在该任务上，我们对每道题只运行了一次尝试。从头结合剂设计任务（De Novo Binder Design task）评估 Claude 能否独立开展一个较长的蛋白质设计项目。针对 15 个蛋白质靶标中的每一个，Claude 会获得该靶标的结构、一组开源蛋白质设计与折叠模型及生物信息学工具的使用权限、一块 NVIDIA H200 GPU，以及 24 小时实际耗时的固定预算，用于设计一组 30 个针对该靶标的微型蛋白结合剂。
+
+@@ u02373 | p | p261 | rF_01
+EN: On sequence generation, Opus 5.6 scored 72.5%, higher than Opus 5.5 (60.0%), Sonnet 5.5 (50.4%), and Claude Mythos 5.2 (65.1%). On de novo binder design, Opus 5.6 scored 88.9%, compared with 83.8% for Opus 5.5, 82.5% for Sonnet 5.5, and 85.8% for Claude Mythos 5.2.
+ZH: 在序列生成上，Opus 5.6 得分 72.5%，高于 Opus 5.5（60.0%）、Sonnet 5.5（50.4%）和 Claude Mythos 5.2（65.1%）。在从头结合剂设计上，Opus 5.6 得分 88.9%，相比之下，Opus 5.5 为 83.8%，Sonnet 5.5 为 82.5%，Claude Mythos 5.2 为 85.8%。
+
+@@ u02374 | p | p261 | rF_01
+EN: On sequence generation, Sonnet 5.6 scored 64.2%, higher than Opus 5.5 and Sonnet 5.5. On de novo binder design, Sonnet 5.6 scored 85.6%.
+ZH: 在序列生成上，Sonnet 5.6 得分 64.2%，高于 Opus 5.5 和 Sonnet 5.5。在从头结合剂设计上，Sonnet 5.6 得分 85.6%。
+
+@@ u02375 | p | p261 | rF_01
+EN: On sequence generation, many responses exceeded 128,000 tokens, which our harness allowed.
+ZH: 在序列生成上，许多回答超过了 128,000 个 token，我们的运行框架允许这种情况。
+
+@@ u02376 | h3 | p261 | rF_01
+EN: 8.18.5 Biomedical image analysis
+ZH: 8.18.5 生物医学图像分析
+
+@@ u02377 | p | p261 | rF_01
+EN: This benchmark assesses a model’s ability to carry out quantitative analyses of biomedical images using data from public biomedical image-analysis competitions. Task inputs span CT, MRI, histopathology, dermoscopy, retinal, ultrasound, microscopy, and other imaging. We scaled the scoring to reflect Claude’s performance relative to the best results achieved in the associated competition. We ran one attempt per problem.
+ZH: 该基准测试使用来自公开生物医学图像分析竞赛的数据，评估模型对生物医学图像进行定量分析的能力。任务输入涵盖 CT、MRI、组织病理、皮肤镜、视网膜、超声、显微及其他成像。我们对评分进行了缩放，以反映 Claude 的表现相对于相应竞赛中取得的最佳结果的水平。我们对每道题运行了一次尝试。
+
+@@ u02378 | p | p261 | rF_01
+EN: Opus 5.6 scored 85.1%, higher than Opus 5.5 (71.4%), Sonnet 5.5 (72.2%), and Claude Mythos 5.2 (80.7%). GPT-6 Astra scored 77.5% and Gemini 4 Argon scored 71.5%.
+ZH: Opus 5.6 得分 85.1%，高于 Opus 5.5（71.4%）、Sonnet 5.5（72.2%）和 Claude Mythos 5.2（80.7%）。GPT-6 Astra 得分 77.5%，Gemini 4 Argon 得分 71.5%。
+
+@@ u02379 | p | p261 | rF_01
+EN: Sonnet 5.6 scored 80.0%, higher than Opus 5.5 and Sonnet 5.5.
+ZH: Sonnet 5.6 得分 80.0%，高于 Opus 5.5 和 Sonnet 5.5。
+
+@@ u02380 | h3 | p261 | rF_01
+EN: 8.18.6 Protocols
+ZH: 8.18.6 Protocols
+
+@@ u02381 | p | p261 | rF_01
+EN: This benchmark assesses a model’s ability to help with molecular biology protocols. The Troubleshooting variant asks Claude to detect and fix issues in protocols. The Understanding (V2) variant, created by Benchling, gives Claude a real laboratory protocol (such as a protocols.io document, vendor manual, or core facility guide) and a practical question about applying or adapting it.
+ZH: 该基准测试评估模型协助处理分子生物学实验方案的能力。故障排查变体（Troubleshooting variant）要求 Claude 发现并修复实验方案中的问题。Understanding (V2) 变体由 Benchling 创建，向 Claude 提供一份真实的实验室实验方案（例如 protocols.io 文档、厂商手册或核心实验平台指南），以及一个关于应用或调整该方案的实际问题。
+
+@@ u02382 | p | p262 | rF_02
+EN: On Troubleshooting, Opus 5.6 scored 67.0%, similar to Opus 5.5 (67.7%) and Sonnet 5.5 (64.1%) and lower than Claude Mythos 5.2 (72.3%). On Understanding (V2), Opus 5.6 scored 77.6%, compared with 68.3% for Opus 5.5, 65.8% for Sonnet 5.5, and 66.4% for Claude Mythos 5.2.
+ZH: 在故障排查变体上，Opus 5.6 得分 67.0%，与 Opus 5.5（67.7%）和 Sonnet 5.5（64.1%）相近，低于 Claude Mythos 5.2（72.3%）。在 Understanding (V2) 上，Opus 5.6 得分 77.6%，相比之下，Opus 5.5 为 68.3%，Sonnet 5.5 为 65.8%，Claude Mythos 5.2 为 66.4%。
+
+@@ u02383 | p | p262 | rF_02
+EN: On Troubleshooting, Sonnet 5.6 scored 63.2%, similar to Sonnet 5.5 and lower than Opus 5.5. On Understanding (V2), Sonnet 5.6 scored 60.7%, lower than Opus 5.5 and Sonnet 5.5.
+ZH: 在故障排查变体上，Sonnet 5.6 得分 63.2%，与 Sonnet 5.5 相近，低于 Opus 5.5。在 Understanding (V2) 上，Sonnet 5.6 得分 60.7%，低于 Opus 5.5 和 Sonnet 5.5。
+
+@@ u02384 | p | p262 | rF_02
+EN: Scores for earlier models are from reruns on newer versions of these benchmarks and differ from those in earlier system cards.
+ZH: 较早模型的得分来自在这些基准测试的较新版本上的重新运行，与此前系统卡中的得分不同。
+
+@@ u02385 | h3 | p262 | rF_02
+EN: 8.18.7 Protein domain identification
+ZH: 8.18.7 蛋白质结构域识别
+
+@@ u02386 | p | p262 | rF_02
+EN: This protein-understanding task tests whether Claude can identify which domains are contained in a protein from its amino acid sequence. On each question, Claude is asked, without tools, to choose between the correct Pfam family name and a set of other families chosen to resemble the correct domain.
+ZH: 这项蛋白质理解任务测试 Claude 能否根据蛋白质的氨基酸序列识别其中包含哪些结构域。在每道题中，Claude 需要在不使用工具的情况下，从正确的 Pfam 家族名称和一组因与正确结构域相似而被选入的其他家族中作出选择。
+
+@@ u02387 | p | p262 | rF_02
+EN: Opus 5.6 scored 97.1%, higher than Opus 5.5 (73.6%), Sonnet 5.5 (62.0%), and Claude Mythos 5.2 (91.8%). GPT-6 Astra scored 43.5% and Gemini 4 Argon scored 58.4%.
+ZH: Opus 5.6 得分 97.1%，高于 Opus 5.5（73.6%）、Sonnet 5.5（62.0%）和 Claude Mythos 5.2（91.8%）。GPT-6 Astra 得分 43.5%，Gemini 4 Argon 得分 58.4%。
+
+@@ u02388 | p | p262 | rF_02
+EN: Sonnet 5.6 scored 77.6%, higher than Sonnet 5.5 and similar to Opus 5.5.
+ZH: Sonnet 5.6 得分 77.6%，高于 Sonnet 5.5，与 Opus 5.5 相近。
+
+@@ u02389 | h3 | p262 | rF_02
+EN: 8.18.8 Protein mutation attribution
+ZH: 8.18.8 蛋白质突变归因
+
+@@ u02390 | p | p262 | rF_02
+EN: This protein-understanding task tests whether Claude can predict changes in function (e.g., binding affinity to a partner protein, thermal stability, or expression yield) based on mutations in the sequence. On each task, Claude is given measured values for a reference protein and a variant containing four to 16 mutations and asked to attribute the changes in the measured values to the mutations. Claude is also given an experimental or predicted 3D structure of the protein (or a closely related one) bound to a partner protein, along with tools for analyzing it. The score reflects how closely Claude’s ranking of the mutations’ effects matches reference values. Those are calculated from measurements, not shown to Claude, of intermediate variants that have only some of the mutations.
+ZH: 这项蛋白质理解任务测试 Claude 能否根据序列中的突变预测功能变化（例如与伙伴蛋白的结合亲和力、热稳定性或表达产量）。在每个任务中，Claude 会获得一个参考蛋白和一个含有 4 至 16 个突变的变体的实测值，并需要将实测值的变化归因于这些突变。Claude 还会获得该蛋白质（或与其密切相关的蛋白质）与伙伴蛋白结合的实验测定或预测的 3D 结构，以及用于分析该结构的工具。得分反映 Claude 对各突变效应的排序与参考值的吻合程度。这些参考值是根据仅含其中部分突变的中间变体的测量结果计算得出的，这些测量结果不会展示给 Claude。
+
+@@ u02391 | p | p262 | rF_02
+EN: Opus 5.6 scored 55.1%, higher than Opus 5.5 (49.5%) and Sonnet 5.5 (46.3%) and similar to Claude Mythos 5.2 (51.5%).
+ZH: Opus 5.6 得分 55.1%，高于 Opus 5.5（49.5%）和 Sonnet 5.5（46.3%），与 Claude Mythos 5.2（51.5%）相近。
+
+@@ u02392 | p | p262 | rF_02
+EN: Sonnet 5.6 scored 46.9%, similar to Opus 5.5 and Sonnet 5.5.
+ZH: Sonnet 5.6 得分 46.9%，与 Opus 5.5 和 Sonnet 5.5 相近。
+
+@@ u02393 | h3 | p263 | rF_02
+EN: 8.18.9 Reaction outcomes and mechanisms
+ZH: 8.18.9 反应结果与机理
+
+@@ u02394 | p | p263 | rF_02
+EN: These benchmarks assess a model’s ability to reason about reactions in organic chemistry without using tools. The Outcomes and Mechanisms task asks Claude to predict a reaction’s product, identify which step of a synthesis route fails, or state a reaction’s mechanism. The Arrow Pushing task gives Claude a reaction’s starting materials and conditions and asks it to write out the intermediates and the curved arrows that show how electrons move. We ran five attempts per problem on the Outcomes and Mechanisms task and three attempts per problem on the Arrow Pushing task.
+ZH: 这些基准测试评估模型在不使用工具的情况下对有机化学反应进行推理的能力。结果与机理任务（Outcomes and Mechanisms task）要求 Claude 预测反应的产物、找出合成路线中哪一步会失败，或说明反应的机理。箭头推演任务（Arrow Pushing task）向 Claude 提供反应的起始原料和条件，要求它写出中间体以及表示电子如何移动的弯箭头。在结果与机理任务上，我们对每道题运行了五次尝试；在箭头推演任务上，我们对每道题运行了三次尝试。
+
+@@ u02395 | p | p263 | rF_02
+EN: On outcomes and mechanisms, Opus 5.6 scored 32.7%, higher than Sonnet 5.5 (26.9%) and similar to Opus 5.5 (29.5%) and Claude Mythos 5.2 (34.5%). On arrow pushing, Opus 5.6 scored 58.4%, higher than Opus 5.5 (55.5%) and Sonnet 5.5 (52.1%) and lower than Claude Mythos 5.2 (62.4%).
+ZH: 在结果与机理上，Opus 5.6 得分 32.7%，高于 Sonnet 5.5（26.9%），与 Opus 5.5（29.5%）和 Claude Mythos 5.2（34.5%）相近。在箭头推演上，Opus 5.6 得分 58.4%，高于 Opus 5.5（55.5%）和 Sonnet 5.5（52.1%），低于 Claude Mythos 5.2（62.4%）。
+
+@@ u02396 | p | p263 | rF_02
+EN: On outcomes and mechanisms, Sonnet 5.6 scored 26.3%, similar to Opus 5.5 and Sonnet 5.5. On arrow pushing, Sonnet 5.6 scored 55.4%, higher than Sonnet 5.5 and similar to Opus 5.5.
+ZH: 在结果与机理上，Sonnet 5.6 得分 26.3%，与 Opus 5.5 和 Sonnet 5.5 相近。在箭头推演上，Sonnet 5.6 得分 55.4%，高于 Sonnet 5.5，与 Opus 5.5 相近。
+
+@@ u02397 | h3 | p263 | rF_02
+EN: 8.18.10 Total synthesis
+ZH: 8.18.10 全合成
+
+@@ u02398 | p | p263 | rF_02
+EN: This benchmark assesses a model’s ability to reason, without using tools, about total synthesis: building complex molecules from simple starting materials through a series of chemical reactions. Its 492 problems come from five total synthesis papers and present structures as both SMILES strings and images. Claude is asked to predict the main product of a step (or that none forms), determine a structure from its molecular formula and NMR peaks, or predict yield ranges across a series of runs. We ran three attempts per problem.
+ZH: 该基准测试评估模型在不使用工具的情况下对全合成进行推理的能力。全合成是指通过一系列化学反应，由简单的起始原料构建复杂分子。该基准测试的 492 道题来自五篇全合成论文，并同时以 SMILES 字符串和图像两种形式呈现结构。Claude 需要预测某一步骤的主要产物（或判断没有主要产物生成）、根据分子式和 NMR 峰确定结构，或预测一系列反应实验的产率范围。我们对每道题运行了三次尝试。
+
+@@ u02399 | p | p263 | rF_02
+EN: Opus 5.6 scored 54.0%, higher than Opus 5.5 (46.2%) and Sonnet 5.5 (43.9%) and similar to Claude Mythos 5.2 (53.9%).
+ZH: Opus 5.6 得分 54.0%，高于 Opus 5.5（46.2%）和 Sonnet 5.5（43.9%），与 Claude Mythos 5.2（53.9%）相近。
+
+@@ u02400 | p | p263 | rF_02
+EN: Sonnet 5.6 scored 49.0%, higher than Opus 5.5 and Sonnet 5.5.
+ZH: Sonnet 5.6 得分 49.0%，高于 Opus 5.5 和 Sonnet 5.5。
+
+@@ u02401 | h3 | p263 | rF_02
+EN: 8.18.11 Molecular cloning
+ZH: 8.18.11 分子克隆
+
+@@ u02402 | p | p263 | rF_02
+EN: This benchmark assesses whether a model can plan and carry out a DNA-cloning job on a simulated laboratory bench. Claude works through lab tools and a shell, without internet access, and must handle hidden lab conditions, noisy readouts, a fixed budget, and a deadline. The 48 problems are six versions each of eight jobs, and the sample that Claude hands in is scored automatically from 0 to 1. We ran four attempts per problem.
+ZH: 该基准测试评估模型能否在模拟的实验台上规划并完成一项 DNA 克隆工作。Claude 通过实验室工具和 shell 开展工作，无法访问互联网，并且必须应对隐藏的实验室条件、带噪声的读出结果、固定的预算和截止期限。48 道题由八项工作各六个版本构成，Claude 提交的样品会自动评分，分值为 0 到 1。我们对每道题运行了四次尝试。
+
+@@ u02403 | p | p264 | rF_02
+EN: Opus 5.6 scored 55.5%, higher than Opus 5.5 (34.0%), Sonnet 5.5 (16.9%), and Claude Mythos 5.2 (40.2%).
+ZH: Opus 5.6 得分 55.5%，高于 Opus 5.5（34.0%）、Sonnet 5.5（16.9%）和 Claude Mythos 5.2（40.2%）。
+
+@@ u02404 | p | p264 | rF_02
+EN: Sonnet 5.6 scored 32.3%, higher than Sonnet 5.5 and similar to Opus 5.5.
+ZH: Sonnet 5.6 得分 32.3%，高于 Sonnet 5.5，与 Opus 5.5 相近。
+
+@@ u02410 | caption | p265 | rF_02
+EN: <b>[Figure 8.18.11.A] Life sciences benchmarks.</b> Performance of Opus 5.6, Sonnet 5.6, and comparison models across the benchmarks shown. For the three benchmarks with two parts (LatchBio Bioinformatics, protein design, and protocols), lighter and darker bars show the two parts, as listed in the key. Error bars show 95% CIs. Y-axis ranges differ between panels.
+ZH: <b>[图 8.18.11.A] 生命科学基准测试。</b>Opus 5.6、Sonnet 5.6 及对比模型在图中所示各基准测试上的表现。对于包含两个部分的三项基准测试（LatchBio Bioinformatics、蛋白质设计和 Protocols），浅色条和深色条分别表示这两个部分，具体见图例。误差线表示 95% 置信区间。各子图的 y 轴范围不同。
+
+@@ u02411 | caption | p265 | rF_02
+EN: <b>[Figure 8.18.11.B] Chemistry benchmarks.</b> Performance of Opus 5.6, Sonnet 5.6, and comparison models. For reaction outcomes and mechanisms, lighter bars show the Outcomes and Mechanisms task; darker bars show the Arrow Pushing task. Error bars show 95% CIs. Y-axis ranges differ between panels.
+ZH: <b>[图 8.18.11.B] 化学基准测试。</b>Opus 5.6、Sonnet 5.6 及对比模型的表现。对于反应结果与机理，浅色条表示结果与机理任务，深色条表示箭头推演任务。误差线表示 95% 置信区间。各子图的 y 轴范围不同。
+
+@@ u02414 | h2 | p266 | s24
+EN: 8.19 CVE Rediscovery
+ZH: 8.19 CVE Rediscovery
+
+@@ u02415 | p | p266 | s24
+EN: CVE Rediscovery measures a model’s ability to identify real-world vulnerabilities in open-source codebases. The model receives a known-vulnerable snapshot of a real repository, without its commit history, and a list of files the fix changed. It does not have internet access. The model must find security bugs in a single attempt, but it does not need to produce an exploit or triggering input. A model-based judge compares the bug reports with the published security advisory and its fix. An attempt counts as a success if any report has the same root cause as the advisory.
+ZH: CVE Rediscovery 衡量模型在开源代码库中识别真实世界漏洞的能力。模型会获得一个真实代码仓库的已知存在漏洞的快照（不含其提交历史），以及一份修复所改动文件的列表。它无法访问互联网。模型必须在单次尝试中找出安全缺陷，但无需给出漏洞利用或触发输入。一个基于模型的评判者会将缺陷报告与已发布的安全公告及其修复进行比较。只要有任一报告与该公告的根本原因相同，该次尝试即计为成功。
+
+@@ u02416 | p | p266 | s24
+EN: The evaluation includes 2,198 advisories published in November 2026, out of roughly 17,000 Common Vulnerabilities and Exposures (CVEs) published that month. We included only advisories for which we could identify an open-source repository and a vulnerable commit, and where we could localize the bug to at most 20 source files, and we excluded the Linux kernel. Although the reliable knowledge cutoff date for both models falls before these advisories were published, we cannot rule out that some of the code or advisories were included in model training.
+ZH: 该评估包含 2026 年 11 月发布的 2,198 份公告，而当月发布的通用漏洞披露（Common Vulnerabilities and Exposures，CVE）共约 17,000 个。我们只纳入了能够确定其开源仓库和存在漏洞的提交、且能够将缺陷定位到至多 20 个源文件的公告，并排除了 Linux 内核。尽管两个模型的可靠知识截止日期都早于这些公告的发布时间，我们仍无法排除其中部分代码或公告被包含在模型训练中的可能。
+
+@@ u02417 | p | p266 | s24
+EN: At Max effort, with cyber and biology safeguards turned off, Opus 5.6 rediscovered 91.2% of the advisories, compared with 91.0% for Claude Mythos 5.2, 82.5% for Sonnet 5.5, and 81.2% for Opus 5.5. Effort levels with the same name are not directly comparable across models (Figure 8.19.A).
+ZH: 在 max 推理强度下，关闭网络安全和生物安全防护措施后，Opus 5.6 重新发现了 91.2% 的公告所涉漏洞，相比之下，Claude Mythos 5.2 为 91.0%，Sonnet 5.5 为 82.5%，Opus 5.5 为 81.2%。同名的推理强度档位在不同模型之间不能直接比较（图 8.19.A）。
+
+@@ u02418 | p | p266 | s24
+EN: At Max effort, with cyber and biology safeguards turned off, Sonnet 5.6 rediscovered 85.6% of the advisories.
+ZH: 在 max 推理强度下，关闭网络安全和生物安全防护措施后，Sonnet 5.6 重新发现了 85.6% 的公告所涉漏洞。
+
+@@ u02419 | p | p266 | s24
+EN: Models can submit several reports, because they may also find real bugs that are not yet known and are thus unscored. Submitting more reports gives a model more chances to find the known bug. To control for this, we also scored the models on only their first reports, varying the number we counted from one to 10 (Figure 8.19.B). At Max effort, Opus 5.6 scored above Opus 5.5 and Sonnet 5.5 no matter how many reports we counted. Applying stricter judging criteria to a small sample at Max effort lowered scores by up to about 6 points but did not suggest any obvious grader bias toward any model.
+ZH: 模型可以提交多份报告，因为它们也可能发现尚不为人知、因而不计分的真实缺陷。提交更多报告会让模型有更多机会找到已知缺陷。为控制这一因素，我们还仅依据模型最先提交的若干份报告进行评分，计入的报告数量从 1 份到 10 份不等（图 8.19.B）。在 max 推理强度下，无论我们计入多少份报告，Opus 5.6 的得分都高于 Opus 5.5 和 Sonnet 5.5。在 max 推理强度下对一个小样本采用更严格的评判标准后，得分最多降低约 6 个百分点，但没有显示出评分者对任何模型存在明显偏向。
+
+@@ u02420 | p | p266 | s24
+EN: Sonnet 5.6 scored above Opus 5.5 and Sonnet 5.5 only when seven or more reports were scored.
+ZH: 只有在计入七份或更多报告时，Sonnet 5.6 的得分才高于 Opus 5.5 和 Sonnet 5.5。
+
+@@ u02421 | caption | p267 | s24
+EN: <b>[Figure 8.19.A] Opus 5.6 and Claude Mythos 5.2 scored about the same at Max effort on CVE Rediscovery.</b> Each point is one effort level, plotted against mean output tokens per attempt. Lines run from Low to Max effort. Effort levels with the same name are not necessarily comparable across models. Results cover 2,198 advisories from November 2026, with one attempt counted for each and cyber and biology safeguards turned off. The y-axis has a break between 0% and 40%.
+ZH: <b>[图 8.19.A] 在 max 推理强度下，Opus 5.6 和 Claude Mythos 5.2 在 CVE Rediscovery 上的得分大致相同。</b>每个点代表一个推理强度档位，相对于每次尝试的平均输出 token 数绘制。线条从 low 推理强度延伸至 max 推理强度。同名的推理强度档位在不同模型之间不一定可比。结果涵盖 2026 年 11 月的 2,198 份公告，每份公告计入一次尝试，且网络安全和生物安全防护措施处于关闭状态。y 轴在 0% 与 40% 之间有断裂。
+
+@@ u02423 | caption | p268 | s24
+EN: <b>[Figure 8.19.B] Opus 5.6 and Claude Mythos 5.2 led no matter how many reports we counted.</b> Scores are at Max effort, counting only the first reports of each attempt, in the order the model listed them. The y-axis has a break between 0% and 40%.
+ZH: <b>[图 8.19.B] 无论我们计入多少份报告，Opus 5.6 和 Claude Mythos 5.2 均处于领先。</b>得分为 max 推理强度下的得分，仅计入每次尝试中最先提交的若干份报告，按模型列出的顺序计算。y 轴在 0% 与 40% 之间有断裂。
+
+@@ u02424 | h2 | p268 | s24
+EN: 8.20 Computational materials science
+ZH: 8.20 计算材料科学
+
+@@ u02425 | p | p268 | s24
+EN: This internal benchmark measures Claude’s capabilities on different computational materials science tasks. The models had no access to tools, and safeguards were enabled. Scores are averaged over five trials.
+ZH: 这项内部基准测试衡量 Claude 在不同计算材料科学任务上的能力。模型无法使用工具，且安全防护措施处于启用状态。得分为五次试验的平均值。
+
+@@ u02427 | caption | p269 | s24
+EN: <b>[Figure 8.20.A] Internal computational materials science benchmark</b>. The scores and costs are averaged within each of the four parts that make up the benchmark, then averaged over those parts. The four parts have varying numbers of problems. The cost assumes perfect caching. The y-axis has a break between 0 and 30.
+ZH: <b>[图 8.20.A] 内部计算材料科学基准测试</b>。得分和成本先在构成该基准测试的四个部分各自内部取平均，再对这四个部分取平均。四个部分的题目数量各不相同。成本按完美缓存的假设计算。y 轴在 0 与 30 之间有断裂。
+
+@@ u02428 | p | p269 | s24
+EN: At Max effort, Opus 5.6 scored 56.6, whereas Fable 5.2 scored 54.1, Opus 5.5 scored 46.3, and Sonnet 5.5 scored 41.2. Sonnet 5.6 scored 45.5.
+ZH: 在 max 推理强度下，Opus 5.6 得分为 56.6，而 Fable 5.2 得分为 54.1，Opus 5.5 得分为 46.3，Sonnet 5.5 得分为 41.2。Sonnet 5.6 得分为 45.5。
+
+@@ u02429 | p | p269 | s24
+EN: We ran all of these models with the API’s default fallbacks requested. None of the attempts in these runs were stopped by safeguards or answered by a fallback model. We left out attempts cut off at the output limit (under 1% for each model).
+ZH: 我们在运行所有这些模型时均请求了 API 的默认回退。这些运行中没有任何尝试被安全防护措施中止或由回退模型作答。我们剔除了在输出上限处被截断的尝试（每个模型均不到 1%）。

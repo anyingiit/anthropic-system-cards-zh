@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00315	medium	terminology	化学和生物制剂	化学与生物战剂	“生物制剂” normally means therapeutic biologics in Chinese; here it means harmful agents
+u00318	medium	terminology	值得注意的能力的基准；值得注意	显著能力基准；视为显著	stacked 的; one natural fixed term for the whole section
+u00319	low	readability	表现有好有坏	表现好坏参半	same wording as u00015 for “mixed”
+u00325	low	consistency	误差线显示	误差线表示	same wording as the finished captions

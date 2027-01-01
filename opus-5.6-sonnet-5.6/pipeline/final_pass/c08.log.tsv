@@ -1,0 +1,22 @@
+u02113	consistency	system card gloss casing → System Card, as in the other chapters
+u02116	gloss-added	AI R&D Risk Update, placed after the link text
+u02116	gloss-added	confidence interval，CI (English was missing)
+u02143	consistency	"--bare mode" moved before the harness gloss so two brackets no longer adjoin
+u02146	consistency	benchmark → 基准测试
+u02185	gloss-added	large language model，LLM (English was missing)
+u02199	consistency	soft F1 score → 软 F1 得分
+u02205	consistency	biology safeguards → 生物安全
+u02238	gloss-added	computer use
+u02244	consistency	leaked → 泄露
+u02247	consistency	mean cost per task → 平均每任务成本
+u02306	consistency	token counts → token 计数
+u02311	consistency	blocked → 拦截
+u02313	consistency	developers → 开发者
+u02321	gloss-added	LLM judge
+u02337	consistency	developers → 开发者 (2x)
+u02350	consistency	blocked → 拦截
+u02355	consistency	blocked → 拦截
+u02381	gloss-added	Understanding (V2) variant → 理解（V2）变体, parallel to the Troubleshooting variant; the bare name Understanding (V2) stays English later
+u02421	consistency	y-axis break wording 与 → 和
+u02423	consistency	y-axis break wording 与 → 和
+u02427	consistency	y-axis break wording 与 → 和

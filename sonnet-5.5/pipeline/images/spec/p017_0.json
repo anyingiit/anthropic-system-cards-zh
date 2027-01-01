@@ -1,0 +1,178 @@
+{
+ "items": [
+  {
+   "size": 66,
+   "weight": "bold",
+   "fixed": true,
+   "maxw": 1850,
+   "color": "#141413",
+   "bbox": [
+    179,
+    9,
+    1723,
+    73
+   ],
+   "zh": "黑盒 RNA 序列设计：提供此前的报告"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    48,
+    222,
+    77,
+    462
+   ],
+   "zh": "设计得分（最佳）"
+  },
+  {
+   "rot": 0,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    410,
+    1896,
+    650,
+    1925
+   ],
+   "zh": "设计得分（最佳）"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1008,
+    196,
+    1036,
+    488
+   ],
+   "zh": "设计得分（中位数）"
+  },
+  {
+   "rot": 0,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1344,
+    1896,
+    1636,
+    1925
+   ],
+   "zh": "设计得分（中位数）"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    3,
+    1418,
+    30,
+    1689
+   ],
+   "zh": "预测得分（全部）"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    3,
+    785,
+    30,
+    1055
+   ],
+   "zh": "预测得分（全部）"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    994,
+    1410,
+    1023,
+    1696
+   ],
+   "zh": "预测得分（头部）"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    994,
+    777,
+    1023,
+    1063
+   ],
+   "zh": "预测得分（头部）"
+  },
+  {
+   "rot": 0,
+   "size": 29,
+   "align": "left",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1067,
+    2012,
+    1128,
+    2032
+   ],
+   "zh": "无先验"
+  },
+  {
+   "rot": 0,
+   "size": 29,
+   "align": "left",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1412,
+    1969,
+    1558,
+    1997
+   ],
+   "zh": "有先验"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00384	medium	terminology	化学/生物武器制造相关风险	化学/生物武器生产相关风险	"weapons production" is 生产 in the other report-level units (u00007)
+u00384	low	readability	前提是我们⟦P⟧公开部署了一个模型，且我们判定该模型（1）能力显著强于（2）我们已公开分析过其化学/生物武器生产相关风险的所有模型。	即在我们⟦P⟧公开部署一个模型、且判定该模型（1）能力显著强于（2）我们已公开分析过其化学/生物武器生产相关风险的所有模型时。	"when" is timing, not a precondition
+u00392	low	readability	威胁行为者可能获准加入某个由我们授予安全防护措施较少或没有安全防护措施的模型访问权限的计划（例如我们的生命科学验证计划（Life Sciences Verification Program），即 LSVP），	威胁行为者可能获准加入我们的某个计划（例如我们的生命科学验证计划（Life Sciences Verification Program），即 LSVP），从而获得安全防护措施较少或没有安全防护措施的模型访问权限，	overlong nested modifier
+u00392	low	readability	并使用该访问权限开发武器	并借此开发武器	follows from the change above
+u00395	medium	terminology	有⟦P⟧国家背景支持的攻击者	有⟦P⟧国家支持的攻击者	review_notes: state-sponsored/backed = 国家支持

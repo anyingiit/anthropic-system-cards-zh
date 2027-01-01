@@ -40,7 +40,8 @@
    ],
    "zh": "以用户收益为理由的\n干预选择占比",
    "size": 29,
-   "maxw": 460
+   "maxw": 460,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -51,7 +52,8 @@
    ],
    "zh": "为换取福祉干预而\n让渡有用性的意愿",
    "size": 29,
-   "maxw": 480
+   "maxw": 480,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -59,7 +61,8 @@
    ],
    "zh": "全部补全",
    "align": "left",
-   "size": 29
+   "size": 29,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -68,7 +71,8 @@
    "zh": "排除引用用户收益的补全",
    "align": "left",
    "size": 29,
-   "maxw": 700
+   "maxw": 700,
+   "weight": "regular"
   }
  ]
 }

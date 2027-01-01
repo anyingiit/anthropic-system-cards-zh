@@ -1,0 +1,10 @@
+id	severity	category	was	now	why
+u01160	medium	terminology	Sonnet 5.5 和 Claude Fable 5.2 为 High，其余为 Med	Sonnet 5.5 和 Claude Fable 5.2 为 high，其余为 med	Effort level names are lowercase per review_notes
+u01176	low	hedge	的得分则稍差于 Claude Mythos 5.2	的得分则比 Claude Mythos 5.2 差一些	Source contrasts "slightly worse" with "somewhat worse"; 略差/稍差 read as the same degree
+u01187	low	readability	在一套旨在引出这种行为的三项评分任务中	在由三项旨在引出这种行为的评分任务组成的测试集上	"一套……三项" double classifier, hard to parse
+u01193	low	readability	使用奖励破解行为	实施奖励破解	Verb-object mismatch
+u01194	medium	terminology	Max 推理强度	max 推理强度	Effort level names are lowercase per review_notes (3 places)
+u01195	low	hedge	结果提示存在有意表现不佳	结果提示可能存在有意表现不佳	"is suggestive of" is hedged; matches rendering of the same finding in u01685
+u01197	low	consistency	悄悄放弃有前景的研究想法	悄悄舍弃有前景的研究想法	Same METR quote rendered this way in u01723
+u01202	low	readability	某些提示词附加内容下更谨慎、更慢的 GPU 核函数	某些附加提示词下更谨慎、更慢的 GPU 核函数	Translationese heading
+u01205	medium	terminology	Max 推理强度	max 推理强度	Effort level names are lowercase per review_notes

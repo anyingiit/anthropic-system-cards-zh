@@ -18,22 +18,27 @@
    ],
    "rot": 90,
    "zh": "对话占比（%）",
-   "size": 24,
-   "pad": 1
+   "size": 28,
+   "pad": 1,
+   "weight": "regular",
+   "maxw": 300,
+   "fixed": true
   },
   {
    "ids": [
     29
    ],
    "zh": "中性",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     34
    ],
    "zh": "中性",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -44,42 +49,48 @@
    ],
    "zh": "强烈",
    "size": 27,
-   "pad": 6
+   "pad": 6,
+   "weight": "regular"
   },
   {
    "ids": [
     37
    ],
    "zh": "负面",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     28
    ],
    "zh": "轻度",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     38
    ],
    "zh": "负面",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     30
    ],
    "zh": "轻度",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     39
    ],
    "zh": "正面",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -90,14 +101,16 @@
    ],
    "zh": "强烈",
    "size": 27,
-   "pad": 6
+   "pad": 6,
+   "weight": "regular"
   },
   {
    "ids": [
     40
    ],
    "zh": "正面",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -108,42 +121,48 @@
    ],
    "zh": "强烈",
    "size": 27,
-   "pad": 6
+   "pad": 6,
+   "weight": "regular"
   },
   {
    "ids": [
     41
    ],
    "zh": "负面",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     33
    ],
    "zh": "轻度",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     42
    ],
    "zh": "负面",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     35
    ],
    "zh": "轻度",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     43
    ],
    "zh": "正面",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -154,14 +173,16 @@
    ],
    "zh": "强烈",
    "size": 27,
-   "pad": 6
+   "pad": 6,
+   "weight": "regular"
   },
   {
    "ids": [
     44
    ],
    "zh": "正面",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   }
  ]
 }

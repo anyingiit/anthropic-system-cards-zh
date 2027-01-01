@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00619	medium	consistency	5.2 与 Claude Mythos 5.2 系统卡	5.2 和 Claude Mythos 5.2 系统卡	same card title as in u00608; one connector within the stretch
+u00647	medium	terminology	<b>粗体</b>表示最高	<b>加粗</b>表示最高	glossary: Bold indicates the highest rate → 加粗表示最高

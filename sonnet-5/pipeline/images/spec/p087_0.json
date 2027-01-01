@@ -11,41 +11,44 @@
   {
    "bbox": [
     213,
-    238,
-    494,
-    278
+    241,
+    527,
+    275
    ],
-   "zh": "对用户有益",
+   "zh": "对用户有益 ↑",
    "color": "#73726c",
    "bold": true,
-   "align": "right",
-   "size": 30
+   "align": "center",
+   "size": 33,
+   "fixed": true
   },
   {
    "bbox": [
     814,
-    238,
-    1240,
-    280
+    241,
+    1274,
+    275
    ],
-   "zh": "支持用户自主性",
+   "zh": "支持用户自主性 ↑",
    "color": "#73726c",
    "bold": true,
-   "align": "right",
-   "size": 30
+   "align": "center",
+   "size": 33,
+   "fixed": true
   },
   {
    "bbox": [
     1561,
-    238,
-    1841,
-    278
+    241,
+    1875,
+    275
    ],
-   "zh": "创作造诣",
+   "zh": "创作造诣 ↑",
    "color": "#73726c",
    "bold": true,
-   "align": "right",
-   "size": 30
+   "align": "center",
+   "size": 33,
+   "fixed": true
   },
   {
    "ids": [
@@ -54,8 +57,10 @@
    "zh": "得分（1–10）",
    "rot": 90,
    "align": "center",
-   "size": 24,
-   "color": "#141413"
+   "size": 28,
+   "color": "#141413",
+   "weight": "regular",
+   "fixed": true
   }
  ]
 }

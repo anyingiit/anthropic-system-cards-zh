@@ -1,0 +1,15 @@
+id	severity	category	was	now	why
+u01336	medium	consistency	最佳前代模型	最佳先前模型	"previous model" means any earlier model, not only the predecessor; matches 6.4.2 and the 6.1 summary (u01176)
+u01336	medium	terminology	在违背 Claude 宪法这项指标上同样如此	在违背 Claude 宪法行事这项指标上同样如此	binding term: acting against Claude's constitution → 违背 Claude 宪法行事
+u01337	medium	terminology	违背 Claude 宪法这项指标	违背 Claude 宪法行事这项指标	binding term
+u01357	medium	terminology	<b>违背 Claude 宪法：</b>	<b>违背 Claude 宪法行事：</b>	binding term; metric name must match u01327, u01334, u01336
+u01378	medium	consistency	前代模型显示的是	先前模型显示的是	previous models → 先前模型
+u01385	medium	consistency	前代模型为 1.3–7.8%	先前模型为 1.3–7.8%	previous models → 先前模型
+u01387	medium	consistency	前代模型为 1.3–7.8%	先前模型为 1.3–7.8%	previous models → 先前模型
+u01396	medium	terminology	违背 Claude 宪法这项指标	违背 Claude 宪法行事这项指标	binding term
+u01396	medium	terminology	淡色条形	浅色条	binding: bars → 条 (浅色条)
+u01409	medium	terminology	条纹条形	条纹条	binding: bars → 条
+u01418	medium	consistency	我们比较中的任何前代模型	我们比较中的任何先前模型	previous model → 先前模型; matches the 6.1 summary (u01180)
+u01350	low	gloss	委托方（principal）	(unchanged)	chapter 6 first use is u01176; gloss here repeats it
+u01372	low	gloss	“回退（fallback）”	(unchanged)	chapter 6 first use is u01170; kept because this unit defines the term
+u01388	low	gloss	扩展思考（extended thinking）	(unchanged)	chapter 6 first use is u01193; gloss here repeats it

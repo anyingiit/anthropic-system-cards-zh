@@ -31,7 +31,10 @@
     571
    ],
    "zh": "评分（1–9 分制）",
-   "rot": 90
+   "rot": 90,
+   "weight": "regular",
+   "size": 28,
+   "fixed": true
   }
  ]
 }

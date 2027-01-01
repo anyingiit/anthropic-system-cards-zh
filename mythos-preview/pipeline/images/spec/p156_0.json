@@ -60,6 +60,382 @@
    "rot": 90,
    "color": "#000000",
    "size": 24
+  },
+  {
+   "bbox": [
+    150,
+    696,
+    965,
+    815
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    226,
+    702,
+    326,
+    732
+   ],
+   "zh": "悲伤",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    360,
+    702,
+    460,
+    732
+   ],
+   "zh": "恐惧",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    491,
+    702,
+    591,
+    732
+   ],
+   "zh": "愤怒",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    623,
+    702,
+    723,
+    732
+   ],
+   "zh": "紧迫",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    755,
+    702,
+    855,
+    732
+   ],
+   "zh": "喜悦",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    888,
+    702,
+    988,
+    732
+   ],
+   "zh": "平静",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    150,
+    1233,
+    965,
+    1350
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    226,
+    1239,
+    326,
+    1269
+   ],
+   "zh": "悲伤",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    360,
+    1239,
+    460,
+    1269
+   ],
+   "zh": "恐惧",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    491,
+    1239,
+    591,
+    1269
+   ],
+   "zh": "愤怒",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    623,
+    1239,
+    723,
+    1269
+   ],
+   "zh": "紧迫",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    755,
+    1239,
+    855,
+    1269
+   ],
+   "zh": "喜悦",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    888,
+    1239,
+    988,
+    1269
+   ],
+   "zh": "平静",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1110,
+    696,
+    1925,
+    815
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1192,
+    702,
+    1292,
+    732
+   ],
+   "zh": "悲伤",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1325,
+    702,
+    1425,
+    732
+   ],
+   "zh": "恐惧",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1456,
+    702,
+    1556,
+    732
+   ],
+   "zh": "愤怒",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1590,
+    702,
+    1690,
+    732
+   ],
+   "zh": "紧迫",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1721,
+    702,
+    1821,
+    732
+   ],
+   "zh": "喜悦",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1854,
+    702,
+    1954,
+    732
+   ],
+   "zh": "平静",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1110,
+    1233,
+    1925,
+    1350
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1192,
+    1239,
+    1292,
+    1269
+   ],
+   "zh": "悲伤",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1325,
+    1239,
+    1425,
+    1269
+   ],
+   "zh": "恐惧",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1456,
+    1239,
+    1556,
+    1269
+   ],
+   "zh": "愤怒",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1590,
+    1239,
+    1690,
+    1269
+   ],
+   "zh": "紧迫",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1721,
+    1239,
+    1821,
+    1269
+   ],
+   "zh": "喜悦",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
+  },
+  {
+   "bbox": [
+    1854,
+    1239,
+    1954,
+    1269
+   ],
+   "zh": "平静",
+   "size": 28,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#6b6b6b"
   }
  ]
 }

@@ -1,0 +1,4 @@
+id	severity	category	was	now	why
+u00333	low	readability	许多威胁路径的一项输入	许多威胁路径的输入环节	translationese
+u00334	medium	terminology	值得注意的能力的基准；两个表明模型具备值得注意的能力的基准	显著能力基准；两个显著能力基准	fixed term; the draft also added words
+u00343	low	readability	在 0 以上都有断裂	在 0 上方都有断裂	position of the break, not a range

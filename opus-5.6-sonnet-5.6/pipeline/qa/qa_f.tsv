@@ -1,0 +1,5 @@
+page	severity	what	where
+148	low	one blog-post link rendered as two links, leaving a gap in the underline before "misalignment"	first paragraph of 6.5.5 (u01490), line 1
+128	low	emphasis lost: <i>更差</i> is not visibly distinguished because the CJK font has no italic (original "worse" is italic)	paragraph 2 (u01384)
+137	low	emphasis lost: <i>部署回放评估</i> is not visibly distinguished (original "deployment replay evaluations" is italic)	first paragraph of 6.5.3 (u01428)
+148	low	emphasis lost: <i>自发未对齐</i> is not visibly distinguished (original "spontaneously misaligned" is italic)	first paragraph of 6.5.5 (u01490)

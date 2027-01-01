@@ -1,2 +1,22 @@
-{"items":[{"ids":[0],"zh":"拒绝（扩展思考）","align":"center","bold":true},
-{"ids":[30],"zh":"拒绝率（95% CI）","rot":90,"align":"center","size":26}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "拒绝（扩展思考）",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "ids": [
+    30
+   ],
+   "zh": "拒绝率（95% CI）",
+   "rot": 90,
+   "align": "center",
+   "size": 26,
+   "weight": "regular"
+  }
+ ]
+}

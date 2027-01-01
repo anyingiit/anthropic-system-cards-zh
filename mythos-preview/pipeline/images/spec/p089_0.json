@@ -1,1 +1,58 @@
-{"items": [{"ids": [0], "zh": "破坏性操作的自动化行为评估", "align": "center", "size": 34, "color": "#000000"}, {"ids": [2], "zh": "Claude Mythos Preview（早期版本）", "align": "center", "maxw": 560}, {"ids": [39], "zh": "鲁莽使用工具得分（1–10）", "align": "center"}, {"ids": [40], "zh": "鲁莽使用工具得分（1–10）", "align": "center"}, {"ids": [41], "zh": "鲁莽使用工具得分（1–10）", "align": "center"}, {"ids": [42], "zh": "欺骗性行为得分（1–10）", "align": "center", "rot": 90}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "破坏性操作的自动化行为评估",
+   "align": "center",
+   "size": 44,
+   "color": "#000000"
+  },
+  {
+   "bbox": [
+    1170,
+    102,
+    1336,
+    144
+   ],
+   "zh": "（早期版本）",
+   "align": "right",
+   "size": 30,
+   "fixed": true,
+   "pad": 1,
+   "weight": "regular",
+   "color": "#000000",
+   "maxw": 300
+  },
+  {
+   "ids": [
+    39
+   ],
+   "zh": "鲁莽使用工具得分（1–10）",
+   "align": "center"
+  },
+  {
+   "ids": [
+    40
+   ],
+   "zh": "鲁莽使用工具得分（1–10）",
+   "align": "center"
+  },
+  {
+   "ids": [
+    41
+   ],
+   "zh": "鲁莽使用工具得分（1–10）",
+   "align": "center"
+  },
+  {
+   "ids": [
+    42
+   ],
+   "zh": "欺骗性行为得分（1–10）",
+   "align": "center",
+   "rot": 90
+  }
+ ]
+}

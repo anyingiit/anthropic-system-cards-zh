@@ -43,21 +43,24 @@
     31
    ],
    "zh": "后训练进度（%）",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
     32
    ],
    "zh": "后训练进度（%）",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
     33
    ],
    "zh": "后训练进度（%）",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -65,7 +68,8 @@
    ],
    "zh": "回合占比（%）",
    "size": 28,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   }
  ]
 }

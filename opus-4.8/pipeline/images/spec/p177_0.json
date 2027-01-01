@@ -1,3 +1,13 @@
-{"items":[
-{"ids":[0],"zh":"自动化行为审计得分","bold":true,"size":17}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "自动化行为审计得分",
+   "bold": true,
+   "size": 17,
+   "weight": "bold"
+  }
+ ]
+}

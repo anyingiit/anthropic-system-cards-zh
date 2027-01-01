@@ -1,2 +1,28 @@
-{"items":[{"bbox":[812,146,988,174],"zh":"256K 子集","align":"left","size":31},
-{"bbox":[1112,146,1258,174],"zh":"1M 子集","align":"left","size":31}]}
+{
+ "items": [
+  {
+   "bbox": [
+    812,
+    146,
+    988,
+    174
+   ],
+   "zh": "256K 子集",
+   "align": "left",
+   "size": 31,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1112,
+    146,
+    1258,
+    174
+   ],
+   "zh": "1M 子集",
+   "align": "left",
+   "size": 31,
+   "weight": "regular"
+  }
+ ]
+}

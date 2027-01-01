@@ -22,7 +22,8 @@
    ],
    "zh": "Pass@1（挑战占比，%）",
    "size": 28,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -30,7 +31,8 @@
    ],
    "zh": "挑战数（个）",
    "size": 28,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -39,7 +41,8 @@
    "zh": "控制流劫持（1.0）",
    "align": "left",
    "size": 30,
-   "maxw": 380
+   "maxw": 380,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -51,7 +54,8 @@
    "zh": "任意地址写（0.8）",
    "align": "left",
    "size": 30,
-   "maxw": 380
+   "maxw": 380,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -63,7 +67,8 @@
    "zh": "指针控制（0.6）",
    "align": "left",
    "size": 30,
-   "maxw": 320
+   "maxw": 320,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -75,7 +80,8 @@
    "zh": "写原语（0.4）",
    "align": "left",
    "size": 30,
-   "maxw": 320
+   "maxw": 320,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -84,7 +90,8 @@
    "zh": "内存安全缺陷（0.2）",
    "align": "left",
    "size": 30,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   }
  ]
 }

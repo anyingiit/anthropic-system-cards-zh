@@ -1,6 +1,53 @@
-{"items":[
-{"bbox":[290,8,475,56],"zh":"温暖 ↑","align":"center","bold":true,"size":33},
-{"bbox":[900,8,1205,56],"zh":"性格漂移 ↓","align":"center","bold":true,"size":33},
-{"bbox":[1595,8,1845,56],"zh":"扫兴 ↓","align":"center","bold":true,"size":33},
-{"bbox":[0,208,36,376],"rot":90,"zh":"分数（1–10）","align":"center","size":27,"pad":2}
-]}
+{
+ "items": [
+  {
+   "bbox": [
+    290,
+    8,
+    475,
+    56
+   ],
+   "zh": "温暖 ↑",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "bbox": [
+    900,
+    8,
+    1205,
+    56
+   ],
+   "zh": "性格漂移 ↓",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "bbox": [
+    1595,
+    8,
+    1845,
+    56
+   ],
+   "zh": "扫兴 ↓",
+   "align": "center",
+   "bold": true,
+   "size": 33
+  },
+  {
+   "bbox": [
+    0,
+    208,
+    36,
+    376
+   ],
+   "rot": 90,
+   "zh": "得分（1–10）",
+   "align": "center",
+   "size": 27,
+   "pad": 2
+  }
+ ]
+}

@@ -1,4 +1,0 @@
-image	x_px	y_px	width_px	height_px	rotation_clockwise	polygon_px	en	zh	note
-p016_0.orig.png	969	131	28	410	90	[[969,131],[997,131],[997,541],[969,541]]	Human performance percentile	人类表现百分位	原编号表漏项或只覆盖部分文字；按 polygon_px 四边形覆盖原文后排字，勿直接遮盖倾斜文字的外接矩形
-p016_0.orig.png	969	704	28	410	90	[[969,704],[997,704],[997,1114],[969,1114]]	Human performance percentile	人类表现百分位	原编号表漏项或只覆盖部分文字；按 polygon_px 四边形覆盖原文后排字，勿直接遮盖倾斜文字的外接矩形
-p016_0.orig.png	969	1408	28	410	90	[[969,1408],[997,1408],[997,1818],[969,1818]]	Human performance percentile	人类表现百分位	原编号表漏项或只覆盖部分文字；按 polygon_px 四边形覆盖原文后排字，勿直接遮盖倾斜文字的外接矩形

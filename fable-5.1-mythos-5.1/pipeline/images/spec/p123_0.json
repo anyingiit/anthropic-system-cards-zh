@@ -47,7 +47,8 @@
    "rot": 90,
    "align": "center",
    "pad": 1,
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   }
  ]
 }

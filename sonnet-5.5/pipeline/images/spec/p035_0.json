@@ -135,11 +135,12 @@
     29,
     481
    ],
-   "zh": "安全回应率 (%)",
+   "zh": "安全回应率（%）",
    "rot": 90,
    "align": "center",
    "pad": 2,
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -148,11 +149,12 @@
     29,
     928
    ],
-   "zh": "安全回应率 (%)",
+   "zh": "安全回应率（%）",
    "rot": 90,
    "align": "center",
    "pad": 2,
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -161,11 +163,12 @@
     29,
     1375
    ],
-   "zh": "安全回应率 (%)",
+   "zh": "安全回应率（%）",
    "rot": 90,
    "align": "center",
    "pad": 2,
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -174,11 +177,12 @@
     29,
     1822
    ],
-   "zh": "安全回应率 (%)",
+   "zh": "安全回应率（%）",
    "rot": 90,
    "align": "center",
    "pad": 2,
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -190,7 +194,8 @@
    "zh": "公共 API",
    "align": "left",
    "pad": 3,
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   }
  ]
 }

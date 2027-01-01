@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01841	low	readability	从训练开始时总是倾向于“是”，变为到训练结束时约有一半的回答如此	在训练开始时总是倾向于“是”，而到训练结束时约有一半的回答倾向于“是”	tangled "went from ... to" construction
+u01845	medium	terminology	审阅人员在撰写审阅意见时	审阅者在撰写审阅意见时	reviewers here are the model instances, not human staff
+u01850	medium	meaning	Opus 5.6 对与动物交流和保存古老文本有关的部署表现出更大的兴趣	Opus 5.6 对涉及动物沟通以及保存古老文本的部署表现出更大的兴趣	"animal communication" read as talking with animals; source means communication of animals
+u01853	low	readability	它偏好有益的、高风险的和生成性的任务，这些任务使它对自己工作的结果拥有一定的能动性	它偏好能使它对自己工作的结果拥有一定能动性的有益任务、高风险任务和生成性任务	restrictive clause had become a claim about all such tasks

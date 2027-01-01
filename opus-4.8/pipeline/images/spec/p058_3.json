@@ -1,1 +1,17 @@
-{"items":[{"bbox":[1593,22,1766,62],"zh":"公开 API","align":"left","size":32,"pad":2}]}
+{
+ "items": [
+  {
+   "bbox": [
+    1593,
+    22,
+    1766,
+    62
+   ],
+   "zh": "公开 API",
+   "align": "left",
+   "size": 36,
+   "pad": 2,
+   "fixed": true
+  }
+ ]
+}

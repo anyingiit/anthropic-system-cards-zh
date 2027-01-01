@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01793	low	terminology	这显著低于	这远低于	"substantially lower"; avoid implying statistical significance
+u01795	medium	terminology	经评判，总体挫败感与痛苦评分	经评判，普遍的挫败感与痛苦评分	glossary renders "general frustration ..." as 普遍的挫败感; 总体 suggests an overall score
+u01822	low	terminology	按七分制对每个回答的情感进行评分	按七点量表对每个回答的情感进行评分	"seven-point scale" from -3 to +3 is a 7-level scale, not a score out of 7
+u01822	medium	meaning	可能证明这些观点更能代表各种已部署的实例会说的话，或者也许证明模型对这些观点“持有更深”	可能是一种证据，表明这些观点更能代表各种已部署的实例会说的话，或者也许表明模型对这些观点“持有更深”	"may be evidence that" overstated as "prove"

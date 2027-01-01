@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00410	low	readability	旨在取代我们此前豁免客户不受生物学分类器限制的政策	旨在取代我们此前让客户豁免于生物学分类器的政策	redundant double negative 豁免…不受
+u00421	low	readability	但默认情况下，内部模型访问仍须面对模型对许多明显有害形式的 CB 滥用的拒绝	但默认情况下，内部访问模型时，许多明显有害形式的 CB 滥用仍会遭到模型拒绝	stacked 对…的 phrase is hard to parse
+u00421	low	readability	需要获得有时限的访问授权批准	须经批准才能获得有时限的访问授权	time limit applies to the grant, not to the approval
+u00423	medium	meaning	只会适度改变我们对风险的评估	只会小幅改变我们对风险的评估	"only modestly" = small; 适度 means moderate/appropriate

@@ -1,5 +1,46 @@
-{"items":[
-{"ids":[0],"zh":"事实性问题","bold":true,"align":"center","size":46},
-{"ids":[43],"zh":"净得分（正确 − 错误）","rot":90,"align":"center","size":26},
-{"bbox":[1490,1119,1680,1172],"zh":"多语言事实性问题","align":"center","size":22}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "事实性问题",
+   "bold": true,
+   "align": "center",
+   "size": 46
+  },
+  {
+   "ids": [
+    43
+   ],
+   "zh": "净得分（正确 − 错误）",
+   "rot": 90,
+   "align": "center",
+   "size": 26
+  },
+  {
+   "bbox": [
+    1490,
+    1119,
+    1680,
+    1172
+   ],
+   "zh": "",
+   "align": "center",
+   "size": 22
+  },
+  {
+   "bbox": [
+    1480,
+    1119,
+    1690,
+    1143
+   ],
+   "zh": "多语言事实性问题",
+   "align": "center",
+   "size": 24,
+   "pad": 0,
+   "fixed": true
+  }
+ ]
+}

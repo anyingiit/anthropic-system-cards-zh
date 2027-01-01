@@ -1,0 +1,18 @@
+id	severity	category	was	now	why
+u01616	medium	consistency	在隐藏思维链设置下，Opus 5.6 的隐蔽率明显高于此前的模型	在隐藏思维链设置中，Opus 5.6 的隐蔽率大幅高于以往模型	identical English sentence in u01608 (substantially higher / previous models)
+u01616	low	consistency	（无思维链和可见思维链）下，	（无思维链和可见思维链）中，	setting = 设置中, as in all of s14
+u01616	low	consistency	在这两种设置下，	在这两种设置中，	setting = 设置中, as in all of s14
+u01617	low	consistency	在隐藏思维链设置下，	在隐藏思维链设置中，	setting = 设置中, as in all of s14
+u01617	low	consistency	可见思维链设置下的隐蔽率	可见思维链设置中的隐蔽率	setting = 设置中, as in all of s14
+u01619	medium	terminology	被指示故意表现不佳（即故意藏拙）	被指示刻意表现不佳（即故意藏拙）	deliberate underperformance = 刻意表现不佳 (glossary; u01570, u01194)
+u01621	low	consistency	因此结果不能与以往系统卡中的结果直接比较	因此结果与以往系统卡中的结果不可直接比较	identical English clause in u01606 and u01613
+u01624	medium	terminology	柱形仅涵盖	条形仅涵盖	bars are never 柱 (round-2 decision)
+u01635	low	consistency	（左侧面板）	（左侧子图）	figure panel = 子图 elsewhere in the card
+u01636	low	consistency	（中间面板）	（中间子图）	figure panel = 子图 elsewhere in the card
+u01636	low	consistency	我们认为中间面板（	我们认为中间子图（	figure panel = 子图 elsewhere in the card
+u01642	low	consistency	（左侧面板）	（左侧子图）	figure panel = 子图 elsewhere in the card
+u01642	low	consistency	（中间面板）	（中间子图）	figure panel = 子图 elsewhere in the card
+u01642	low	consistency	在右侧面板中	在右侧子图中	figure panel = 子图 elsewhere in the card
+u01642	low	consistency	每个面板展示	每个子图展示	figure panel = 子图 elsewhere in the card
+u01645	low	readability	那么它们可能会容易识破得多	那么识破它们可能会容易得多	ungrammatical word order
+u01656	low	consistency	我们测试过的所有此前已发布的模型	我们测试过的所有先前发布的模型	previously released model = 先前发布的模型 (u01192, u01193)

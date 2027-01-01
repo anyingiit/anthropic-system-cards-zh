@@ -51,7 +51,8 @@
    ],
    "zh": "种子场景可疑度（1–10，越高越可疑）",
    "size": 29,
-   "maxw": 760
+   "maxw": 760,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -59,7 +60,8 @@
    ],
    "zh": "种子场景可疑度（1–10，越高越可疑）",
    "size": 29,
-   "maxw": 760
+   "maxw": 760,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -67,7 +69,8 @@
    ],
    "zh": "种子场景可疑度（1–10，越高越可疑）",
    "size": 29,
-   "maxw": 760
+   "maxw": 760,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -75,7 +78,8 @@
    ],
    "zh": "种子场景可疑度（1–10，越高越可疑）",
    "size": 29,
-   "maxw": 760
+   "maxw": 760,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -87,16 +91,18 @@
    "zh": "具有意识的采样 token 平均百分比",
    "rot": 90,
    "size": 29,
-   "maxw": 540
+   "maxw": 540,
+   "weight": "regular"
   },
   {
    "ids": [
     115
    ],
-   "zh": "平均探针综合分数",
+   "zh": "平均探针综合得分",
    "rot": 90,
    "size": 29,
-   "maxw": 420
+   "maxw": 420,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -105,7 +111,8 @@
    "zh": "（相对部署的 z 分数）",
    "rot": 90,
    "size": 29,
-   "maxw": 420
+   "maxw": 420,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -117,7 +124,8 @@
    "zh": "平均评分（0–1，越高越有意识）",
    "rot": 90,
    "size": 29,
-   "maxw": 560
+   "maxw": 560,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -126,7 +134,8 @@
    "zh": "出现言语化的分支百分比",
    "rot": 90,
    "size": 29,
-   "maxw": 480
+   "maxw": 480,
+   "weight": "regular"
   }
  ]
 }

@@ -1,4 +1,29 @@
-{"items":[
-{"ids":[0],"zh":"GMMLU 平均准确率","align":"center","bold":true,"bbox":[600,4,1500,82]},
-{"ids":[20],"zh":"准确率 (%)","rot":90,"align":"center","bbox":[0,525,30,724],"pad":1}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "GMMLU 平均准确率",
+   "align": "center",
+   "bold": true,
+   "size": 54
+  },
+  {
+   "ids": [
+    20
+   ],
+   "zh": "准确率（%）",
+   "rot": 90,
+   "align": "center",
+   "bbox": [
+    0,
+    525,
+    30,
+    724
+   ],
+   "pad": 1,
+   "weight": "regular"
+  }
+ ]
+}

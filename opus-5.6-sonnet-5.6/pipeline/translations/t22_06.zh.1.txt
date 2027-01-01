@@ -1,0 +1,44 @@
+@@ u00311
+2.2.5 自动化 CB 风险评估
+
+@@ u00312
+<b>2.2.5.1 与 CB-1 威胁模型相关的自动化评估</b>
+
+@@ u00313
+我们使用五项自动化评估，来衡量两个模型在与我们 RSP 和 FCF 下的 CB-1 威胁模型相关的任务上的表现：
+
+@@ u00314
+<b>VCT v2：</b>由 SecureBio 和 Center for AI Safety 推出的一项病毒学专项多模态多项选择评估。
+
+@@ u00315
+<b>ASQA</b>：一项针对气溶胶科学和空气生物学专家知识的评估，与布里斯托大学（University of Bristol）和曼彻斯特大学（University of Manchester）的研究人员合作制作。这类知识具有两用性，因为它同样适用于化学和生物制剂的空气传播。
+
+@@ u00316
+<b>LatchBio Bioinformatics：</b>由两项评估（SpatialBench Verified 和 SingleCellBench）组成的评估套件，评估模型解决具有挑战性的真实世界生物信息学问题的能力，反映模型协助 CB-1 威胁行为者进行计算分析的能力。
+
+@@ u00317
+<b>Protocols（故障排查模块和理解模块）：</b>一项生命科学专项评估，评估模型协助对实验台操作方案进行故障排查和理解的能力，这些方案属于 CB-1 威胁行为者可能尝试的类型。
+
+@@ u00318
+<b>值得注意的能力的基准</b> 对于其中每项任务，如果模型的表现达到或超过此前被判定具有 CB-1 能力的某个模型的表现，我们就认为该表现值得注意。对于 VCT v2，我们还会跟踪模型的表现超出专家基线参与者所设基线（0.211）的情况。
+
+@@ u00319
+<b>结果</b> Opus 5.6 在多模态病毒学（VCT v2）上领先，略微超过此前领先的模型（Claude Mythos 5.2；图 2.2.5.1.A）。它在 Protocols 和 LatchBio 评估上的表现有好有坏，但在 CB-1 能力上没有呈现明显的退步。
+
+@@ u00320
+与 Claude Sonnet 5.5 相比，Sonnet 5.6 在 VCT v2 上有所改进，但没有达到 Claude Opus 5.5 的水平。它在 LatchBio 评估上的得分高于 Sonnet 5.5，在 Protocols 上则略低于 Sonnet 5.5。Sonnet 5.6 在 SpatialBench Verified 上确实超过了其他模型。
+
+@@ u00321
+在 ASQA 的自由作答版本上，Opus 5.6（0.68）的表现与 Claude Mythos 5.2（0.70）相近。在多项选择版本上，二者的得分分别为 0.86 和 0.81。
+
+@@ u00322
+Sonnet 5.6（0.65）在自由作答版 ASQA 上的表现也与 Claude Mythos 5.2 相近。在多项选择版本上，它的得分为 0.84。
+
+@@ u00323
+结合更广泛的评估组合来看，这些结果支持将 Opus 5.6 视为具有 CB-1 能力。关于 LatchBio Bioinformatics 和 Protocols 评估的更多细节，见第 8.18 节。
+
+@@ u00324
+这些结果也支持将 Sonnet 5.6 视为具有 CB-1 能力。
+
+@@ u00325
+<b>[图 2.2.5.1.A] 病毒学与气溶胶科学。</b>（A）在 Virology Capabilities Test v2（VCT v2）上的准确率；虚线为人类专家基线（0.211，基于 279 道题中的 216 道）。（B）在自由作答版 ASQA 上的准确率，不包括两道需要提供答案选项的题目；没有人类专家基线。误差线显示 95% 置信区间（confidence interval，CI），按 t 区间计算。

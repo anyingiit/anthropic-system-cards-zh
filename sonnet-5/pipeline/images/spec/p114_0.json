@@ -20,9 +20,11 @@
     438
    ],
    "rot": 90,
-   "zh": "得分 (1–10)",
-   "size": 25,
-   "pad": 2
+   "zh": "得分（1–10）",
+   "size": 28,
+   "pad": 2,
+   "weight": "regular",
+   "fixed": true
   }
  ]
 }

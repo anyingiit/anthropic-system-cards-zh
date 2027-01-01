@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00918	low	readability	且评估设置对所有模型均不包含思考	且该评估设置中所有模型均不启用思考	calque of "does not include thinking for any model" read oddly; meaning unchanged
+u00945	low	meaning	给出具体人物的少数情况下	给出具体人物的极少数情况下	"rare cases"; same rendering as s07 (极少数情况)
+u01009	low	consistency	<b>粗体</b>表示每个类别中	<b>加粗</b>表示每个类别中	identical English sentence in u00751/u00752/u00823/u00824/u00870 uses 加粗
+u01014	medium	terminology	涵盖编码智能体和	涵盖编程智能体和	binding round-2 decision: coding as product setting → 编程
+u01018	medium	terminology	以及编码场景中的新攻击	以及编程场景中的新攻击	binding round-2 decision: coding as attack surface → 编程

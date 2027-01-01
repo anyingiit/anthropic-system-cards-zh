@@ -18,7 +18,8 @@
    "zh": "公共 API",
    "align": "left",
    "size": 28,
-   "pad": 3
+   "pad": 3,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -27,7 +28,8 @@
    "zh": "公允性（%，越高越好）",
    "rot": 90,
    "align": "center",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   }
  ]
 }

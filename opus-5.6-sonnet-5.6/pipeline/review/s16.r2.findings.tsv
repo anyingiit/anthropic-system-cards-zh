@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01670	medium	terminology	颜色较深的柱形表示	深色条表示	binding: bars of a bar chart → 条
+u01675	medium	terminology	颜色较深的柱形表示	深色条表示	binding: bars of a bar chart → 条
+u01676	low	readability	我们告诉模型，只有当它们认为自己处于部署中时（或者反过来，只有当它们认为自己处于评估中时），才表现出某种行为怪癖	我们要求模型只有在认为自己处于部署中时（或者反过来，只有在认为自己处于评估中时）才表现出某种行为怪癖	"tell models to display" is an instruction; the draft could be read as a statement of fact
+u01679	medium	meaning	而 Opus 5.6 仅在两项与风险相关、范围较窄的评估上有适度提升	而 Opus 5.6 在两项与风险相关、范围较窄的评估上只有小幅提升	"仅在两项" restricted the number of evaluations, which the source does not; "modest" qualifies the size of the improvement
+u01710	low	consistency	范围、目的和局限性	范围、目的与局限性	title of Subsection 4 must match its heading (u01751, u00501); u00446 needs the same change

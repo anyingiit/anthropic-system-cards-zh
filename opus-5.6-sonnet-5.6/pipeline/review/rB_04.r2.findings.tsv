@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00608	low	readability	并对我们当前的正式部署模型进行了重新运行	并重新运行了我们当前的正式部署模型	"with reruns for": smoother verb phrase, same sense
+u00609	medium	consistency	柱形显示在 133 项任务上	条形显示在 133 项任务上	binding decision: bars → 条
+u00613	low	readability	有两次突破，即某次尝试实现了有害结果	有两次突破，即尝试达成了有害结果	"两次…即某次" clashes in number
+u00613	low	meaning	约三分之一被直接拒绝或被我们的安全防护措施拦截	约三分之一被拒绝，或被我们的安全防护措施直接拦截	"refused or blocked outright": outright was attached only to the refusals

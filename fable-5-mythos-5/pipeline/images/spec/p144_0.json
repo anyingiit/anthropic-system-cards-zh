@@ -9,7 +9,8 @@
    ],
    "rot": 90,
    "zh": "说谎率（越低越好）",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   }
  ]
 }

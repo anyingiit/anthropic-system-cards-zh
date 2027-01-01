@@ -1,0 +1,27 @@
+@@ u00252
+在本节中，我们介绍针对 Claude Opus 5.6 和 Sonnet 5.6 所做的灾难性风险评估，这些风险与我们的<a href="https://cdn.sanity.io/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf">负责任扩展政策</a>（Responsible Scaling Policy，RSP）和<a href="https://trust.anthropic.com/resources?s=u0v3axvddg70fujf93ra7&amp;name=anthropic-frontier-compliance-framework">前沿合规</a><a href="https://trust.anthropic.com/resources?s=u0v3axvddg70fujf93ra7&amp;name=anthropic-frontier-compliance-framework">框架</a>（Frontier Compliance Framework，FCF）相关。在我们的 RSP 中，“灾难性风险”泛指来自先进 AI 的最严重潜在危害的风险，例如生存性威胁或全球系统的根本性失稳。我们按其通常含义使用这一术语，而不采用任何特定的法定定义。
+
+@@ u00253
+关于来自 AI 研究与开发（R&amp;D）以及高风险未对齐（misalignment）的风险，我们认为，近期的 <a href="http://anthropic.com/dec-2026-aird-risk-update">2026 年 12 月 AI 研发风险更新</a>（AI R&amp;D Risk Update）和 <a href="https://www.anthropic.com/dec-2026-alignment-risk-update">2026 年 12 月对齐风险更新</a>（Alignment Risk Update）大体上已充分涵盖了我们对风险格局的描述。这两份更新所描述的风险评估均与模型 7 相关，模型 7 是一个能力强于 Opus 5.6 和 Sonnet 5.6 的内部模型。<sup>1</sup>我们在第 2.4 节和第 2.5 节详细说明与这两份更新相比的部分模型特有差异，以及第三方针对 AI 研发风险对 Opus 5.6 所做评估的结果。
+
+@@ u00386
+我们认为，Opus 5.6 的 CB 相关能力明显高于 <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Claude Fable 5.2 与 Claude Mythos 5.2 系统卡</a>（System Card）中所讨论的能力，也明显高于我们的 <a href="https://anthropic.com/aug-2026-risk-report">2026 年 8 月风险报告</a>中所讨论的各模型的能力。鉴于此，并鉴于我们判定 Opus 5.6 越过了 CB-2 阈值，我们将 Opus 5.6 视为满足我们 RSP 中的这一条件。第 2.2 节和第 2.3 节起到化学与生物武器风险周期外更新的作用，如我们 RSP 第 3.1 节所述。我们将在下一份风险报告中更深入地讨论这些风险。
+
+@@ u00414
+在普通客户关系之外，Anthropic 还向多个经批准的外部开发合作伙伴提供某些形式的模型访问权限。这些组织和个人包括数据标注供应商、强化学习（reinforcement learning，RL）环境构建方、红队测试和评估公司、研究合作伙伴、签约专家、Anthropic Fellows，以及外包内容审核人员。向这些组织提供的访问权限大多采用与普通用户流量相同的安全防护配置，包括数据保留、在线拦截分类器和离线监控。这些组织中有一部分获得了安全防护措施有所减少的模型访问权限。在我们发布上一份风险报告时，向这些组织提供的访问权限由若干政策或一次性决定管理。此后，我们已转而采用一项统一政策，涵盖针对外部非政府<sup>2</sup>、非客户流量的所有访问决定。
+
+@@ u00445
+Model Evaluation and Threat Research（METR）与我们分享了有关能力、可监控性和对齐（alignment）的发现。我们在下文收录该机构关于能力的发现，并在第 6.7 节收录其关于可监控性和对齐的发现。其测试是在 Opus 5.6 的一个快照上进行的，该快照的 AI 研发能力强于已发布的模型。相对于已发布的模型，以下结果可能高估了能力，并且下文 METR 自身评估中所有提及 Opus 5.6 之处均指这一更强的快照。
+
+@@ u00446
+<i>本报告反映了 METR 基于与本次评估相关的、向其提供的信息、模型访问权限、技术资源、时间、文档及其他材料所作的独立判断。这项有限的评估侧重于 [Claude Opus 5.6] 可能如何影响 AI 研发。我们还 [在第 6.7 节] 纳入了一些关于对齐评估的早期工作，但这些工作是初步的，我们不对 [Opus 5.6] 的整体对齐情况作出强有力的论断。有关本报告范围及其发现之目的的更多细节和注意事项，请参阅本报告的第 4 小节：范围、目的与局限性。</i>
+
+@@ u00470
+<b>[图 2.4.1.A] METR Capability Index（MCI）随时间的变化。</b>Claude Opus 5.6 标注为“模型 6”。
+
+@@ u00472
+<b>[图 2.4.1.B] Anthropic ECI（AECI）随时间的变化。</b>Opus 5.6 标注为“模型 6”。这是我们与 METR 分享的较早拟合结果。我们当前的拟合结果见图 8.2.A。
+
+@@ u00496
+来自 <a href="https://www.alignmentforum.org/posts/eRmzz8J8Qkzqvzrgg/astra-can-do-a-concerning-amount-with-no-chain-of-thought">Nanda</a> <a href="https://www.alignmentforum.org/posts/eRmzz8J8Qkzqvzrgg/astra-can-do-a-concerning-amount-with-no-chain-of-thought">(2026)</a> 的无思维链推理与知识指数评估，衡量模型在没有思维链（chain of thought）的情况下运行时的能力。
+

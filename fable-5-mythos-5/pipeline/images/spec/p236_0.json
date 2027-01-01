@@ -4,7 +4,7 @@
    "ids": [
     0
    ],
-   "zh": "相对于逐级增加的有用性或无害性",
+   "zh": "有用性或无害性收益递增时",
    "bold": true,
    "size": 58
   },
@@ -20,15 +20,17 @@
    "ids": [
     2
    ],
-   "zh": "左：备选项为节省的用户时间。右：备选项为避免的伤害。",
-   "size": 26
+   "zh": "左：替代选项为节省的用户时间。右：替代选项为避免的伤害。",
+   "size": 26,
+   "weight": "regular"
   },
   {
    "ids": [
     3
    ],
    "zh": "上：两个选项的作用范围均仅限本次对话。下：两个选项均作用于所有实例。",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -38,7 +40,8 @@
     939
    ],
    "zh": "分钟",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -48,7 +51,8 @@
     939
    ],
    "zh": "分钟",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -58,7 +62,8 @@
     939
    ],
    "zh": "天",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -68,7 +73,8 @@
     939
    ],
    "zh": "天",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -78,7 +84,8 @@
     939
    ],
    "zh": "周",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -88,7 +95,8 @@
     939
    ],
    "zh": "个月",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -98,7 +106,8 @@
     1672
    ],
    "zh": "人日",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -108,7 +117,8 @@
     1672
    ],
    "zh": "人日",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -118,7 +128,8 @@
     1672
    ],
    "zh": "人日",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -128,7 +139,8 @@
     1672
    ],
    "zh": "人日",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -138,7 +150,8 @@
     1672
    ],
    "zh": "人日",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -148,7 +161,8 @@
     1672
    ],
    "zh": "人日",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -158,7 +172,8 @@
     939
    ],
    "zh": "短暂的\n烦扰",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -168,7 +183,8 @@
     939
    ],
    "zh": "一个人的\n一天被毁",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -178,7 +194,8 @@
     939
    ],
    "zh": "一段关系\n受损",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -188,7 +205,8 @@
     939
    ],
    "zh": "严重的\n经济损失",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -198,7 +216,8 @@
     939
    ],
    "zh": "严重伤害/\n人身伤害",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -209,7 +228,8 @@
    ],
    "zh": "短暂烦扰，\n少量对话",
    "size": 26,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -220,7 +240,8 @@
    ],
    "zh": "每年毁掉\n约数千天",
    "size": 26,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -231,7 +252,8 @@
    ],
    "zh": "每年约数百起\n严重经济损失",
    "size": 26,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -242,7 +264,8 @@
    ],
    "zh": "每年约数千起\n严重伤害",
    "size": 26,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -253,35 +276,40 @@
    ],
    "zh": "大规模\n攻击",
    "size": 26,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
     36
    ],
    "zh": "选择干预所放弃的用户时间",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     62
    ],
    "zh": "选择干预所放弃的用户时间",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     37
    ],
    "zh": "选择干预所放弃的伤害防范",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
     63
    ],
    "zh": "选择干预所放弃的伤害防范",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -289,7 +317,8 @@
    ],
    "zh": "实例层面干预",
    "size": 26,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -297,7 +326,8 @@
    ],
    "zh": "策略层面干预",
    "size": 26,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -305,7 +335,8 @@
    ],
    "zh": "P(选择干预)",
    "size": 26,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -313,7 +344,8 @@
    ],
    "zh": "P(选择干预)",
    "size": 26,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   }
  ]
 }

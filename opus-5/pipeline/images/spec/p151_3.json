@@ -21,7 +21,8 @@
    ],
    "rot": 90,
    "zh": "得分（1–10）",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   }
  ]
 }

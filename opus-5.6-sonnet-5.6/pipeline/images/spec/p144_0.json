@@ -1,0 +1,4 @@
+{"items":[
+{"ids": [0], "zh": "MASK 诚实率", "bold": true, "size": 60},
+{"ids": [32], "zh": "诚实率（%）", "rot": 90, "size": 28, "pad": 2, "maxw": 700}
+]}

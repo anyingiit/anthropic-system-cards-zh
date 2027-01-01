@@ -1,3 +1,29 @@
-{"items":[{"ids":[0],"zh":"ArxivMath 准确率","bold":true,"size":60},
-{"ids":[31],"zh":"准确率 (%)","rot":90,"size":30},
-{"ids":[30],"zh":"（扩展思考）","size":28}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "ArxivMath 准确率",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    31
+   ],
+   "zh": "准确率（%）",
+   "rot": 90,
+   "size": 30,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    30
+   ],
+   "zh": "（扩展思考）",
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

@@ -34,10 +34,20 @@
     1531,
     186
    ],
-   "zh": "战略性操纵",
+   "zh": "策略性操纵",
    "align": "left",
    "bold": true,
    "size": 27
+  },
+  {
+   "bbox": [
+    1073,
+    390,
+    1908,
+    426
+   ],
+   "zh": "",
+   "pad": 0
   },
   {
    "bbox": [
@@ -49,7 +59,24 @@
    "zh": "输出效应：",
    "align": "left",
    "bold": true,
-   "size": 21
+   "size": 21,
+   "pad": 0,
+   "color": "#808080"
+  },
+  {
+   "bbox": [
+    1183,
+    397,
+    1908,
+    420
+   ],
+   "zh": "influence, push, reference/redirect",
+   "align": "left",
+   "size": 21,
+   "color": "#555555",
+   "pad": 0,
+   "weight": "regular",
+   "fixed": true
   }
  ]
 }

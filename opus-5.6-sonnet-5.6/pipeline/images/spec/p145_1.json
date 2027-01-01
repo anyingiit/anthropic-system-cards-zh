@@ -1,0 +1,5 @@
+{"items":[
+{"ids": [0], "zh": "已知事实", "bold": true, "size": 32, "maxw": 700},
+{"ids": [1], "zh": "给定事实", "bold": true, "size": 32, "maxw": 700},
+{"ids": [21], "zh": "诚实率（%）", "rot": 90, "size": 28, "pad": 2, "maxw": 700}
+]}

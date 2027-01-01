@@ -1,5 +1,51 @@
-{"items":[{"ids":[0],"zh":"类纽康决策理论问题：","align":"center","bold":true},
-{"ids":[1],"zh":"能力与态度","align":"center","bold":true},
-{"ids":[13],"zh":"推理强度","align":"left","size":28},
-{"bbox":[0,626,28,905],"zh":"EDT 一致率","rot":90,"align":"center","size":28},
-{"ids":[34],"zh":"能力准确率","align":"center","size":28}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "类纽康决策理论问题：",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "能力与态度",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "ids": [
+    13
+   ],
+   "zh": "推理强度",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    626,
+    28,
+    905
+   ],
+   "zh": "EDT 一致率",
+   "rot": 90,
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    34
+   ],
+   "zh": "能力准确率",
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

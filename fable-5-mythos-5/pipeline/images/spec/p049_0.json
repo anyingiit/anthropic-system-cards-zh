@@ -15,7 +15,8 @@
    ],
    "zh": "公布值",
    "align": "left",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -24,7 +25,8 @@
    "zh": "2026 年 6 月重新运行",
    "align": "left",
    "size": 27,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -32,7 +34,8 @@
    ],
    "zh": "原始评估日期",
    "size": 28,
-   "maxw": 500
+   "maxw": 500,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -45,7 +48,8 @@
    "zh": "相对基线的平均加速比（×）",
    "size": 27,
    "maxw": 460,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -57,7 +61,8 @@
    "zh": "2025年9月",
    "size": 27,
    "maxw": 170,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -69,7 +74,8 @@
    "zh": "2025年11月",
    "size": 27,
    "maxw": 170,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -81,7 +87,8 @@
    "zh": "2026年1月",
    "size": 27,
    "maxw": 170,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -93,7 +100,8 @@
    "zh": "2026年3月",
    "size": 27,
    "maxw": 170,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -105,7 +113,8 @@
    "zh": "2026年5月",
    "size": 27,
    "maxw": 170,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -118,7 +127,8 @@
    "size": 27,
    "align": "right",
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   }
  ]
 }

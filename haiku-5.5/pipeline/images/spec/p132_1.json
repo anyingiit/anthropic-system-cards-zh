@@ -1,5 +1,36 @@
-{"items":[
-{"bbox":[600,30,1440,104],"zh":"PhysicianBench 通过率","align":"center","bold":true},
-{"bbox":[22,262,56,792],"zh":"通过的尝试（%，越高越好）","rot":90,"align":"center"},
-{"ids":[25],"zh":"模型","align":"center","size":28}
-]}
+{
+ "items": [
+  {
+   "bbox": [
+    600,
+    30,
+    1440,
+    104
+   ],
+   "zh": "PhysicianBench 通过率",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "bbox": [
+    22,
+    262,
+    56,
+    792
+   ],
+   "zh": "通过的尝试（%，越高越好）",
+   "rot": 90,
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    25
+   ],
+   "zh": "模型",
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

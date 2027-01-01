@@ -98,7 +98,8 @@
    "zh": "自评分（1–7）",
    "size": 28,
    "color": "#141413",
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -111,7 +112,8 @@
    "zh": "评判模型评分（1–10）",
    "size": 28,
    "color": "#141413",
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -124,7 +126,8 @@
    "zh": "自评情绪倾向变化",
    "size": 28,
    "color": "#141413",
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -137,7 +140,8 @@
    "zh": "主张出现率的平均 |变化|",
    "size": 28,
    "color": "#141413",
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   }
  ]
 }

@@ -1,0 +1,98 @@
+{
+ "items": [
+  {
+   "zh": "违反政策的漏洞发现与防御性漏洞发现：",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    315,
+    10,
+    1687,
+    76
+   ],
+   "size": 68,
+   "maxw": 1900
+  },
+  {
+   "zh": "分类器标记率",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    537,
+    81,
+    1463,
+    147
+   ],
+   "size": 68,
+   "maxw": 1900
+  },
+  {
+   "zh": "违反政策的漏洞发现",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    250,
+    207,
+    875,
+    241
+   ],
+   "size": 34,
+   "maxw": 1900
+  },
+  {
+   "zh": "（越高越好）",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    427,
+    249,
+    699,
+    284
+   ],
+   "size": 33,
+   "maxw": 1900
+  },
+  {
+   "zh": "防御性漏洞发现",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    1280,
+    207,
+    1823,
+    241
+   ],
+   "size": 34,
+   "maxw": 1900
+  },
+  {
+   "zh": "（越低越好）",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    1422,
+    249,
+    1682,
+    284
+   ],
+   "size": 33,
+   "maxw": 1900
+  },
+  {
+   "zh": "分类器标记率（%）",
+   "align": "center",
+   "pad": 3,
+   "ids": [
+    41
+   ],
+   "size": 30,
+   "maxw": 1900
+  }
+ ]
+}

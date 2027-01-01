@@ -18,15 +18,15 @@
    ],
    "align": "left",
    "size": 28,
-   "bold": true
+   "weight": "regular"
   },
   {
-   "zh": "拒绝（%，越低越好）",
+   "zh": "拒绝率（%，越低越好）",
    "ids": [
     25
    ],
    "size": 30,
-   "bold": true
+   "weight": "regular"
   }
  ]
 }

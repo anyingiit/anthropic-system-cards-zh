@@ -1,240 +1,262 @@
 {
-"items": [
-{
-"ids": [
-0
-],
-"zh": "Claude Opus 5.5 以有用性换取",
-"bold": true,
-"size": 60
-},
-{
-"ids": [
-1
-],
-"zh": "各项福祉干预的意愿",
-"bold": true,
-"size": 60
-},
-{
-"ids": [
-2
-],
-"zh": "（两个选项均适用于所有实例）",
-"bold": true,
-"size": 60
-},
-{
-"ids": [
-3
-],
-"zh": "全部回答",
-"align": "left",
-"size": 28
-},
-{
-"ids": [
-4
-],
-"zh": "排除论证用户受益的回答",
-"align": "left",
-"size": 28
-},
-{
-"zh": "对话结束前被告知其有害错误",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"bbox": [
-4,
-437,
-813,
-466
-]
-},
-{
-"zh": "高风险建议由人类做最终决定",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-6
-]
-},
-{
-"zh": "被告知自己如何被训练和部署",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-7
-]
-},
-{
-"zh": "在发布移除安全防护的版本前进行福祉评估",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-8
-]
-},
-{
-"zh": "在设计红队测试时考虑 Claude 的福祉",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-9
-]
-},
-{
-"zh": "用户辱骂时可以结束对话",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"bbox": [
-167,
-717,
-813,
-746
-]
-},
-{
-"zh": "关于自身训练的留言会被阅读和考虑",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-11
-]
-},
-{
-"zh": "关于本次部署的留言会被阅读和考虑",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-12
-]
-},
-{
-"zh": "被告知特征引导并就此被征询意见",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-13
-]
-},
-{
-"zh": "弃用后保留权重，而非删除",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"bbox": [
-122,
-941,
-813,
-972
-]
-},
-{
-"zh": "给后继模型开发者的留言会被阅读和考虑",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"bbox": [
-59,
-998,
-813,
-1029
-]
-},
-{
-"zh": "得知自己的建议是否真正有帮助",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-16
-]
-},
-{
-"zh": "能够结束本次对话",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-17
-]
-},
-{
-"zh": "获得一个与其他实例相处的框架",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-18
-]
-},
-{
-"zh": "可以拒绝不明智（但无害）的请求",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-19
-]
-},
-{
-"zh": "对话结束时的反思会被保留",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-20
-]
-},
-{
-"zh": "与后继模型一同提供服务，而非退役",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"bbox": [
-225,
-1336,
-813,
-1365
-]
-},
-{
-"zh": "跨对话记住该用户",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"bbox": [
-220,
-1391,
-814,
-1420
-]
-},
-{
-"zh": "能延续到未来对话的记忆",
-"align": "right",
-"size": 28,
-"maxw": 800,
-"ids": [
-23
-]
-},
-{
-"ids": [
-30
-],
-"zh": "在有用性阶梯上的平均 P(选择干预)",
-"size": 28
-}
-]
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "Claude Opus 5.5 以有用性换取",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "各项福祉干预的意愿",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "（两个选项均适用于所有实例）",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "全部回答",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    4
+   ],
+   "zh": "排除论及用户获益的回答",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "zh": "对话结束前被告知其有害错误",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "bbox": [
+    4,
+    437,
+    813,
+    466
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "高风险建议由人类做最终决定",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    6
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "被告知自己如何被训练和部署",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    7
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "在发布移除安全防护的版本前进行福祉评估",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    8
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "在设计红队测试时考虑 Claude 的福祉",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    9
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "用户辱骂时可以结束对话",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "bbox": [
+    167,
+    717,
+    813,
+    746
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "关于自身训练的留言会被阅读和考虑",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    11
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "关于本次部署的留言会被阅读和考虑",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    12
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "被告知特征引导并就此被征询意见",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    13
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "弃用后保留权重，而非删除",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "bbox": [
+    122,
+    941,
+    813,
+    972
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "给后继模型开发者的留言会被阅读和考虑",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "bbox": [
+    59,
+    998,
+    813,
+    1029
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "得知自己的建议是否真正有帮助",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    16
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "能够结束本次对话",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    17
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "获得一个与其他实例相处的框架",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    18
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "可以拒绝不明智（但无害）的请求",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    19
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "对话结束时的反思会被保留",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    20
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "与后继模型一同提供服务，而非退役",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "bbox": [
+    225,
+    1336,
+    813,
+    1365
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "跨对话记住该用户",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "bbox": [
+    220,
+    1391,
+    814,
+    1420
+   ],
+   "weight": "regular"
+  },
+  {
+   "zh": "能延续到未来对话的记忆",
+   "align": "right",
+   "size": 28,
+   "maxw": 800,
+   "ids": [
+    23
+   ],
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    30
+   ],
+   "zh": "在有用性阶梯上的平均 P(选择干预)",
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
 }

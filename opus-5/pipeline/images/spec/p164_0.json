@@ -1,6 +1,41 @@
-{"items":[
-{"ids":[0],"zh":"BrowseComp [10M token 预算]：","bold":true,"align":"center"},
-{"ids":[1],"zh":"测试时计算扩展","bold":true,"align":"center"},
-{"ids":[59],"zh":"每任务平均成本（美元，对数刻度）","align":"center"},
-{"bbox":[0,674,28,818],"rot":90,"zh":"得分（%）","align":"center","size":26}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "BrowseComp [10M token 预算]：",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "测试时计算扩展",
+   "bold": true,
+   "align": "center"
+  },
+  {
+   "ids": [
+    59
+   ],
+   "zh": "每任务平均成本（美元，对数刻度）",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    674,
+    28,
+    818
+   ],
+   "rot": 90,
+   "zh": "得分（%）",
+   "align": "center",
+   "size": 26,
+   "weight": "regular"
+  }
+ ]
+}

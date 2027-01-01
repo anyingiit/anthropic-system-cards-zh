@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u02357	low	readability	本节报告针对有助于有益生命科学研究的能力所做的评估。	本节报告对支持有益生命科学研究的能力所做的评估。	“有助于有益”拗口；support 译“支持”
+u02361	low	readability	Claude 都可以使用用于代码执行的 bash 工具、文件编辑器，以及一组预先指定的已安装软件包。	Claude 都可以使用一个用来执行代码的 bash 工具、一个文件编辑器，以及一组预先指定的已安装软件包。	“使用用于”连读不顺

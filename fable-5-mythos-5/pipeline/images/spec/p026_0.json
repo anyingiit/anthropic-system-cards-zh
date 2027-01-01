@@ -1,0 +1,139 @@
+{
+ "items": [
+  {
+   "bbox": [
+    260,
+    10,
+    1846,
+    77
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 66,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "多模态病毒学与 DNA 合成筛查"
+  },
+  {
+   "bbox": [
+    150,
+    137,
+    570,
+    174
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 34,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "多模态病毒学（VCT）"
+  },
+  {
+   "bbox": [
+    1130,
+    137,
+    1534,
+    171
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 34,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "DNA 合成筛查"
+  },
+  {
+   "bbox": [
+    1,
+    420,
+    22,
+    497
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "得分"
+  },
+  {
+   "bbox": [
+    477,
+    880,
+    859,
+    910
+   ],
+   "rot": 0,
+   "align": "left",
+   "size": 30,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "VCT 专家基线（0.221）"
+  },
+  {
+   "bbox": [
+    748,
+    731,
+    888,
+    753
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "zh": "标准 1"
+  },
+  {
+   "bbox": [
+    1002,
+    731,
+    1149,
+    753
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "zh": "标准 2"
+  },
+  {
+   "bbox": [
+    1258,
+    731,
+    1405,
+    753
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "zh": "标准 3"
+  },
+  {
+   "bbox": [
+    1514,
+    731,
+    1663,
+    753
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "zh": "标准 4"
+  },
+  {
+   "bbox": [
+    1771,
+    731,
+    1918,
+    753
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "zh": "标准 5"
+  }
+ ]
+}

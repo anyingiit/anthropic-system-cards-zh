@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00016	high	meaning	明确希望它完成的安全工作	明确希望它完成的安全无害的工作	"safe work" (harmless tasks) reads as safety/security work
+u00008	medium	meaning	但不确定性较高（	但不确定性很高（	"high uncertainty" was softened to "relatively high"

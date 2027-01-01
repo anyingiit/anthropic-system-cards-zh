@@ -26,93 +26,73 @@
   },
   {
    "bbox": [
-    292,
+    243,
     610,
-    302,
-    620
+    463,
+    644
    ],
    "zh": "极乐吸引子",
-   "rot": 20,
-   "anchor": [
-    350,
-    610
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   },
   {
    "bbox": [
-    630,
+    581,
     610,
-    640,
-    620
+    801,
+    644
    ],
    "zh": "表情符号坍缩",
-   "rot": 20,
-   "anchor": [
-    688,
-    610
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   },
   {
    "bbox": [
-    969,
+    919,
     610,
-    979,
-    620
+    1139,
+    644
    ],
    "zh": "沉默 / 空白字符",
-   "rot": 20,
-   "anchor": [
-    1027,
-    610
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   },
   {
    "bbox": [
-    1308,
+    1258,
     610,
-    1318,
-    620
+    1478,
+    644
    ],
    "zh": "元循环",
-   "rot": 20,
-   "anchor": [
-    1366,
-    610
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   },
   {
    "bbox": [
-    1645,
+    1596,
     610,
-    1655,
-    620
+    1816,
+    644
    ],
    "zh": "其他",
-   "rot": 20,
-   "anchor": [
-    1703,
-    610
-   ],
-   "size": 34,
-   "color": "#757575",
-   "erase": false,
-   "maxw": 2000
+   "size": 32,
+   "fixed": true,
+   "pad": 0,
+   "weight": "regular",
+   "color": "#757575"
   }
  ]
 }

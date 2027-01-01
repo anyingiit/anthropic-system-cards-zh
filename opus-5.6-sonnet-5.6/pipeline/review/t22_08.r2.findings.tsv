@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00346	low	gloss		(not changed)	protein language model gloss repeats u00274
+u00353	medium	terminology	与对照模型没有明显差异	与对比模型没有明显差异	comparators = 对比模型 (sec. 8); 对照 is used for experimental controls
+u00354	medium	terminology	与对照模型没有明显差异	与对比模型没有明显差异	same as u00353
+u00355	low	gloss		(not changed)	AAV gloss repeats u00274

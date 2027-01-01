@@ -4,9 +4,10 @@
    "ids": [
     41
    ],
-   "zh": "每任务成本（USD，对数刻度）",
+   "zh": "每任务成本（美元，对数刻度）",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -14,7 +15,8 @@
    ],
    "zh": "CursorBench 得分（%）",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   }
  ]
 }

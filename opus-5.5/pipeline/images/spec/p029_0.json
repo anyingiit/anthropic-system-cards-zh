@@ -1,0 +1,163 @@
+{
+ "items": [
+  {
+   "size": 66,
+   "weight": "bold",
+   "fixed": true,
+   "maxw": 1850,
+   "color": "#141413",
+   "bbox": [
+    221,
+    10,
+    1777,
+    77
+   ],
+   "zh": "AAV 包装率分类：无监督"
+  },
+  {
+   "rot": 90,
+   "size": 29,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    2,
+    518,
+    30,
+    731
+   ],
+   "zh": "AUROC（任务 1）"
+  },
+  {
+   "rot": 0,
+   "size": 29,
+   "align": "left",
+   "color": "#3d3d3a",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "pad": 1,
+   "bbox": [
+    131,
+    858,
+    301,
+    880
+   ],
+   "zh": "仅 ESM-2"
+  },
+  {
+   "rot": 0,
+   "size": 27,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    212,
+    1095,
+    351,
+    1123
+   ],
+   "zh": "无语料"
+  },
+  {
+   "rot": 0,
+   "size": 27,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    602,
+    1095,
+    741,
+    1123
+   ],
+   "zh": "无语料"
+  },
+  {
+   "rot": 0,
+   "size": 27,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1373,
+    1094,
+    1527,
+    1116
+   ],
+   "zh": "公开 AAV"
+  },
+  {
+   "rot": 0,
+   "size": 27,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    229,
+    1128,
+    334,
+    1149
+   ],
+   "zh": "无 PLM"
+  },
+  {
+   "rot": 0,
+   "size": 27,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1008,
+    1128,
+    1113,
+    1149
+   ],
+   "zh": "无 PLM"
+  },
+  {
+   "rot": 0,
+   "size": 27,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1397,
+    1128,
+    1502,
+    1149
+   ],
+   "zh": "无 PLM"
+  },
+  {
+   "rot": 0,
+   "size": 27,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1786,
+    1128,
+    1891,
+    1149
+   ],
+   "zh": "无 PLM"
+  }
+ ]
+}

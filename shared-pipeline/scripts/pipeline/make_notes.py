@@ -67,5 +67,8 @@ for uid, text in runs:
         band = pymupdf.Rect(72, page.rect.height - 40, page.rect.width - 72, page.rect.height - 26)
     sty = STYLE.replace('8pt', '7pt;text-align:right') if band.height < 12.5 else STYLE
     out.append(dict(page=p, rect=[round(v, 1) for v in band], html=f'<p style="{sty}">{text}</p>'))
+import os
+if os.path.exists(f'{W}/notes_extra.json'):  # hand-placed fragments (e.g. a page number lost in extraction)
+    out += json.load(open(f'{W}/notes_extra.json'))
 json.dump(out, open(f'{W}/notes.json', 'w'), ensure_ascii=False, indent=1)
 print(K, [(n['page'], [round(x) for x in n['rect']]) for n in out])

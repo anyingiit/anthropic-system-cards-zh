@@ -1,8 +1,76 @@
-{"items":[
-{"bbox":[214,18,441,42],"zh":"结构生物学","align":"center","size":22,"color":"#b9694f"},
-{"bbox":[832,18,1064,42],"zh":"有机化学","align":"center","size":22,"color":"#b9694f"},
-{"ids":[34],"zh":"得分","rot":90,"align":"center","size":21,"color":"#1a1a1a","bold":true},
-{"ids":[37],"zh":"得分","rot":90,"align":"center","size":21,"color":"#1a1a1a","bold":true},
-{"bbox":[248,467,286,483],"zh":"多项选择","align":"left","size":14,"color":"#1a1a1a","bold":true,"maxw":58},
-{"ids":[33],"zh":"开放式","align":"left","size":14,"color":"#1a1a1a","bold":true}
-]}
+{
+ "items": [
+  {
+   "bbox": [
+    214,
+    18,
+    441,
+    42
+   ],
+   "zh": "结构生物学",
+   "align": "center",
+   "size": 22,
+   "color": "#b9694f",
+   "pad": 2
+  },
+  {
+   "bbox": [
+    832,
+    18,
+    1064,
+    42
+   ],
+   "zh": "有机化学",
+   "align": "center",
+   "size": 22,
+   "color": "#b9694f",
+   "pad": 2
+  },
+  {
+   "ids": [
+    34
+   ],
+   "zh": "得分",
+   "rot": 90,
+   "align": "center",
+   "size": 21,
+   "color": "#404040",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    37
+   ],
+   "zh": "得分",
+   "rot": 90,
+   "align": "center",
+   "size": 21,
+   "color": "#404040",
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    248,
+    467,
+    286,
+    483
+   ],
+   "zh": "多项选择",
+   "align": "left",
+   "size": 14,
+   "color": "#1a1a1a",
+   "maxw": 58,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    33
+   ],
+   "zh": "开放式",
+   "align": "left",
+   "size": 14,
+   "color": "#1a1a1a",
+   "weight": "regular"
+  }
+ ]
+}

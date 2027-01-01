@@ -5,14 +5,16 @@
     0
    ],
    "zh": "事实性问题基准测试：净得分",
-   "bold": true
+   "bold": true,
+   "color": "#b86046"
   },
   {
    "ids": [
     33
    ],
    "zh": "ECLeKTic 多语言",
-   "bold": true
+   "bold": true,
+   "color": "#b86046"
   },
   {
    "ids": [

@@ -14,15 +14,19 @@
    ],
    "zh": "截至 Claude Opus 4.6 的前沿趋势：13.6 AECI/年（n=8）",
    "align": "left",
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "size": 41,
+   "fixed": true
   },
   {
    "ids": [
     3
    ],
-   "zh": "Anthropic 前沿（95% CI）",
+   "zh": "Anthropic 前沿（95% 置信区间）",
    "align": "left",
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "size": 41,
+   "fixed": true
   },
   {
    "ids": [
@@ -37,7 +41,8 @@
     740,
     266
    ],
-   "size": 38
+   "size": 41,
+   "fixed": true
   },
   {
    "ids": [
@@ -45,7 +50,9 @@
    ],
    "zh": "基准测试（箱体：25–75% AECI，刻度：50%）",
    "align": "left",
-   "color": "#1a1a1a"
+   "color": "#1a1a1a",
+   "size": 41,
+   "fixed": true
   },
   {
    "bbox": [
@@ -57,7 +64,8 @@
    "zh": "模型发布日期",
    "align": "center",
    "color": "#1a1a1a",
-   "size": 40
+   "size": 42,
+   "fixed": true
   },
   {
    "bbox": [

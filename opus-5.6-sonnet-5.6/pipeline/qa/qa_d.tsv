@@ -1,0 +1,14 @@
+page	severity	what	where
+84	med	header cell text set at 9pt (neighbour is 11pt) and the smaller second line (拒绝率) merged into the first line	results table, header column 2 "恶意（%）"
+84	low	smaller second line (成功率) merged into the 11pt header line	results table, header column 3 "两用与良性（%）"
+84	low	the word "underlined" is underlined in the original caption, its Chinese (下划线) is not	caption of table 5.1.1.A
+85	low	link split in two with a visible gap in the underline	first paragraph of 5.1.2, "Claude Fable 5.2 与 | Claude Mythos 5.2 系统卡"
+85	low	the word "underlined" is underlined in the original caption, its Chinese (下划线) is not	caption of table 5.1.2.A
+88	med	header title shrunk to 9pt and merged with the small sub-label, wraps in mid-word	results table, header columns 2 and 3
+88	low	qualifier no longer on its own line; "（仅有用）" breaks inside the word in the Claude Mythos 5.2 row	results table, column 1
+90	low	link split in two with a gap in the underline	second paragraph, "Claude Opus 5.5 | 系统卡"
+99	med	bold run-in heading lost its own line, body text follows on the same line	"训练、内部使用和评估中的行为"
+100	med	bold run-in heading lost its own line, body text follows on the same line	"本评估的可靠性"
+101	med	bold run-in heading lost its own line, body text follows on the same line	"规避监控的能力"
+101	med	bold run-in heading lost its own line, body text follows on the same line	"外部测试"
+102	low	italic emphasis on "overcautious" not visible in Chinese (no italic CJK face)	first paragraph of 6.1.2.1

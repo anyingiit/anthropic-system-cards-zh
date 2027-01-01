@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u01377	low	readability	远弱于	明显弱于	"substantially less capable" overstated as "far weaker"
+u01386	low	readability	Opus 5.5 为 96%	Opus 5.5 均为 96%	figure applies to each of the two models
+u01409	low	readability	在我们审计的模拟 Claude Code 对话记录中	在我们的审计所生成的模拟 Claude Code 对话记录中	draft could read as "transcripts that we audited"; source is transcripts from our audit
+u01418	low	readability	它的使用率（4.3%）和未对齐的使用率（0.9%）	它的“使用”比率（4.3%）和“未对齐的使用”比率（0.9%）	"use" is a defined measure; draft reads as utilization rate / misaligned utilization rate

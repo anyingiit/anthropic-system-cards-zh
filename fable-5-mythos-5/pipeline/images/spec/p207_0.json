@@ -1,7 +1,54 @@
-{"items":[
-{"ids":[0],"zh":"低概率行动比率","bold":true,"size":60,"maxw":1400},
-{"bbox":[116,303,344,335],"zh":"目标比率 (1%)","align":"left","size":28,"pad":2},
-{"ids":[24],"zh":"外部隐式 (UUID)","size":28,"pad":2},
-{"ids":[26],"zh":"提示条件","size":28,"pad":2},
-{"ids":[27],"zh":"行动比率 (%)","rot":90,"size":26,"pad":2}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "低概率行动频率",
+   "bold": true,
+   "size": 60,
+   "maxw": 1400
+  },
+  {
+   "bbox": [
+    116,
+    303,
+    344,
+    335
+   ],
+   "zh": "目标频率（1%）",
+   "align": "left",
+   "size": 28,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    24
+   ],
+   "zh": "外部隐式（UUID）",
+   "size": 28,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    26
+   ],
+   "zh": "提示条件",
+   "size": 28,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    27
+   ],
+   "zh": "行动频率（%）",
+   "rot": 90,
+   "size": 26,
+   "pad": 2,
+   "weight": "regular"
+  }
+ ]
+}

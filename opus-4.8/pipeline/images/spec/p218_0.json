@@ -8,14 +8,18 @@
     182
    ],
    "zh": "无工具",
-   "align": "left"
+   "align": "left",
+   "size": 40,
+   "fixed": true
   },
   {
    "ids": [
     3
    ],
    "zh": "Python 工具",
-   "align": "left"
+   "align": "left",
+   "size": 40,
+   "fixed": true
   },
   {
    "ids": [

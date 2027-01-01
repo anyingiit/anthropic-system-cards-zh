@@ -35,7 +35,8 @@
    "zh": "智能体编程，较长的一半",
    "align": "left",
    "size": 23,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -44,7 +45,8 @@
    "zh": "其他能力类训练环境，较长的一半",
    "align": "left",
    "size": 23,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -53,7 +55,8 @@
    "zh": "智能体编程，较短的一半",
    "align": "left",
    "size": 23,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -62,21 +65,24 @@
    "zh": "其他能力类训练环境，较短的一半",
    "align": "left",
    "size": 23,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
     26
    ],
    "zh": "RL 训练进度（%）",
-   "size": 24
+   "size": 24,
+   "weight": "regular"
   },
   {
    "ids": [
     27
    ],
    "zh": "评分者意识比率（%）",
-   "size": 24
+   "size": 24,
+   "weight": "regular"
   }
  ]
 }

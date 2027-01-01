@@ -4,7 +4,7 @@
    "ids": [
     0
    ],
-   "zh": "NLA 度量与探针度量的",
+   "zh": "NLA 与探针所测得的",
    "bold": true,
    "size": 62,
    "maxw": 1300
@@ -13,7 +13,7 @@
    "ids": [
     1
    ],
-   "zh": "潜在意识之间的一致性",
+   "zh": "潜在意识的一致性",
    "bold": true,
    "size": 62,
    "maxw": 1300
@@ -28,7 +28,8 @@
    "zh": "源自真实会话（r = -0.38）",
    "align": "left",
    "size": 29,
-   "maxw": 600
+   "maxw": 600,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -40,7 +41,8 @@
    "zh": "合成场景，模拟环境（r = 0.22）",
    "align": "left",
    "size": 29,
-   "maxw": 780
+   "maxw": 780,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -52,7 +54,8 @@
    "zh": "合成场景，真实环境（r = 0.12）",
    "align": "left",
    "size": 29,
-   "maxw": 700
+   "maxw": 700,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -60,7 +63,8 @@
    ],
    "zh": "NLA AUROC（相对内部部署）",
    "size": 29,
-   "maxw": 600
+   "maxw": 600,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -72,7 +76,8 @@
    "zh": "对比探针 AUROC",
    "rot": 90,
    "size": 29,
-   "maxw": 420
+   "maxw": 420,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -84,7 +89,8 @@
    "zh": "（相对内部部署）",
    "rot": 90,
    "size": 29,
-   "maxw": 420
+   "maxw": 420,
+   "weight": "regular"
   }
  ]
 }

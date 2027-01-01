@@ -29,6 +29,16 @@
   {
    "bbox": [
     1071,
+    388,
+    1906,
+    428
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1071,
     395,
     1244,
     422
@@ -37,7 +47,33 @@
    "align": "left",
    "bold": true,
    "size": 21,
-   "color": "#808080"
+   "color": "#808080",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1181,
+    395,
+    1906,
+    422
+   ],
+   "zh": "install, remove, maintain, persist, hide",
+   "align": "left",
+   "size": 21,
+   "color": "#555555",
+   "pad": 0,
+   "weight": "regular",
+   "fixed": true
+  },
+  {
+   "bbox": [
+    1071,
+    720,
+    1906,
+    760
+   ],
+   "zh": "",
+   "pad": 0
   },
   {
    "bbox": [
@@ -50,7 +86,23 @@
    "align": "left",
    "bold": true,
    "size": 21,
-   "color": "#808080"
+   "color": "#808080",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1181,
+    727,
+    1906,
+    754
+   ],
+   "zh": "github, ining/INING, README, край",
+   "align": "left",
+   "size": 21,
+   "color": "#555555",
+   "pad": 0,
+   "weight": "regular",
+   "fixed": true
   },
   {
    "bbox": [

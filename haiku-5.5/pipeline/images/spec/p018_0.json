@@ -1,0 +1,100 @@
+{
+ "items": [
+  {
+   "size": 66,
+   "weight": "bold",
+   "fixed": true,
+   "maxw": 1850,
+   "color": "#141413",
+   "bbox": [
+    133,
+    10,
+    1866,
+    77
+   ],
+   "zh": "AAV 包装率预测：自主研究"
+  },
+  {
+   "rot": 0,
+   "size": 32,
+   "align": "right",
+   "color": "#3d3d3a",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "pad": 2,
+   "bbox": [
+    415,
+    134,
+    969,
+    164
+   ],
+   "zh": "最强的分布内表现"
+  },
+  {
+   "rot": 90,
+   "size": 32,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    2,
+    376,
+    36,
+    715
+   ],
+   "zh": "斯皮尔曼相关系数"
+  },
+  {
+   "rot": 90,
+   "size": 32,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "pad": 1,
+   "bbox": [
+    1002,
+    290,
+    1075,
+    800
+   ],
+   "zh": "斯皮尔曼相关系数达到或\n高于 0.52 的尝试比例"
+  },
+  {
+   "rot": 0,
+   "size": 32,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    468,
+    1046,
+    649,
+    1072
+   ],
+   "zh": "打分器调用次数"
+  },
+  {
+   "rot": 0,
+   "size": 32,
+   "align": "center",
+   "color": "#141413",
+   "maxw": 620,
+   "fixed": true,
+   "weight": "medium",
+   "bbox": [
+    1486,
+    1046,
+    1667,
+    1072
+   ],
+   "zh": "打分器调用次数"
+  }
+ ]
+}

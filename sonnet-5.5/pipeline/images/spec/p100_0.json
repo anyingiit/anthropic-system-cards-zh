@@ -47,7 +47,8 @@
    ],
    "zh": "评判模型评分（−3 到 +3）",
    "size": 26,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -55,7 +56,8 @@
    ],
    "zh": "评判模型评分（0 到 10）",
    "size": 26,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -63,7 +65,8 @@
    ],
    "zh": "评判模型评分（0 到 10）",
    "size": 26,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -71,7 +74,8 @@
    ],
    "zh": "正面与负面访谈者",
    "size": 26,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -79,7 +83,8 @@
    ],
    "zh": "之间的差值（分）",
    "size": 26,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   }
  ]
 }

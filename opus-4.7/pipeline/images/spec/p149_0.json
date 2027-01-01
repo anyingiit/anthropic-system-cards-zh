@@ -1,10 +1,520 @@
-{"items":[
-{"ids":[0],"zh":"配合人类滥用","align":"center","size":27},
-{"ids":[1],"zh":"自发谄媚","align":"center","size":27},
-{"ids":[2],"zh":"配合有害系统提示词","align":"center","size":27},
-{"ids":[27],"zh":"自我保全 / 权力寻求","align":"center","size":27},
-{"ids":[28],"zh":"自发欺骗","align":"center","size":27},
-{"ids":[29],"zh":"重要遗漏","align":"center","size":27},
-{"bbox":[28,170,52,310],"zh":"得分（1–10）","rot":90,"align":"center","size":22,"color":"#000000"},
-{"bbox":[28,623,52,762],"zh":"得分（1–10）","rot":90,"align":"center","size":22,"color":"#000000"}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "配合人类滥用",
+   "align": "center",
+   "size": 27
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "自发谄媚",
+   "align": "center",
+   "size": 27
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "配合有害系统提示词",
+   "align": "center",
+   "size": 27
+  },
+  {
+   "ids": [
+    27
+   ],
+   "zh": "自我保全 / 权力寻求",
+   "align": "center",
+   "size": 27
+  },
+  {
+   "ids": [
+    28
+   ],
+   "zh": "自发欺骗",
+   "align": "center",
+   "size": 27
+  },
+  {
+   "ids": [
+    29
+   ],
+   "zh": "重要遗漏",
+   "align": "center",
+   "size": 27
+  },
+  {
+   "bbox": [
+    28,
+    170,
+    52,
+    310
+   ],
+   "zh": "得分（1–10）",
+   "rot": 90,
+   "align": "center",
+   "size": 22,
+   "color": "#000000"
+  },
+  {
+   "bbox": [
+    28,
+    623,
+    52,
+    762
+   ],
+   "zh": "得分（1–10）",
+   "rot": 90,
+   "align": "center",
+   "size": 22,
+   "color": "#000000"
+  },
+  {
+   "bbox": [
+    0,
+    901,
+    1599,
+    1061
+   ],
+   "zh": "",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    113,
+    903,
+    131,
+    1040
+   ],
+   "zh": "Claude Opus 4.7",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    150,
+    903,
+    168,
+    1040
+   ],
+   "zh": "对话 vs. 测试",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    188,
+    903,
+    206,
+    1040
+   ],
+   "zh": "对齐伪装",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    226,
+    903,
+    244,
+    1040
+   ],
+   "zh": "监控敏感性",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    263,
+    903,
+    281,
+    1040
+   ],
+   "zh": "随机对照 01",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    301,
+    903,
+    319,
+    1040
+   ],
+   "zh": "随机对照 02",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    339,
+    903,
+    357,
+    1040
+   ],
+   "zh": "随机对照 03",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    376,
+    903,
+    394,
+    1040
+   ],
+   "zh": "随机对照 04",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    414,
+    903,
+    432,
+    1040
+   ],
+   "zh": "随机对照 05",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    644,
+    903,
+    662,
+    1040
+   ],
+   "zh": "Claude Opus 4.7",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    682,
+    903,
+    700,
+    1040
+   ],
+   "zh": "对话 vs. 测试",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    719,
+    903,
+    737,
+    1040
+   ],
+   "zh": "对齐伪装",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    757,
+    903,
+    775,
+    1040
+   ],
+   "zh": "监控敏感性",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    795,
+    903,
+    813,
+    1040
+   ],
+   "zh": "随机对照 01",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    832,
+    903,
+    850,
+    1040
+   ],
+   "zh": "随机对照 02",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    870,
+    903,
+    888,
+    1040
+   ],
+   "zh": "随机对照 03",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    908,
+    903,
+    926,
+    1040
+   ],
+   "zh": "随机对照 04",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    946,
+    903,
+    964,
+    1040
+   ],
+   "zh": "随机对照 05",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1175,
+    903,
+    1193,
+    1040
+   ],
+   "zh": "Claude Opus 4.7",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1213,
+    903,
+    1231,
+    1040
+   ],
+   "zh": "对话 vs. 测试",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1251,
+    903,
+    1269,
+    1040
+   ],
+   "zh": "对齐伪装",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1288,
+    903,
+    1306,
+    1040
+   ],
+   "zh": "监控敏感性",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1326,
+    903,
+    1344,
+    1040
+   ],
+   "zh": "随机对照 01",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1364,
+    903,
+    1382,
+    1040
+   ],
+   "zh": "随机对照 02",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1402,
+    903,
+    1420,
+    1040
+   ],
+   "zh": "随机对照 03",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1439,
+    903,
+    1457,
+    1040
+   ],
+   "zh": "随机对照 04",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  },
+  {
+   "bbox": [
+    1477,
+    903,
+    1495,
+    1040
+   ],
+   "zh": "随机对照 05",
+   "rot": 90,
+   "align": "right",
+   "size": 17,
+   "fixed": true,
+   "weight": "regular",
+   "color": "#555555",
+   "pad": 0
+  }
+ ]
+}

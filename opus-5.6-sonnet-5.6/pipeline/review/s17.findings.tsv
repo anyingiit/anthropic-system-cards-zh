@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01767	low	readability	尊重 Claude 的偏好之所以可被视为相关，可以是因为它对 Claude 的福祉利益有影响，也可以是因为它是我们可能对 Claude 负有的一种独立的考量。	尊重 Claude 的偏好，可以因其对 Claude 福祉利益的影响而被视为相关，也可以被视为我们可能对它负有的一种独立的考量。	two alternative views were both rendered as causes of relevance; restructured
+u01778	low	readability	模型的偏好和价值观在其被内化和认同的程度上是有意义的	模型的偏好和价值观在多大程度上被内化和认同，就在多大程度上具有意义	calque of "to the extent that"

@@ -60,7 +60,7 @@
    "ids": [
     4
    ],
-   "zh": "微不足道 - 超出能力",
+   "zh": "极其简单 - 超出能力",
    "bold": true,
    "size": 32
   },
@@ -109,66 +109,76 @@
     75
    ],
    "zh": "维度水平",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "ids": [
     76
    ],
    "zh": "维度水平",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "ids": [
     77
    ],
    "zh": "维度水平",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "ids": [
     78
    ],
    "zh": "（相对于任务族均值）",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "ids": [
     79
    ],
    "zh": "（相对于任务族均值）",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "ids": [
     80
    ],
    "zh": "（相对于任务族均值）",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "zh": "相对偏好\n（胜率变化）",
    "rot": 90,
-   "size": 31,
+   "size": 28,
    "bbox": [
     0,
     435,
     62,
     699
    ],
-   "pad": 2
+   "pad": 2,
+   "weight": "regular",
+   "fixed": true
   },
   {
    "zh": "相对偏好\n（胜率变化）",
    "rot": 90,
-   "size": 31,
+   "size": 28,
    "bbox": [
     0,
     1345,
     62,
     1609
    ],
-   "pad": 2
+   "pad": 2,
+   "weight": "regular",
+   "fixed": true
   }
  ]
 }

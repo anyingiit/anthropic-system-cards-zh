@@ -1,0 +1,44 @@
+@@ u01729
+<b>3) 证据来源</b>
+
+@@ u01730
+<b>能力任务</b>
+
+@@ u01731
+<a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/#overview">来自 TH2 的任务：</a>
+
+@@ u01732
+<i>Budget NanoGPT Speedrun</i>，广受欢迎的 AI 研发竞赛 <a href="https://github.com/kellerjordan/modded-nanogpt"><i>NanoGPT Speedrun</i></a> 的受限版本。
+
+@@ u01733
+<i>Language Model Conceptual Argumentation（LMCA）</i>，<i>A dataset of rated conceptual arguments</i>（<a href="https://arxiv.org/abs/2607.27499">Cooper et al., 2026</a>）中介绍的一个概念推理数据集。
+
+@@ u01734
+<i>Train a Program</i>，一项衡量智能体训练机器学习模型以复现某个软件行为的能力的任务。
+
+@@ u01735
+<i>Minecraft Bot</i>，一项要求智能体编写能够玩 Minecraft 的 Python 程序的任务，智能体可使用一个非视觉 API 来控制游戏。
+
+@@ u01736
+<i>Sunlight Abridged</i>，一项衡量智能体开展开放式研究并撰写相应报告的能力的任务。
+
+@@ u01737
+<i>Reverse Conway</i>，一项要求智能体编写程序的任务，该程序须能输出康威生命游戏（Conway’s Game of Life）中的一个图案，且该图案会经过 N 步演化为目标图案。
+
+@@ u01738
+<i>Slay the Spire</i>，一项智能体必须通过文本界面玩 Slay the Spire 游戏的任务。
+
+@@ u01739
+<i>Making METR Tasks</i>，一项要求智能体为我们的评估套件创建新任务的任务，且该新任务须对 METR 评估模型能力有参考价值。
+
+@@ u01740
+在 METR 之外开发的任务：
+
+@@ u01741
+<a href="https://posttrainbench.com/"><i>PostTrainBench</i></a>，智能体须对一个开放权重模型进行后训练，使其在某些基准测试上表现良好。
+
+@@ u01742
+<a href="https://frontier-rsi.org/"><i>FrontierRSI</i></a>，一组经挑选的任务，用以代表 AI 研发所涉及的任务。
+
+@@ u01743
+<b>对齐与可监控性任务</b>

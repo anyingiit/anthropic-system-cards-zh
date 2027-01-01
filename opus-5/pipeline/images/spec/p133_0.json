@@ -32,7 +32,7 @@
     675,
     217
    ],
-   "zh": "微不足道 – 超出能力范围",
+   "zh": "极其简单 – 超出能力范围",
    "bold": true,
    "size": 30,
    "pad": 2,
@@ -177,7 +177,8 @@
    ],
    "zh": "维度水平",
    "size": 27,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -189,7 +190,8 @@
    "zh": "（相对于任务族均值）",
    "size": 27,
    "pad": 2,
-   "maxw": 420
+   "maxw": 420,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -200,7 +202,8 @@
    ],
    "zh": "维度水平",
    "size": 27,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -212,7 +215,8 @@
    "zh": "（相对于任务族均值）",
    "size": 27,
    "pad": 2,
-   "maxw": 420
+   "maxw": 420,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -223,7 +227,8 @@
    ],
    "zh": "维度水平",
    "size": 27,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -235,7 +240,8 @@
    "zh": "（相对于任务族均值）",
    "size": 27,
    "pad": 2,
-   "maxw": 420
+   "maxw": 420,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -247,7 +253,8 @@
    "rot": 90,
    "zh": "相对偏好",
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -259,7 +266,8 @@
    "rot": 90,
    "zh": "（胜率变化）",
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -271,7 +279,8 @@
    "rot": 90,
    "zh": "相对偏好",
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -283,7 +292,8 @@
    "rot": 90,
    "zh": "（胜率变化）",
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   }
  ]
 }

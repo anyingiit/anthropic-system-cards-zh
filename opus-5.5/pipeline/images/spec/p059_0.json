@@ -15,7 +15,8 @@
    "zh": "攻击成功率（%，133 个任务，",
    "size": 26,
    "rot": 90,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -24,7 +25,8 @@
    "zh": "各次运行的均值 ± SE），越低越好",
    "size": 26,
    "rot": 90,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   }
  ]
 }

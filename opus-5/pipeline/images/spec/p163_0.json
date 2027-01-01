@@ -13,7 +13,8 @@
     40
    ],
    "zh": "每任务平均成本（美元，对数刻度）",
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -24,7 +25,8 @@
    ],
    "rot": 90,
    "zh": "得分（%）",
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
@@ -34,7 +36,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -44,7 +46,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -54,7 +56,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -64,7 +66,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -74,7 +76,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -84,7 +86,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -94,7 +96,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -104,7 +106,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -114,7 +116,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -124,7 +126,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -134,7 +136,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -144,7 +146,7 @@
    "align": "left",
    "pad": 2,
    "size": 25,
-   "bold": true
+   "weight": "regular"
   }
  ]
 }

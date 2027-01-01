@@ -10,21 +10,23 @@
    "bold": true
   },
   {
-   "zh": "恰好调用一次 Workflow 工具，使用下一行的 JSON 输入——scriptPath 和 args 原样照用，",
+   "zh": "只调用一次 Workflow 工具，输入用下一行的 JSON——scriptPath 和 args 原样照抄，",
    "ids": [
     1
    ],
    "align": "left",
    "size": 36,
-   "maxw": 1760
+   "maxw": 1760,
+   "weight": "regular"
   },
   {
-   "zh": "不加其他键——并等待其完成。",
+   "zh": "不加其他键——然后等它运行完成。",
    "ids": [
     2
    ],
    "align": "left",
-   "size": 36
+   "size": 36,
+   "weight": "regular"
   },
   {
    "zh": "工具调用",
@@ -36,12 +38,13 @@
    "bold": true
   },
   {
-   "zh": "节选，有删节；强调为我们所加",
+   "zh": "节选，有删节；强调为后加",
    "ids": [
     18
    ],
    "align": "left",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   }
  ]
 }

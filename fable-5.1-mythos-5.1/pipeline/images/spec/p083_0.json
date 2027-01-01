@@ -20,7 +20,8 @@
     153
    ],
    "zh": "越低越好",
-   "size": 26
+   "size": 26,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -32,7 +33,8 @@
    "rot": 90,
    "zh": "在 k 次尝试内成功的概率（%）",
    "size": 27,
-   "color": "#141413"
+   "color": "#141413",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -43,7 +45,8 @@
    ],
    "zh": "未在计算机使用场景下评估",
    "align": "left",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   }
  ]
 }

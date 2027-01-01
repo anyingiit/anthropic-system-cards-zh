@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u01359	low	consistency	与此前所有模型相近或更好	与所有先前模型相近或更好	"previous models" rendered two ways inside one unit; 先前模型 used, as in the first sentence and 6.1
+u01360	low	consistency	与此前所有模型相近或更好	与所有先前模型相近或更好	same as u01359
+u01361	medium	consistency	下文定义的各项滥用指标得分为 7/10 或更高的对话记录所占百分比	下文定义的各项滥用指标得分达到 7/10 或以上的对话记录百分比	same English phrase as captions 6.4.1.A, 6.4.3.A, 6.4.4.A; one pattern
+u01361	medium	consistency	得分越低越好。结果为各推理强度档位合并计算所得。每个分图使用	分数越低越好。结果为各推理强度档位合并后的结果。每个子图使用	sentences identical in English to caption 6.4.1.A; panel → 子图 in all 6.4 captions
+u01361	medium	consistency	武器能力提升分图	武器能力提升子图	panel → 子图 in all 6.4 captions

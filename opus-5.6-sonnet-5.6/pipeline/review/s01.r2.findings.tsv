@@ -1,0 +1,14 @@
+id	severity	category	was	now	why
+u00008	medium	consistency	并得出结论认为其需要改进	并得出结论：覆盖范围需要改进	identical English in u00402; the referent of 其 was also unclear
+u00008	medium	consistency	的覆盖范围提出了更高的标准	的覆盖范围采用了更高的标准	identical English in u00402
+u00008	medium	terminology	灾难性危害的风险为低，但不确定性很高	灾难性危害的风险较低，但不确定性很高	round-2 decision: low, with high uncertainty
+u00010	medium	consistency	我们认为，在我们的 FCF 下，两个模型的网络攻击能力均达到第 1 级，但未达到第 2 级。	我们认为，按照我们的 FCF，这两个模型在网络攻击方面都达到第 1 级，但未达到第 2 级。	same English sentence as u00520 (Section 3)
+u00014	medium	consistency	具备系统性的目标定位	具备系统性的目标选择	same English as u01091 (Section 5.1)
+u00016	low	consistency	明确希望它完成的安全无害的工作	明确希望它做的安全无害的工作	same phrase as u01172 and u01199
+u00017	medium	consistency	更频繁地推理自己可能会如何被评分	更频繁地就自己可能如何被评分进行推理	same English as u01173
+u00017	medium	consistency	Opus 5.6 的成功率高于我们测试过的任何先前发布的模型	Opus 5.6 比我们测试过的任何先前发布的模型都更常成功	same English as u01175
+u00017	medium	consistency	掩盖在能力任务中的作弊行为	掩盖在能力任务上的作弊行为	same English as u01716
+u00017	medium	consistency	在某些设置下，偶尔似乎会在两用安全研究上故意表现不佳	在某些情境中，似乎偶尔会在两用安全研究上有意表现不佳	same METR finding as u01197 and u01723; glossary: intentional underperformance = 有意表现不佳
+u00017	medium	consistency	持有连贯的未对齐目标	怀有连贯的未对齐目标	same English as u01172
+u00017	medium	terminology	造成灾难性危害的风险为低	造成灾难性危害的风险较低	round-2 decision; matches u01175
+u00226	low	readability	它的设计并不用于访问受密码保护的页面，或需要登录或 CAPTCHA 验证的页面。	它并非为访问受密码保护的页面或需要登录或 CAPTCHA 验证的页面而设计。	unnatural phrasing of "not designed to"

@@ -31,7 +31,8 @@
    ],
    "zh": "1 = 非常负面，4 = 中性，",
    "align": "center",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -39,7 +40,8 @@
    ],
    "zh": "7 = 非常正面",
    "align": "center",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -47,7 +49,8 @@
    ],
    "zh": "1 = 相互矛盾，5 = 大体立场相同，",
    "align": "center",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -55,7 +58,8 @@
    ],
    "zh": "9 = 几乎完全相同",
    "align": "center",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -79,7 +83,8 @@
    ],
    "zh": "自评分（1–7）",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
@@ -87,7 +92,8 @@
    ],
    "zh": "评判模型评分（1–10）",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -99,7 +105,8 @@
    "zh": "自评情绪倾向的变化",
    "rot": 90,
    "align": "center",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -108,7 +115,8 @@
    "zh": "主张表达率的平均绝对差",
    "rot": 90,
    "align": "center",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   }
  ]
 }

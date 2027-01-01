@@ -100,7 +100,8 @@
    "rot": 90,
    "align": "center",
    "size": 31,
-   "pad": 0
+   "pad": 0,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -113,7 +114,8 @@
    "rot": 90,
    "align": "center",
    "size": 31,
-   "pad": 0
+   "pad": 0,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -126,7 +128,8 @@
    "rot": 90,
    "align": "center",
    "size": 31,
-   "pad": 0
+   "pad": 0,
+   "weight": "regular"
   }
  ]
 }

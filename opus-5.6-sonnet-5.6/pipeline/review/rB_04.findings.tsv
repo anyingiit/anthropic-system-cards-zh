@@ -1,0 +1,6 @@
+id	severity	category	was	now	why
+u00598	medium	terminology	越狱技术	越狱技巧	glossary: jailbreak technique → 越狱技巧
+u00599	medium	terminology	越狱技术	越狱技巧	glossary: jailbreak technique → 越狱技巧
+u00601	medium	terminology	获得该技术	获得该技巧	consistent with 越狱技巧
+u00606	low	readability	攻击者启动于一个会话中，在其中它可以向	攻击者在一个会话中启动，可在该会话中向	English word order
+u00614	medium	meaning	且没有向安全监控器发出警示	且未惊动安全监控器	"without alerting a security monitor" = undetected, not a failure to report

@@ -1,0 +1,22 @@
+id	severity	category	was	now	why
+u01119	low	gloss	提示词注入	（未改）	第 5 章首次出现处（标题 u01119 / 正文 u01120）缺（prompt injection）括注
+u01121	medium	terminology	四类运行环境：编码、	四类运行环境：编程、	coding 作为场景/能力统一译“编程”（第二轮约定）
+u01122	low	gloss	自动模式	（未改）	第 5 章首次出现缺（auto mode）括注
+u01125	low	gloss	系统卡（System Card）	（未改）	第 5 章首次出现在 u01046 已括注，此处重复
+u01127	medium	terminology	这些场景涵盖编码、	这些场景涵盖编程、	coding 作为场景/能力统一译“编程”（第二轮约定）
+u01131	medium	terminology	非编码问题	非编程问题	coding 作为场景/能力统一译“编程”（第二轮约定）
+u01132	medium	terminology	攻击在编码场景中	攻击在编程场景中	coding 作为场景/能力统一译“编程”（第二轮约定）
+u01134	medium	terminology	攻击同样在编码场景中	攻击同样在编程场景中	coding 作为场景/能力统一译“编程”（第二轮约定）
+u01136	low	gloss	运行框架（harness）；红队测试（red-teaming）	（未改）	括注不在第 5 章首次出现处：运行框架首见 u01094，红队测试首见 u01126 标题 / u01127 之前
+u01136	medium	terminology	它们在编码和计算机使用场景中	它们在编程和计算机使用场景中	coding 作为场景/能力统一译“编程”（第二轮约定）
+u01138	medium	terminology	分别针对编码、	分别针对编程、	coding 作为场景/能力统一译“编程”（第二轮约定）
+u01139	medium	terminology	5.2.2.1 编码	5.2.2.1 编程	coding 作为场景/能力统一译“编程”（第二轮约定）
+u01140	medium	terminology	1,368 个编码测试用例	1,368 个编程测试用例	coding 作为场景/能力统一译“编程”（第二轮约定）
+u01141	medium	terminology	基准测试中编码部分	基准测试中编程部分	coding 作为场景/能力统一译“编程”（第二轮约定）
+u01141	medium	terminology	浅色柱	浅色条	条形图的 bar 统一译“条”（第二轮约定）
+u01141	medium	terminology	深色柱	深色条	条形图的 bar 统一译“条”（第二轮约定）
+u01143	medium	terminology	在编码场景中	在编程场景中	coding 作为场景/能力统一译“编程”（第二轮约定）
+u01147	medium	terminology	浅色柱	浅色条	条形图的 bar 统一译“条”（第二轮约定）
+u01147	medium	terminology	深色柱	深色条	条形图的 bar 统一译“条”（第二轮约定）
+u01154	medium	terminology	浅色柱	浅色条	条形图的 bar 统一译“条”（第二轮约定）
+u01154	medium	terminology	深色柱	深色条	条形图的 bar 统一译“条”（第二轮约定）

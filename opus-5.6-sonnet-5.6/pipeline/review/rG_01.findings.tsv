@@ -1,0 +1,5 @@
+id	severity	category	was	now	why
+u00007	medium	meaning	Opus 5.6 可能替代开发	Opus 5.6 能够替代开发	"could" states capability; 可能 reads as uncertainty
+u00255	medium	meaning	它可能替代构建具有	它能够替代制造具有	same "could"; construct weapons = 制造
+u00255	medium	terminology	应用针对生物学研究的安全防护措施	应用科研生物学安全防护措施	"research biology safeguards" = 科研生物学 (u00399 and glossary)
+u00255	low	readability	相近：低，但不确定性高	类似：较低，但不确定性很高	same statement as u00402 and u00423; keep wording aligned

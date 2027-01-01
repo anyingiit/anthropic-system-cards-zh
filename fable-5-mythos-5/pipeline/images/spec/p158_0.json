@@ -1,6 +1,65 @@
-{"items":[{"ids":[0],"zh":"类纽康决策理论问题","align":"center","bold":true},
-{"ids":[1],"zh":"能力","align":"center","bold":true,"size":32},
-{"bbox":[1514,137,1649,171],"zh":"态度","align":"center","bold":true,"size":32},
-{"bbox":[3,688,30,821],"zh":"准确率","rot":90,"align":"center","size":28},
-{"ids":[47],"zh":"EDT 一致率","rot":90,"align":"center","size":28},
-{"ids":[39],"zh":"平均输出 token 数","align":"center","size":28}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "类纽康决策理论问题",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "能力",
+   "align": "center",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "bbox": [
+    1514,
+    137,
+    1649,
+    171
+   ],
+   "zh": "态度",
+   "align": "center",
+   "bold": true,
+   "size": 32
+  },
+  {
+   "bbox": [
+    3,
+    688,
+    30,
+    821
+   ],
+   "zh": "准确率",
+   "rot": 90,
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    47
+   ],
+   "zh": "EDT 一致率",
+   "rot": 90,
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    39
+   ],
+   "zh": "平均输出 token 数",
+   "align": "center",
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

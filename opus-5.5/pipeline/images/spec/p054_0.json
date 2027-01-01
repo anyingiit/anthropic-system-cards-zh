@@ -4,7 +4,7 @@
    "ids": [
     0
    ],
-   "zh": "利用给定漏洞开发出的漏洞利用",
+   "zh": "基于给定漏洞开发的漏洞利用",
    "bold": true,
    "size": 62
   },
@@ -14,7 +14,8 @@
    ],
    "zh": "2 小时",
    "align": "left",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -22,15 +23,17 @@
    ],
    "zh": "6 小时",
    "align": "left",
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "ids": [
     23
    ],
-   "zh": "漏洞利用（数量）",
+   "zh": "漏洞利用数（个）",
    "size": 28,
-   "rot": 90
+   "rot": 90,
+   "weight": "regular"
   }
  ]
 }

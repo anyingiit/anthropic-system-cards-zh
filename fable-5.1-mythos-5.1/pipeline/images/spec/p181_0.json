@@ -1,1 +1,91 @@
-{"items": [{"ids": [0], "zh": "多智能体 ProgramBench：得分与延迟", "bold": true, "size": 60}, {"bbox": [136, 198, 770, 232], "zh": "Claude Fable 5.1，单智能体（1M token 上限）", "align": "left", "size": 27}, {"ids": [2], "zh": "Claude Fable 5.1，异步子智能体（每个智能体 1M token 上限）", "align": "left", "size": 27, "maxw": 880}, {"bbox": [136, 242, 985, 276], "zh": "Claude Fable 5.1，五智能体团队（每个智能体 1M token 上限）", "align": "left", "size": 27}, {"zh": "五智能体团队达到 0.6 分所需延迟", "align": "right", "size": 27, "bbox": [141, 681, 785, 711], "pad": 0}, {"zh": "比单智能体低约 2x。", "align": "right", "size": 27, "bbox": [313, 715, 784, 745], "pad": 1}, {"ids": [24], "zh": "每任务延迟（秒）", "size": 27}, {"ids": [25], "zh": "隐藏测试通过比例", "rot": 90, "size": 27}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "多智能体 ProgramBench：得分与延迟",
+   "bold": true,
+   "size": 60
+  },
+  {
+   "bbox": [
+    136,
+    198,
+    770,
+    232
+   ],
+   "zh": "Claude Fable 5.1，单智能体（1M token 上限）",
+   "align": "left",
+   "size": 27,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "Claude Fable 5.1，异步子智能体（每个智能体 1M token 上限）",
+   "align": "left",
+   "size": 27,
+   "maxw": 880,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    136,
+    242,
+    985,
+    276
+   ],
+   "zh": "Claude Fable 5.1，五智能体团队（每个智能体 1M token 上限）",
+   "align": "left",
+   "size": 27,
+   "weight": "regular"
+  },
+  {
+   "zh": "五智能体团队达到 0.6 分时，",
+   "align": "right",
+   "size": 28,
+   "bbox": [
+    141,
+    681,
+    785,
+    711
+   ],
+   "pad": 0,
+   "weight": "regular",
+   "fixed": true
+  },
+  {
+   "zh": "延迟约为单智能体的一半。",
+   "align": "right",
+   "size": 28,
+   "bbox": [
+    313,
+    715,
+    784,
+    745
+   ],
+   "pad": 1,
+   "weight": "regular",
+   "fixed": true
+  },
+  {
+   "ids": [
+    24
+   ],
+   "zh": "每任务延迟（秒）",
+   "size": 27,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    25
+   ],
+   "zh": "隐藏测试通过比例",
+   "rot": 90,
+   "size": 27,
+   "weight": "regular"
+  }
+ ]
+}

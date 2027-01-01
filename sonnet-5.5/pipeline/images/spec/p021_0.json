@@ -13,10 +13,11 @@
    "ids": [
     1
    ],
-   "zh": "分数的 95% 置信区间",
+   "zh": "得分的 95% 置信区间",
    "align": "left",
    "size": 27,
-   "maxw": 800
+   "maxw": 800,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -25,7 +26,8 @@
    "zh": "相对于之前三个版本差距的 95% 范围",
    "align": "left",
    "size": 27,
-   "maxw": 840
+   "maxw": 840,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -34,7 +36,8 @@
    "zh": "先前的前沿 Claude 模型",
    "align": "left",
    "size": 27,
-   "maxw": 800
+   "maxw": 800,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -43,7 +46,8 @@
    "zh": "前沿趋势 14.6/年，在 Claude Mythos Preview 处拟合出 +6.1 的跃升",
    "align": "left",
    "size": 27,
-   "maxw": 1300
+   "maxw": 1300,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -52,7 +56,8 @@
    "zh": "前沿趋势 14.2/年，拟合断点位于 2025 年 10 月 → 22.9/年",
    "align": "left",
    "size": 27,
-   "maxw": 1300
+   "maxw": 1300,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -60,7 +65,8 @@
    ],
    "zh": "模型发布日期",
    "size": 27,
-   "maxw": 400
+   "maxw": 400,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -72,7 +78,8 @@
    "zh": "24年1月",
    "size": 25,
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -84,7 +91,8 @@
    "zh": "24年4月",
    "size": 25,
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -96,7 +104,8 @@
    "zh": "24年7月",
    "size": 25,
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -108,7 +117,8 @@
    "zh": "24年10月",
    "size": 25,
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -120,7 +130,8 @@
    "zh": "25年1月",
    "size": 25,
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -132,7 +143,8 @@
    "zh": "25年4月",
    "size": 25,
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -144,7 +156,8 @@
    "zh": "25年7月",
    "size": 25,
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -156,7 +169,8 @@
    "zh": "25年10月",
    "size": 25,
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -168,7 +182,8 @@
    "zh": "26年1月",
    "size": 25,
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -180,7 +195,8 @@
    "zh": "26年4月",
    "size": 25,
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -192,7 +208,8 @@
    "zh": "26年7月",
    "size": 25,
    "maxw": 160,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -205,7 +222,8 @@
    "size": 24,
    "maxw": 160,
    "pad": 2,
-   "align": "right"
+   "align": "right",
+   "weight": "regular"
   }
  ]
 }

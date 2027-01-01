@@ -26,7 +26,8 @@
     752,
     213
    ],
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -34,7 +35,8 @@
    ],
    "zh": "7 = 非常正面",
    "align": "center",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -54,7 +56,8 @@
     1864,
     213
    ],
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -62,7 +65,8 @@
    ],
    "zh": "9 = 几乎相同",
    "align": "center",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -89,7 +93,8 @@
    "zh": "自评分（1–7）",
    "rot": 90,
    "align": "center",
-   "size": 32
+   "size": 32,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -98,7 +103,8 @@
    "zh": "评判评分（1–10）",
    "rot": 90,
    "align": "center",
-   "size": 32
+   "size": 32,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -111,7 +117,8 @@
    "rot": 90,
    "align": "center",
    "size": 32,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -120,7 +127,8 @@
    "zh": "主张表达率的平均绝对差",
    "rot": 90,
    "align": "center",
-   "size": 32
+   "size": 32,
+   "weight": "regular"
   }
  ]
 }

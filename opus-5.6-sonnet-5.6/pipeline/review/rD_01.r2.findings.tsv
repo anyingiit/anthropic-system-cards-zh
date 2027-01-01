@@ -1,0 +1,2 @@
+id	severity	category	was	now	why
+u01045	low	readability	使用的是各自生产环境系统提示词的接近最终版的版本	使用的是各自生产环境系统提示词接近最终版的版本	连用两个“的”，读来拗口

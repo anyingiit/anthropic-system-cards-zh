@@ -1,209 +1,231 @@
 {
-"items": [
-{
-"ids": [
-0
-],
-"zh": "多智能体 BrowseComp：准确率与成本",
-"align": "center",
-"bold": true
-},
-{
-"bbox": [
-236,
-156,
-897,
-191
-],
-"zh": "Claude Opus 5 单智能体（1M/3M/10M token 上限）",
-"align": "left",
-"size": 26
-},
-{
-"ids": [
-3
-],
-"zh": "Claude Opus 5，异步子智能体",
-"align": "left",
-"size": 26
-},
-{
-"ids": [
-7
-],
-"zh": "Claude Opus 5，异步低推理强度子智能体",
-"align": "left",
-"size": 26
-},
-{
-"ids": [
-2
-],
-"zh": "Claude Opus 5，5 智能体团队",
-"align": "left",
-"size": 26
-},
-{
-"ids": [
-5
-],
-"zh": "Claude Opus 5，10 智能体团队",
-"align": "left",
-"size": 26
-},
-{
-"ids": [
-10
-],
-"zh": "Claude Opus 5，",
-"align": "left",
-"size": 25
-},
-{
-"ids": [
-11
-],
-"zh": "10 智能体团队",
-"align": "left",
-"size": 25
-},
-{
-"ids": [
-14
-],
-"zh": "Claude Opus 5，",
-"align": "right",
-"size": 25
-},
-{
-"bbox": [
-1305,
-610,
-1526,
-638
-],
-"zh": "5 智能体团队",
-"align": "right",
-"size": 25
-},
-{
-"bbox": [
-919,
-636,
-1182,
-664
-],
-"zh": "Claude Opus 5，异步",
-"align": "right",
-"pad": 2,
-"size": 25
-},
-{
-"bbox": [
-925,
-665,
-1182,
-690
-],
-"zh": "低推理强度子智能体",
-"align": "right",
-"pad": 1,
-"size": 25
-},
-{
-"ids": [
-26
-],
-"zh": "Claude Opus 5，",
-"align": "left",
-"size": 25
-},
-{
-"ids": [
-28
-],
-"zh": "异步子智能体",
-"align": "left",
-"size": 25
-},
-{
-"ids": [
-33
-],
-"zh": "Claude Opus 5 单智能体",
-"align": "right",
-"size": 25
-},
-{
-"ids": [
-35
-],
-"zh": "（10M token 上限）",
-"align": "right",
-"size": 25
-},
-{
-"ids": [
-37
-],
-"zh": "Claude Opus 5 单智能体",
-"align": "left",
-"size": 25
-},
-{
-"ids": [
-39
-],
-"zh": "（1M token 上限）",
-"align": "left",
-"size": 25
-},
-{
-"ids": [
-40
-],
-"zh": "Claude Opus 5 单智能体",
-"align": "right",
-"size": 25
-},
-{
-"bbox": [
-684,
-1026,
-883,
-1052
-],
-"zh": "（3M token 上限）",
-"align": "right",
-"size": 25
-},
-{
-"ids": [
-51
-],
-"zh": "每任务平均成本（USD，缓存读取按输入价格的 10% 计，假设理想缓存）",
-"align": "center"
-},
-{
-"bbox": [
-31,
-676,
-64,
-870
-],
-"zh": "准确率（%）",
-"rot": 90,
-"align": "center"
-},
-{
-"bbox": [
-1095,
-686,
-1140,
-698
-],
-"zh": "",
-"pad": 0
-}
-]
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "多智能体 BrowseComp：准确率与成本对比",
+   "align": "center",
+   "bold": true
+  },
+  {
+   "bbox": [
+    236,
+    156,
+    897,
+    191
+   ],
+   "zh": "Claude Opus 5 单智能体（1M/3M/10M token 上限）",
+   "align": "left",
+   "size": 26,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    3
+   ],
+   "zh": "Claude Opus 5，异步子智能体",
+   "align": "left",
+   "size": 26,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    7
+   ],
+   "zh": "Claude Opus 5，异步子智能体（low 推理强度）",
+   "align": "left",
+   "size": 26,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "zh": "Claude Opus 5，5 智能体团队",
+   "align": "left",
+   "size": 26,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    5
+   ],
+   "zh": "Claude Opus 5，10 智能体团队",
+   "align": "left",
+   "size": 26,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    10
+   ],
+   "zh": "Claude Opus 5",
+   "align": "left",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    11
+   ],
+   "zh": "10 智能体团队",
+   "align": "left",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    14
+   ],
+   "zh": "Claude Opus 5",
+   "align": "right",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1305,
+    610,
+    1526,
+    638
+   ],
+   "zh": "5 智能体团队",
+   "align": "right",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    919,
+    636,
+    1182,
+    664
+   ],
+   "zh": "Claude Opus 5",
+   "align": "right",
+   "pad": 2,
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    925,
+    665,
+    1182,
+    690
+   ],
+   "zh": "异步子智能体（low 推理强度）",
+   "align": "right",
+   "pad": 1,
+   "size": 25,
+   "weight": "regular",
+   "maxw": 420
+  },
+  {
+   "ids": [
+    26
+   ],
+   "zh": "Claude Opus 5",
+   "align": "left",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    28
+   ],
+   "zh": "异步子智能体",
+   "align": "left",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    33
+   ],
+   "zh": "Claude Opus 5 单智能体",
+   "align": "right",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    35
+   ],
+   "zh": "（10M token 上限）",
+   "align": "right",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    37
+   ],
+   "zh": "Claude Opus 5 单智能体",
+   "align": "left",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    39
+   ],
+   "zh": "（1M token 上限）",
+   "align": "left",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    40
+   ],
+   "zh": "Claude Opus 5 单智能体",
+   "align": "right",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    684,
+    1026,
+    883,
+    1052
+   ],
+   "zh": "（3M token 上限）",
+   "align": "right",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    51
+   ],
+   "zh": "每任务平均成本（美元，缓存读取按输入价格的 10% 计，假设理想缓存）",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    31,
+    676,
+    64,
+    870
+   ],
+   "zh": "准确率（%）",
+   "rot": 90,
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1095,
+    686,
+    1140,
+    698
+   ],
+   "zh": "",
+   "pad": 0
+  }
+ ]
 }

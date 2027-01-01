@@ -47,7 +47,8 @@
    ],
    "zh": "平均分（0–10）",
    "size": 25,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -55,7 +56,8 @@
    ],
    "zh": "平均分（0–10）",
    "size": 25,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -67,7 +69,8 @@
    "zh": "深色条：在其思考中",
    "align": "left",
    "size": 27,
-   "pad": 7
+   "pad": 7,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -79,7 +82,8 @@
    "zh": "浅色条：在其发出的消息中",
    "align": "left",
    "size": 27,
-   "pad": 7
+   "pad": 7,
+   "weight": "regular"
   }
  ]
 }

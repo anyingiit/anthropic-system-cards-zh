@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00407	low	readability	而不会造成显著的真实世界能力提升	而不会让他们获得显著的真实世界能力提升	造成 does not collocate with 能力提升; subject was unclear
+u00418	low	readability	该政策使我们能够更好、更集中地掌握对我们模型的潜在放宽安全防护的使用情况并对其执行限制	该政策使我们能够更好、更集中地掌握我们的模型在放宽安全防护措施的情况下可能的使用，并对此类使用执行限制	ungrammatical stacked modifier 掌握对…的使用情况并对其

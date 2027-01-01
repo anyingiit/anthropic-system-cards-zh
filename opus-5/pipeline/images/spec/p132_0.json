@@ -121,7 +121,8 @@
    "rot": 90,
    "zh": "偏好斜率",
    "size": 28,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -133,7 +134,8 @@
    "rot": 90,
    "zh": "偏好斜率",
    "size": 28,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -145,7 +147,8 @@
    "rot": 90,
    "zh": "偏好斜率",
    "size": 28,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   }
  ]
 }

@@ -1,0 +1,45 @@
+@@ u01934
+52.1 (xhigh)
+
+@@ u01949
+<b>Opus 5.5</b>
+
+@@ u01966
+<b>Sonnet 5.5</b>
+
+@@ u01983
+<b>Fable 5.2</b>
+
+@@ u01985
+50.2 (xhigh)
+
+@@ u02000
+<b>其他模型</b>
+
+@@ u02001
+<b>GPT-6.3 Astra</b>
+
+@@ u02018
+<b>GPT-6.2 Sol</b>
+
+@@ u02035
+<b>Gemini 4 Neon</b>
+
+@@ u02037
+46.2 (high)
+
+@@ u02052
+<b>Gemini Helium</b>
+
+@@ u02069
+<b>8 能力</b>
+
+@@ u02070
+8.1 评估总览
+
+@@ u02071
+<b>评估</b>
+
+@@ u02072
+<b>HealthBench Professional</b>
+

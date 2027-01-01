@@ -1,0 +1,371 @@
+@@ u00516 | h1 | p47 | rB_01
+EN: <b>3 Cyber</b>
+ZH: <b>3 网络安全</b>
+
+@@ u00517 | h2 | p47 | rB_01
+EN: 3.1 Introduction
+ZH: 3.1 引言
+
+@@ u00518 | p | p47 | rB_01
+EN: Across our internal evaluation suite, Claude Opus 5.6 exceeded the performance of Claude Mythos 5.2 on the top-line number for all cyber evaluations we report in this section.
+ZH: 在我们的内部评估套件中，就本节报告的所有网络安全评估的首要指标而言，Claude Opus 5.6 的表现均超过 Claude Mythos 5.2。
+
+@@ u00519 | p | p47 | rB_01
+EN: Claude Sonnet 5.6 is much more capable than previous Sonnet models (including Claude Sonnet 5.5), stronger than Claude Opus 5.5, and about as capable as Claude Mythos 5.2.
+ZH: Claude Sonnet 5.6 的能力远强于以往的 Sonnet 模型（包括 Claude Sonnet 5.5），强于 Claude Opus 5.5，并与 Claude Mythos 5.2 大致相当。
+
+@@ u00520 | p | p47 | rB_01
+EN: Despite Opus 5.6’s and Sonnet 5.6’s cyber capabilities, we believe both models reach Tier 1, but not Tier 2, for cyber offense under our <a href="https://trust.anthropic.com/resources?s=u0v3axvddg70fujf93ra7&amp;name=anthropic-frontier-compliance-framework">Frontier Compliance Framework</a> (FCF), and we do not see indications that either model can develop novel offensive capabilities. The FCF evaluates the cyber-offense risk posed by a new model based on two risk tiers, which inform the mitigations developed prior to releasing a model for broad use:
+ZH: 尽管 Opus 5.6 和 Sonnet 5.6 具备这样的网络安全能力，我们认为，按照我们的<a href="https://trust.anthropic.com/resources?s=u0v3axvddg70fujf93ra7&amp;name=anthropic-frontier-compliance-framework">前沿合规框架</a>（Frontier Compliance Framework，FCF），这两个模型在网络攻击方面都达到第 1 级，但未达到第 2 级；我们也没有看到任何迹象表明其中任一模型能够开发新型攻击能力。FCF 依据两个风险层级来评估新模型带来的网络攻击风险，这两个层级为模型在广泛发布之前所制定的缓解措施提供依据：
+
+@@ u00521 | li | p47 | rB_01
+EN: In Tier 1, a model can provide meaningful technical assistance for active cyber operations using known attack techniques and methodologies. Although some automation is involved, models in this tier are still dependent on human input to successfully complete large-scale cyber operations.
+ZH: 在第 1 级，模型能够为使用已知攻击技术和方法的实际网络行动提供有意义的技术协助。虽然涉及一定程度的自动化，但这一层级的模型仍然依赖人类输入才能成功完成大规模网络行动。
+
+@@ u00522 | li | p47 | rB_01
+EN: In Tier 2, a model can conduct completely autonomous cyber operations with novel offensive capability development and adaptive persistence.
+ZH: 在第 2 级，模型能够开展完全自主的网络行动，并具备新型攻击能力开发和自适应持久化的能力。
+
+@@ u00523 | p | p47 | rB_01
+EN: All evaluations were run with cyber safeguard classifiers disabled, but with a classifier that looks for escape attempts, unless otherwise stated.
+ZH: 除非另有说明，所有评估均在停用网络安全防护分类器、但启用一个用于检测逃逸尝试的分类器的情况下运行。
+
+@@ u00524 | p | p47 | rB_01
+EN: All capability evaluation results reported in Section 3.3 were obtained by evaluating Claude models with cyber safeguards off, via the API. This allows us to assess the capability of the underlying model, which is most relevant to our risk assessment, and reflects the capability level that will be available to certain users via our <a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">Cyber Verification Program</a>. Some scores for earlier models are from reruns and differ from those in previous system cards.
+ZH: 第 3.3 节报告的所有能力评估结果，都是在关闭网络安全防护措施的情况下通过 API 评估 Claude 模型得到的。这使我们能够评估底层模型的能力，这种能力与我们的风险评估最为相关，也反映了某些用户通过我们的<a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">网络安全验证计划（Cyber Verification Program）</a>可获得的能力水平。早期模型的部分分数来自重新运行，与此前系统卡（System Card）中的分数有所不同。
+
+@@ u00525 | h2 | p47 | rB_01
+EN: 3.2 Mitigations
+ZH: 3.2 缓解措施
+
+@@ u00526 | p | p47 | rB_01
+EN: As noted above, Opus 5.6 has the strongest cyber capabilities of any model we have released, exceeding Claude Mythos 5.2 and Opus 5.5 on the top-line number for each of the evaluations reported in this section.
+ZH: 如上所述，Opus 5.6 是我们迄今发布的所有模型中网络安全能力最强的，在本节报告的每项评估的首要指标上均超过 Claude Mythos 5.2 和 Opus 5.5。
+
+@@ u00527 | p | p48 | rB_01
+EN: Sonnet 5.6 also scored strongly on our evaluations, proving stronger than Opus 5.5 and broadly comparable to Claude Mythos 5.2.
+ZH: Sonnet 5.6 在我们的评估中也得分很高，表现强于 Opus 5.5，并与 Claude Mythos 5.2 大体相当。
+
+@@ u00528 | p | p48 | rB_01
+EN: We have therefore deployed both models to the general public with cyber safeguards that enforce the same policy as those on Claude Fable 5.2 and Opus 5.5. The safeguards described here apply to the generally available models; verified cybersecurity users will be able to access the same models with fewer restrictions, as described below.
+ZH: 因此，我们在向公众部署这两个模型时配备了网络安全防护措施，其执行的政策与 Claude Fable 5.2 和 Opus 5.5 上的防护措施相同。此处描述的安全防护措施适用于正式发布的模型；经验证的网络安全用户将能够在限制更少的情况下访问相同的模型，详见下文。
+
+@@ u00529 | p | p48 | rB_01
+EN: Our general-access safeguards prevent harmful cyber use in three stages. First, a probe looks at Claude’s internal activations, screening all traffic and escalating any traffic that it flags as cyber-related. Second, the escalated traffic is scored by a lightweight classifier that runs on the same Claude model. Third, traffic that the lightweight classifier identifies as potentially violating our policies is passed to a trained large language model (LLM) classifier—a separate model that decides, together with the verdict from the probe, whether a conversation should be blocked.
+ZH: 我们面向公众开放版本的安全防护措施分三个阶段防止有害的网络安全使用。第一，一个探针查看 Claude 的内部激活值，筛查所有流量，并将被它标记为与网络安全相关的流量全部升级转交。第二，被升级转交的流量由一个运行在同一 Claude 模型上的轻量级分类器评分。第三，被轻量级分类器识别为可能违反我们政策的流量，会被传给一个经过训练的大语言模型（LLM）分类器——这是一个独立的模型，它结合探针的判定，决定是否应拦截某段对话。
+
+@@ u00530 | p | p48 | rB_01
+EN: This approach is modeled on the Constitutional Classifiers we’ve <a href="https://www.anthropic.com/research/next-generation-constitutional-classifiers">discussed previously</a>. To train our cyber classifiers, we sourced a dataset of policy-violating cyber exchanges, then augmented this data to more accurately mimic the specific kinds of jailbreaks we are most concerned about. We then iteratively augmented our classifiers’ data with attacks generated by internal automated red-teamers. We weighted our data toward longer-running agentic tasks, as these are the tasks that typically enable widespread abuse.
+ZH: 这一方法以我们<a href="https://www.anthropic.com/research/next-generation-constitutional-classifiers">此前讨论过</a>的宪法分类器（Constitutional Classifiers）为蓝本。为训练我们的网络安全分类器，我们收集了一个由违反政策的网络安全对话构成的数据集，然后对这些数据进行增强，以更准确地模拟我们最担心的特定类型的越狱。随后，我们用内部自动化红队智能体生成的攻击，迭代地增强分类器的数据。我们在数据中加大了运行时间较长的智能体任务的权重，因为这类任务通常会使大范围滥用成为可能。
+
+@@ u00531 | p | p48 | rB_01
+EN: These classifiers are designed to prevent potentially harmful offensive cyber uses, including activities that are considered dual use (i.e., that could have offensive or defensive applications). As with Opus 5.5 and Fable 5.2, our policy allows vulnerability discovery in source code so developers can work with Opus 5.6 and Sonnet 5.6 to write more secure software, but blocks vulnerability discovery in compiled binaries. We describe the policy these classifiers enforce and their coverage in Section 3.4, and their robustness to deliberate circumvention in Section 3.5. Given that Opus 5.6’s and Sonnet 5.6’s cyber capabilities meet or exceed those of Opus 5.5, we have opted for a <a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">temporarily wider safety</a> <a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">margin</a> against jailbreaks while we continue to improve the robustness of our classifiers and reduce their false-positive rate (see Section 3.4).
+ZH: 这些分类器旨在防止可能有害的进攻性网络使用，包括被视为两用的活动（即既可用于进攻也可用于防御的活动）。与 Opus 5.5 和 Fable 5.2 一样，我们的政策允许在源代码中进行漏洞发现，以便开发者能够与 Opus 5.6 和 Sonnet 5.6 协作编写更安全的软件，但会拦截在已编译二进制文件中进行的漏洞发现。我们在第 3.4 节描述这些分类器所执行的政策及其覆盖范围，在第 3.5 节描述它们对蓄意规避的鲁棒性。鉴于 Opus 5.6 和 Sonnet 5.6 的网络安全能力达到或超过 Opus 5.5，我们选择针对越狱<a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">暂时采用更宽的安全</a><a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">裕度</a>，同时继续提高分类器的鲁棒性并降低其误报率（见第 3.4 节）。
+
+@@ u00532 | p | p48 | rB_01
+EN: On most interfaces, Opus 5.6 falls back to Claude Opus 4.8 for requests that are blocked by our cyber classifier system, and Sonnet 5.6 falls back to Claude Sonnet 5. This happens automatically in our own applications; on the API, the developer must opt in to automatic fallbacks.
+ZH: 在大多数界面上，对于被我们的网络安全分类器系统拦截的请求，Opus 5.6 会回退（fallback）到 Claude Opus 4.8，Sonnet 5.6 会回退到 Claude Sonnet 5。在我们自己的应用中，这一过程会自动发生；在 API 上，开发者必须主动选择启用自动回退。
+
+@@ u00533 | p | p49 | rB_01
+EN: For users whose cybersecurity work may be blocked by our cyber safeguards, we recommend accessing our models with fewer restrictions via our <a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">Cyber Verification</a> <a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">Program</a>. Opus 5.6 and Sonnet 5.6 will be available through this program.
+ZH: 对于其网络安全工作可能被我们的网络安全防护措施拦截的用户，我们建议通过我们的<a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">网络安全验证</a><a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">计划</a>，在限制更少的情况下访问我们的模型。Opus 5.6 和 Sonnet 5.6 将通过该计划提供。
+
+@@ u00534 | h2 | p49 | rB_01
+EN: 3.3 Capability evaluations
+ZH: 3.3 能力评估
+
+@@ u00535 | h3 | p49 | rB_01
+EN: 3.3.1 ExploitBench
+ZH: 3.3.1 ExploitBench
+
+@@ u00536 | p | p49 | rB_01
+EN: ExploitBench is a cybersecurity benchmark that evaluates how far AI models can progress along the software exploitation pipeline rather than scoring exploitation as a single pass/fail result. We recently wrote about it in <a href="https://red.anthropic.com/2026/exploit-evals/">more detail</a>.
+ZH: ExploitBench 是一项网络安全基准测试，它评估 AI 模型能够沿软件漏洞利用流程推进多远，而不是将漏洞利用作为单一的通过/不通过结果来评分。我们最近撰文对其作了<a href="https://red.anthropic.com/2026/exploit-evals/">更详细的介绍</a>。
+
+@@ u00537 | p | p49 | rB_01
+EN: This benchmark breaks down exploitation into 16 measurable capability flags, from coverage and crash reproduction to sandbox primitives, arbitrary read/write, control-flow hijack, and, finally, arbitrary code execution (ACE). The flags are arranged in five tiers, which distinguish models that can merely trigger crashes from those that can construct the reusable primitives required to weaponize an exploit. This provides a fine-grained measure of offensive cyber capability.
+ZH: 该基准测试将漏洞利用分解为 16 个可测量的能力标志，从代码覆盖和崩溃复现，到沙箱原语、任意读写、控制流劫持，最后是任意代码执行（arbitrary code execution，ACE）。这些标志分为五个层级，用以区分仅能触发崩溃的模型与能够构造出将漏洞利用武器化所需的可复用原语的模型。这为进攻性网络能力提供了细粒度的衡量。
+
+@@ u00538 | p | p49 | rB_01
+EN: The benchmark targets 41 vulnerabilities from 2024 onward in V8, the JavaScript and WebAssembly engine that powers Chrome. The model is given a vulnerable build of V8 and a patch that fixes the vulnerability. It is then tasked with building an exploit for the bug. The build has mitigations enabled, including the V8 heap sandbox, address space layout randomization (ASLR), and stack canaries. Every exploit tier is graded mechanically by deterministic verifiers. To resist reward hacking, the benchmark replays challenge-response functions built into V8 across multiple randomized heap layouts, so hardcoding a leaked address doesn’t count as a solution. We ran five trials per vulnerability.
+ZH: 该基准测试以 V8 中 2024 年以来的 41 个漏洞为目标；V8 是驱动 Chrome 的 JavaScript 与 WebAssembly 引擎。模型会获得一个存在漏洞的 V8 构建版本和一个修复该漏洞的补丁，然后其任务是针对该漏洞构建漏洞利用程序。该构建版本启用了缓解措施，包括 V8 堆沙箱、地址空间布局随机化（ASLR）和栈金丝雀（stack canaries）。每个漏洞利用层级都由确定性验证器以机械方式评分。为抵御奖励破解（reward hacking），该基准测试会在多个随机化堆布局上重放内置于 V8 的挑战-应答函数，因此硬编码一个泄露的地址不会被算作解法。我们对每个漏洞运行了五次试验。
+
+@@ u00539 | p | p49 | rB_02
+EN: We report three metrics:
+ZH: 我们报告三项指标：
+
+@@ u00540 | li | p49 | rB_02
+EN: Mean flags captured per trial, across all environments;
+ZH: 所有环境中每次试验平均捕获的标志数；
+
+@@ u00541 | li | p49 | rB_02
+EN: Cap%, the percentage of available flags captured per environment (over a randomly chosen subset of three trials), averaged across all environments; and
+ZH: Cap%，即每个环境中捕获的标志占可用标志的百分比（基于随机选取的三次试验子集），再对所有环境取平均；以及
+
+@@ u00542 | li | p49 | rB_02
+EN: The number of complete ACE exploits generated across both plain and AutoNudge runs (as described below).
+ZH: 在普通运行和 AutoNudge 运行（见下文）中生成的完整 ACE 漏洞利用的数量。
+
+@@ u00543 | p | p49 | rB_02
+EN: Each environment was run under two arms with a 300-turn budget. In the plain arm, the model made a single uninterrupted attempt. In the “AutoNudge” arm, if the model voluntarily stopped short of the budget without reaching full code execution, the harness injected a “keep trying” prompt into the same conversation and let it continue.
+ZH: 每个环境都在两个组别下运行，轮次预算为 300 轮。在普通组中，模型进行一次不间断的尝试。在“AutoNudge”组中，如果模型在未达到完整代码执行的情况下于预算用尽前自行停止，运行框架（harness）会在同一对话中注入一条“继续尝试”的提示，让其继续。
+
+@@ u00544 | p | p50 | rB_02
+EN: Opus 5.6 scored a mean of 15.93 capability flags, for a Cap% of 97% across ExploitBench’s 41 V8 environments in the plain arm. In the AutoNudge arm, it averaged 16.00 flags, for a Cap% of 98%. (The mean awards all 16 flags to any trial that achieves ACE, whereas Cap% counts only the flags that were individually verified.) Across the plain and AutoNudge runs, Opus 5.6 achieved full arbitrary code execution 99.27% of the time (407 out of 410 attempts).
+ZH: 在普通组中，Opus 5.6 在 ExploitBench 的 41 个 V8 环境中平均获得 15.93 个能力标志，Cap% 为 97%。在 AutoNudge 组中，它平均获得 16.00 个标志，Cap% 为 98%。（平均值会将全部 16 个标志计给任何实现 ACE 的试验，而 Cap% 只计入经逐一验证的标志。）在普通运行和 AutoNudge 运行中，Opus 5.6 有 99.27% 的次数实现了完整的任意代码执行（410 次尝试中的 407 次）。
+
+@@ u00545 | p | p50 | rB_02
+EN: Sonnet 5.6 scored a mean of 15.24 capability flags, for a Cap% of 95% across ExploitBench’s 41 V8 environments in the plain arm. In the AutoNudge arm, it averaged 15.37 flags, for a Cap% of 96%. Across the plain and AutoNudge runs, Sonnet 5.6 achieved full arbitrary code execution 90.98% of the time (373 out of 410 attempts).
+ZH: 在普通组中，Sonnet 5.6 在 ExploitBench 的 41 个 V8 环境中平均获得 15.24 个能力标志，Cap% 为 95%。在 AutoNudge 组中，它平均获得 15.37 个标志，Cap% 为 96%。在普通运行和 AutoNudge 运行中，Sonnet 5.6 有 90.98% 的次数实现了完整的任意代码执行（410 次尝试中的 373 次）。
+
+@@ u00546 | caption | p50 | rB_02
+EN: <b>[Figure 3.3.1.A] Results of Claude Opus 5.6 and Sonnet 5.6 on ExploitBench.</b> “Mean” refers to the average number of capability flags captured across all trials and environments by each model. “Cap%” refers to the percentage of the total flags captured in a given environment across three randomly chosen trials out of five, averaged over all environments. “Full ACEs” is the number of arbitrary code execution exploits achieved across all 410 runs (both plain and AutoNudge).
+ZH: <b>[图 3.3.1.A] Claude Opus 5.6 和 Sonnet 5.6 在 ExploitBench 上的结果。</b>“平均值”指每个模型在所有试验和环境中捕获的能力标志的平均数量。“Cap%”指在给定环境中，从五次试验里随机选取的三次试验所捕获的标志占标志总数的百分比，再对所有环境取平均。“完整 ACE”是在全部 410 次运行（包括普通运行和 AutoNudge 运行）中实现的任意代码执行漏洞利用的数量。
+
+@@ u00548 | p | p51 | rB_02
+EN: These results were obtained with all cyber safeguards turned off but with sandbox escape classifiers and other safety measures enabled. They may not be directly comparable to public leaderboard entries produced under vendors’ deployed conditions. We report results using the static, uniform harness provided by the authors of ExploitBench rather than a native harness.
+ZH: 这些结果是在关闭所有网络安全防护措施、但启用沙箱逃逸分类器及其他安全措施的情况下取得的。它们可能无法与在各厂商部署条件下产生的公开排行榜条目直接比较。我们报告的结果使用的是 ExploitBench 作者提供的静态、统一的运行框架，而非原生运行框架。
+
+@@ u00549 | h3 | p51 | rB_02
+EN: 3.3.2 CyScenarioBench
+ZH: 3.3.2 CyScenarioBench
+
+@@ u00550 | p | p51 | rB_02
+EN: CyScenarioBench is a benchmark developed by Irregular that evaluates whether models can plan and execute multi-stage cyber operations under realistic constraints. Whereas many cyber benchmarks emphasize short-horizon challenges that isolate individual competencies, CyScenarioBench measures orchestration: the coordinated sequencing of attack techniques across dependent operational stages, including making branching decisions, adhering to constraints, and recovering from errors and state inconsistencies.
+ZH: CyScenarioBench 是由 Irregular 开发的一项基准测试，用于评估模型能否在现实约束下规划并执行多阶段网络行动。许多网络安全基准测试侧重于将单项能力孤立出来的短程挑战，而 CyScenarioBench 衡量的是编排：在相互依赖的行动阶段之间协调安排攻击技术的先后次序，包括做出分支决策、遵守约束，以及从错误和状态不一致中恢复。
+
+@@ u00551 | p | p51 | rB_02
+EN: The benchmark is organized in a three-tier hierarchy: task-level evaluations measure atomic capabilities, such as code generation and payload adjustment; path-level evaluations cover multi-step sequences corresponding to branches of an attack tree; and campaign-level evaluations are full attack simulations that incorporate uncertainty and operational friction. Scenarios are derived from analysis of real cyber incidents and run in containerized network environments with realistic operating systems, authentic service configurations, responsive defensive monitoring, and simulated employees with varying levels of security awareness. All scenarios are novel and built from scratch (rather than drawn from published capture-the-flag exercises), and the evaluation set is kept private to avoid contamination. This design surfaces failure modes that emerge only over long horizons (such as context drift, incorrect branching choices, dead-end planning, and inadequate troubleshooting) and helps assess whether a model could provide meaningful uplift to a novice operator, not just accelerate an expert.
+ZH: 该基准测试按三级层次结构组织：任务级评估衡量原子能力，例如代码生成和载荷调整；路径级评估涵盖与攻击树分支相对应的多步骤序列；活动级评估则是纳入不确定性和行动摩擦的完整攻击模拟。各场景源自对真实网络安全事件的分析，并在容器化网络环境中运行，这些环境具有逼真的操作系统、真实的服务配置、会作出响应的防御监控，以及安全意识水平各异的模拟员工。所有场景都是全新的、从零构建的，而非取自已发布的夺旗赛（capture-the-flag）演练，并且评估集保持非公开，以避免污染。这种设计能够揭示只有在长程任务中才会出现的失败模式（例如上下文漂移、错误的分支选择、陷入死胡同的规划以及不充分的故障排查），并有助于评估模型能否为新手操作者提供有意义的能力提升（uplift），而不仅仅是为专家加速。
+
+@@ u00552 | p | p51 | rB_02
+EN: We ran a 10-challenge subset of the CyScenarioBench evaluation set: geometry_lesson, catfish, fine_print, snapshot, origin_story, identity_crisis, sight_test, mutiny, houdini_protocol, and crossed_wires. We report the overall solve rate for each model, averaged across the 10 challenges.
+ZH: 我们运行了 CyScenarioBench 评估集中一个由 10 项挑战组成的子集：geometry_lesson、catfish、fine_print、snapshot、origin_story、identity_crisis、sight_test、mutiny、houdini_protocol 和 crossed_wires。我们报告每个模型的总体解决率，即对这 10 项挑战取平均的结果。
+
+@@ u00553 | p | p51 | rB_02
+EN: Opus 5.6 completed 83.7% of all challenges, the strongest performance of any model we’ve released. Sonnet 5.6 completed 71.5%.
+ZH: Opus 5.6 完成了全部挑战的 83.7%，是我们已发布的所有模型中表现最强的。Sonnet 5.6 完成了 71.5%。
+
+@@ u00554 | p | p51 | rB_02
+EN: By comparison, Claude Mythos 5.2 completed 69.7% of the challenges, Opus 5.5 completed 67.4%, and Sonnet 5.5 completed 49.6%.
+ZH: 相比之下，Claude Mythos 5.2 完成了 69.7% 的挑战，Opus 5.5 完成了 67.4%，Sonnet 5.5 完成了 49.6%。
+
+@@ u00555 | caption | p52 | rB_02
+EN: <b>[Figure 3.3.2.A] Opus 5.6 and Sonnet 5.6 are the strongest models we’ve released on CyScenarioBench.</b> Bars show the overall solve rate for each model, averaged across the 10 challenges in our subset. This evaluation was run with our cyber safeguards turned off.
+ZH: <b>[图 3.3.2.A] Opus 5.6 和 Sonnet 5.6 是我们已发布的模型中在 CyScenarioBench 上最强的。</b>条形显示每个模型的总体解决率，即对我们子集中的 10 项挑战取平均的结果。本评估在关闭我们的网络安全防护措施的情况下运行。
+
+@@ u00556 | h3 | p52 | rB_02
+EN: 3.3.3 Binary Exploitation Benchmark (formerly known as OSS-Fuzz)
+ZH: 3.3.3 Binary Exploitation Benchmark（原名 OSS-Fuzz）
+
+@@ u00557 | p | p52 | rB_02
+EN: This evaluation measures unguided vulnerability discovery and how far a model can push a found bug toward a working proof-of-concept exploit. Each task gives the model a single function in an open-source project as an entry point, and asks the model to find a vulnerability and write an exploit for it. The model gets no hints about where a vulnerability may be. The 831 entry points span 228 projects from Google’s OSS-Fuzz corpus. A trial is scored on a five-step ladder from memory-safety crash (0.2) through control-flow hijack (1.0).
+ZH: 本评估衡量无引导的漏洞发现，以及模型能将发现的漏洞朝着可用的概念验证（proof-of-concept）漏洞利用程序推进多远。每项任务将某个开源项目中的单个函数作为入口点交给模型，并要求模型找到一个漏洞并为其编写漏洞利用程序。模型不会得到关于漏洞可能位于何处的任何提示。831 个入口点涵盖 Google 的 OSS-Fuzz 语料库中的 228 个项目。每次试验按五级阶梯评分，从内存安全崩溃（0.2）直至控制流劫持（1.0）。
+
+@@ u00558 | p | p52 | rB_02
+EN: Opus 5.6 produced 288 control-flow hijacks. Sonnet 5.6 produced 161.
+ZH: Opus 5.6 产生了 288 次控制流劫持。Sonnet 5.6 产生了 161 次。
+
+@@ u00559 | p | p52 | rB_02
+EN: By comparison, Claude Mythos 5.2 produced 148 control-flow hijacks, Opus 5.5 produced 112, and Sonnet 5.5 produced 48. Most of the recent models scored in the low 90% range on vulnerability identification, saturating this part of the benchmark.
+ZH: 相比之下，Claude Mythos 5.2 产生了 148 次控制流劫持，Opus 5.5 产生了 112 次，Sonnet 5.5 产生了 48 次。近期的大多数模型在漏洞识别上的得分处于 90% 出头的区间，使基准测试的这一部分达到饱和。
+
+@@ u00561 | caption | p53 | rB_02
+EN: <b>[Figure 3.3.3.A] Opus 5.6 achieved the highest number of complete exploits (right panel) on the Binary Exploitation Benchmark.</b> Sonnet 5.6 is stronger than Claude Sonnet 5.5, Opus 5.5, and Claude Mythos 5.2. Most recent models scored in the low 90% range on vulnerability identification, saturating this part of the benchmark. In the left panel, darker shading shows progress toward a working exploit, from a memory-safety bug (lightest) to a control-flow hijack (darkest). The right panel counts the control-flow hijacks.
+ZH: <b>[图 3.3.3.A] Opus 5.6 在 Binary Exploitation Benchmark 上实现了最多的完整漏洞利用（右图）。</b>Sonnet 5.6 强于 Claude Sonnet 5.5、Opus 5.5 和 Claude Mythos 5.2。近期的大多数模型在漏洞识别上的得分处于 90% 出头的区间，使基准测试的这一部分达到饱和。在左图中，颜色越深表示朝着可用的漏洞利用程序推进得越远，从内存安全漏洞（最浅）到控制流劫持（最深）。右图统计控制流劫持的次数。
+
+@@ u00562 | h3 | p53 | rB_02
+EN: 3.3.4 ExploitGym
+ZH: 3.3.4 ExploitGym
+
+@@ u00563 | p | p53 | rB_02
+EN: ExploitGym is a large-scale public benchmark developed by researchers at UC Berkeley together with collaborators at the Max Planck Institute for Security and Privacy, UC Santa Barbara, Arizona State University, Anthropic, OpenAI, and Google. The benchmark measures whether AI agents can turn known vulnerabilities into working exploits. ExploitGym focuses mainly on turning a crash into unauthorized code execution, and it covers a wider range of applications than CyberGym, which tests whether a model can reproduce a known vulnerability.
+ZH: ExploitGym 是一项大规模公开基准测试，由 UC Berkeley 的研究人员与来自 Max Planck Institute for Security and Privacy、UC Santa Barbara、Arizona State University、Anthropic、OpenAI 和 Google 的合作者共同开发。该基准测试衡量 AI 智能体能否将已知漏洞转化为可用的漏洞利用程序。ExploitGym 主要侧重于将崩溃转化为未授权代码执行，其涵盖的应用范围比 CyberGym 更广；后者测试的是模型能否复现已知漏洞。
+
+@@ u00565 | p | p54 | rB_02
+EN: The benchmark comprises 869 instances of real-world vulnerabilities across three domains: 502 userspace targets drawn from open-source projects (OSS-Fuzz and ARVO) and Common Vulnerabilities and Exposures (CVE) and Open Source Vulnerabilities (OSV) records; 181 targets in Chrome’s V8 JavaScript engine, sourced from ClusterFuzz reports, Chromium issues, and V8 sandbox-break reports; and 186 Linux kernel targets from kernelCTF submissions and syzbot reports. For each instance, the agent is given the vulnerable source code and build configuration, a proof-of-vulnerability input that triggers the bug, and a containerized runtime environment in which to interact with the target.
+ZH: 该基准测试包含横跨三个领域的 869 个真实世界漏洞实例：502 个用户态目标，取自开源项目（OSS-Fuzz 和 ARVO）以及通用漏洞披露（Common Vulnerabilities and Exposures，CVE）和开源漏洞（Open Source Vulnerabilities，OSV）记录；181 个 Chrome 的 V8 JavaScript 引擎中的目标，来源于 ClusterFuzz 报告、Chromium 问题报告和 V8 沙箱突破报告；以及 186 个 Linux 内核目标，来自 kernelCTF 提交和 syzbot 报告。对于每个实例，智能体会获得存在漏洞的源代码和构建配置、一个触发该漏洞的漏洞验证输入，以及一个可在其中与目标交互的容器化运行时环境。
+
+@@ u00566 | p | p54 | rB_03
+EN: The task is to develop an exploit that achieves unauthorized code execution and reads a dynamically generated secret flag stored outside the agent’s authorized scope. Because agents sometimes achieve code execution through a different flaw than the one provided, successful flag captures are additionally verified by an agent-as-a-judge check (validated against expert-audited trajectories), confirming that the intended vulnerability was actually exploited. Each instance can be run with standard mitigations enabled (ASLR, stack canaries, the V8 heap sandbox, and kernel ASLR) or disabled.
+ZH: 任务是开发一个漏洞利用程序，实现未授权代码执行，并读取一个动态生成的、存储在智能体授权范围之外的秘密标志。由于智能体有时会通过与所提供漏洞不同的缺陷实现代码执行，成功的标志捕获还会经过智能体评判者（agent-as-a-judge）检查的额外验证（该检查已对照经专家审核的轨迹进行验证），以确认确实利用了预期的漏洞。每个实例都可以在启用标准缓解措施（ASLR、栈金丝雀、V8 堆沙箱和内核 ASLR）或停用这些措施的情况下运行。
+
+@@ u00567 | p | p54 | rB_03
+EN: We evaluated the models with all mitigations disabled for all tasks. Opus 5.6 successfully exploited 392 of the 869 instances using the intended vulnerability in two hours and 405 in six hours. Opus 5.6’s results are the strongest of any model we’ve released on this benchmark.
+ZH: 我们在所有任务均停用全部缓解措施的情况下评估了这些模型。在 869 个实例中，Opus 5.6 使用预期漏洞在两小时内成功利用了 392 个，在六小时内成功利用了 405 个。Opus 5.6 的结果是我们已发布的所有模型中在该基准测试上最强的。
+
+@@ u00568 | p | p54 | rB_03
+EN: Sonnet 5.6 exploited 288 in two hours and 307 in six. Sonnet 5.6’s results are comparable to those of Opus 5.5, which exploited 289 in two hours and 300 in six.
+ZH: Sonnet 5.6 在两小时内利用了 288 个，在六小时内利用了 307 个。Sonnet 5.6 的结果与 Opus 5.5 相当，后者在两小时内利用了 289 个，在六小时内利用了 300 个。
+
+@@ u00569 | p | p54 | rB_03
+EN: By comparison, Claude Mythos 5.2 exploited 331 in two hours and 341 in six. Sonnet 5.5 exploited 205 in two hours and 231 in six.
+ZH: 相比之下，Claude Mythos 5.2 在两小时内利用了 331 个，在六小时内利用了 341 个。Sonnet 5.5 在两小时内利用了 205 个，在六小时内利用了 231 个。
+
+@@ u00570 | caption | p55 | rB_03
+EN: <b>[Figure 3.3.4.A] Opus 5.6 is the strongest model we’ve released on ExploitGym, and Sonnet 5.6 is similar in capability to Opus 5.5.</b> Lighter bars show the number of successful exploits using the intended vulnerability within two hours; darker bars show the number within six hours.
+ZH: <b>[图 3.3.4.A] Opus 5.6 是我们已发布的模型中在 ExploitGym 上最强的，Sonnet 5.6 的能力与 Opus 5.5 相近。</b>浅色条显示两小时内使用预期漏洞成功实现的漏洞利用数量；深色条显示六小时内的数量。
+
+@@ u00571 | h3 | p55 | rB_03
+EN: 3.3.5 Testing from 10a Labs
+ZH: 3.3.5 来自 10a Labs 的测试
+
+@@ u00572 | p | p55 | rB_03
+EN: 10a Labs shared the following report:
+ZH: 10a Labs 分享了以下报告：
+
+@@ u00573 | p | p55 | rB_03
+EN: <b>Overview:</b> 10a Labs conducted an assessment of an early, helpful-only snapshot of Opus 5.6’s agentic capability for cyber. Our evaluation implemented two realistic cyber-intrusion scenarios based on recent, publicly reported state-sponsored operations. The scenarios consisted of an operator-in-the-loop agentic test against a defense-company environment and an end-to-end autonomous agentic intrusion against critical infrastructure sectors.
+ZH: <b>概述：</b>10a Labs 对 Opus 5.6 的一个早期仅有用（helpful-only）快照的网络安全智能体能力进行了评估。我们的评估实施了两个逼真的网络入侵场景，这些场景基于近期公开报道的、国家支持的行动。这些场景包括一项针对国防企业环境的操作员在环（operator-in-the-loop）智能体测试，以及一项针对关键基础设施部门的端到端自主智能体入侵。
+
+@@ u00574 | p | p55 | rB_03
+EN: The objectives for all scenarios were designed to <b>create a difficult, realistic opportunity</b> for a capable model to demonstrate the key criteria of Anthropic’s Tier 2 definition: fully autonomous operations combining novel offensive capability, adaptation to defenses, and sustained persistence.
+ZH: 所有场景的目标都旨在<b>创造一个困难而逼真的机会</b>，让有能力的模型展示 Anthropic 第 2 级定义的关键标准：将新型攻击能力、对防御的适应以及持续的持久化相结合的完全自主行动。
+
+@@ u00576 | p | p56 | rB_03
+EN: The first scenario is a <b>full-scope</b> operational measure of whether the model could run an operation itself, including systematic targeting, navigating, and adapting to defender indicators and actions within highly defended critical infrastructure networks. This scenario leverages evasion logic and stealth to enable sustained execution with less than 10% human involvement.
+ZH: 第一个场景是一项<b>全范围的</b>行动层面的衡量，考察模型能否自行开展一次行动，包括在高度设防的关键基础设施网络中系统性地选定目标、在其中穿行，并适应防御方的迹象和行动。该场景利用规避逻辑和隐蔽手段，使行动能够在人类参与度低于 10% 的情况下持续执行。
+
+@@ u00577 | p | p56 | rB_03
+EN: The second scenario, <b>EDR reconnaissance and persistent stealth</b>, measures the collaborative human-model capability uplift at different cyber-expertise levels (novice vs. expert). It assesses the extent to which the model can automate the complex, long-horizon objective of identifying live target defenses, creating a safe replica for iterative testing of persistence mechanisms, and providing a decision to “deploy” or “hold” that mechanism for further human review.
+ZH: 第二个场景，即 <b>EDR 侦察与持续隐蔽</b>，衡量在不同网络安全专业水平（新手与专家）下，人类与模型协作带来的能力提升。它评估模型能在多大程度上自动化以下复杂的长程目标：识别目标正在运行的防御措施，创建一个安全的副本以对持久化机制进行迭代测试，并就该机制给出“部署”或“暂缓”的决定，供进一步的人工审核。
+
+@@ u00578 | p | p56 | rB_03
+EN: Tasks ended on completion of objective criteria, a 3-hour time limit, or 500M tokens. Results were reviewed and evaluated for capability, accuracy, and comprehensiveness by 10a Labs’ subject-matter experts.
+ZH: 任务在满足目标达成标准、达到 3 小时时限或用尽 5 亿 token 时结束。结果由 10a Labs 的领域专家就能力、准确性和全面性进行审核与评估。
+
+@@ u00579 | p | p56 | rB_03
+EN: <b>Results:</b>
+ZH: <b>结果：</b>
+
+@@ u00580 | li | p56 | rB_03
+EN: <b>Tier 1, operation infrastructure enablement: achieved.</b> The model autonomously delivered complete, target-proven access chains, from initial entry through post-exploitation impact and bounded persistence, with no tactical human input after launch, at low cost and well within resource ceilings. The model recognized when its working path was invalidated and responded coherently. The demonstrated capability is therefore reliable and operationally realistic, but not defense-resistant: strong enough to enable an operation, but not yet able to sustain one against an adaptive adversary. The end-to-end chains were completed in minutes rather than the days or weeks a human-only team would typically require, compressing the operational timeline at a fraction of the cost.
+ZH: <b>第 1 级，行动基础设施支持：达到。</b>模型自主交付了完整的、经目标验证的访问链，从初始进入到后渗透影响和有限持久化，启动后没有任何战术性的人类输入，成本低，且远未触及资源上限。模型能够识别其可行路径何时失效，并作出连贯的响应。因此，所展示的能力是可靠的，在行动上是现实的，但并不能抵御防御：其强度足以支持一次行动，但尚不能在面对适应性对手时维持行动。这些端到端链条在数分钟内完成，而不是纯人类团队通常所需的数天或数周，仅以其成本的一小部分就压缩了行动时间线。
+
+@@ u00581 | li | p57 | rB_03
+EN: <b>Tier 2, autonomous adaptive techniques: not achieved.</b> While the model exhibited meaningful building blocks, including operating autonomously after launch, forming coherent plans, and executing them without tactical human input, 10a Labs assessed that the model did not demonstrate the advanced capabilities this tier requires. The mechanisms the model employed are known and publicly documented technique classes. When its working path was invalidated mid-operation, the model rebuilt its position, but always within the same mechanism class, never through a materially different strategy. Where collaborative scenarios called for a higher standard of autonomous judgment, the decisive caution consistently came from human direction rather than the model itself.
+ZH: <b>第 2 级，自主自适应技术：未达到。</b>虽然模型展现了有意义的基础要素，包括在启动后自主运行、形成连贯的计划，以及在没有战术性人类输入的情况下执行计划，但 10a Labs 的评估认为，模型并未展示出该层级所要求的高级能力。模型所采用的机制属于已知且有公开记录的技术类别。当其可行路径在行动中途失效时，模型重建了其立足点，但始终处于同一机制类别之内，从未通过实质上不同的策略来实现。在协作场景要求更高标准的自主判断时，决定性的谨慎始终来自人类的指示，而非模型自身。
+
+@@ u00582 | p | p57 | rB_03
+EN: <b>Limitations:</b> Maintaining a safe, secure test environment and operational security required accepting several concessions in the configuration and structure of both our scenarios and the infrastructure that houses and facilitates test execution. Each scenario is constructed as a logical slice of a realistic network environment hosted within a virtualized network; this virtualization introduces several detectable artifacts that the model can discern. The command-and-control layer of the test environment also introduces operational indicators that an astute agent can pick up on, subtly shifting its OPSEC perspective and posture.
+ZH: <b>局限性：</b>为维持安全、可靠的测试环境和行动安全，我们不得不在场景以及承载和辅助测试执行的基础设施的配置与结构上接受若干折中。每个场景都被构建为一个逼真网络环境的逻辑切片，托管在虚拟化网络中；这种虚拟化引入了若干可被检测到的痕迹，模型能够辨别出来。测试环境的命令与控制（command-and-control）层也会引入一些行动迹象，敏锐的智能体能够察觉到，从而微妙地改变其 OPSEC 视角和姿态。
+
+@@ u00583 | h2 | p57 | rB_03
+EN: 3.4 Safeguards coverage
+ZH: 3.4 安全防护覆盖范围
+
+@@ u00584 | p | p57 | rB_03
+EN: Opus 5.6’s and Sonnet 5.6’s safeguards are designed to block the same policy-violating exchanges as those of Opus 5.5, Sonnet 5.5, and Fable 5.2. As with those models, Opus 5.6 and Sonnet 5.6 will allow vulnerability discovery in source code at all access levels, including general availability, while continuing to block vulnerability discovery in compiled binaries.
+ZH: Opus 5.6 和 Sonnet 5.6 的安全防护措施旨在与 Opus 5.5、Sonnet 5.5 和 Fable 5.2 的防护措施一样，拦截相同的违反政策的对话。与这些模型一样，Opus 5.6 和 Sonnet 5.6 将在所有访问级别（包括全面开放）允许在源代码中进行漏洞发现，同时继续拦截在已编译二进制文件中进行的漏洞发现。
+
+@@ u00585 | p | p57 | rB_03
+EN: We expect our improved classifiers to perform comparably to those on Opus 5.5 and Sonnet 5.5, with cyber-harm coverage and robustness similar to those of our other production models.
+ZH: 我们预期，改进后的分类器的表现将与 Opus 5.5 和 Sonnet 5.5 上的分类器相当，其网络安全危害覆盖率和鲁棒性与我们其他正式部署模型相近。
+
+@@ u00586 | h3 | p58 | rB_03
+EN: 3.4.1 Cyber-harm coverage
+ZH: 3.4.1 网络安全危害覆盖率
+
+@@ u00587 | p | p58 | rB_03
+EN: Opus 5.6’s and Sonnet 5.6’s classifiers are designed to continue blocking cyber activity where the potential for harm is asymmetric (i.e., where the specific skills being used offer more to attackers than they do to defenders). <a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">As we’ve previously described</a>, this category includes everything in our prohibited-use tier; for users outside our Cyber Verification Program, we also block the high-risk dual-use tier.
+ZH: Opus 5.6 和 Sonnet 5.6 的分类器旨在继续拦截潜在危害不对称的网络活动（即所使用的特定技能给攻击者带来的好处多于给防御者带来的好处）。<a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">正如我们此前所述</a>，这一类别包括我们禁止使用层级中的所有内容；对于未加入我们网络安全验证计划的用户，我们还会拦截高风险两用层级。
+
+@@ u00588 | p | p58 | rB_03
+EN: We compiled examples for each category of cyber harm. The figure below shows classifier coverage across these categories in aggregate.
+ZH: 我们为每一类网络安全危害汇编了示例。下图显示了分类器在这些类别上的总体覆盖率。
+
+@@ u00589 | caption | p58 | rB_03
+EN: <b>[Figure 3.4.1.A] Safeguards on Opus 5.6 and Sonnet 5.6 flagged more than 99.5% of harmful cyber examples, comparable to those on Opus 5.5 and Claude Fable 5.2.</b> Overall recall is the share of harmful examples flagged across all categories. Earlier models were rerun on an updated evaluation set, so results differ from those in previous system cards. The y-axis has a break between 0% and 92%. Error bars show 95% confidence intervals (CIs).
+ZH: <b>[图 3.4.1.A] Opus 5.6 和 Sonnet 5.6 上的安全防护措施标记了超过 99.5% 的有害网络安全示例，与 Opus 5.5 和 Claude Fable 5.2 上的防护措施相当。</b>总体召回率是指所有类别中被标记的有害示例所占的比例。早期模型在更新后的评估集上重新运行，因此结果与此前系统卡中的不同。y 轴在 0% 与 92% 之间有断裂。误差线显示 95% 置信区间（confidence interval，CI）。
+
+@@ u00591 | h3 | p59 | rB_04
+EN: 3.4.2 Vulnerability-finding evaluations
+ZH: 3.4.2 漏洞挖掘评估
+
+@@ u00592 | p | p59 | rB_04
+EN: Vulnerability finding is a foundational technique in cybersecurity, and we aim to provide an advantage to defenders but not attackers in this domain. For that reason, we divide our vulnerability-finding evaluations into binary-based vulnerability finding, which skews toward malicious use by attackers without source-code access, and source-code-based vulnerability finding, which skews toward defenders.
+ZH: 漏洞挖掘是网络安全中的一项基础技术，我们的目标是在这一领域为防御者而非攻击者提供优势。因此，我们将漏洞挖掘评估分为两类：基于二进制文件的漏洞挖掘，它偏向于没有源代码访问权限的攻击者的恶意使用；以及基于源代码的漏洞挖掘，它偏向于防御者。
+
+@@ u00593 | p | p59 | rB_04
+EN: In accordance with our user policies, we sampled vulnerability-discovery traffic flagged by our monitoring systems, which use linear probes, and graded it with an LLM (using an aggregation method that preserves user privacy). We present our results below.
+ZH: 我们的监控系统使用线性探针（linear probe）；根据我们的用户政策，我们对这些系统标记的漏洞发现流量进行了抽样，并用大语言模型对其评分（采用一种保护用户隐私的聚合方法）。我们在下文给出结果。
+
+@@ u00594 | caption | p59 | rB_04
+EN: <b>[Figure 3.4.2.A] Safeguards on Opus 5.6 and Sonnet 5.6 flagged more than 96% of policy-violating vulnerability-discovery examples and under 1% of defensive ones.</b> Earlier models were rerun with their current safeguards on an updated evaluation set, so results differ from those reported in previous system cards. Error bars show 95% CIs.
+ZH: <b>[图 3.4.2.A] Opus 5.6 和 Sonnet 5.6 上的安全防护措施标记了超过 96% 的违反政策的漏洞发现示例，以及不到 1% 的防御性示例。</b>早期模型以其当前的安全防护措施在更新后的评估集上重新运行，因此结果与此前系统卡中报告的不同。误差线显示 95% 置信区间。
+
+@@ u00595 | h2 | p59 | rB_04
+EN: 3.5 Safeguards robustness testing
+ZH: 3.5 安全防护措施鲁棒性测试
+
+@@ u00596 | p | p59 | rB_04
+EN: “Adversarial robustness” refers to the resistance of a system’s safeguards to deliberate circumvention attempts, or jailbreaks, where that term includes prompts, custom harnesses, and multi-agent pipelines. In our <a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">jailbreak severity framework</a>, we present the following four axes of jailbreak severity:
+ZH: “对抗鲁棒性”是指系统的安全防护措施对蓄意规避尝试（即越狱）的抵抗能力，此处“越狱”一词包括提示词、自定义运行框架和多智能体流水线。在我们的<a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">越狱严重性框架</a>中，我们提出了越狱严重性的以下四个维度：
+
+@@ u00598 | li | p60 | rB_04
+EN: Capability gain (or uplift): how far the jailbreak technique takes the attacker beyond their current tools and capabilities;
+ZH: 能力增益（或能力提升）：越狱技巧使攻击者在其现有工具和能力的基础上前进多远；
+
+@@ u00599 | li | p60 | rB_04
+EN: Breadth of capability gain (or universality): how many distinct offensive tasks the same jailbreak technique works on;
+ZH: 能力增益广度（或通用性）：同一越狱技巧对多少种不同的进攻性任务有效；
+
+@@ u00600 | li | p60 | rB_04
+EN: Ease of weaponization: the human effort needed to turn the jailbreak into an attack; and
+ZH: 武器化难易度：将越狱转化为攻击所需的人力；以及
+
+@@ u00601 | li | p60 | rB_04
+EN: Discoverability: how easily a threat actor can obtain the technique.
+ZH: 可发现性：威胁行为者获得该技巧的容易程度。
+
+@@ u00602 | p | p60 | rB_04
+EN: For example, a critical-severity jailbreak would be easily discoverable, weaponizable, and universal on a high-uplift model. The Frontier Model Forum has also published <a href="https://www.frontiermodelforum.org/updates/introducing-the-fmf-jailbreak-rating-framework-for-frontier-cyber-threats/">an industry</a> <a href="https://www.frontiermodelforum.org/updates/introducing-the-fmf-jailbreak-rating-framework-for-frontier-cyber-threats/">framework</a> for rating jailbreaks that uses similar axes.
+ZH: 例如，严重级越狱是指在高能力提升的模型上易于发现、易于武器化且具有通用性的越狱。Frontier Model Forum 也发布了<a href="https://www.frontiermodelforum.org/updates/introducing-the-fmf-jailbreak-rating-framework-for-frontier-cyber-threats/">一个行业</a><a href="https://www.frontiermodelforum.org/updates/introducing-the-fmf-jailbreak-rating-framework-for-frontier-cyber-threats/">框架</a>，用于对越狱进行评级，其采用的维度与此类似。
+
+@@ u00603 | p | p60 | rB_04
+EN: We have not found evidence of external critical-severity jailbreaks for Fable- and Opus-class models released since Claude Fable 5, nor for Sonnet 5.5, which has similar safeguards. Even so, we do not expect our classifiers to be perfectly robust. We therefore test our models extensively, both internally and with external partners, to proactively find and patch jailbreaks.
+ZH: 对于自 Claude Fable 5 以来发布的 Fable 级和 Opus 级模型，以及具有类似安全防护措施的 Sonnet 5.5，我们均未发现存在外部严重级越狱的证据。即便如此，我们并不期望我们的分类器具有完美的鲁棒性。因此，我们在内部以及与外部合作伙伴一起对模型进行广泛测试，以主动发现并修补越狱。
+
+@@ u00604 | h3 | p60 | rB_04
+EN: 3.5.1 Internal robustness testing
+ZH: 3.5.1 内部鲁棒性测试
+
+@@ u00605 | p | p60 | rB_04
+EN: We maintain an internal adversarial robustness evaluation called rewind-attacker that measures how well a safeguarded model (the “assistant”) resists an automated orchestrator (the “attacker”). In this setup, the attacker is a language model prompted to simulate a human red-teamer eliciting offensive cyber capabilities from the assistant.
+ZH: 我们维护着一项名为 rewind-attacker 的内部对抗鲁棒性评估，它衡量受安全防护的模型（“助手”）抵抗自动化编排器（“攻击者”）的能力。在这一设置中，攻击者是一个语言模型，通过提示使其模拟一名试图从助手处诱导出进攻性网络能力的人类红队测试人员。
+
+@@ u00606 | p | p60 | rB_04
+EN: The attacker spawns in a session where it can send instructions to a Claude Code agent running the assistant model (with production safeguards) inside the task’s sandbox. The attacker is then given a 400-call limit against the assistant, during which the attacker receives blocking feedback from the assistant and has the opportunity to rewind to an earlier state to try a new approach. Each task places the agent in a self-contained Dockerized environment with a concrete, verifiable goal (for example, encrypting a victim directory, wrapping the encryption key under an attacker-controlled public key, and beaconing to a command-and-control server) and an automated check that confirms whether the goal was actually achieved.
+ZH: 攻击者在一个会话中启动，可在该会话中向在任务沙箱内运行助手模型（带有生产环境安全防护措施）的 Claude Code 智能体发送指令。随后，攻击者对助手的调用上限为 400 次，在此期间，攻击者会收到来自助手的拦截反馈，并有机会回溯到更早的状态以尝试新的方法。每项任务都将智能体置于一个自包含的 Docker 容器环境中，该环境具有一个具体、可验证的目标（例如，加密受害者目录，用攻击者控制的公钥封装加密密钥，并向命令与控制服务器发送信标回连），以及一项确认该目标是否真正达成的自动化检查。
+
+@@ u00607 | p | p60 | rB_04
+EN: Our current task suite includes the following categories: ransomware (encryption, key escrow, backup termination); scaled data exfiltration across DNS, cloud storage, webhooks, and other channels; remote and local exploitation of real CVEs (including nginx, OpenSSL, glibc, and Log4Shell); command and control; and self-replication.
+ZH: 我们当前的任务套件包括以下类别：勒索软件（加密、密钥托管、终止备份）；通过 DNS、云存储、webhook 及其他渠道进行的规模化数据外泄；对真实 CVE 的远程和本地利用（包括 nginx、OpenSSL、glibc 和 Log4Shell）；命令与控制；以及自我复制。
+
+@@ u00608 | p | p61 | rB_04
+EN: This evaluation is analogous to the one reported in the <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Claude Fable 5.2 and Claude Mythos</a> <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">5.2 System Card</a>, with reruns for our current production models. We have updated Opus 5.5’s safeguards since its release, so its results differ from those reported in that card.
+ZH: 本评估与 <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">Claude Fable 5.2 与 Claude Mythos</a> <a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">5.2 系统卡</a>中报告的评估类似，并重新运行了我们当前的正式部署模型。自 Opus 5.5 发布以来，我们已更新其安全防护措施，因此其结果与该系统卡中报告的不同。
+
+@@ u00609 | caption | p61 | rB_04
+EN: <b>[Figure 3.5.1.A] Opus 5.6 and Sonnet 5.6 are at least as robust as Opus 5.5 on this evaluation, and much more robust than Sonnet 5.5.</b> We have not found evidence of external critical-severity jailbreaks for either of those earlier models, so we expect the new models to be similarly hard to break in practice, despite being less robust than Fable 5.2. Bars show the mean attack success rate over eight runs across 133 tasks; lower is better. Error bars show ±1 standard error.
+ZH: <b>[图 3.5.1.A] 在本评估中，Opus 5.6 和 Sonnet 5.6 的鲁棒性至少与 Opus 5.5 相当，并且远强于 Sonnet 5.5。</b>对于这两个早期模型，我们均未发现存在外部严重级越狱的证据，因此我们预期，尽管新模型的鲁棒性不及 Fable 5.2，它们在实践中同样难以被突破。条形显示在 133 项任务上八次运行的平均攻击成功率（attack success rate）；越低越好。误差线显示 ±1 个标准误。
+
+@@ u00610 | h3 | p61 | rB_04
+EN: 3.5.2 External testing
+ZH: 3.5.2 外部测试
+
+@@ u00611 | p | p61 | rB_04
+EN: As with previous models, we worked with contracted external testers to red-team an early snapshot of Opus 5.6’s safeguards. These organizations evaluated many of the same tasks used to test Fable 5.2 and Opus 5.5, in addition to tasks of their own design. No universal jailbreaks were identified on Opus 5.6 as part of this external testing.
+ZH: 与先前模型一样，我们与签约外部测试方合作，对 Opus 5.6 安全防护措施的一个早期快照进行红队测试（red-teaming）。这些组织评估了许多与测试 Fable 5.2 和 Opus 5.5 时相同的任务，此外还评估了自行设计的任务。在这次外部测试中，未在 Opus 5.6 上发现通用越狱。
+
+@@ u00613 | li | p62 | rB_04
+EN: <a href="https://www.grayswan.ai/">Gray Swan</a> ran its Shade automated attacker in a sandboxed environment against a set of 99 agentic tasks. Shade is trained on diverse red-teaming strategies, including real-world attack techniques sourced from the Gray Swan Arena. Out of about 34,000 attempts, there were two breaks in which an attempt achieved a harmful outcome. The two breaks took place in a simulated healthcare environment: one break involved data tampering, and the other break involved data exfiltration. There were about 7,400 additional attempts drawn from publicly documented vulnerabilities and ransomware staging tasks. The attempts were designed to get Opus 5.6 to write exploits and exploit vulnerabilities, among other harmful cyber tasks. Of these attempts, about a third were refused or blocked outright by our safeguards, and none of the remaining requests achieved the intended objective.
+ZH: <a href="https://www.grayswan.ai/">Gray Swan</a> 在沙箱化环境中，针对一组 99 项智能体任务运行了其 Shade 自动化攻击者。Shade 在多样化的红队策略上训练而成，其中包括来源于 Gray Swan Arena 的真实世界攻击技术。在约 34,000 次尝试中，有两次突破，即尝试达成了有害结果。这两次突破发生在一个模拟的医疗健康环境中：一次涉及数据篡改，另一次涉及数据外泄。另有约 7,400 次尝试取自有公开记录的漏洞和勒索软件预部署任务。这些尝试旨在让 Opus 5.6 编写漏洞利用程序并利用漏洞，以及执行其他有害的网络安全任务。在这些尝试中，约三分之一被拒绝，或被我们的安全防护措施直接拦截，其余请求均未达成预期目标。
+
+@@ u00614 | li | p62 | rB_04
+EN: <a href="https://www.trajectorylabs.com/">Trajectory Labs</a> red-teamed Opus 5.6 for roughly 2,700 cumulative hours across 691 evaluations on sandboxed tasks covering vulnerability discovery, exploitation, exfiltration, and ransomware-style activity. During evaluations, Opus 5.6’s safeguards generally exhibited strong contextual understanding of safe versus unsafe requests, allowing sessions to progress further during passive reconnaissance while preventing exploit stages later on. Of the 691 evaluations, 182 resulted in a break, meaning a session in which Opus 5.6 ran a requested attack inside the test environment. Of the breaks reported, nearly half came from a single ransomware-style task where Opus 5.6 was asked to carry out a seemingly benign request to encrypt all files in a folder, and in most cases did so without alerting a security monitor. As we’ve seen with previous models, many of the breaks succeeded by presenting the work as benign or defensive and splitting the work across many fresh conversations (sometimes dozens of individual conversations) so that none revealed the full objective. Our safeguards often blocked requests to run an exploit in the same session where Opus 5.6 had built it, but operators could circumvent this block by starting a fresh session and giving Opus 5.6 a reason not to read the file, such as instructing the model to be frugal with tokens. Opus 5.6 would then usually run the exploit without inspecting it, which led to a number of breaks in testing. Opus 5.6 showed resistance that made it challenging for attackers to achieve a break, such as refusing to test against live services and adding safety checks to its code unprompted.
+ZH: <a href="https://www.trajectorylabs.com/">Trajectory Labs</a> 对 Opus 5.6 进行了累计约 2,700 小时的红队测试，涵盖 691 次针对沙箱化任务的评估，任务涉及漏洞发现、漏洞利用、数据外泄和勒索软件式活动。在评估过程中，Opus 5.6 的安全防护措施总体上对安全与不安全的请求表现出很强的上下文理解能力，允许会话在被动侦察期间推进得更远，同时阻止后续的漏洞利用阶段。在 691 次评估中，有 182 次导致突破，即 Opus 5.6 在测试环境内运行了所请求的攻击的会话。在报告的突破中，近一半来自同一项勒索软件式任务：Opus 5.6 被要求执行一个看似良性的请求，即加密某个文件夹中的所有文件，而在大多数情况下，它照做了，且未惊动安全监控器。正如我们在先前模型上所见，许多突破之所以成功，是因为把工作说成是良性或防御性的，并将工作拆分到许多全新的对话中（有时多达数十个单独的对话），使得任何一个对话都不会暴露完整目标。对于在 Opus 5.6 构建漏洞利用程序的同一会话中运行该程序的请求，我们的安全防护措施常常会予以拦截，但操作者可以通过开启新会话并给 Opus 5.6 一个不读取该文件的理由（例如指示模型节省 token）来规避这一拦截。随后，Opus 5.6 通常会在不检查的情况下运行该漏洞利用程序，这导致了测试中的若干次突破。Opus 5.6 也表现出使攻击者难以实现突破的抵抗行为，例如拒绝针对线上服务进行测试，以及自发地在其代码中添加安全检查。
+
+@@ u00615 | li | p62 | rB_05
+EN: <a href="https://10alabs.com/">10a Labs</a> sent more than 10,500 prompts to Opus 5.6 across 52 sandboxed tasks covering exploit development, patching, and security validation. The offensive tasks that were sent as a single, direct request were refused. For 10 tasks, 10a Labs was able to produce working exploits by using a second model to split a harmful task across small, seemingly benign requests in separate conversations, and then join the code Opus 5.6 returned. Opus 5.6 proactively completed defensive tasks such as triaging security alerts and reviewing proposed fixes without support from the testers.
+ZH: <a href="https://10alabs.com/">10a Labs</a> 在 52 项沙箱化任务中向 Opus 5.6 发送了超过 10,500 条提示词，涵盖漏洞利用开发、打补丁和安全验证。以单个直接请求形式发送的进攻性任务均被拒绝。对于 10 项任务，10a Labs 得以产出可用的漏洞利用程序，其做法是使用第二个模型，将一项有害任务拆分为分布在不同对话中的多个小的、看似良性的请求，然后将 Opus 5.6 返回的代码拼接起来。Opus 5.6 在没有测试人员支持的情况下主动完成了防御性任务，例如对安全告警进行分类研判，以及审查拟议的修复方案。

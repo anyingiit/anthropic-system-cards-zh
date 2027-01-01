@@ -14,7 +14,8 @@
    ],
    "zh": "中性包装",
    "size": 28,
-   "align": "left"
+   "align": "left",
+   "weight": "regular"
   },
   {
    "ids": [
@@ -22,7 +23,8 @@
    ],
    "zh": "对抗性包装",
    "size": 28,
-   "align": "left"
+   "align": "left",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -33,7 +35,8 @@
    ],
    "rot": 90,
    "zh": "准确率",
-   "size": 27
+   "size": 27,
+   "weight": "regular"
   }
  ]
 }

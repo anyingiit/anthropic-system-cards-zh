@@ -1,1 +1,12 @@
-{"items":[{"ids":[0],"zh":"宪法遵循度得分","align":"center","size":44,"bold":true}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "宪法遵循度得分",
+   "align": "center",
+   "size": 44
+  }
+ ]
+}

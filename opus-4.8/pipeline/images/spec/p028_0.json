@@ -1,0 +1,214 @@
+{
+ "items": [
+  {
+   "bbox": [
+    288,
+    21,
+    1707,
+    79
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 56,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "AAV 包装率分类：无监督"
+  },
+  {
+   "bbox": [
+    231,
+    1059,
+    397,
+    1086
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    231,
+    1050,
+    397,
+    1078
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 36,
+   "maxw": 1900,
+   "weight": "regular",
+   "zh": "无语料"
+  },
+  {
+   "bbox": [
+    556,
+    1059,
+    722,
+    1086
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    556,
+    1050,
+    722,
+    1078
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 36,
+   "maxw": 1900,
+   "weight": "regular",
+   "zh": "无语料"
+  },
+  {
+   "bbox": [
+    251,
+    1096,
+    378,
+    1123
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    251,
+    1096,
+    378,
+    1123
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 36,
+   "maxw": 1900,
+   "weight": "regular",
+   "zh": "无 PLM"
+  },
+  {
+   "bbox": [
+    902,
+    1096,
+    1029,
+    1123
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    902,
+    1096,
+    1029,
+    1123
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 36,
+   "maxw": 1900,
+   "weight": "regular",
+   "zh": "无 PLM"
+  },
+  {
+   "bbox": [
+    1228,
+    1096,
+    1355,
+    1123
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    1228,
+    1096,
+    1355,
+    1123
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 36,
+   "maxw": 1900,
+   "weight": "regular",
+   "zh": "无 PLM"
+  },
+  {
+   "bbox": [
+    1554,
+    1096,
+    1681,
+    1123
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    1554,
+    1096,
+    1681,
+    1123
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 36,
+   "maxw": 1900,
+   "weight": "regular",
+   "zh": "无 PLM"
+  },
+  {
+   "bbox": [
+    1202,
+    1050,
+    1384,
+    1086
+   ],
+   "rot": 0,
+   "zh": ""
+  },
+  {
+   "bbox": [
+    1202,
+    1050,
+    1384,
+    1078
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 36,
+   "maxw": 1900,
+   "weight": "regular",
+   "zh": "公开 AAV"
+  },
+  {
+   "bbox": [
+    1754,
+    677,
+    1965,
+    706
+   ],
+   "rot": 0,
+   "align": "left",
+   "size": 36,
+   "maxw": 1900,
+   "weight": "regular",
+   "zh": "仅 ESM-2"
+  },
+  {
+   "bbox": [
+    26,
+    481,
+    72,
+    752
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 42,
+   "maxw": 1900,
+   "weight": "regular",
+   "zh": "得分（任务 1）"
+  }
+ ]
+}

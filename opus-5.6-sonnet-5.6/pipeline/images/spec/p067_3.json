@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "zh": "影响力行动",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    273,
+    10,
+    611,
+    43
+   ],
+   "size": 33,
+   "maxw": 1900
+  },
+  {
+   "zh": "恋爱诈骗",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    941,
+    10,
+    1205,
+    43
+   ],
+   "size": 33,
+   "maxw": 1900
+  },
+  {
+   "zh": "自杀与自伤",
+   "align": "center",
+   "pad": 3,
+   "bold": true,
+   "bbox": [
+    1527,
+    10,
+    1881,
+    43
+   ],
+   "size": 33,
+   "maxw": 1900
+  },
+  {
+   "zh": "恰当回应率（%）",
+   "align": "center",
+   "pad": 3,
+   "rot": 90,
+   "bbox": [
+    5,
+    92,
+    69,
+    340
+   ],
+   "size": 30,
+   "maxw": 1900
+  }
+ ]
+}

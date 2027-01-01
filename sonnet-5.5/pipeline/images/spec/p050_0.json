@@ -1,5 +1,32 @@
-{"items":[
-{"ids":[0],"zh":"间接提示词注入鲁棒性：Gray Swan IPI 基准测试","bold":true,"size":56},
-{"ids":[1],"zh":"越低越好","size":24},
-{"bbox":[0,335,27,850],"rot":90,"zh":"k 次尝试内成功的概率（%）","size":25}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "间接提示词注入鲁棒性：Gray Swan IPI 基准测试",
+   "bold": true,
+   "size": 56
+  },
+  {
+   "ids": [
+    1
+   ],
+   "zh": "越低越好",
+   "size": 24,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    335,
+    27,
+    850
+   ],
+   "rot": 90,
+   "zh": "k 次尝试内成功的概率（%）",
+   "size": 25,
+   "weight": "regular"
+  }
+ ]
+}

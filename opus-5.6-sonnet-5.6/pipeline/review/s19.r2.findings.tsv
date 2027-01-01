@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01848	medium	meaning	两个 Sonnet 5.6 实例对扮演	有两个 Sonnet 5.6 实例对扮演	"Two of the Sonnet 5.6 instances" is a subset; was readable as all (only two) instances
+u01872	low	gloss	其宪法（constitution）	(unchanged)	log only: first use in chapter 7 is u01766, so this gloss looks redundant; left for the final pass

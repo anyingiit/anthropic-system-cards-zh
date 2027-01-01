@@ -7,10 +7,11 @@
     995,
     162
    ],
-   "zh": "无工具",
+   "zh": "不使用工具",
    "align": "left",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -19,10 +20,11 @@
     1278,
     162
    ],
-   "zh": "有工具",
+   "zh": "使用工具",
    "align": "left",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -34,7 +36,8 @@
    "rot": 90,
    "zh": "准确率（%）",
    "size": 27,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   }
  ]
 }

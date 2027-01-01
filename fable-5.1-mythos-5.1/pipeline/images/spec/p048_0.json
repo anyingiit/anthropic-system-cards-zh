@@ -42,7 +42,8 @@
    ],
    "zh": "每次运行的平均催促次数",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
@@ -50,7 +51,8 @@
    ],
    "zh": "达到上限的运行占比（%）",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   },
   {
    "ids": [
@@ -58,7 +60,8 @@
    ],
    "zh": "完整 ACE（次数）",
    "rot": 90,
-   "align": "center"
+   "align": "center",
+   "weight": "regular"
   }
  ]
 }

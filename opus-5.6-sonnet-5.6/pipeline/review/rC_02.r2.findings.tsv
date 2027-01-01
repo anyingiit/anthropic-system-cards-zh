@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u00672	low	readability	即模型拒绝参与的良性提示词所占比例	即模型拒绝回应的良性提示词所占比例	"declined to engage" with a prompt; 参与提示词 is not idiomatic
+u00673	low	consistency	单轮良性请求评估结果，所有测试语言。	单轮良性请求评估结果，所有受测语言。	"all tested languages" = 所有受测语言 as in tables 4.2.A, 4.3.1.A, 4.3.2.A

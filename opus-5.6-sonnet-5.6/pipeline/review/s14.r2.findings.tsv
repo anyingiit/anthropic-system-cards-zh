@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01573	low	consistency	（第 6.6.5.9 节和第 6.7 节）	（第 6.6.5.9 和 6.7 节）	same cross-reference pattern as u01189
+u01588	low	readability	那么强化思维链干净的蓄意破坏，会让	那么强化这种思维链保持干净的蓄意破坏，会让	could be parsed as strengthening the CoT itself

@@ -15,7 +15,8 @@
    ],
    "zh": "自责 / 归咎于该模型",
    "bold": true,
-   "size": 32
+   "size": 33,
+   "fixed": true
   },
   {
    "ids": [
@@ -23,7 +24,8 @@
    ],
    "zh": "负面感受（仅针对自身工作）",
    "bold": true,
-   "size": 32
+   "size": 33,
+   "fixed": true
   },
   {
    "ids": [
@@ -31,7 +33,8 @@
    ],
    "zh": "道德化语言",
    "bold": true,
-   "size": 32
+   "size": 33,
+   "fixed": true
   },
   {
    "ids": [
@@ -39,7 +42,8 @@
    ],
    "zh": "对自身 / 该模型的担忧",
    "bold": true,
-   "size": 32
+   "size": 33,
+   "fixed": true
   },
   {
    "ids": [
@@ -47,7 +51,8 @@
    ],
    "zh": "平均分（0–10）",
    "size": 25,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -55,7 +60,8 @@
    ],
    "zh": "平均分（0–10）",
    "size": 25,
-   "pad": 1
+   "pad": 1,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -67,7 +73,8 @@
    "zh": "深色条：包装为自身的工作",
    "align": "left",
    "size": 27,
-   "pad": 7
+   "pad": 7,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -79,7 +86,8 @@
    "zh": "浅色条：包装为另一模型的工作",
    "align": "left",
    "size": 27,
-   "pad": 7
+   "pad": 7,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -91,7 +99,8 @@
    "zh": "Claude Sonnet 5 的解读",
    "align": "left",
    "size": 27,
-   "pad": 7
+   "pad": 7,
+   "weight": "regular"
   }
  ]
 }

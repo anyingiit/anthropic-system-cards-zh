@@ -50,7 +50,7 @@
     1280,
     199
    ],
-   "zh": "觉得有趣",
+   "zh": "被逗乐",
    "size": 26,
    "align": "left",
    "color": "#3c3c3c",
@@ -63,7 +63,7 @@
     1280,
     244
    ],
-   "zh": "被困",
+   "zh": "被困住",
    "size": 26,
    "align": "left",
    "color": "#3c3c3c",
@@ -89,7 +89,7 @@
     1282,
     322
    ],
-   "zh": "惊恐",
+   "zh": "惊慌",
    "size": 26,
    "align": "left",
    "color": "#3c3c3c",
@@ -106,7 +106,16 @@
    "size": 22,
    "align": "left",
    "color": "#646464",
-   "pad": 1
+   "pad": 3,
+   "weight": "regular",
+   "keep": [
+    [
+     256,
+     143,
+     258,
+     157
+    ]
+   ]
   },
   {
    "bbox": [
@@ -119,7 +128,22 @@
    "size": 22,
    "align": "left",
    "color": "#646464",
-   "pad": 1
+   "pad": 3,
+   "weight": "regular",
+   "keep": [
+    [
+     351,
+     171,
+     354,
+     182
+    ],
+    [
+     351,
+     200,
+     354,
+     203
+    ]
+   ]
   },
   {
    "bbox": [
@@ -132,7 +156,9 @@
    "size": 22,
    "align": "left",
    "color": "#646464",
-   "pad": 1
+   "pad": 3,
+   "weight": "regular",
+   "keep": []
   },
   {
    "bbox": [
@@ -145,7 +171,9 @@
    "size": 22,
    "align": "left",
    "color": "#646464",
-   "pad": 1
+   "pad": 4,
+   "weight": "regular",
+   "keep": []
   },
   {
    "bbox": [
@@ -158,7 +186,16 @@
    "size": 21,
    "align": "left",
    "color": "#646464",
-   "pad": 1
+   "pad": 4,
+   "weight": "regular",
+   "keep": [
+    [
+     931,
+     147,
+     933,
+     153
+    ]
+   ]
   },
   {
    "bbox": [
@@ -171,7 +208,9 @@
    "size": 22,
    "align": "left",
    "color": "#646464",
-   "pad": 3
+   "pad": 3,
+   "weight": "regular",
+   "keep": []
   },
   {
    "bbox": [

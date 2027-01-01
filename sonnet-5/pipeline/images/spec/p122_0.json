@@ -26,7 +26,8 @@
    "zh": "准确率（%）",
    "size": 26,
    "pad": 2,
-   "maxw": 200
+   "maxw": 200,
+   "weight": "regular"
   }
  ]
 }

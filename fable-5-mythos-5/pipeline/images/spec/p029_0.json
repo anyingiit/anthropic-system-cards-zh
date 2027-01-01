@@ -1,0 +1,186 @@
+{
+ "items": [
+  {
+   "bbox": [
+    518,
+    9,
+    1492,
+    73
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 62,
+   "maxw": 1900,
+   "bold": true,
+   "zh": "黑盒 RNA 序列设计"
+  },
+  {
+   "bbox": [
+    278,
+    1387,
+    686,
+    1415
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "人类表现百分位"
+  },
+  {
+   "bbox": [
+    26,
+    278,
+    55,
+    519
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "设计得分（最佳）"
+  },
+  {
+   "bbox": [
+    1073,
+    252,
+    1102,
+    545
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "设计得分（中位数）"
+  },
+  {
+   "bbox": [
+    0,
+    893,
+    25,
+    1164
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "预测得分（全部）"
+  },
+  {
+   "bbox": [
+    1043,
+    885,
+    1071,
+    1172
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "预测得分（头部）"
+  },
+  {
+   "bbox": [
+    0,
+    1573,
+    25,
+    1843
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "预测得分（全部）"
+  },
+  {
+   "bbox": [
+    1043,
+    1564,
+    1071,
+    1851
+   ],
+   "rot": 90,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "预测得分（头部）"
+  },
+  {
+   "bbox": [
+    361,
+    2010,
+    602,
+    2039
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "设计得分（最佳）"
+  },
+  {
+   "bbox": [
+    1381,
+    2010,
+    1674,
+    2039
+   ],
+   "rot": 0,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "设计得分（中位数）"
+  },
+  {
+   "bbox": [
+    946,
+    195,
+    974,
+    602
+   ],
+   "rot": 270,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "人类表现百分位"
+  },
+  {
+   "bbox": [
+    946,
+    826,
+    974,
+    1233
+   ],
+   "rot": 270,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "人类表现百分位"
+  },
+  {
+   "bbox": [
+    946,
+    1504,
+    974,
+    1912
+   ],
+   "rot": 270,
+   "align": "center",
+   "size": 29,
+   "maxw": 1900,
+   "weight": "medium",
+   "zh": "人类表现百分位"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+id	severity	category	was	now	why
+u01093	low	consistency	均归类为“已达到第 1 级”和“第 2 级无定论”	均归类为已达到第 1 级、第 2 级无定论	原文无引号；与 u00014、u01016 同句译法统一
+u01094	low	gloss	智能体运行框架	（未改）	第 5 章“运行框架”首次出现在此，而（harness）括注放在 u01136

@@ -22,10 +22,11 @@
    "ids": [
     15
    ],
-   "zh": "隐蔽率 (%)",
+   "zh": "隐蔽率（%）",
    "rot": 90,
    "size": 26,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "zh": "隐藏草稿区：14.4%",
@@ -37,7 +38,8 @@
     577,
     498,
     603
-   ]
+   ],
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -48,7 +50,8 @@
    ],
    "zh": "基线",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -56,7 +59,8 @@
    ],
    "zh": "微调",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -64,7 +68,8 @@
    ],
    "zh": "优化后的提示词后缀",
    "size": 28,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   }
  ]
 }

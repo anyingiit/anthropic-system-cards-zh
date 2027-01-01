@@ -1,0 +1,45 @@
+@@ u02114
+8.2 AECI
+
+@@ u02115
+Anthropic ECI（AECI）是 Epoch AI 的 <a href="https://epoch.ai/eci?view=graph&amp;tab=release-date&amp;subset-view=graph&amp;subset-tab=Software+engineering">Epoch Capabilities Index</a> 的一个分支版本。它将许多基准测试的结果合并为单一的能力得分。方法详情见 <a href="https://www.anthropic.com/claude-mythos-preview-system-card">Claude Mythos Preview 系统卡</a>第 2.3.6 节，误差线的计算方法见 <a href="https://www.anthropic.com/document/claude-opus-5-5-system-card">Claude Opus 5.5 系统卡</a>第 2.3.5.2 节。误差线现在根据 1,000 次重拟合计算得出（此前为 100 次）。每次重拟合现在都会对基准测试进行有放回的重新采样（各基准测试的下限和上限保持固定）。
+
+@@ u02116
+<b>[图 8.2.A] Claude 模型随时间变化的 Anthropic Epoch Capabilities Index（AECI）得分。</b>各模型按其内部发布日期显示。对于 Opus 5.6，我们显示的是其首个快照的得分，但将其绘制在用于拟合趋势的较晚快照的日期上。粉色线是我们 <a href="https://www.anthropic.com/dec-2026-aird-risk-update">2026 年 12 月 AI 研发风险</a><a href="https://www.anthropic.com/dec-2026-aird-risk-update">更新</a>中的拟合趋势；其在 2025 年 10 月之后的斜率是此前的 2.17×。模型 2、4、5 和 7 是该更新中的内部模型，因尚未发布而以较浅的灰色显示。空心点表示未推进我们内部前沿的模型，这些模型不计入趋势。细误差线表示基于 1,000 次重拟合（Sonnet 5.6 为 894 次）的 95% 置信区间（CI），每次重拟合都对基准测试进行有放回的重新采样。粗误差线来自相同的重拟合，但显示的是每个得分相对于三个较早发布版本的不确定性。y 轴不从零开始。
+
+@@ u02117
+Claude Opus 5.6 延续了始于 2025 年 10 月的能力加速增长趋势（图 8.2.A）。Claude Sonnet 5.6 的能力与 Claude Opus 5.5 非常相近，但每 token 成本仅为后者的一半。
+
+@@ u02119
+8.3 Artificial Analysis Intelligence Index v5.1
+
+@@ u02120
+<a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking">Artificial Analysis Intelligence Index</a> 是一项独立的模型能力综合指标。该指数的 5.1 版是九项评估得分的加权平均值，这些评估分属四个权重相等的类别：知识工作（AA-Briefcase v1.1、AutomationBench-AA 1.5 和 GDP.pdf v1.1）、编程（FrontierCode-AA 2.0 和 Terminal-Bench 4.1）、科学（Terminal-Bench-Science 0.1 和 FrontierPhysics）以及通用知识（AA-Omniscience v1.1 和 Humanity’s Last Exam Diamond）。
+
+@@ u02121
+在 max 推理强度下，Opus 5.6 得分为 65，相比之下，Claude Fable 5.2 为 62，Opus 5.5 为 55，Claude Sonnet 5.5 为 52（图 8.3.A）。在 xhigh 推理强度下，Opus 5.6 得分为 62，同时使用的输出 token 比其在 max 推理强度下少约 66%。
+
+@@ u02122
+在 max 推理强度下，Sonnet 5.6 得分为 59。在 xhigh 推理强度下，它得分为 57，同时使用的输出 token 比其在 max 推理强度下少约 53%。
+
+@@ u02123
+这些评估由 Artificial Analysis 独立运行，因此该指数所用的各项基准测试结果可能与本系统卡其他部分报告的结果不同。Opus 5.6 和 Sonnet 5.6 在启用安全防护措施和回退（fallback）的情况下运行，这意味着部分被拦截的请求会转交给较早的 Claude 模型（见第 1.5 节）。在 max 推理强度下，有 0–12% 的尝试使用了回退模型，具体比例取决于评估和被测模型。
+
+@@ u02124
+<b>[图 8.3.A] Claude 模型的 Artificial Analysis Intelligence Index v5.1 得分。</b>所有模型均在 max 推理强度下运行。得分为 Artificial Analysis 截至 2026 年 12 月 18 日所报告的得分。
+
+@@ u02125
+8.4 FrontierCode 2.0
+
+@@ u02126
+<a href="https://cognition.com/frontiercode">FrontierCode</a> 是由 <a href="https://cognition.com/">Cognition</a> 创建的智能体编程基准测试。它由取材自开源代码仓库中真实拉取请求（pull request）的任务组成。这些任务由相应代码仓库的维护者编写，并由 Cognition 的研究人员逐一审核。其中随机抽取的一部分任务经过人工求解，以检查说明是否清晰、评分是否公平。
+
+@@ u02127
+在每项任务中，智能体会获得一份代码仓库副本、待解决问题的描述，以及该代码仓库的测试、lint 检查和代码风格指南。随后，智能体自主工作，生成最终补丁。整个过程在可访问互联网的容器化环境中进行，但没有人工干预，也不提供时间限制的相关信息。（如果智能体在某次尝试中查阅了包含解决方案的来源，例如原始拉取请求，则该次尝试得零分。）补丁会依据其必须满足才能通过的功能性标准进行评分（主要是留出的单元测试，外加范围和性能要求）。补丁还会依据加权评分细则标准进行评分，其中包括由模型评分的检查项，用于检查补丁是否具备所要求的测试覆盖，以及是否避免了禁止的实现模式。
+
+@@ u02129
+我们报告的是 FrontierCode 2.0 的结果，这是一套重新构建的测试集，包含 132 项任务，并更新了对超出范围的修改的评分方式。因此，该版本的得分与包含 150 项任务的 FrontierCode 1.1 的得分不可比。总分是衡量功能性标准和评分细则标准表现的综合指标，取每项任务五次尝试的平均值（mean@5）。
+
+@@ u02130
+该评估考察模型能否编写出无需人工编辑即可合并的代码修改。FrontierCode 2.0 仍会对超出范围的修改扣分，但其标准已放宽，可接受更多种类的、超出任务本身的合理修改。Opus 5.6 和 Sonnet 5.6 的得分来自未经改动的官方评估。两个模型均在启用安全防护措施的情况下运行。没有请求被拦截，因此未使用回退模型。
+

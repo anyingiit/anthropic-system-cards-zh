@@ -9,28 +9,43 @@
    "bold": true
   },
   {
-   "ids": [
-    1
-   ],
-   "zh": "分数的 95% 置信区间",
+   "zh": "得分的 95% 置信区间",
    "align": "left",
-   "size": 27
+   "size": 28,
+   "weight": "regular",
+   "bbox": [
+    478,
+    151,
+    989,
+    175
+   ],
+   "fixed": true
   },
   {
-   "ids": [
-    4
-   ],
    "zh": "与之前三个发布版本差距的 95% 范围",
    "align": "left",
-   "size": 27
+   "size": 28,
+   "weight": "regular",
+   "bbox": [
+    478,
+    189,
+    1213,
+    223
+   ],
+   "fixed": true
   },
   {
-   "ids": [
-    8
-   ],
    "zh": "此前的前沿 Claude 模型",
    "align": "left",
-   "size": 27
+   "size": 28,
+   "weight": "regular",
+   "bbox": [
+    479,
+    238,
+    924,
+    262
+   ],
+   "fixed": true
   },
   {
    "ids": [
@@ -39,7 +54,16 @@
    "zh": "前沿趋势 16.2/年，在 Claude Mythos Preview 处拟合出 +7.3 的跃升",
    "align": "left",
    "pad": 2,
-   "size": 28
+   "size": 28,
+   "weight": "regular",
+   "keep": [
+    [
+     232,
+     412,
+     1134,
+     416
+    ]
+   ]
   },
   {
    "ids": [
@@ -48,7 +72,8 @@
    "zh": "前沿趋势 15.3/年，拟合断点位于 2025年9月 → 26.1/年（斜率变化 1.70×）",
    "align": "left",
    "pad": 2,
-   "size": 28
+   "size": 28,
+   "weight": "regular"
   },
   {
    "zh": "模型发布日期",
@@ -59,7 +84,8 @@
     1258,
     1230,
     1290
-   ]
+   ],
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -70,7 +96,8 @@
    ],
    "zh": "24年1月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -81,7 +108,8 @@
    ],
    "zh": "24年4月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -92,7 +120,8 @@
    ],
    "zh": "24年7月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -103,7 +132,8 @@
    ],
    "zh": "24年10月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -114,7 +144,8 @@
    ],
    "zh": "25年1月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -125,7 +156,8 @@
    ],
    "zh": "25年4月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -136,7 +168,8 @@
    ],
    "zh": "25年7月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -147,7 +180,8 @@
    ],
    "zh": "25年10月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -158,7 +192,8 @@
    ],
    "zh": "26年1月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -169,7 +204,8 @@
    ],
    "zh": "26年4月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -180,7 +216,8 @@
    ],
    "zh": "26年7月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -191,7 +228,8 @@
    ],
    "zh": "26年10月",
    "align": "center",
-   "size": 25
+   "size": 25,
+   "weight": "regular"
   }
  ]
 }

@@ -1,42 +1,46 @@
 {
-"items": [
-{
-"bbox": [
-1322,
-136,
-1398,
-162
-],
-"zh": "使用工具",
-"align": "left",
-"size": 25
-},
-{
-"ids": [
-6
-],
-"zh": "无工具",
-"align": "left",
-"size": 25
-},
-{
-"ids": [
-17
-],
-"zh": "每次尝试平均 API 成本（美元，按标价计，对数刻度）",
-"align": "center"
-},
-{
-"bbox": [
-0,
-658,
-27,
-798
-],
-"zh": "得分（%）",
-"rot": 90,
-"align": "center",
-"size": 25
-}
-]
+ "items": [
+  {
+   "bbox": [
+    1322,
+    136,
+    1398,
+    162
+   ],
+   "zh": "使用工具",
+   "align": "left",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    6
+   ],
+   "zh": "无工具",
+   "align": "left",
+   "size": 25,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    17
+   ],
+   "zh": "每次尝试平均 API 成本（美元，按标准定价计，对数刻度）",
+   "align": "center",
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    658,
+    27,
+    798
+   ],
+   "zh": "得分（%）",
+   "rot": 90,
+   "align": "center",
+   "size": 25,
+   "weight": "regular"
+  }
+ ]
 }

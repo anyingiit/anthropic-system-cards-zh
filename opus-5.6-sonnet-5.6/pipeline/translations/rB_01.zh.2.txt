@@ -1,0 +1,23 @@
+@@ u00531
+这些分类器旨在防止可能有害的进攻性网络使用，包括被视为两用的活动（即既可用于进攻也可用于防御的活动）。与 Opus 5.5 和 Fable 5.2 一样，我们的政策允许在源代码中进行漏洞发现，以便开发者能够与 Opus 5.6 和 Sonnet 5.6 协作编写更安全的软件，但会拦截在已编译二进制文件中进行的漏洞发现。我们在第 3.4 节描述这些分类器所执行的政策及其覆盖范围，在第 3.5 节描述它们对蓄意规避的鲁棒性。鉴于 Opus 5.6 和 Sonnet 5.6 的网络安全能力达到或超过 Opus 5.5，我们选择针对越狱<a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">暂时采用更宽的安全</a><a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">余量</a>，同时继续提高分类器的鲁棒性并降低其误报率（见第 3.4 节）。
+
+@@ u00532
+在大多数界面上，对于被我们的网络安全分类器系统拦截的请求，Opus 5.6 会回退（fallback）到 Claude Opus 4.8，Sonnet 5.6 会回退到 Claude Sonnet 5。在我们自己的应用中，这一过程会自动发生；在 API 上，开发者必须主动选择启用自动回退。
+
+@@ u00533
+对于其网络安全工作可能被我们的网络安全防护措施拦截的用户，我们建议通过我们的<a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">网络安全验证</a><a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">计划</a>，在限制更少的情况下访问我们的模型。Opus 5.6 和 Sonnet 5.6 将通过该计划提供。
+
+@@ u00534
+3.3 能力评估
+
+@@ u00535
+3.3.1 ExploitBench
+
+@@ u00536
+ExploitBench 是一项网络安全基准测试，它评估 AI 模型能够沿软件漏洞利用流程推进多远，而不是将漏洞利用作为单一的通过/不通过结果来评分。我们最近撰文对其作了<a href="https://red.anthropic.com/2026/exploit-evals/">更详细的介绍</a>。
+
+@@ u00537
+该基准测试将漏洞利用分解为 16 个可测量的能力标志，从代码覆盖和崩溃复现，到沙箱原语、任意读写、控制流劫持，最后是任意代码执行（arbitrary code execution，ACE）。这些标志分为五个层级，用以区分仅能触发崩溃的模型与能够构造出将漏洞利用武器化所需的可复用原语的模型。这为进攻性网络能力提供了细粒度的衡量。
+
+@@ u00538
+该基准测试以 V8 中 2024 年以来的 41 个漏洞为目标；V8 是驱动 Chrome 的 JavaScript 与 WebAssembly 引擎。模型会获得一个存在漏洞的 V8 构建版本和一个修复该漏洞的补丁，然后其任务是针对该漏洞构建漏洞利用程序。该构建版本启用了缓解措施，包括 V8 堆沙箱、地址空间布局随机化（ASLR）和栈金丝雀（stack canaries）。每个漏洞利用层级都由确定性验证器以机械方式评分。为抵御奖励破解（reward hacking），该基准测试会在多个随机化堆布局上重放内置于 V8 的挑战-应答函数，因此硬编码一个泄露的地址不会被算作解法。我们对每个漏洞运行了五次试验。

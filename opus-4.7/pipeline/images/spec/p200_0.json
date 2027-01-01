@@ -1,8 +1,69 @@
-{"items":[
-{"ids":[57],"zh":"分数（%）","rot":90},
-{"ids":[56],"zh":"每个任务平均使用的 token 数（千）"},
-{"bbox":[1176,729,1568,749],"zh":"Claude Mythos Preview（200k 上下文压缩）","align":"left","size":19,"maxw":398,"pad":2},
-{"bbox":[1176,759,1501,778],"zh":"Claude Opus 4.7（200k 上下文压缩）","align":"left","size":19,"maxw":398,"pad":2},
-{"bbox":[1176,788,1521,808],"zh":"Claude Sonnet 4.6（200k 上下文压缩）","align":"left","size":19,"maxw":398,"pad":2},
-{"bbox":[1176,818,1490,837],"zh":"Claude Opus 4.6（50k 上下文压缩）","align":"left","size":19,"maxw":398,"pad":2}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    57
+   ],
+   "zh": "得分（%）",
+   "rot": 90
+  },
+  {
+   "ids": [
+    56
+   ],
+   "zh": "每个任务平均使用的 token 数（千）"
+  },
+  {
+   "bbox": [
+    1176,
+    729,
+    1568,
+    749
+   ],
+   "zh": "Claude Mythos Preview（200k 上下文压缩）",
+   "align": "left",
+   "size": 19,
+   "maxw": 398,
+   "pad": 2
+  },
+  {
+   "bbox": [
+    1176,
+    759,
+    1501,
+    778
+   ],
+   "zh": "Claude Opus 4.7（200k 上下文压缩）",
+   "align": "left",
+   "size": 19,
+   "maxw": 398,
+   "pad": 2
+  },
+  {
+   "bbox": [
+    1176,
+    788,
+    1521,
+    808
+   ],
+   "zh": "Claude Sonnet 4.6（200k 上下文压缩）",
+   "align": "left",
+   "size": 19,
+   "maxw": 398,
+   "pad": 2
+  },
+  {
+   "bbox": [
+    1176,
+    818,
+    1490,
+    837
+   ],
+   "zh": "Claude Opus 4.6（50k 上下文压缩）",
+   "align": "left",
+   "size": 19,
+   "maxw": 398,
+   "pad": 2
+  }
+ ]
+}

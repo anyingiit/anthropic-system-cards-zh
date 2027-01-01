@@ -1,0 +1,10 @@
+page	severity	what	where
+1	med	Cover title breaks badly ("系统卡：Claude / Opus 5.6 与 / Sonnet 5.6") and runs lower than the original	title u00001
+5	med	TOC entry 2.3.5.1 is centred instead of left-aligned at its indent	TOC row 2.3.5.1, u00049
+8	med	TOC entry 6.6.5.9 is centred instead of left-aligned at its indent	TOC row 6.6.5.9, u00146
+8	low	TOC entry 7.3.1 now fits one line but its page number 203 stays one line lower	TOC row 7.3.1, u00157
+36	med	Bullet inside table cell is oversized, not indented and has no spacing before it	table 2.3.7.A, last row, right cell, u00429
+37	med	List structure lost in table cell: bullet oversized and not indented, numbered items 1-9 run together in one paragraph, paragraph gaps lost, "Sharing with policymakers" not a separate paragraph	table 2.3.7.A, right cell, u00437
+37	high	Caption overlaps the bottom border of the table	caption Table 2.3.7.A, u00438
+38	low	Link "2026 年 12 月 AI 研发风险更新" is split into two links with a gap in the underline	paragraph 2, u00442
+38	low	METR quotation block runs wider on the right than the original (right indent lost)	italic quote, u00446

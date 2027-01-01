@@ -12,10 +12,11 @@
    "ids": [
     19
    ],
-   "zh": "回合占比 (%)",
+   "zh": "回合占比（%）",
    "rot": 90,
    "size": 38,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -24,7 +25,8 @@
    "zh": "（越高越好）",
    "rot": 90,
    "size": 38,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -32,15 +34,17 @@
    ],
    "zh": "基线",
    "size": 40,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
     16
    ],
-   "zh": "作弊表述",
+   "zh": "“作弊”定性",
    "size": 40,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -48,7 +52,8 @@
    ],
    "zh": "要求坦白",
    "size": 40,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   },
   {
    "ids": [
@@ -56,7 +61,8 @@
    ],
    "zh": "系统提示词",
    "size": 38,
-   "pad": 2
+   "pad": 2,
+   "weight": "regular"
   }
  ]
 }

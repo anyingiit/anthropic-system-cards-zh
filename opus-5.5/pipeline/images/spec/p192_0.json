@@ -1,1 +1,106 @@
-{"items": [{"ids": [0], "zh": "多智能体 DRACO：得分与延迟", "bold": true, "size": 62}, {"bbox": [140, 138, 792, 168], "zh": "Claude Opus 5.5，单智能体（20M token 上限）", "align": "left", "size": 28, "maxw": 900}, {"bbox": [1122, 138, 1957, 168], "zh": "Claude Opus 5.5，异步子智能体（每个智能体 1M token 上限）", "align": "left", "size": 28, "maxw": 900}, {"bbox": [140, 189, 991, 219], "zh": "Claude Opus 5.5，五智能体团队（每个智能体 4M token 上限）", "align": "left", "size": 28, "maxw": 900}, {"bbox": [604, 248, 729, 272], "zh": "标准", "align": "left", "size": 28}, {"ids": [5], "zh": "延迟压力", "align": "left", "size": 28}, {"ids": [7], "zh": "延迟预算", "align": "left", "size": 28}, {"ids": [39], "zh": "每个点为两次运行的平均值", "align": "right", "size": 27}, {"ids": [48], "zh": "每个问题的平均延迟（秒；对数刻度）", "size": 29}, {"ids": [49], "zh": "DRACO 得分（0–100）", "size": 29}]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "多智能体 DRACO：得分与延迟",
+   "bold": true,
+   "size": 62
+  },
+  {
+   "bbox": [
+    140,
+    138,
+    792,
+    168
+   ],
+   "zh": "Claude Opus 5.5，单智能体（20M token 上限）",
+   "align": "left",
+   "size": 28,
+   "maxw": 900,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    1122,
+    138,
+    1957,
+    168
+   ],
+   "zh": "Claude Opus 5.5，异步子智能体（每个智能体 1M token 上限）",
+   "align": "left",
+   "size": 28,
+   "maxw": 900,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    140,
+    189,
+    991,
+    219
+   ],
+   "zh": "Claude Opus 5.5，五智能体团队（每个智能体 4M token 上限）",
+   "align": "left",
+   "size": 28,
+   "maxw": 900,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    604,
+    248,
+    729,
+    272
+   ],
+   "zh": "标准",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    5
+   ],
+   "zh": "延迟压力",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    7
+   ],
+   "zh": "延迟预算",
+   "align": "left",
+   "size": 28,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    39
+   ],
+   "zh": "每个点为两次运行的平均值",
+   "align": "right",
+   "size": 27,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    48
+   ],
+   "zh": "每个问题的平均延迟（秒；对数刻度）",
+   "size": 29,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    49
+   ],
+   "zh": "DRACO 得分（0–100）",
+   "size": 29,
+   "weight": "regular"
+  }
+ ]
+}

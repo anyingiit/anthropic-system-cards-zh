@@ -1,5 +1,36 @@
-{"items":[
-{"ids":[1],"size":29,"zh":"不使用工具","align":"left"},
-{"ids":[2],"size":29,"zh":"使用工具","align":"left"},
-{"bbox":[0,597,27,736],"rot":90,"size":26,"color":"#1a1a1a","zh":"得分（%）","align":"center"}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    1
+   ],
+   "size": 29,
+   "zh": "不使用工具",
+   "align": "left",
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    2
+   ],
+   "size": 29,
+   "zh": "使用工具",
+   "align": "left",
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    597,
+    27,
+    736
+   ],
+   "rot": 90,
+   "size": 26,
+   "color": "#1a1a1a",
+   "zh": "得分（%）",
+   "align": "center",
+   "weight": "regular"
+  }
+ ]
+}

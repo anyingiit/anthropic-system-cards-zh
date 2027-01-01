@@ -35,7 +35,7 @@
    "rot": 90,
    "size": 29,
    "color": "#141413",
-   "bold": true
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -48,7 +48,7 @@
    "rot": 90,
    "size": 29,
    "color": "#141413",
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -57,7 +57,7 @@
    "zh": "对比 Claude",
    "size": 29,
    "color": "#141413",
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -66,7 +66,7 @@
    "zh": "对比 Claude",
    "size": 29,
    "color": "#141413",
-   "bold": true
+   "weight": "regular"
   },
   {
    "ids": [
@@ -75,7 +75,7 @@
    "zh": "对比 Claude",
    "size": 29,
    "color": "#141413",
-   "bold": true
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -88,7 +88,7 @@
    "align": "left",
    "size": 29,
    "color": "#141413",
-   "bold": true
+   "weight": "regular"
   }
  ]
 }

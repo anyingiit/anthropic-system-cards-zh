@@ -1,0 +1,19 @@
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "PhysicianBench 通过率",
+   "bold": true,
+   "size": 64
+  },
+  {
+   "ids": [
+    24
+   ],
+   "zh": "通过的尝试占比（%，越高越好）",
+   "size": 29
+  }
+ ]
+}

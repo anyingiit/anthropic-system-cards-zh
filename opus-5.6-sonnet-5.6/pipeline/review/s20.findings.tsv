@@ -1,0 +1,10 @@
+id	severity	category	was	now	why
+u01873	low	readability	以 Anthropic 高级员工会“轻易认出”什么为依据来界定严重道德违规	以 Anthropic 高级员工会“轻易认出”的内容为依据来界定严重道德违规	awkward embedded question
+u01875	low	readability	（对原版为 8.2（满分 10），对更新后的版本为 8.3，	（满分 10，对原版为 8.2，对更新后的版本为 8.3，	nested parentheses
+u01876	low	readability	针对的是 Claude 的委托方层级遭到破坏时（例如其权重被窃取）应当怎么做的指导	针对的是关于 Claude 在其委托方层级遭到破坏时（例如其权重被窃取）应当怎么做的指导	missing subject of "what it should do"
+u01899	medium	terminology	Terminal-Bench- Science	Terminal-Bench-Science	stray line-wrap space in benchmark name; body text uses Terminal-Bench-Science
+u01904	medium	terminology	（离线任务集，部分）	（离线任务集，部分得分）	binding decision: OSWorld partial score = 部分得分; 部分 alone misreads as part of the set
+u01917	medium	terminology	(Xhigh)	(xhigh)	effort level names lowercase in cells
+u01934	medium	terminology	(Xhigh)	(xhigh)	effort level names lowercase in cells
+u01985	medium	terminology	(Xhigh)	(xhigh)	effort level names lowercase in cells
+u02037	medium	terminology	(High)	(high)	effort level names lowercase in cells

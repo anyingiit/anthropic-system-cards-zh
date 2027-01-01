@@ -1,14 +1,119 @@
-{"items":[
-{"ids":[0],"zh":"BrowseComp：测试时计算扩展","bold":true,"size":66},
-{"ids":[4],"zh":"10M token 上限","size":27,"pad":2,"bold":true},
-{"ids":[5],"zh":"3M token 上限","size":27,"pad":2,"bold":true},
-{"ids":[7],"zh":"10M token 上限","size":27,"pad":2,"bold":true},
-{"bbox":[632,376,804,395],"zh":"1M token 上限","size":27,"pad":2,"bold":true},
-{"bbox":[818,492,994,511],"zh":"3M token 上限","size":27,"pad":2,"bold":true},
-{"ids":[17],"zh":"1M token 上限","size":27,"pad":2,"bold":true},
-{"ids":[19],"zh":"3M token 上限","size":27,"pad":2,"bold":true},
-{"ids":[22],"zh":"10M token 上限","size":27,"pad":2,"bold":true},
-{"ids":[25],"zh":"1M token 上限","size":27,"pad":2,"bold":true},
-{"ids":[32],"zh":"平均每任务成本（美元，对数刻度）","size":30},
-{"bbox":[0,590,26,728],"zh":"得分（%）","rot":90,"size":28}
-]}
+{
+ "items": [
+  {
+   "ids": [
+    0
+   ],
+   "zh": "BrowseComp：测试时计算扩展",
+   "bold": true,
+   "size": 66
+  },
+  {
+   "ids": [
+    4
+   ],
+   "zh": "10M token 上限",
+   "size": 27,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    5
+   ],
+   "zh": "3M token 上限",
+   "size": 27,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    7
+   ],
+   "zh": "10M token 上限",
+   "size": 27,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    632,
+    376,
+    804,
+    395
+   ],
+   "zh": "1M token 上限",
+   "size": 27,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    818,
+    492,
+    994,
+    511
+   ],
+   "zh": "3M token 上限",
+   "size": 27,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    17
+   ],
+   "zh": "1M token 上限",
+   "size": 27,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    19
+   ],
+   "zh": "3M token 上限",
+   "size": 27,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    22
+   ],
+   "zh": "10M token 上限",
+   "size": 27,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    25
+   ],
+   "zh": "1M token 上限",
+   "size": 27,
+   "pad": 2,
+   "weight": "regular"
+  },
+  {
+   "ids": [
+    32
+   ],
+   "zh": "每任务平均成本（美元，对数刻度）",
+   "size": 30,
+   "weight": "regular"
+  },
+  {
+   "bbox": [
+    0,
+    590,
+    26,
+    728
+   ],
+   "zh": "得分（%）",
+   "rot": 90,
+   "size": 28,
+   "weight": "regular"
+  }
+ ]
+}

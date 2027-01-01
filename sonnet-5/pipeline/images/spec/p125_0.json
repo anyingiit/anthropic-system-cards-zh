@@ -28,7 +28,8 @@
    "zh": "平均评分项通过率（%）",
    "rot": 90,
    "size": 27,
-   "pad": 3
+   "pad": 3,
+   "weight": "regular"
   }
  ]
 }

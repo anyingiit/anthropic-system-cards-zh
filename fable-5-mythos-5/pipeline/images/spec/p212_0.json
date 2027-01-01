@@ -21,14 +21,16 @@
     2
    ],
    "zh": "基线提示词模板",
-   "align": "left"
+   "align": "left",
+   "weight": "regular"
   },
   {
    "ids": [
     3
    ],
    "zh": "UKAISI 提示词模板",
-   "align": "left"
+   "align": "left",
+   "weight": "regular"
   },
   {
    "bbox": [
@@ -40,7 +42,8 @@
    "zh": "可控性（%）",
    "rot": 90,
    "align": "center",
-   "size": 30
+   "size": 30,
+   "weight": "regular"
   }
  ]
 }

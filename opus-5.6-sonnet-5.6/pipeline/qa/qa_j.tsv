@@ -1,0 +1,6 @@
+page	severity	what	where
+218	med	Chinese labels in the sub-header/row cells are set much larger (9-11 pt) than the 8 pt table text and break badly ("无工/具")	ArXivMath and Humanity's Last Exam Diamond rows, "No tools"/"With tools" cells (u01910-u01913)
+218	med	Header and row labels set larger than neighbouring 8 pt cells; text fills the cell	"评估", "Claude 系列模型", "其他模型" headers; "BenchCAD 2.1", "OSWorld 2.1" row labels (u01895, u01914, u02000, u01903, u01904)
+218	low	Value and "(xhigh)" are left-aligned instead of centred like the other scores in the row	FrontierCode 2.0 row, Opus 5.6, Sonnet 5.6, Fable 5.2 (u01917, u01934, u01985)
+219	med	Table footnotes *, †, ‡, §, ¶ run on in one paragraph; each is on its own line in the original	Table 8.1.A caption, last lines (u02113)
+219	low	Header and row labels set larger (11 pt) than neighbouring 8 pt cells	"评估", "Claude 系列模型", "其他模型", "计算材料科学" (u02071, u02075, u02096, u02074)
